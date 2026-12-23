@@ -1,0 +1,48 @@
+# 雪线巨拱 · Alpine Mega-Arch
+
+Blender 5.3.1 / Cycles　·　暮色双隧　·　35 mm　·　第 440 帧
+
+[后续精修计划](NEXT_PLAN.md)　·　[当前工程](outputs/Alpine_Afterglow_0440.blend)　·　[全景原尺寸预览](outputs/Alpine_Afterglow_0440.jpg)　·　[审图与核验记录](REPORT.md)
+
+![暮色下横跨雪山的钢拱与中央主塔，两侧轨道延伸入山体隧道](outputs/Alpine_Afterglow_0440.jpg)
+
+## 从这里继续
+
+当前工作基准是 `outputs/Alpine_Afterglow_0440.blend`。中央平台已经外扩，桥下有独立的检修层，两端桥面衔接山体隧道。七个体积数据块已打包。保留第 440 帧的构图，下一次只验收一张全景，详见 [NEXT_PLAN.md](NEXT_PLAN.md)。
+
+### 获取工程
+
+安装 Git LFS 后执行下列命令。已有仓库访问权限的账号可直接克隆。
+
+```sh
+git lfs install
+git clone https://github.com/Cl0ud-99/alpine-mega-arch.git
+cd alpine-mega-arch
+git lfs pull
+git lfs fsck
+```
+
+用 Blender 5.3.1 打开主工程即可。时间线起止帧均为 440，按 F12 渲染当前全景。若下载到的工程只有几百字节，请在克隆目录执行 `git lfs pull` 取回实际文件。
+
+### 无头核验
+
+以下命令假定 Blender 5.3.1 已在 PATH 中。核验脚本会检查相机、钢缆、体积数据和隧道净空，并将结果写入 `work/check_master.json`。这一步不渲染图片。
+
+```sh
+blender --background --factory-startup --python-exit-code 9 outputs/Alpine_Afterglow_0440.blend --python work/check_master.py
+```
+
+当前记录为 350 段净空抽检零命中，18 条洞口视线无遮挡。重新检查时核对 JSON 中的 `path_tests`、`hits`、`visible` 和 `ext`。
+
+## 工程导航
+
+| 路径 | 内容 |
+| --- | --- |
+| [outputs/](outputs/) | 当前全景、可编辑主工程、四款飞行器白模和少量早期构图记录 |
+| [work/atelier.py](work/atelier.py) · [atelier_one.py](work/atelier_one.py) · [atelier_two.py](work/atelier_two.py) | 单帧精修、设备与支撑、云层和照明 |
+| [work/wide_span.py](work/wide_span.py) · [bearing.py](work/bearing.py) · [viaduct.py](work/viaduct.py) · [hub_square.py](work/hub_square.py) | 双桁架巨拱、塔身锚固、下桥、中央平台 |
+| [work/snow_sheds.py](work/snow_sheds.py) · [gauge.py](work/gauge.py) · [check_master.py](work/check_master.py) | 两端隧道、山内弯道修正、交付核验 |
+| [01_alpine_megastruct.py](01_alpine_megastruct.py) 至 [04_render.py](04_render.py) · [run_pipeline.py](run_pipeline.py) | 早期六机位建景和渲染流程 |
+| [飞行器白模总览](outputs/Flight_studies.jpg) | [Kestrel](outputs/Kestrel_clay.blend) · [Atlas](outputs/Atlas_clay.blend) · [Tern](outputs/Tern_clay.blend) · [Pika](outputs/Pika_clay.blend) |
+
+本仓库保留当前单帧工程、建模脚本和核验入口。历史脚本按制作阶段保留，部分依赖本地中间工程和密度缓存。早期总控脚本生成的是六机位基础场景。复现本轮画面请直接使用打包的第 440 帧工程。安装包、参考附件、16 位 PNG 母版、试渲序列和中间工程留在本地。
