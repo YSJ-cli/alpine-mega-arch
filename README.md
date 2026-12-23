@@ -46,3 +46,13 @@ blender --background --factory-startup --python-exit-code 9 outputs/Alpine_After
 | [飞行器白模总览](outputs/Flight_studies.jpg) | [Kestrel](outputs/Kestrel_clay.blend) · [Atlas](outputs/Atlas_clay.blend) · [Tern](outputs/Tern_clay.blend) · [Pika](outputs/Pika_clay.blend) |
 
 本仓库保留当前单帧工程、建模脚本和核验入口。历史脚本按制作阶段保留，部分依赖本地中间工程和密度缓存。早期总控脚本生成的是六机位基础场景。复现本轮画面请直接使用打包的第 440 帧工程。安装包、参考附件、16 位 PNG 母版、试渲序列和中间工程留在本地。
+
+## 最新交付 · 30 秒进港运镜
+
+当前审片版本是 [Alpine_Transit_30s.blend](outputs/Alpine_Transit_30s/Alpine_Transit_30s.blend)。时间线为 1–720 帧，24 fps，包含六段运镜、四种飞机的交错航线、B07 泊位进港和远景收束。18 张 854 × 480 验收图位于 [480p](outputs/Alpine_Transit_30s/480p/)，也可以打开 [交互式审片页](outputs/Alpine_Transit_30s/Transit_480p.html)。工程旁的 volumes 目录包含云雾、飞雪和尾流所需的体积缓存。
+
+## 混凝土与金属混合方向
+
+这个方向适合当前巨构。建议把承重核心、塔身、隧道口和基础改成分层浇筑混凝土，把拱架、拉索、泊位设备和外露连接件保留为高反射金属。混凝土使用低饱和冷灰、细砂孔隙、收缩缝、修补区和雨雪污染。金属继续保留硬边高光、盐蚀、氧化边缘和暖色检修灯。两种材料在接缝处加入锚栓、埋板、止水带和排水槽，画面会更像可建造的工业结构，也能降低整座建筑像纯金属模型的感觉。
+
+下一轮可以直接从 Alpine_Transit_30s.blend 复制一份，先做一小段塔身和 B07 泊位的混凝土化材质测试，验收后再推广到主拱和隧道入口。

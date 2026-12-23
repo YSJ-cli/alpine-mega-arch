@@ -39,3 +39,25 @@ __pycache__/
 /.env.*
 Thumbs.db
 .DS_Store
+
+# Transit master, volume sidecars and approved review paths
+!/outputs/Alpine_Transit_30s/
+/outputs/Alpine_Transit_30s/*
+!/outputs/Alpine_Transit_30s/Alpine_Transit_30s.blend
+!/outputs/Alpine_Transit_30s/Transit_18.jpg
+!/outputs/Alpine_Transit_30s/Transit_480p.html
+!/outputs/Alpine_Transit_30s/480p/
+/outputs/Alpine_Transit_30s/480p/*
+!/outputs/Alpine_Transit_30s/480p/M??_F????.png
+!/outputs/Alpine_Transit_30s/volumes/
+/outputs/Alpine_Transit_30s/volumes/*
+!/outputs/Alpine_Transit_30s/volumes/*.vdb
+!/work/r2/
+!/work/axis/
+!/work/stormlight/
+!/work/arrival/
+!/work/foundry/
+!/work/motion/
+/work/*/*
+!/work/*/*.py
+!/work/motion/aircraft_bounds.json
