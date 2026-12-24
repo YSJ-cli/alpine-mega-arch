@@ -1,0 +1,50 @@
+{
+  "EXR16": {
+    "source": "Linear Rec.709",
+    "interpretation": "Linear Rec.709",
+    "view": "AgX",
+    "look": "AgX - High Contrast",
+    "exposure": -0.05,
+    "gamma": 1.0,
+    "quality": 95
+  },
+  "corners": [
+    [
+      0.92822265625,
+      0.92822265625
+    ],
+    [
+      0.92822265625,
+      0.92822265625
+    ]
+  ],
+  "center": 1.0,
+  "mean": 0.9944215416908264,
+  "header": {
+    "version": 2,
+    "channel_types": {
+      "B": 1,
+      "G": 1,
+      "R": 1
+    },
+    "type": "HALF",
+    "bits": 16,
+    "compression_id": 3,
+    "codec": "ZIP",
+    "data_window": [
+      0,
+      0,
+      959,
+      539
+    ]
+  },
+  "PNG16": {
+    "source": "sRGB",
+    "interpretation": "Non-Color",
+    "view": "Raw",
+    "look": "None",
+    "exposure": 0.0,
+    "gamma": 1.0,
+    "quality": 95
+  }
+}

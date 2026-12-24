@@ -79,3 +79,14 @@ Thumbs.db
 /outputs/Alpine_Transit_30s/MX_assets_r15.blend
 /outputs/Alpine_Transit_30s/MX_assets_r15.json
 /outputs/Alpine_Transit_30s/angles_r16/MX_assets_r16.blend
+
+# Final R19 review delivery (intermediate R17-R19_S4 blends, PNG/EXR & review/reference folders stay local)
+!/outputs/Alpine_Transit_30s/MX_assets_r19_final.blend
+!/outputs/Alpine_Transit_30s/angles_r19_step5/
+/outputs/Alpine_Transit_30s/angles_r19_step5/*
+!/outputs/Alpine_Transit_30s/angles_r19_step5/angle*_r19_s5.jpg
+!/outputs/Alpine_Transit_30s/angles_r19_step5/angle*_r19_s5.json
+!/outputs/Alpine_Transit_30s/angles_r19_step5/angle*_r19_s5_exr16.jpg
+!/outputs/Alpine_Transit_30s/angles_r19_step5/angle*_r19_s5_exr16.json
+!/outputs/Alpine_Transit_30s/angles_r19_step5/r19_step5_build_audit.json
+!/outputs/Alpine_Transit_30s/angles_r19_step5/optics_check.json

@@ -1,0 +1,49 @@
+{
+  "angle": "06",
+  "stem": "angle06_master_panorama",
+  "source_blend": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\MX_assets_r19_final.blend",
+  "blender_version": "5.3.1",
+  "frame": 666,
+  "camera": "M06  /  The crossing",
+  "resolution": [
+    960,
+    540
+  ],
+  "samples": 16,
+  "adaptive_threshold": 0.02,
+  "denoiser": "OPENIMAGEDENOISE",
+  "tile_size": 512,
+  "vdb_loaded": 17,
+  "motion_blur": true,
+  "shutter": 0.26,
+  "shutter_source": "table",
+  "format": "PNG8",
+  "color_depth": "8",
+  "color_mode": "RGB",
+  "exr_codec": null,
+  "preview": {
+    "source": "sRGB",
+    "interpretation": "Non-Color",
+    "view": "Raw",
+    "look": "None",
+    "exposure": 0.0,
+    "gamma": 1.0,
+    "quality": 95
+  },
+  "image_settings_restored": true,
+  "temp": "D:\\alpine-mega-arch\\.tmp\\blender_a70868\\",
+  "view_transform": "AgX",
+  "look": "AgX - High Contrast",
+  "exposure": -0.05,
+  "gpu_backend": "CUDA",
+  "gpu_devices": [
+    "NVIDIA GeForce RTX 2070 SUPER (CUDA)"
+  ],
+  "render_seconds": 44.05,
+  "main_path": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\angles_r19_step5\\angle06_master_panorama_r19_s5.png",
+  "main_bytes": 792415,
+  "jpg_path": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\angles_r19_step5\\angle06_master_panorama_r19_s5.jpg",
+  "jpg_bytes": 178578,
+  "png_path": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\angles_r19_step5\\angle06_master_panorama_r19_s5.png",
+  "png_bytes": 792415
+}

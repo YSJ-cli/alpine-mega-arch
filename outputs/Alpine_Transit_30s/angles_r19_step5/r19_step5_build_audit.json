@@ -1,0 +1,3565 @@
+{
+  "source": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\MX_assets_r19_step4_lights.blend",
+  "output": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\MX_assets_r19_final.blend",
+  "output_bytes": 263386049,
+  "build_temp": "D:\\alpine-mega-arch\\.tmp\\blender_a67492\\",
+  "input": {
+    "version": "5.3.1",
+    "frame": 666,
+    "objects": 6276,
+    "total_lights": 212,
+    "VDB": {
+      "ashdust.001": [
+        "density"
+      ],
+      "clearjet": [
+        "density"
+      ],
+      "cornice": [
+        "density"
+      ],
+      "Entrained ice": [
+        "density"
+      ],
+      "Flue": [
+        "density"
+      ],
+      "plumes.001": [
+        "density"
+      ],
+      "Rift · Altocumulus": [
+        "density"
+      ],
+      "Rift · Inversion": [
+        "density"
+      ],
+      "Rift · Spindles": [
+        "density"
+      ],
+      "Rift · Updraft": [
+        "density"
+      ],
+      "SnowBanner": [
+        "density"
+      ],
+      "Stormlight · Cloudbreak": [
+        "density"
+      ],
+      "Stormlight · Foehn": [
+        "density"
+      ],
+      "Stormlight · Front": [
+        "density"
+      ],
+      "Stormlight · Front.001": [
+        "density"
+      ],
+      "summit": [
+        "density"
+      ],
+      "summit.001": [
+        "density"
+      ]
+    },
+    "vdb_paths": {
+      "ashdust.001": "//volumes\\ashdust.vdb",
+      "clearjet": "//volumes\\clearjet.vdb",
+      "cornice": "//volumes\\cornice.vdb",
+      "Entrained ice": "//volumes\\Entrained ice.vdb",
+      "Flue": "//volumes\\Flue.vdb",
+      "plumes.001": "//volumes\\plumes.vdb",
+      "Rift · Altocumulus": "//volumes\\Altocumulus.vdb",
+      "Rift · Inversion": "//volumes\\Inversion.vdb",
+      "Rift · Spindles": "//volumes\\Spindles.vdb",
+      "Rift · Updraft": "//volumes\\Updraft.vdb",
+      "SnowBanner": "//volumes\\SnowBanner.vdb",
+      "Stormlight · Cloudbreak": "//volumes\\Cloudbreak.vdb",
+      "Stormlight · Foehn": "//volumes\\Foehn.vdb",
+      "Stormlight · Front": "//volumes\\Front.vdb",
+      "Stormlight · Front.001": "//volumes\\Front.vdb",
+      "summit": "//volumes\\summit.vdb",
+      "summit.001": "//volumes\\summit.vdb"
+    },
+    "aircraft": {
+      "Atlas": [
+        0.699999988079071,
+        0.699999988079071,
+        0.699999988079071
+      ],
+      "Atlas_Freight": [
+        0.699999988079071,
+        0.699999988079071,
+        0.699999988079071
+      ],
+      "Kestrel.0": [
+        0.699999988079071,
+        0.699999988079071,
+        0.699999988079071
+      ],
+      "Kestrel.1": [
+        0.699999988079071,
+        0.699999988079071,
+        0.699999988079071
+      ],
+      "Kestrel.2": [
+        0.699999988079071,
+        0.699999988079071,
+        0.699999988079071
+      ],
+      "Pika": [
+        0.699999988079071,
+        0.699999988079071,
+        0.699999988079071
+      ],
+      "Pika_Service": [
+        0.699999988079071,
+        0.699999988079071,
+        0.699999988079071
+      ],
+      "Tern": [
+        0.699999988079071,
+        0.699999988079071,
+        0.699999988079071
+      ]
+    },
+    "view": [
+      "AgX",
+      "AgX - High Contrast",
+      -0.20999999344348907,
+      1.0
+    ],
+    "s3_materials": {
+      "F440 / gun": 56,
+      "F440 / plate": 56,
+      "iron": 56,
+      "MX / PBR Concrete049 / RC / dark foundation": 56,
+      "MX / PBR Concrete049 / RC / glacial pier lifts": 56,
+      "MX / PBR Concrete049 / RC / salt stained caissons": 56,
+      "MX / PBR Metal064 / Atlas shell": 35,
+      "R19_S3_Atlas airfoil": 85,
+      "R19_S3_Atlas bellmouth": 29,
+      "steel": 56,
+      "Steel / Exposed satin edges": 56,
+      "Steel / Gunmetal saddles": 56,
+      "Steel / Weathering plate": 56,
+      "Steel / Zinc and blasted steel": 56,
+      "T237 / Cast in lifts / mineral aggregate": 56,
+      "T237 / Spiral wrap / locked coil": 68
+    },
+    "shader_and_core_sha256": {
+      "F440 / gun": "6777f3ef2f17aa1f43b86a73cfb512f41be7a8ceaae05d33b331a49be5ab443b",
+      "F440 / plate": "177240385bacb5ac6f2a6b7e02b5d27be2dc3f38f4aead618df88ee75f69f875",
+      "iron": "ede17a283d9e7bf6afa92b0ffc8f8d17b5e6db7c9a46f38bbe6cd82a92b1e159",
+      "MX / PBR Concrete049 / RC / dark foundation": "32b10526e9e5b5b761426b1a8aaafc71ec52b5b65dc9fe18276a6f12d722ea07",
+      "MX / PBR Concrete049 / RC / glacial pier lifts": "b111558615d36af650e4aca441a710914e849c92397d229beccac848db229487",
+      "MX / PBR Concrete049 / RC / salt stained caissons": "ebb85ab2621a0fcc330925ec50bd658cb8322da14f74c3b9d4802a8dc7212af4",
+      "MX / PBR Metal064 / Atlas shell": "ccd87a4ae78a53000ef9ade6291d1d910e81fb6a1d48634e68067a05513fd6e2",
+      "R19_S3_Atlas airfoil": "bb432630e68bc1800cf9f6b01182dfc55cd5b810e4807c1d4ec5e4130cd3f17a",
+      "R19_S3_Atlas bellmouth": "3298b9b637d10cb1793c748d6be76b3444b67ef016cfa6b72b75188a1c034cab",
+      "steel": "d7c4a4f0c515fd0e4f2d373571ff980e0230560ab4cfcbc9b348cde16adb0d8a",
+      "Steel / Exposed satin edges": "00640b5742e3d57b2768be9144e86895ca66d2990fe9468a72265af2e355696e",
+      "Steel / Gunmetal saddles": "a1dcc3ba36501844165fff310349a040bec10529db13da16221a0c917ea2d328",
+      "Steel / Weathering plate": "2026bc321d036ee0f805689228f53d7a9b0d8fa783b1c04543ab4082d478e260",
+      "Steel / Zinc and blasted steel": "19b4e81b68eb1cc5a48fb06236c02e5e97931114e60214d03d9c74d26e248fdd",
+      "T237 / Cast in lifts / mineral aggregate": "740bbb52ee63457e965385d4634ff3eb15721970a6aed39287ce1f5c20f5e3fc",
+      "T237 / Spiral wrap / locked coil": "9116f3af79e360d4dec3be8bae4240c09139870c950942f8dcfd29a6f151a43c",
+      "red": "029e6be341d9b55336a491e63aee821ac10f656e400c40774f213ecc4482c5f0",
+      "amber": "4f323036ee8a922144ff127e46a1ec43ff3a4d646f759025c0c9f46597ff911e",
+      "blue": "d312506222a5a9b361335b68033a7f7f646eeb677e69e746e48105b94449276a"
+    },
+    "s3_shader_nodes": 889,
+    "s3_contrast_nodes": 7,
+    "compositor_sha256": "7f8c4f91a2731c961ef3c67bf8cfec99ba388f78c44dab5a55dc1854cd733474",
+    "strand_drivers": 32,
+    "collar_drivers": 480,
+    "strand_geometry_driver_sha256": "e81fcdaae0db568f0c5ee09f99be55fc5f878038e640d0292b129aff607e9912",
+    "collar_driver_sha256": "3df97cfed3d2a0b7df69d8b302f90852593397746dc1ed79e4e6eed1c7cd2f35"
+  },
+  "baseline_before": [
+    {
+      "Name": "MX_assets_r16.blend",
+      "Length": 262978735,
+      "UTC": "2026-12-24T06:46:41.2960771Z"
+    },
+    {
+      "Name": "MX_assets_r17_p0fix.blend",
+      "Length": 262992137,
+      "UTC": "2026-12-24T06:57:51.5952507Z"
+    },
+    {
+      "Name": "MX_assets_r18_2_clouds.blend",
+      "Length": 263116449,
+      "UTC": "2026-12-24T10:23:53.5238566Z"
+    },
+    {
+      "Name": "MX_assets_r18_3_clouds_scale.blend",
+      "Length": 263097443,
+      "UTC": "2026-12-24T11:40:49.7288958Z"
+    },
+    {
+      "Name": "MX_assets_r18_atmo_turb.blend",
+      "Length": 263110229,
+      "UTC": "2026-12-24T09:06:54.6486162Z"
+    },
+    {
+      "Name": "MX_assets_r19_step3_mats_cables.blend",
+      "Length": 263397842,
+      "UTC": "2026-12-24T12:12:11.2203352Z"
+    },
+    {
+      "Name": "MX_assets_r19_step4_lights.blend",
+      "Length": 263399006,
+      "UTC": "2026-12-24T12:31:43.9955280Z"
+    }
+  ],
+  "baseline_after_build": [
+    {
+      "Name": "MX_assets_r16.blend",
+      "Length": 262978735,
+      "UTC": "2026-12-24T06:46:41.2960771Z"
+    },
+    {
+      "Name": "MX_assets_r17_p0fix.blend",
+      "Length": 262992137,
+      "UTC": "2026-12-24T06:57:51.5952507Z"
+    },
+    {
+      "Name": "MX_assets_r18_2_clouds.blend",
+      "Length": 263116449,
+      "UTC": "2026-12-24T10:23:53.5238566Z"
+    },
+    {
+      "Name": "MX_assets_r18_3_clouds_scale.blend",
+      "Length": 263097443,
+      "UTC": "2026-12-24T11:40:49.7288958Z"
+    },
+    {
+      "Name": "MX_assets_r18_atmo_turb.blend",
+      "Length": 263110229,
+      "UTC": "2026-12-24T09:06:54.6486162Z"
+    },
+    {
+      "Name": "MX_assets_r19_step3_mats_cables.blend",
+      "Length": 263397842,
+      "UTC": "2026-12-24T12:12:11.2203352Z"
+    },
+    {
+      "Name": "MX_assets_r19_step4_lights.blend",
+      "Length": 263399006,
+      "UTC": "2026-12-24T12:31:43.9955280Z"
+    }
+  ],
+  "r17_sha256": "e1f97b3b01680da6cbc0129033aeaece17a9e17a2c2de6b0db72694b8462f8eb",
+  "before_actions": {
+    "01": {
+      "name": "M01  /  CloudlineAction",
+      "mode": "QUATERNION",
+      "channels": {
+        "location[0]": "9d1393669055782b36c1f5b665cafa95d4e4086deb5aabf671a09175d73217ee",
+        "location[1]": "c1ce79a35273f84269bd0c7ab61804693eccbc0d0c00ba0ec691c221fec53470",
+        "location[2]": "7be8f1283474da09733f15d46e860f91bb4b4584eeb1c65e639f6542487f2c79",
+        "rotation_quaternion[0]": "bac522ba5fbe8d6fc310a7eed7660c56ef41052dde8b3fede458abe39694a827",
+        "rotation_quaternion[1]": "af1c08a92af0d1802fef11572125a7d17559a11b3ddc3165f34a78ec87a98d58",
+        "rotation_quaternion[2]": "53afbfb093205c57c72909014ad46dfd01b2d6b8883c379f9286305ed40bfe9f",
+        "rotation_quaternion[3]": "2334ea31a92e7a5d47bcfad76309c6b09a0d701c6f69377b577e2e5ed2c64e19"
+      },
+      "keys": 854,
+      "sha256": "eab925e3c9693ca2110c623b880e618de411bb0521859055db0add433421f013"
+    },
+    "02": {
+      "name": "M02  /  High wireAction",
+      "mode": "QUATERNION",
+      "channels": {
+        "location[0]": "cbf25f293c4b0944efcc602a9ad223fb3e5770806ea9747f13c80a72dcb986bd",
+        "location[1]": "781d05e7790ec6e21e9c7bd3d79f045c38106fb1f533e554ff99cb6c90c3dca6",
+        "location[2]": "474fdc38bd6df5c849c5e0010069060dedbffdb5c8919d9e0d340816b4cea9a4",
+        "rotation_quaternion[0]": "dd147993cd5577df09c642f0561ac8fae076f9f8163adeb79dd901774a42f69a",
+        "rotation_quaternion[1]": "9838d6f680b51294e4b3e947373e97f8d597eb75467e4532eb152d35fd8ebaf7",
+        "rotation_quaternion[2]": "cffa8964ed90c075ec3c9c7e918ab3e81c6ee774b74bf104bc1a1c4e21d959c7",
+        "rotation_quaternion[3]": "9d59323a55c8685b2583d7ca6c80bf3b0bbd2d4137d2cb5433dc273314e33bde"
+      },
+      "keys": 854,
+      "sha256": "c3a79846f02853af0da58ade7ca05204735e2853e205c95cc900d1bd07a8a4fc"
+    },
+    "03": {
+      "name": "M03  /  OvertakeAction",
+      "mode": "QUATERNION",
+      "channels": {
+        "location[0]": "cbc4f9ad928a8c0dccbff8713d20db4c2db10129d68cf7631f1f9794212b1ed3",
+        "location[1]": "82bbc1eaaec24661d95831a0a572cd18a3de9bdd9c1522008f5a3e7fba50cec4",
+        "location[2]": "5520e4112065dcce1d3eb51e5564ad8138dfdc9e35fbbaaeba8ba9a598722c7c",
+        "rotation_quaternion[0]": "b8204b3d21af48e0b8c69d06995066dc58f0bf52efc25fecc4fab1f88a24c975",
+        "rotation_quaternion[1]": "a14dcca52fe2584b8885fbe2b6b42e622db98b44bf5870ca113a9b3be34a2394",
+        "rotation_quaternion[2]": "6433afd4e087113e087863c8e622e1b31d5c989aa8aa4060af86cb3b9f9c437f",
+        "rotation_quaternion[3]": "1f43954dae6b303bf9bbdf687d8f68a927c785ffecb6c48669c982c67536d24a"
+      },
+      "keys": 854,
+      "sha256": "2b52ef44ac367db0f136de48ed3cf352d36d8a88f17b38059e6b4172993f3683"
+    },
+    "04": {
+      "name": "M04  /  AX 218Action",
+      "mode": "QUATERNION",
+      "channels": {
+        "location[0]": "1aa726053fcf9a30cfa9dfb7703d3a907a259a00a962cc06f12d38ae415864f3",
+        "location[1]": "0660f79463f4e5a574fe1666165ff2631da635648828bfce24e75ee57dbaa971",
+        "location[2]": "9ea6eb6fc6bdb5d8888a8485dd45b38e6de9593d64de93c30f167729a18cb91c",
+        "rotation_quaternion[0]": "2fedfea5376fb6afc5771e13e82196f304958462a82825ff2009a09b53d24cb1",
+        "rotation_quaternion[1]": "e81a1d03466f7d52564254a4cefdc5b3b8cc102426b4e78e5dc3742aa9a3c839",
+        "rotation_quaternion[2]": "dc978389355a259db14c39725d8dcb46f5fac7a1282ac0cdccffda809c379343",
+        "rotation_quaternion[3]": "bda8077ce652c2319d2b247ee67c9118a5535110078e9891153691bdcf9f57aa"
+      },
+      "keys": 854,
+      "sha256": "5a2c1a7e08b6d173934059a65b56935bc4438d30be26d73d3741d6f12f3895d2"
+    },
+    "05": {
+      "name": "M05  /  Apron 07Action",
+      "mode": "QUATERNION",
+      "channels": {
+        "location[0]": "190c4932f049c1fa2248aa7013a0f1e57793fc446851405bba0c0dc3ac6032d5",
+        "location[1]": "0c1085d0bdef0404d4bed51210daec1ebb3485489c3540e929206f8db5432cd5",
+        "location[2]": "ebd0ed8bd8c402b4d6b2ce902955325dc00e509e464d70eb2704dc852b5a4149",
+        "rotation_quaternion[0]": "eddf4e709aacac224d5ef1e66b09e561b47233a9cc9d52f2d20f9717eec90da7",
+        "rotation_quaternion[1]": "d1f5bf1815d345861727b63989c02688a4b73870d7163938124661eb72c883a6",
+        "rotation_quaternion[2]": "8dd8b26e8891f02b5cf3465d1bf72e75abe6d172c2d41e7eb3cd93576e1e42ac",
+        "rotation_quaternion[3]": "93607489c5f28ffd68da4c472e4e783b284be0d80228678e97da20d091f9ddf7"
+      },
+      "keys": 854,
+      "sha256": "af20952604dc732783376bcd9aa766f8bf6710725a06e6d4392b4a96e00097d1"
+    },
+    "06": {
+      "name": "M06  /  The crossingAction",
+      "mode": "QUATERNION",
+      "channels": {
+        "location[0]": "2f54408c975abc6ebe3e02793e752fc0d71aa855e96009bf52e2e0a95e6b1903",
+        "location[1]": "a1fe760e4d4c083e023b75cde5636fe9b2cad31f0543ede07ef11af30da9c80c",
+        "location[2]": "920e04af54200db3e1de4f62f76778958525d0f363ac10dcb78352416ceab71e",
+        "rotation_quaternion[0]": "e9dd4087f8f489f0d37f195e7b7843bf998d3ba228a805cbb1d7edb93d6e2c63",
+        "rotation_quaternion[1]": "12c54b33f3497fa0dc05b066480cefe66e60afc8a840e32af97bf617ef2eb28f",
+        "rotation_quaternion[2]": "cbae1690840d0c52fcdb4f40d94355d16607db7ab37a9fbaf8be6640b41cb432",
+        "rotation_quaternion[3]": "c13dfa61b4d35ed99828441dc9d584dc2f164e971ff2266b4f2d60f39e27cd80"
+      },
+      "keys": 854,
+      "sha256": "6e69f2c29a4aaeca640e0d9ef35dbd7c6aae04bcc220d5b0bbcdfa6a9a14d259"
+    }
+  },
+  "dof_before": {
+    "01": {
+      "frame": 114,
+      "use_dof": false,
+      "fstop": 2.799999952316284,
+      "object": null,
+      "camera_world": [
+        -775.8919067382812,
+        -606.6509399414062,
+        378.4691162109375
+      ]
+    },
+    "02": {
+      "frame": 182,
+      "use_dof": false,
+      "fstop": 2.799999952316284,
+      "object": null,
+      "camera_world": [
+        -48.9724235534668,
+        -327.0935363769531,
+        190.58126831054688
+      ],
+      "target_distance_m": 321.3497344879388
+    },
+    "03": {
+      "frame": 286,
+      "use_dof": true,
+      "fstop": 4.800000190734863,
+      "object": "FOCUS / M03 tower cable anchor",
+      "camera_world": [
+        -48.95844268798828,
+        -539.1749267578125,
+        116.28877258300781
+      ],
+      "parent": null,
+      "world": [
+        0.0,
+        0.0,
+        258.0
+      ],
+      "local": [
+        0.0,
+        0.0,
+        258.0
+      ],
+      "distance_m": 559.6325537482999
+    },
+    "04": {
+      "frame": 422,
+      "use_dof": true,
+      "fstop": 4.400000095367432,
+      "object": "FOCUS / M04 Atlas",
+      "camera_world": [
+        -237.48223876953125,
+        -408.7158203125,
+        95.74678802490234
+      ],
+      "parent": null,
+      "world": [
+        -58.5,
+        -384.0,
+        82.0
+      ],
+      "local": [
+        -58.5,
+        -384.0,
+        82.0
+      ],
+      "distance_m": 181.20289325888433,
+      "shell_center": [
+        -162.68287658691406,
+        -383.99993896484375,
+        82.76818084716797
+      ],
+      "target_distance_m": 79.83898725245734,
+      "error_m": 104.18570626964303
+    },
+    "05": {
+      "frame": 548,
+      "use_dof": true,
+      "fstop": 5.0,
+      "object": "FOCUS / M05 B07 Atlas",
+      "camera_world": [
+        -121.50650024414062,
+        -420.4381103515625,
+        94.73085021972656
+      ],
+      "parent": null,
+      "world": [
+        -58.5,
+        -384.0,
+        80.0
+      ],
+      "local": [
+        -58.5,
+        -384.0,
+        80.0
+      ],
+      "distance_m": 74.26003559764088,
+      "shell_center": [
+        -58.49367141723633,
+        -384.0,
+        80.76554107666016
+      ],
+      "target_distance_m": 74.1173555957894,
+      "error_m": 0.76556723020951
+    },
+    "06": {
+      "frame": 666,
+      "use_dof": false,
+      "fstop": 2.799999952316284,
+      "object": null,
+      "camera_world": [
+        -1219.16650390625,
+        -795.60498046875,
+        465.63714599609375
+      ]
+    }
+  },
+  "dof": {
+    "01": {
+      "frame": 114,
+      "use_dof": false,
+      "fstop": 2.799999952316284,
+      "object": null,
+      "camera_world": [
+        -775.8919067382812,
+        -606.6509399414062,
+        378.4691162109375
+      ]
+    },
+    "02": {
+      "frame": 182,
+      "use_dof": true,
+      "fstop": 5.599999904632568,
+      "object": "FOCUS / M02 main tower cable saddle",
+      "camera_world": [
+        -48.9724235534668,
+        -327.0935363769531,
+        190.58126831054688
+      ],
+      "parent": null,
+      "world": [
+        0.0,
+        -32.0,
+        308.0
+      ],
+      "local": [
+        0.0,
+        -32.0,
+        308.0
+      ],
+      "distance_m": 321.3497344879388,
+      "target_distance_m": 321.3497344879388,
+      "error_m": 0.0
+    },
+    "03": {
+      "frame": 286,
+      "use_dof": true,
+      "fstop": 4.800000190734863,
+      "object": "FOCUS / M03 tower cable anchor",
+      "camera_world": [
+        -48.95844268798828,
+        -539.1749267578125,
+        116.28877258300781
+      ],
+      "parent": null,
+      "world": [
+        0.0,
+        0.0,
+        258.0
+      ],
+      "local": [
+        0.0,
+        0.0,
+        258.0
+      ],
+      "distance_m": 559.6325537482999
+    },
+    "04": {
+      "frame": 422,
+      "use_dof": true,
+      "fstop": 4.400000095367432,
+      "object": "FOCUS / M04 Atlas",
+      "camera_world": [
+        -237.48223876953125,
+        -408.7158203125,
+        95.74678802490234
+      ],
+      "parent": "Atlas",
+      "world": [
+        -162.68287658691406,
+        -383.99993896484375,
+        82.76818084716797
+      ],
+      "local": [
+        0.09000015258789062,
+        0.0,
+        0.10500764846801758
+      ],
+      "distance_m": 79.83898725245734,
+      "shell_center": [
+        -162.68287658691406,
+        -383.99993896484375,
+        82.76818084716797
+      ],
+      "target_distance_m": 79.83898725245734,
+      "error_m": 0.0
+    },
+    "05": {
+      "frame": 548,
+      "use_dof": true,
+      "fstop": 5.0,
+      "object": "FOCUS / M05 B07 Atlas",
+      "camera_world": [
+        -121.50650024414062,
+        -420.4381103515625,
+        94.73085021972656
+      ],
+      "parent": "Atlas",
+      "world": [
+        -58.49367141723633,
+        -384.0,
+        80.76554107666016
+      ],
+      "local": [
+        0.09000015258789062,
+        0.0,
+        0.10500764846801758
+      ],
+      "distance_m": 74.1173555957894,
+      "shell_center": [
+        -58.49367141723633,
+        -384.0,
+        80.76554107666016
+      ],
+      "target_distance_m": 74.1173555957894,
+      "error_m": 0.0
+    },
+    "06": {
+      "frame": 666,
+      "use_dof": false,
+      "fstop": 2.799999952316284,
+      "object": null,
+      "camera_world": [
+        -1219.16650390625,
+        -795.60498046875,
+        465.63714599609375
+      ]
+    }
+  },
+  "shell_center_local": [
+    0.09000015258789062,
+    0.0,
+    0.10500764846801758
+  ],
+  "drivers_at_build": {
+    "01": {
+      "base_mm": 47.5,
+      "drivers": {
+        "[\"R19_roll\"][0]": "0.00279252680319093*(0.68*sin(frame*0.058177641733144+1.413000)+0.32*sin(frame*0.15392357189011+2.428947))",
+        "[\"R19_pitch\"][0]": "0.00139626340159546*(0.68*sin(frame*0.073919827143289+3.527000)+0.32*sin(frame*0.19557347957803+6.062913))",
+        "[\"R19_yaw\"][0]": "0.00122173047639603*(0.68*sin(frame*0.046889442590892+5.641000)+0.32*sin(frame*0.12405780420994+9.696879))",
+        "delta_rotation_quaternion[0]": "cos(r/2)*cos(y/2)*cos(p/2)+sin(r/2)*sin(y/2)*sin(p/2)",
+        "delta_rotation_quaternion[1]": "cos(r/2)*cos(y/2)*sin(p/2)-sin(r/2)*sin(y/2)*cos(p/2)",
+        "delta_rotation_quaternion[2]": "cos(r/2)*sin(y/2)*cos(p/2)+sin(r/2)*cos(y/2)*sin(p/2)",
+        "delta_rotation_quaternion[3]": "sin(r/2)*cos(y/2)*cos(p/2)-cos(r/2)*sin(y/2)*sin(p/2)",
+        "lens[0]": "base*(1+0.0015*(0.68*sin(frame*0.038079910952604+7.755000)+0.32*sin(frame*0.10074997432807+13.330845)))"
+      },
+      "max_abs": [
+        0.15304897127115488,
+        0.07065427154928204,
+        0.0691408977303416,
+        0.1383490311472002
+      ],
+      "configured": [
+        0.16,
+        0.08,
+        0.07,
+        0.15
+      ],
+      "max_quat_abs_error": 1.1920928955078125e-07,
+      "min_mm": 47.43850326538086,
+      "max_mm": 47.56571578979492,
+      "shot_delta_quaternion": [
+        0.9999988675117493,
+        -0.0002908607420977205,
+        -0.0006037571001797915,
+        0.0013354275142773986
+      ],
+      "shot_lens_mm": 47.470951080322266,
+      "shot_values": [
+        0.15304897127115488,
+        -0.033422566873052055,
+        -0.0691408977303416,
+        -0.06115562037417588
+      ]
+    },
+    "02": {
+      "base_mm": 23.799999237060547,
+      "drivers": {
+        "[\"R19_roll\"][0]": "0.00383972435438753*(0.68*sin(frame*0.056605273037654+2.826000)+0.32*sin(frame*0.14976347535254+4.857894))",
+        "[\"R19_pitch\"][0]": "0.00226892802759263*(0.68*sin(frame*0.071399833036132+4.940000)+0.32*sin(frame*0.18890620186514+8.491860))",
+        "[\"R19_yaw\"][0]": "0.0020943951023932*(0.68*sin(frame*0.045862666475763+7.054000)+0.32*sin(frame*0.12134120995717+12.125826))",
+        "delta_rotation_quaternion[0]": "cos(r/2)*cos(y/2)*cos(p/2)+sin(r/2)*sin(y/2)*sin(p/2)",
+        "delta_rotation_quaternion[1]": "cos(r/2)*cos(y/2)*sin(p/2)-sin(r/2)*sin(y/2)*cos(p/2)",
+        "delta_rotation_quaternion[2]": "cos(r/2)*sin(y/2)*cos(p/2)+sin(r/2)*cos(y/2)*sin(p/2)",
+        "delta_rotation_quaternion[3]": "sin(r/2)*cos(y/2)*cos(p/2)-cos(r/2)*sin(y/2)*sin(p/2)",
+        "lens[0]": "base*(1+0.0024*(0.68*sin(frame*0.037399912542736+9.168000)+0.32*sin(frame*0.098950867643644+15.759792)))"
+      },
+      "max_abs": [
+        0.12498683224125337,
+        0.10730297889220113,
+        0.09647207978702613,
+        0.19672137979207527
+      ],
+      "configured": [
+        0.22,
+        0.13,
+        0.12,
+        0.24
+      ],
+      "max_quat_abs_error": 1.1920928955078125e-07,
+      "min_mm": 23.775768280029297,
+      "max_mm": 23.846818923950195,
+      "shot_delta_quaternion": [
+        0.999998927116394,
+        -0.0009367535822093487,
+        0.0003282930119894445,
+        0.0010910234414041042
+      ],
+      "shot_lens_mm": 23.802724838256836,
+      "shot_values": [
+        0.12498683224125337,
+        -0.10730297889220113,
+        0.03773668510756136,
+        0.011452106233877934
+      ]
+    },
+    "03": {
+      "base_mm": 24.5,
+      "drivers": {
+        "[\"R19_roll\"][0]": "0.00418879020478639*(0.68*sin(frame*0.055115660589295+4.239000)+0.32*sin(frame*0.14582233126432+7.286841))",
+        "[\"R19_pitch\"][0]": "0.00244346095279206*(0.68*sin(frame*0.069045992386589+6.353000)+0.32*sin(frame*0.18267852488057+10.920807))",
+        "[\"R19_yaw\"][0]": "0.00226892802759263*(0.68*sin(frame*0.044879895051283+8.467000)+0.32*sin(frame*0.11874104117237+14.554773))",
+        "delta_rotation_quaternion[0]": "cos(r/2)*cos(y/2)*cos(p/2)+sin(r/2)*sin(y/2)*sin(p/2)",
+        "delta_rotation_quaternion[1]": "cos(r/2)*cos(y/2)*sin(p/2)-sin(r/2)*sin(y/2)*cos(p/2)",
+        "delta_rotation_quaternion[2]": "cos(r/2)*sin(y/2)*cos(p/2)+sin(r/2)*cos(y/2)*sin(p/2)",
+        "delta_rotation_quaternion[3]": "sin(r/2)*cos(y/2)*cos(p/2)-cos(r/2)*sin(y/2)*sin(p/2)",
+        "lens[0]": "base*(1+0.0025*(0.68*sin(frame*0.036743773726196+10.581000)+0.32*sin(frame*0.097214887509545+18.188739)))"
+      },
+      "max_abs": [
+        0.21743214865669336,
+        0.11015977888373167,
+        0.11228478813871884,
+        0.2475738525390625
+      ],
+      "configured": [
+        0.24,
+        0.14,
+        0.13,
+        0.25
+      ],
+      "max_quat_abs_error": 1.1920928955078125e-07,
+      "min_mm": 24.43934440612793,
+      "max_mm": 24.550403594970703,
+      "shot_delta_quaternion": [
+        0.999999463558197,
+        0.0008125282474793494,
+        0.00013352542009670287,
+        0.0006605064845643938
+      ],
+      "shot_lens_mm": 24.550403594970703,
+      "shot_values": [
+        0.07570088088152895,
+        0.09311897717286555,
+        0.015239379337914935,
+        0.20572895906409983
+      ]
+    },
+    "04": {
+      "base_mm": 32.400001525878906,
+      "drivers": {
+        "[\"R19_roll\"][0]": "0.00349065850398866*(0.68*sin(frame*0.053702438522902+5.652000)+0.32*sin(frame*0.14208329712933+9.715788))",
+        "[\"R19_pitch\"][0]": "0.0020943951023932*(0.68*sin(frame*0.066842396884889+7.766000)+0.32*sin(frame*0.1768483591929+13.349754))",
+        "[\"R19_yaw\"][0]": "0.00191986217719376*(0.68*sin(frame*0.043938358791466+9.880000)+0.32*sin(frame*0.11624997037855+16.983720))",
+        "delta_rotation_quaternion[0]": "cos(r/2)*cos(y/2)*cos(p/2)+sin(r/2)*sin(y/2)*sin(p/2)",
+        "delta_rotation_quaternion[1]": "cos(r/2)*cos(y/2)*sin(p/2)-sin(r/2)*sin(y/2)*cos(p/2)",
+        "delta_rotation_quaternion[2]": "cos(r/2)*sin(y/2)*cos(p/2)+sin(r/2)*cos(y/2)*sin(p/2)",
+        "delta_rotation_quaternion[3]": "sin(r/2)*cos(y/2)*cos(p/2)-cos(r/2)*sin(y/2)*sin(p/2)",
+        "lens[0]": "base*(1+0.0022*(0.68*sin(frame*0.03611026038609+11.994000)+0.32*sin(frame*0.09553876875938+20.617686)))"
+      },
+      "max_abs": [
+        0.11847207241289091,
+        0.1144523193233533,
+        0.0797510629974275,
+        0.11068508427537482
+      ],
+      "configured": [
+        0.2,
+        0.12,
+        0.11,
+        0.22
+      ],
+      "max_quat_abs_error": 1.1920928955078125e-07,
+      "min_mm": 32.364139556884766,
+      "max_mm": 32.42023849487305,
+      "shot_delta_quaternion": [
+        0.9999997019767761,
+        -0.0006984651554375887,
+        -0.00011700439790729433,
+        0.00024896865943446755
+      ],
+      "shot_lens_mm": 32.42023849487305,
+      "shot_values": [
+        0.02853906499282558,
+        -0.080041552810458,
+        -0.013387786090559888,
+        0.062459777904577685
+      ]
+    },
+    "05": {
+      "base_mm": 26.799999237060547,
+      "drivers": {
+        "[\"R19_roll\"][0]": "0.00296705972839036*(0.68*sin(frame*0.05235987755983+7.065000)+0.32*sin(frame*0.1385312147011+12.144735))",
+        "[\"R19_pitch\"][0]": "0.00174532925199433*(0.68*sin(frame*0.064775106259583+9.179000)+0.32*sin(frame*0.17137882231064+15.778701))",
+        "[\"R19_yaw\"][0]": "0.00139626340159546*(0.68*sin(frame*0.0430355158026+11.293000)+0.32*sin(frame*0.11386127235707+19.412667))",
+        "delta_rotation_quaternion[0]": "cos(r/2)*cos(y/2)*cos(p/2)+sin(r/2)*sin(y/2)*sin(p/2)",
+        "delta_rotation_quaternion[1]": "cos(r/2)*cos(y/2)*sin(p/2)-sin(r/2)*sin(y/2)*cos(p/2)",
+        "delta_rotation_quaternion[2]": "cos(r/2)*sin(y/2)*cos(p/2)+sin(r/2)*cos(y/2)*sin(p/2)",
+        "delta_rotation_quaternion[3]": "sin(r/2)*cos(y/2)*cos(p/2)-cos(r/2)*sin(y/2)*sin(p/2)",
+        "lens[0]": "base*(1+0.0019*(0.68*sin(frame*0.035498222074461+13.407000)+0.32*sin(frame*0.093919467593967+23.046633)))"
+      },
+      "max_abs": [
+        0.10780544469334001,
+        0.07333620802588971,
+        0.07580512130765096,
+        0.15049550499119935
+      ],
+      "configured": [
+        0.17,
+        0.1,
+        0.08,
+        0.19
+      ],
+      "max_quat_abs_error": 1.1920928955078125e-07,
+      "min_mm": 26.759666442871094,
+      "max_mm": 26.839975357055664,
+      "shot_delta_quaternion": [
+        0.999999463558197,
+        0.0004513833555392921,
+        -0.00012091403914382681,
+        -0.000895292148925364
+      ],
+      "shot_lens_mm": 26.82175064086914,
+      "shot_values": [
+        -0.10259917968924408,
+        0.05173710881768631,
+        -0.013809412700859317,
+        0.08116195682019711
+      ]
+    },
+    "06": {
+      "base_mm": 30.850000381469727,
+      "drivers": {},
+      "max_abs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "configured": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "max_quat_abs_error": 0.0,
+      "min_mm": 30.850000381469727,
+      "max_mm": 30.850000381469727,
+      "shot_delta_quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shot_lens_mm": 30.850000381469727,
+      "shot_values": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "comp_before": {
+    "tree": "Optics  /  highlight scatter",
+    "nodes": {
+      "Render Layers": {
+        "type": "CompositorNodeRLayers",
+        "options": {
+          "mute": false
+        },
+        "params": {}
+      },
+      "Glare": {
+        "type": "CompositorNodeGlare",
+        "options": {
+          "mute": false
+        },
+        "params": {
+          "Type": "Fog Glow",
+          "Quality": "Medium",
+          "Highlights Threshold": 3.8499999046325684,
+          "Highlights Smoothness": 0.28999999165534973,
+          "Clamp Highlights": false,
+          "Maximum Highlights": 10.0,
+          "Strength": 1.090000033378601,
+          "Saturation": 1.0,
+          "Tint": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "Size": 0.2460000067949295,
+          "Streaks": 4,
+          "Streaks Angle": 0.0,
+          "Iterations": 3,
+          "Fade": 0.8999999761581421,
+          "Color Modulation": 0.25,
+          "Diagonal Star": true,
+          "Sun Position": [
+            0.5,
+            0.5
+          ],
+          "Jitter": 0.0,
+          "Kernel Data Type": "Float",
+          "Float Kernel": 0.0,
+          "Color Kernel": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ]
+        }
+      },
+      "Group Output": {
+        "type": "NodeGroupOutput",
+        "options": {
+          "mute": false
+        },
+        "params": {
+          "__extend__": null
+        }
+      },
+      "R19_S3_Meter luminance": {
+        "type": "CompositorNodeRGBToBW",
+        "options": {
+          "mute": false
+        },
+        "params": {}
+      },
+      "R19_S3_MULTIPLY": {
+        "type": "ShaderNodeMath",
+        "options": {
+          "operation": "MULTIPLY",
+          "mute": false
+        },
+        "params": {
+          "Value_001": 0.20000000298023224
+        }
+      },
+      "R19_S3_MAXIMUM": {
+        "type": "ShaderNodeMath",
+        "options": {
+          "operation": "MAXIMUM",
+          "mute": false
+        },
+        "params": {
+          "Value_001": 0.0
+        }
+      },
+      "R19_S3_Linear light domain": {
+        "type": "ShaderNodeMath",
+        "options": {
+          "operation": "SQRT",
+          "mute": false
+        },
+        "params": {}
+      },
+      "R19_S3_Shoulder and toe": {
+        "type": "ShaderNodeValToRGB",
+        "options": {
+          "mute": false,
+          "ramp": [
+            [
+              0.03999999910593033,
+              [
+                0.7900000214576721,
+                0.7900000214576721,
+                0.7900000214576721,
+                1.0
+              ]
+            ],
+            [
+              0.05656854063272476,
+              [
+                0.6200000047683716,
+                0.6200000047683716,
+                0.6200000047683716,
+                1.0
+              ]
+            ],
+            [
+              0.0707106813788414,
+              [
+                0.4424999952316284,
+                0.4424999952316284,
+                0.4424999952316284,
+                1.0
+              ]
+            ],
+            [
+              0.09695360064506531,
+              [
+                0.3930000066757202,
+                0.3930000066757202,
+                0.3930000066757202,
+                1.0
+              ]
+            ],
+            [
+              0.12247448414564133,
+              [
+                0.41200000047683716,
+                0.41200000047683716,
+                0.41200000047683716,
+                1.0
+              ]
+            ],
+            [
+              0.15165750682353973,
+              [
+                0.47999998927116394,
+                0.47999998927116394,
+                0.47999998927116394,
+                1.0
+              ]
+            ],
+            [
+              0.18973666429519653,
+              [
+                0.5,
+                0.5,
+                0.5,
+                1.0
+              ]
+            ],
+            [
+              0.2529821991920471,
+              [
+                0.5099999904632568,
+                0.5099999904632568,
+                0.5099999904632568,
+                1.0
+              ]
+            ],
+            [
+              0.36055514216423035,
+              [
+                0.5799999833106995,
+                0.5799999833106995,
+                0.5799999833106995,
+                1.0
+              ]
+            ],
+            [
+              0.4472135901451111,
+              [
+                0.7649999856948853,
+                0.7649999856948853,
+                0.7649999856948853,
+                1.0
+              ]
+            ],
+            [
+              0.5,
+              [
+                0.8999999761581421,
+                0.8999999761581421,
+                0.8999999761581421,
+                1.0
+              ]
+            ],
+            [
+              0.5916079878807068,
+              [
+                0.7400000095367432,
+                0.7400000095367432,
+                0.7400000095367432,
+                1.0
+              ]
+            ],
+            [
+              0.6928203105926514,
+              [
+                0.6100000143051147,
+                0.6100000143051147,
+                0.6100000143051147,
+                1.0
+              ]
+            ],
+            [
+              0.800000011920929,
+              [
+                0.48750001192092896,
+                0.48750001192092896,
+                0.48750001192092896,
+                1.0
+              ]
+            ],
+            [
+              1.0,
+              [
+                0.44999998807907104,
+                0.44999998807907104,
+                0.44999998807907104,
+                1.0
+              ]
+            ]
+          ]
+        },
+        "params": {}
+      },
+      "R19_S3_Neutral gain": {
+        "type": "ShaderNodeMath",
+        "options": {
+          "operation": "MULTIPLY",
+          "mute": false
+        },
+        "params": {
+          "Value": 2.0
+        }
+      },
+      "R19_S3_Luminance only": {
+        "type": "ShaderNodeVectorMath",
+        "options": {
+          "operation": "MULTIPLY",
+          "mute": false
+        },
+        "params": {}
+      }
+    },
+    "links": [
+      [
+        "Glare",
+        "Image",
+        "R19_S3_Luminance only",
+        "Vector"
+      ],
+      [
+        "Glare",
+        "Image",
+        "R19_S3_Meter luminance",
+        "Image"
+      ],
+      [
+        "R19_S3_Linear light domain",
+        "Value",
+        "R19_S3_Shoulder and toe",
+        "Fac"
+      ],
+      [
+        "R19_S3_Luminance only",
+        "Vector",
+        "Group Output",
+        "Socket_0"
+      ],
+      [
+        "R19_S3_MAXIMUM",
+        "Value",
+        "R19_S3_Linear light domain",
+        "Value"
+      ],
+      [
+        "R19_S3_MULTIPLY",
+        "Value",
+        "R19_S3_MAXIMUM",
+        "Value"
+      ],
+      [
+        "R19_S3_Meter luminance",
+        "Val",
+        "R19_S3_MULTIPLY",
+        "Value"
+      ],
+      [
+        "R19_S3_Neutral gain",
+        "Value",
+        "R19_S3_Luminance only",
+        "Vector_001"
+      ],
+      [
+        "R19_S3_Shoulder and toe",
+        "Color",
+        "R19_S3_Neutral gain",
+        "Value_001"
+      ],
+      [
+        "Render Layers",
+        "Image",
+        "Glare",
+        "Image"
+      ]
+    ],
+    "view": [
+      "AgX",
+      "AgX - High Contrast",
+      -0.20999999344348907,
+      1.0
+    ]
+  },
+  "comp": {
+    "tree": "Optics  /  highlight scatter",
+    "nodes": {
+      "Render Layers": {
+        "type": "CompositorNodeRLayers",
+        "options": {
+          "mute": false
+        },
+        "params": {}
+      },
+      "Glare": {
+        "type": "CompositorNodeGlare",
+        "options": {
+          "mute": false
+        },
+        "params": {
+          "Type": "Fog Glow",
+          "Quality": "High",
+          "Highlights Threshold": 3.8499999046325684,
+          "Highlights Smoothness": 0.28999999165534973,
+          "Clamp Highlights": true,
+          "Maximum Highlights": 12.0,
+          "Strength": 0.6000000238418579,
+          "Saturation": 1.0,
+          "Tint": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "Size": 0.2460000067949295,
+          "Streaks": 4,
+          "Streaks Angle": 0.0,
+          "Iterations": 3,
+          "Fade": 0.8999999761581421,
+          "Color Modulation": 0.25,
+          "Diagonal Star": true,
+          "Sun Position": [
+            0.5,
+            0.5
+          ],
+          "Jitter": 0.0,
+          "Kernel Data Type": "Float",
+          "Float Kernel": 0.0,
+          "Color Kernel": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ]
+        }
+      },
+      "Group Output": {
+        "type": "NodeGroupOutput",
+        "options": {
+          "mute": false
+        },
+        "params": {
+          "__extend__": null
+        }
+      },
+      "R19_S3_Meter luminance": {
+        "type": "CompositorNodeRGBToBW",
+        "options": {
+          "mute": false
+        },
+        "params": {}
+      },
+      "R19_S3_MULTIPLY": {
+        "type": "ShaderNodeMath",
+        "options": {
+          "operation": "MULTIPLY",
+          "mute": false
+        },
+        "params": {
+          "Value_001": 0.20000000298023224
+        }
+      },
+      "R19_S3_MAXIMUM": {
+        "type": "ShaderNodeMath",
+        "options": {
+          "operation": "MAXIMUM",
+          "mute": false
+        },
+        "params": {
+          "Value_001": 0.0
+        }
+      },
+      "R19_S3_Linear light domain": {
+        "type": "ShaderNodeMath",
+        "options": {
+          "operation": "SQRT",
+          "mute": false
+        },
+        "params": {}
+      },
+      "R19_S3_Shoulder and toe": {
+        "type": "ShaderNodeValToRGB",
+        "options": {
+          "mute": false,
+          "ramp": [
+            [
+              0.03999999910593033,
+              [
+                0.7900000214576721,
+                0.7900000214576721,
+                0.7900000214576721,
+                1.0
+              ]
+            ],
+            [
+              0.05656854063272476,
+              [
+                0.6549999713897705,
+                0.6549999713897705,
+                0.6549999713897705,
+                1.0
+              ]
+            ],
+            [
+              0.0707106813788414,
+              [
+                0.5249999761581421,
+                0.5249999761581421,
+                0.5249999761581421,
+                1.0
+              ]
+            ],
+            [
+              0.09695360064506531,
+              [
+                0.5049999952316284,
+                0.5049999952316284,
+                0.5049999952316284,
+                1.0
+              ]
+            ],
+            [
+              0.12247448414564133,
+              [
+                0.49799999594688416,
+                0.49799999594688416,
+                0.49799999594688416,
+                1.0
+              ]
+            ],
+            [
+              0.15165750682353973,
+              [
+                0.47999998927116394,
+                0.47999998927116394,
+                0.47999998927116394,
+                1.0
+              ]
+            ],
+            [
+              0.18973666429519653,
+              [
+                0.5,
+                0.5,
+                0.5,
+                1.0
+              ]
+            ],
+            [
+              0.2529821991920471,
+              [
+                0.5099999904632568,
+                0.5099999904632568,
+                0.5099999904632568,
+                1.0
+              ]
+            ],
+            [
+              0.36055514216423035,
+              [
+                0.5799999833106995,
+                0.5799999833106995,
+                0.5799999833106995,
+                1.0
+              ]
+            ],
+            [
+              0.4472135901451111,
+              [
+                0.7649999856948853,
+                0.7649999856948853,
+                0.7649999856948853,
+                1.0
+              ]
+            ],
+            [
+              0.5,
+              [
+                0.8549999594688416,
+                0.8549999594688416,
+                0.8549999594688416,
+                1.0
+              ]
+            ],
+            [
+              0.5916079878807068,
+              [
+                0.703000009059906,
+                0.703000009059906,
+                0.703000009059906,
+                1.0
+              ]
+            ],
+            [
+              0.6928203105926514,
+              [
+                0.5795000195503235,
+                0.5795000195503235,
+                0.5795000195503235,
+                1.0
+              ]
+            ],
+            [
+              0.800000011920929,
+              [
+                0.4631250202655792,
+                0.4631250202655792,
+                0.4631250202655792,
+                1.0
+              ]
+            ],
+            [
+              1.0,
+              [
+                0.4274999797344208,
+                0.4274999797344208,
+                0.4274999797344208,
+                1.0
+              ]
+            ]
+          ]
+        },
+        "params": {}
+      },
+      "R19_S3_Neutral gain": {
+        "type": "ShaderNodeMath",
+        "options": {
+          "operation": "MULTIPLY",
+          "mute": false
+        },
+        "params": {
+          "Value": 2.0
+        }
+      },
+      "R19_S3_Luminance only": {
+        "type": "ShaderNodeVectorMath",
+        "options": {
+          "operation": "MULTIPLY",
+          "mute": false
+        },
+        "params": {}
+      },
+      "R19_S5_Linear luminance": {
+        "type": "CompositorNodeRGBToBW",
+        "options": {
+          "mute": false
+        },
+        "params": {}
+      },
+      "R19_S5_White point": {
+        "type": "ShaderNodeMath",
+        "options": {
+          "operation": "DIVIDE",
+          "mute": false
+        },
+        "params": {
+          "Value_001": 12.0
+        }
+      },
+      "R19_S5_One plus square": {
+        "type": "ShaderNodeMath",
+        "options": {
+          "operation": "MULTIPLY_ADD",
+          "mute": false
+        },
+        "params": {
+          "Value_002": 1.0
+        }
+      },
+      "R19_S5_Roll gain": {
+        "type": "ShaderNodeMath",
+        "options": {
+          "operation": "INVERSE_SQRT",
+          "mute": false
+        },
+        "params": {}
+      },
+      "R19_S5_HighlightSoftRoll": {
+        "type": "ShaderNodeMix",
+        "options": {
+          "blend_type": "MULTIPLY",
+          "data_type": "RGBA",
+          "mute": false
+        },
+        "params": {
+          "Factor_Float": 1.0
+        }
+      },
+      "R19_S5_Halation": {
+        "type": "CompositorNodeGlare",
+        "options": {
+          "mute": false
+        },
+        "params": {
+          "Type": "Fog Glow",
+          "Quality": "High",
+          "Highlights Threshold": 1.600000023841858,
+          "Highlights Smoothness": 0.10000000149011612,
+          "Clamp Highlights": true,
+          "Maximum Highlights": 8.0,
+          "Strength": 1.0,
+          "Saturation": 1.0,
+          "Tint": [
+            1.0,
+            0.3799999952316284,
+            0.1599999964237213,
+            1.0
+          ],
+          "Size": 0.2199999988079071,
+          "Streaks": 4,
+          "Streaks Angle": 0.0,
+          "Iterations": 3,
+          "Fade": 0.8999999761581421,
+          "Color Modulation": 0.25,
+          "Diagonal Star": true,
+          "Sun Position": [
+            0.5,
+            0.5
+          ],
+          "Jitter": 0.0,
+          "Kernel Data Type": "Float",
+          "Float Kernel": 0.0,
+          "Color Kernel": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ]
+        }
+      },
+      "R19_S5_Halation add": {
+        "type": "ShaderNodeMix",
+        "options": {
+          "blend_type": "ADD",
+          "data_type": "RGBA",
+          "mute": false
+        },
+        "params": {
+          "Factor_Float": 0.07000000029802322
+        }
+      },
+      "R19_S5_ChromaticAberration": {
+        "type": "CompositorNodeLensdist",
+        "options": {
+          "mute": false
+        },
+        "params": {
+          "Type": "Radial",
+          "Distortion": 0.0,
+          "Dispersion": 0.0024999999441206455,
+          "Jitter": false,
+          "Fit": true
+        }
+      },
+      "R19_S5_Image circle": {
+        "type": "CompositorNodeEllipseMask",
+        "options": {
+          "mute": false
+        },
+        "params": {
+          "Operation": "Add",
+          "Mask": 0.0,
+          "Value": 1.0,
+          "Position": [
+            0.5,
+            0.5
+          ],
+          "Size": [
+            1.159999966621399,
+            0.6524999737739563
+          ],
+          "Rotation": 0.0
+        }
+      },
+      "R19_S5_Vignette Gaussian": {
+        "type": "CompositorNodeBlur",
+        "options": {
+          "mute": false
+        },
+        "params": {
+          "Size": [
+            135.0,
+            76.0
+          ],
+          "Type": "Gaussian",
+          "Extend Bounds": false,
+          "Separable": true
+        }
+      },
+      "R19_S5_Corner transmission": {
+        "type": "ShaderNodeMath",
+        "options": {
+          "operation": "MULTIPLY_ADD",
+          "mute": false
+        },
+        "params": {
+          "Value_001": 0.07199999690055847,
+          "Value_002": 0.9279999732971191
+        }
+      },
+      "R19_S5_Vignette": {
+        "type": "ShaderNodeMix",
+        "options": {
+          "blend_type": "MULTIPLY",
+          "data_type": "RGBA",
+          "mute": false
+        },
+        "params": {
+          "Factor_Float": 1.0
+        }
+      },
+      "R19_S5_Pixel coordinates": {
+        "type": "CompositorNodeImageCoordinates",
+        "options": {
+          "mute": false
+        },
+        "params": {}
+      },
+      "R19_S5_Film emulsion": {
+        "type": "ShaderNodeTexNoise",
+        "options": {
+          "noise_dimensions": "4D",
+          "normalize": true,
+          "mute": false
+        },
+        "params": {
+          "W": 912.4199829101562,
+          "Scale": 0.8730000257492065,
+          "Detail": 1.350000023841858,
+          "Roughness": 0.4699999988079071,
+          "Lacunarity": 2.0,
+          "Distortion": 0.0
+        }
+      },
+      "R19_S5_Signed noise": {
+        "type": "ShaderNodeMath",
+        "options": {
+          "operation": "SUBTRACT",
+          "mute": false
+        },
+        "params": {
+          "Value_001": 0.5
+        }
+      },
+      "R19_S5_Grain meter": {
+        "type": "CompositorNodeRGBToBW",
+        "options": {
+          "mute": false
+        },
+        "params": {}
+      },
+      "R19_S5_Grain toe": {
+        "type": "ShaderNodeMapRange",
+        "options": {
+          "data_type": "FLOAT",
+          "interpolation_type": "SMOOTHSTEP",
+          "clamp": true,
+          "mute": false
+        },
+        "params": {
+          "From Min": 0.019999999552965164,
+          "From Max": 0.18000000715255737,
+          "To Min": 0.0,
+          "To Max": 1.0
+        }
+      },
+      "R19_S5_Grain shoulder": {
+        "type": "ShaderNodeMapRange",
+        "options": {
+          "data_type": "FLOAT",
+          "interpolation_type": "SMOOTHSTEP",
+          "clamp": true,
+          "mute": false
+        },
+        "params": {
+          "From Min": 1.2000000476837158,
+          "From Max": 4.0,
+          "To Min": 1.0,
+          "To Max": 0.0
+        }
+      },
+      "R19_S5_Midtone mask": {
+        "type": "ShaderNodeMath",
+        "options": {
+          "operation": "MULTIPLY",
+          "mute": false
+        },
+        "params": {}
+      },
+      "R19_S5_Grain density": {
+        "type": "ShaderNodeMath",
+        "options": {
+          "operation": "MULTIPLY",
+          "mute": false
+        },
+        "params": {}
+      },
+      "R19_S5_FilmGrain": {
+        "type": "ShaderNodeMix",
+        "options": {
+          "blend_type": "ADD",
+          "data_type": "RGBA",
+          "mute": false
+        },
+        "params": {
+          "Factor_Float": 0.019999999552965164
+        }
+      }
+    },
+    "links": [
+      [
+        "Glare",
+        "Image",
+        "R19_S5_Halation add",
+        "A_Color"
+      ],
+      [
+        "R19_S3_Linear light domain",
+        "Value",
+        "R19_S3_Shoulder and toe",
+        "Fac"
+      ],
+      [
+        "R19_S3_Luminance only",
+        "Vector",
+        "R19_S5_ChromaticAberration",
+        "Image"
+      ],
+      [
+        "R19_S3_MAXIMUM",
+        "Value",
+        "R19_S3_Linear light domain",
+        "Value"
+      ],
+      [
+        "R19_S3_MULTIPLY",
+        "Value",
+        "R19_S3_MAXIMUM",
+        "Value"
+      ],
+      [
+        "R19_S3_Meter luminance",
+        "Val",
+        "R19_S3_MULTIPLY",
+        "Value"
+      ],
+      [
+        "R19_S3_Neutral gain",
+        "Value",
+        "R19_S3_Luminance only",
+        "Vector_001"
+      ],
+      [
+        "R19_S3_Shoulder and toe",
+        "Color",
+        "R19_S3_Neutral gain",
+        "Value_001"
+      ],
+      [
+        "R19_S5_ChromaticAberration",
+        "Image",
+        "R19_S5_Vignette",
+        "A_Color"
+      ],
+      [
+        "R19_S5_Corner transmission",
+        "Value",
+        "R19_S5_Vignette",
+        "B_Color"
+      ],
+      [
+        "R19_S5_Film emulsion",
+        "Fac",
+        "R19_S5_Signed noise",
+        "Value"
+      ],
+      [
+        "R19_S5_FilmGrain",
+        "Result_Color",
+        "Group Output",
+        "Socket_0"
+      ],
+      [
+        "R19_S5_Grain density",
+        "Value",
+        "R19_S5_FilmGrain",
+        "B_Color"
+      ],
+      [
+        "R19_S5_Grain meter",
+        "Val",
+        "R19_S5_Grain shoulder",
+        "Value"
+      ],
+      [
+        "R19_S5_Grain meter",
+        "Val",
+        "R19_S5_Grain toe",
+        "Value"
+      ],
+      [
+        "R19_S5_Grain shoulder",
+        "Result",
+        "R19_S5_Midtone mask",
+        "Value_001"
+      ],
+      [
+        "R19_S5_Grain toe",
+        "Result",
+        "R19_S5_Midtone mask",
+        "Value"
+      ],
+      [
+        "R19_S5_Halation",
+        "Glare",
+        "R19_S5_Halation add",
+        "B_Color"
+      ],
+      [
+        "R19_S5_Halation add",
+        "Result_Color",
+        "R19_S3_Luminance only",
+        "Vector"
+      ],
+      [
+        "R19_S5_Halation add",
+        "Result_Color",
+        "R19_S3_Meter luminance",
+        "Image"
+      ],
+      [
+        "R19_S5_HighlightSoftRoll",
+        "Result_Color",
+        "Glare",
+        "Image"
+      ],
+      [
+        "R19_S5_HighlightSoftRoll",
+        "Result_Color",
+        "R19_S5_Halation",
+        "Image"
+      ],
+      [
+        "R19_S5_Image circle",
+        "Mask",
+        "R19_S5_Vignette Gaussian",
+        "Image"
+      ],
+      [
+        "R19_S5_Linear luminance",
+        "Val",
+        "R19_S5_White point",
+        "Value"
+      ],
+      [
+        "R19_S5_Midtone mask",
+        "Value",
+        "R19_S5_Grain density",
+        "Value_001"
+      ],
+      [
+        "R19_S5_One plus square",
+        "Value",
+        "R19_S5_Roll gain",
+        "Value"
+      ],
+      [
+        "R19_S5_Pixel coordinates",
+        "Pixel",
+        "R19_S5_Film emulsion",
+        "Vector"
+      ],
+      [
+        "R19_S5_Roll gain",
+        "Value",
+        "R19_S5_HighlightSoftRoll",
+        "B_Color"
+      ],
+      [
+        "R19_S5_Signed noise",
+        "Value",
+        "R19_S5_Grain density",
+        "Value"
+      ],
+      [
+        "R19_S5_Vignette",
+        "Result_Color",
+        "R19_S5_FilmGrain",
+        "A_Color"
+      ],
+      [
+        "R19_S5_Vignette",
+        "Result_Color",
+        "R19_S5_Grain meter",
+        "Image"
+      ],
+      [
+        "R19_S5_Vignette",
+        "Result_Color",
+        "R19_S5_Pixel coordinates",
+        "Image"
+      ],
+      [
+        "R19_S5_Vignette Gaussian",
+        "Image",
+        "R19_S5_Corner transmission",
+        "Value"
+      ],
+      [
+        "R19_S5_White point",
+        "Value",
+        "R19_S5_One plus square",
+        "Value"
+      ],
+      [
+        "R19_S5_White point",
+        "Value",
+        "R19_S5_One plus square",
+        "Value_001"
+      ],
+      [
+        "Render Layers",
+        "Image",
+        "R19_S5_HighlightSoftRoll",
+        "A_Color"
+      ],
+      [
+        "Render Layers",
+        "Image",
+        "R19_S5_Linear luminance",
+        "Image"
+      ]
+    ],
+    "view": [
+      "AgX",
+      "AgX - High Contrast",
+      -0.05000000074505806,
+      1.0
+    ]
+  },
+  "blink_W": {
+    "f286": {
+      "Locator.004": 213.23153686523438,
+      "Locator.007": 398.9571228027344,
+      "Locator.008": 93.94288635253906,
+      "Locator.011": 230.55511474609375
+    },
+    "f548": {
+      "Locator.004": 61.838294982910156,
+      "Locator.007": 103.70975494384766,
+      "Locator.008": 333.3121032714844,
+      "Locator.011": 220.8099365234375
+    },
+    "f666": {
+      "Locator.004": 63.41600036621094,
+      "Locator.007": 325.9955139160156,
+      "Locator.008": 252.77334594726562,
+      "Locator.011": 205.5897979736328
+    }
+  },
+  "build_seconds": 4.598050800035708,
+  "reopened": {
+    "actions": {
+      "01": {
+        "name": "M01  /  CloudlineAction",
+        "mode": "QUATERNION",
+        "channels": {
+          "location[0]": "9d1393669055782b36c1f5b665cafa95d4e4086deb5aabf671a09175d73217ee",
+          "location[1]": "c1ce79a35273f84269bd0c7ab61804693eccbc0d0c00ba0ec691c221fec53470",
+          "location[2]": "7be8f1283474da09733f15d46e860f91bb4b4584eeb1c65e639f6542487f2c79",
+          "rotation_quaternion[0]": "bac522ba5fbe8d6fc310a7eed7660c56ef41052dde8b3fede458abe39694a827",
+          "rotation_quaternion[1]": "af1c08a92af0d1802fef11572125a7d17559a11b3ddc3165f34a78ec87a98d58",
+          "rotation_quaternion[2]": "53afbfb093205c57c72909014ad46dfd01b2d6b8883c379f9286305ed40bfe9f",
+          "rotation_quaternion[3]": "2334ea31a92e7a5d47bcfad76309c6b09a0d701c6f69377b577e2e5ed2c64e19"
+        },
+        "keys": 854,
+        "sha256": "eab925e3c9693ca2110c623b880e618de411bb0521859055db0add433421f013"
+      },
+      "02": {
+        "name": "M02  /  High wireAction",
+        "mode": "QUATERNION",
+        "channels": {
+          "location[0]": "cbf25f293c4b0944efcc602a9ad223fb3e5770806ea9747f13c80a72dcb986bd",
+          "location[1]": "781d05e7790ec6e21e9c7bd3d79f045c38106fb1f533e554ff99cb6c90c3dca6",
+          "location[2]": "474fdc38bd6df5c849c5e0010069060dedbffdb5c8919d9e0d340816b4cea9a4",
+          "rotation_quaternion[0]": "dd147993cd5577df09c642f0561ac8fae076f9f8163adeb79dd901774a42f69a",
+          "rotation_quaternion[1]": "9838d6f680b51294e4b3e947373e97f8d597eb75467e4532eb152d35fd8ebaf7",
+          "rotation_quaternion[2]": "cffa8964ed90c075ec3c9c7e918ab3e81c6ee774b74bf104bc1a1c4e21d959c7",
+          "rotation_quaternion[3]": "9d59323a55c8685b2583d7ca6c80bf3b0bbd2d4137d2cb5433dc273314e33bde"
+        },
+        "keys": 854,
+        "sha256": "c3a79846f02853af0da58ade7ca05204735e2853e205c95cc900d1bd07a8a4fc"
+      },
+      "03": {
+        "name": "M03  /  OvertakeAction",
+        "mode": "QUATERNION",
+        "channels": {
+          "location[0]": "cbc4f9ad928a8c0dccbff8713d20db4c2db10129d68cf7631f1f9794212b1ed3",
+          "location[1]": "82bbc1eaaec24661d95831a0a572cd18a3de9bdd9c1522008f5a3e7fba50cec4",
+          "location[2]": "5520e4112065dcce1d3eb51e5564ad8138dfdc9e35fbbaaeba8ba9a598722c7c",
+          "rotation_quaternion[0]": "b8204b3d21af48e0b8c69d06995066dc58f0bf52efc25fecc4fab1f88a24c975",
+          "rotation_quaternion[1]": "a14dcca52fe2584b8885fbe2b6b42e622db98b44bf5870ca113a9b3be34a2394",
+          "rotation_quaternion[2]": "6433afd4e087113e087863c8e622e1b31d5c989aa8aa4060af86cb3b9f9c437f",
+          "rotation_quaternion[3]": "1f43954dae6b303bf9bbdf687d8f68a927c785ffecb6c48669c982c67536d24a"
+        },
+        "keys": 854,
+        "sha256": "2b52ef44ac367db0f136de48ed3cf352d36d8a88f17b38059e6b4172993f3683"
+      },
+      "04": {
+        "name": "M04  /  AX 218Action",
+        "mode": "QUATERNION",
+        "channels": {
+          "location[0]": "1aa726053fcf9a30cfa9dfb7703d3a907a259a00a962cc06f12d38ae415864f3",
+          "location[1]": "0660f79463f4e5a574fe1666165ff2631da635648828bfce24e75ee57dbaa971",
+          "location[2]": "9ea6eb6fc6bdb5d8888a8485dd45b38e6de9593d64de93c30f167729a18cb91c",
+          "rotation_quaternion[0]": "2fedfea5376fb6afc5771e13e82196f304958462a82825ff2009a09b53d24cb1",
+          "rotation_quaternion[1]": "e81a1d03466f7d52564254a4cefdc5b3b8cc102426b4e78e5dc3742aa9a3c839",
+          "rotation_quaternion[2]": "dc978389355a259db14c39725d8dcb46f5fac7a1282ac0cdccffda809c379343",
+          "rotation_quaternion[3]": "bda8077ce652c2319d2b247ee67c9118a5535110078e9891153691bdcf9f57aa"
+        },
+        "keys": 854,
+        "sha256": "5a2c1a7e08b6d173934059a65b56935bc4438d30be26d73d3741d6f12f3895d2"
+      },
+      "05": {
+        "name": "M05  /  Apron 07Action",
+        "mode": "QUATERNION",
+        "channels": {
+          "location[0]": "190c4932f049c1fa2248aa7013a0f1e57793fc446851405bba0c0dc3ac6032d5",
+          "location[1]": "0c1085d0bdef0404d4bed51210daec1ebb3485489c3540e929206f8db5432cd5",
+          "location[2]": "ebd0ed8bd8c402b4d6b2ce902955325dc00e509e464d70eb2704dc852b5a4149",
+          "rotation_quaternion[0]": "eddf4e709aacac224d5ef1e66b09e561b47233a9cc9d52f2d20f9717eec90da7",
+          "rotation_quaternion[1]": "d1f5bf1815d345861727b63989c02688a4b73870d7163938124661eb72c883a6",
+          "rotation_quaternion[2]": "8dd8b26e8891f02b5cf3465d1bf72e75abe6d172c2d41e7eb3cd93576e1e42ac",
+          "rotation_quaternion[3]": "93607489c5f28ffd68da4c472e4e783b284be0d80228678e97da20d091f9ddf7"
+        },
+        "keys": 854,
+        "sha256": "af20952604dc732783376bcd9aa766f8bf6710725a06e6d4392b4a96e00097d1"
+      },
+      "06": {
+        "name": "M06  /  The crossingAction",
+        "mode": "QUATERNION",
+        "channels": {
+          "location[0]": "2f54408c975abc6ebe3e02793e752fc0d71aa855e96009bf52e2e0a95e6b1903",
+          "location[1]": "a1fe760e4d4c083e023b75cde5636fe9b2cad31f0543ede07ef11af30da9c80c",
+          "location[2]": "920e04af54200db3e1de4f62f76778958525d0f363ac10dcb78352416ceab71e",
+          "rotation_quaternion[0]": "e9dd4087f8f489f0d37f195e7b7843bf998d3ba228a805cbb1d7edb93d6e2c63",
+          "rotation_quaternion[1]": "12c54b33f3497fa0dc05b066480cefe66e60afc8a840e32af97bf617ef2eb28f",
+          "rotation_quaternion[2]": "cbae1690840d0c52fcdb4f40d94355d16607db7ab37a9fbaf8be6640b41cb432",
+          "rotation_quaternion[3]": "c13dfa61b4d35ed99828441dc9d584dc2f164e971ff2266b4f2d60f39e27cd80"
+        },
+        "keys": 854,
+        "sha256": "6e69f2c29a4aaeca640e0d9ef35dbd7c6aae04bcc220d5b0bbcdfa6a9a14d259"
+      }
+    },
+    "all_camera_channels_equal": true,
+    "full_light_readback": 212,
+    "vdb_loaded": 17,
+    "aircraft": 8,
+    "shader_hashes_equal": true,
+    "strands": 32,
+    "clamps": 480,
+    "blink_W": {
+      "f286": {
+        "Locator.004": 213.23153686523438,
+        "Locator.007": 398.9571228027344,
+        "Locator.008": 93.94288635253906,
+        "Locator.011": 230.55511474609375
+      },
+      "f548": {
+        "Locator.004": 61.838294982910156,
+        "Locator.007": 103.70975494384766,
+        "Locator.008": 333.3121032714844,
+        "Locator.011": 220.8099365234375
+      },
+      "f666": {
+        "Locator.004": 63.41600036621094,
+        "Locator.007": 325.9955139160156,
+        "Locator.008": 252.77334594726562,
+        "Locator.011": 205.5897979736328
+      }
+    },
+    "dof": {
+      "01": {
+        "frame": 114,
+        "use_dof": false,
+        "fstop": 2.799999952316284,
+        "object": null,
+        "camera_world": [
+          -775.8919067382812,
+          -606.6509399414062,
+          378.4691162109375
+        ]
+      },
+      "02": {
+        "frame": 182,
+        "use_dof": true,
+        "fstop": 5.599999904632568,
+        "object": "FOCUS / M02 main tower cable saddle",
+        "camera_world": [
+          -48.9724235534668,
+          -327.0935363769531,
+          190.58126831054688
+        ],
+        "parent": null,
+        "world": [
+          0.0,
+          -32.0,
+          308.0
+        ],
+        "local": [
+          0.0,
+          -32.0,
+          308.0
+        ],
+        "distance_m": 321.3497344879388,
+        "target_distance_m": 321.3497344879388,
+        "error_m": 0.0
+      },
+      "03": {
+        "frame": 286,
+        "use_dof": true,
+        "fstop": 4.800000190734863,
+        "object": "FOCUS / M03 tower cable anchor",
+        "camera_world": [
+          -48.95844268798828,
+          -539.1749267578125,
+          116.28877258300781
+        ],
+        "parent": null,
+        "world": [
+          0.0,
+          0.0,
+          258.0
+        ],
+        "local": [
+          0.0,
+          0.0,
+          258.0
+        ],
+        "distance_m": 559.6325537482999
+      },
+      "04": {
+        "frame": 422,
+        "use_dof": true,
+        "fstop": 4.400000095367432,
+        "object": "FOCUS / M04 Atlas",
+        "camera_world": [
+          -237.48223876953125,
+          -408.7158203125,
+          95.74678802490234
+        ],
+        "parent": "Atlas",
+        "world": [
+          -162.68287658691406,
+          -383.99993896484375,
+          82.76818084716797
+        ],
+        "local": [
+          0.09000015258789062,
+          0.0,
+          0.10500764846801758
+        ],
+        "distance_m": 79.83898725245734,
+        "shell_center": [
+          -162.68287658691406,
+          -383.99993896484375,
+          82.76818084716797
+        ],
+        "target_distance_m": 79.83898725245734,
+        "error_m": 0.0
+      },
+      "05": {
+        "frame": 548,
+        "use_dof": true,
+        "fstop": 5.0,
+        "object": "FOCUS / M05 B07 Atlas",
+        "camera_world": [
+          -121.50650024414062,
+          -420.4381103515625,
+          94.73085021972656
+        ],
+        "parent": "Atlas",
+        "world": [
+          -58.49367141723633,
+          -384.0,
+          80.76554107666016
+        ],
+        "local": [
+          0.09000015258789062,
+          0.0,
+          0.10500764846801758
+        ],
+        "distance_m": 74.1173555957894,
+        "shell_center": [
+          -58.49367141723633,
+          -384.0,
+          80.76554107666016
+        ],
+        "target_distance_m": 74.1173555957894,
+        "error_m": 0.0
+      },
+      "06": {
+        "frame": 666,
+        "use_dof": false,
+        "fstop": 2.799999952316284,
+        "object": null,
+        "camera_world": [
+          -1219.16650390625,
+          -795.60498046875,
+          465.63714599609375
+        ]
+      }
+    },
+    "drivers": {
+      "01": {
+        "base_mm": 47.5,
+        "drivers": {
+          "[\"R19_roll\"][0]": "0.00279252680319093*(0.68*sin(frame*0.058177641733144+1.413000)+0.32*sin(frame*0.15392357189011+2.428947))",
+          "[\"R19_pitch\"][0]": "0.00139626340159546*(0.68*sin(frame*0.073919827143289+3.527000)+0.32*sin(frame*0.19557347957803+6.062913))",
+          "[\"R19_yaw\"][0]": "0.00122173047639603*(0.68*sin(frame*0.046889442590892+5.641000)+0.32*sin(frame*0.12405780420994+9.696879))",
+          "delta_rotation_quaternion[0]": "cos(r/2)*cos(y/2)*cos(p/2)+sin(r/2)*sin(y/2)*sin(p/2)",
+          "delta_rotation_quaternion[1]": "cos(r/2)*cos(y/2)*sin(p/2)-sin(r/2)*sin(y/2)*cos(p/2)",
+          "delta_rotation_quaternion[2]": "cos(r/2)*sin(y/2)*cos(p/2)+sin(r/2)*cos(y/2)*sin(p/2)",
+          "delta_rotation_quaternion[3]": "sin(r/2)*cos(y/2)*cos(p/2)-cos(r/2)*sin(y/2)*sin(p/2)",
+          "lens[0]": "base*(1+0.0015*(0.68*sin(frame*0.038079910952604+7.755000)+0.32*sin(frame*0.10074997432807+13.330845)))"
+        },
+        "max_abs": [
+          0.1598344440464452,
+          0.07998971274187465,
+          0.0699655563612347,
+          0.14981721576891038
+        ],
+        "configured": [
+          0.16,
+          0.08,
+          0.07,
+          0.15
+        ],
+        "max_quat_abs_error": 1.1920928955078125e-07,
+        "min_mm": 47.428836822509766,
+        "max_mm": 47.57045364379883,
+        "shot_delta_quaternion": [
+          0.9999988675117493,
+          -0.0002751840220298618,
+          -0.0006037361454218626,
+          0.0013354370603337884
+        ],
+        "shot_lens_mm": 47.470951080322266,
+        "shot_values": [
+          0.15304897127115488,
+          -0.031626143745006066,
+          -0.0691408977303416,
+          -0.06115562037417588
+        ]
+      },
+      "02": {
+        "base_mm": 23.799999237060547,
+        "drivers": {
+          "[\"R19_roll\"][0]": "0.00383972435438753*(0.68*sin(frame*0.056605273037654+2.826000)+0.32*sin(frame*0.14976347535254+4.857894))",
+          "[\"R19_pitch\"][0]": "0.00226892802759263*(0.68*sin(frame*0.071399833036132+4.940000)+0.32*sin(frame*0.18890620186514+8.491860))",
+          "[\"R19_yaw\"][0]": "0.0020943951023932*(0.68*sin(frame*0.045862666475763+7.054000)+0.32*sin(frame*0.12134120995717+12.125826))",
+          "delta_rotation_quaternion[0]": "cos(r/2)*cos(y/2)*cos(p/2)+sin(r/2)*sin(y/2)*sin(p/2)",
+          "delta_rotation_quaternion[1]": "cos(r/2)*cos(y/2)*sin(p/2)-sin(r/2)*sin(y/2)*cos(p/2)",
+          "delta_rotation_quaternion[2]": "cos(r/2)*sin(y/2)*cos(p/2)+sin(r/2)*cos(y/2)*sin(p/2)",
+          "delta_rotation_quaternion[3]": "sin(r/2)*cos(y/2)*cos(p/2)-cos(r/2)*sin(y/2)*sin(p/2)",
+          "lens[0]": "base*(1+0.0024*(0.68*sin(frame*0.037399912542736+9.168000)+0.32*sin(frame*0.098950867643644+15.759792)))"
+        },
+        "max_abs": [
+          0.21928103550829084,
+          0.12984951338369255,
+          0.11993233217288526,
+          0.2399973585624826
+        ],
+        "configured": [
+          0.22,
+          0.13,
+          0.12,
+          0.24
+        ],
+        "max_quat_abs_error": 1.1920928955078125e-07,
+        "min_mm": 23.743932723999023,
+        "max_mm": 23.857118606567383,
+        "shot_delta_quaternion": [
+          0.999998927116394,
+          -0.0009367535822093487,
+          0.0003282930119894445,
+          0.0010910234414041042
+        ],
+        "shot_lens_mm": 23.802724838256836,
+        "shot_values": [
+          0.12498683224125337,
+          -0.10730297889220113,
+          0.03773668510756136,
+          0.011452106233877934
+        ]
+      },
+      "03": {
+        "base_mm": 24.5,
+        "drivers": {
+          "[\"R19_roll\"][0]": "0.00418879020478639*(0.68*sin(frame*0.055115660589295+4.239000)+0.32*sin(frame*0.14582233126432+7.286841))",
+          "[\"R19_pitch\"][0]": "0.00244346095279206*(0.68*sin(frame*0.069045992386589+6.353000)+0.32*sin(frame*0.18267852488057+10.920807))",
+          "[\"R19_yaw\"][0]": "0.00226892802759263*(0.68*sin(frame*0.044879895051283+8.467000)+0.32*sin(frame*0.11874104117237+14.554773))",
+          "delta_rotation_quaternion[0]": "cos(r/2)*cos(y/2)*cos(p/2)+sin(r/2)*sin(y/2)*sin(p/2)",
+          "delta_rotation_quaternion[1]": "cos(r/2)*cos(y/2)*sin(p/2)-sin(r/2)*sin(y/2)*cos(p/2)",
+          "delta_rotation_quaternion[2]": "cos(r/2)*sin(y/2)*cos(p/2)+sin(r/2)*cos(y/2)*sin(p/2)",
+          "delta_rotation_quaternion[3]": "sin(r/2)*cos(y/2)*cos(p/2)-cos(r/2)*sin(y/2)*sin(p/2)",
+          "lens[0]": "base*(1+0.0025*(0.68*sin(frame*0.036743773726196+10.581000)+0.32*sin(frame*0.097214887509545+18.188739)))"
+        },
+        "max_abs": [
+          0.23991151517460857,
+          0.13998008464520983,
+          0.12972670338076456,
+          0.24955126704001573
+        ],
+        "configured": [
+          0.24,
+          0.14,
+          0.13,
+          0.25
+        ],
+        "max_quat_abs_error": 1.1920928955078125e-07,
+        "min_mm": 24.438859939575195,
+        "max_mm": 24.560678482055664,
+        "shot_delta_quaternion": [
+          0.999999463558197,
+          0.0008125282474793494,
+          0.00013352542009670287,
+          0.0006605064845643938
+        ],
+        "shot_lens_mm": 24.550403594970703,
+        "shot_values": [
+          0.07570088088152895,
+          0.09311897717286555,
+          0.015239379337914935,
+          0.20572895906409983
+        ]
+      },
+      "04": {
+        "base_mm": 32.400001525878906,
+        "drivers": {
+          "[\"R19_roll\"][0]": "0.00349065850398866*(0.68*sin(frame*0.053702438522902+5.652000)+0.32*sin(frame*0.14208329712933+9.715788))",
+          "[\"R19_pitch\"][0]": "0.0020943951023932*(0.68*sin(frame*0.066842396884889+7.766000)+0.32*sin(frame*0.1768483591929+13.349754))",
+          "[\"R19_yaw\"][0]": "0.00191986217719376*(0.68*sin(frame*0.043938358791466+9.880000)+0.32*sin(frame*0.11624997037855+16.983720))",
+          "delta_rotation_quaternion[0]": "cos(r/2)*cos(y/2)*cos(p/2)+sin(r/2)*sin(y/2)*sin(p/2)",
+          "delta_rotation_quaternion[1]": "cos(r/2)*cos(y/2)*sin(p/2)-sin(r/2)*sin(y/2)*cos(p/2)",
+          "delta_rotation_quaternion[2]": "cos(r/2)*sin(y/2)*cos(p/2)+sin(r/2)*cos(y/2)*sin(p/2)",
+          "delta_rotation_quaternion[3]": "sin(r/2)*cos(y/2)*cos(p/2)-cos(r/2)*sin(y/2)*sin(p/2)",
+          "lens[0]": "base*(1+0.0022*(0.68*sin(frame*0.03611026038609+11.994000)+0.32*sin(frame*0.09553876875938+20.617686)))"
+        },
+        "max_abs": [
+          0.1999187298717741,
+          0.11975764208073425,
+          0.10998767012283926,
+          0.2192391186354281
+        ],
+        "configured": [
+          0.2,
+          0.12,
+          0.11,
+          0.22
+        ],
+        "max_quat_abs_error": 1.1920928955078125e-07,
+        "min_mm": 32.3289680480957,
+        "max_mm": 32.47080993652344,
+        "shot_delta_quaternion": [
+          0.9999997019767761,
+          -0.0006984651554375887,
+          -0.00011700439790729433,
+          0.00024896865943446755
+        ],
+        "shot_lens_mm": 32.42023849487305,
+        "shot_values": [
+          0.02853906499282558,
+          -0.080041552810458,
+          -0.013387786090559888,
+          0.062459777904577685
+        ]
+      },
+      "05": {
+        "base_mm": 26.799999237060547,
+        "drivers": {
+          "[\"R19_roll\"][0]": "0.00296705972839036*(0.68*sin(frame*0.05235987755983+7.065000)+0.32*sin(frame*0.1385312147011+12.144735))",
+          "[\"R19_pitch\"][0]": "0.00174532925199433*(0.68*sin(frame*0.064775106259583+9.179000)+0.32*sin(frame*0.17137882231064+15.778701))",
+          "[\"R19_yaw\"][0]": "0.00139626340159546*(0.68*sin(frame*0.0430355158026+11.293000)+0.32*sin(frame*0.11386127235707+19.412667))",
+          "delta_rotation_quaternion[0]": "cos(r/2)*cos(y/2)*cos(p/2)+sin(r/2)*sin(y/2)*sin(p/2)",
+          "delta_rotation_quaternion[1]": "cos(r/2)*cos(y/2)*sin(p/2)-sin(r/2)*sin(y/2)*cos(p/2)",
+          "delta_rotation_quaternion[2]": "cos(r/2)*sin(y/2)*cos(p/2)+sin(r/2)*cos(y/2)*sin(p/2)",
+          "delta_rotation_quaternion[3]": "sin(r/2)*cos(y/2)*cos(p/2)-cos(r/2)*sin(y/2)*sin(p/2)",
+          "lens[0]": "base*(1+0.0019*(0.68*sin(frame*0.035498222074461+13.407000)+0.32*sin(frame*0.093919467593967+23.046633)))"
+        },
+        "max_abs": [
+          0.16980037039636817,
+          0.099937226852044,
+          0.07991746214706061,
+          0.1898879489582006
+        ],
+        "configured": [
+          0.17,
+          0.1,
+          0.08,
+          0.19
+        ],
+        "max_quat_abs_error": 1.1920928955078125e-07,
+        "min_mm": 26.750995635986328,
+        "max_mm": 26.850889205932617,
+        "shot_delta_quaternion": [
+          0.999999463558197,
+          0.0004513833555392921,
+          -0.00012091403914382681,
+          -0.000895292148925364
+        ],
+        "shot_lens_mm": 26.82175064086914,
+        "shot_values": [
+          -0.10259917968924408,
+          0.05173710881768631,
+          -0.013809412700859317,
+          0.08116195682019711
+        ]
+      },
+      "06": {
+        "base_mm": 30.850000381469727,
+        "drivers": {},
+        "max_abs": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "configured": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "max_quat_abs_error": 0.0,
+        "min_mm": 30.850000381469727,
+        "max_mm": 30.850000381469727,
+        "shot_delta_quaternion": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "shot_lens_mm": 30.850000381469727,
+        "shot_values": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "ordering": [
+      "roll_deg",
+      "pitch_deg",
+      "yaw_deg",
+      "breathing_pct"
+    ],
+    "sampled_frames": [
+      1,
+      720
+    ],
+    "autoexec": false,
+    "frame": 666,
+    "comp_equal": true,
+    "temp": "D:\\alpine-mega-arch\\.tmp\\blender_a31660\\"
+  },
+  "baseline_after": [
+    {
+      "Name": "MX_assets_r16.blend",
+      "Length": 262978735,
+      "UTC": "2026-12-24T06:46:41.2960771Z"
+    },
+    {
+      "Name": "MX_assets_r17_p0fix.blend",
+      "Length": 262992137,
+      "UTC": "2026-12-24T06:57:51.5952507Z"
+    },
+    {
+      "Name": "MX_assets_r18_2_clouds.blend",
+      "Length": 263116449,
+      "UTC": "2026-12-24T10:23:53.5238566Z"
+    },
+    {
+      "Name": "MX_assets_r18_3_clouds_scale.blend",
+      "Length": 263097443,
+      "UTC": "2026-12-24T11:40:49.7288958Z"
+    },
+    {
+      "Name": "MX_assets_r18_atmo_turb.blend",
+      "Length": 263110229,
+      "UTC": "2026-12-24T09:06:54.6486162Z"
+    },
+    {
+      "Name": "MX_assets_r19_step3_mats_cables.blend",
+      "Length": 263397842,
+      "UTC": "2026-12-24T12:12:11.2203352Z"
+    },
+    {
+      "Name": "MX_assets_r19_step4_lights.blend",
+      "Length": 263399006,
+      "UTC": "2026-12-24T12:31:43.9955280Z"
+    }
+  ],
+  "render": {
+    "01": {
+      "angle": "01",
+      "stem": "angle01_cloudline",
+      "source_blend": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\MX_assets_r19_final.blend",
+      "blender_version": "5.3.1",
+      "frame": 114,
+      "camera": "M01  /  Cloudline",
+      "resolution": [
+        960,
+        540
+      ],
+      "samples": 16,
+      "adaptive_threshold": 0.02,
+      "denoiser": "OPENIMAGEDENOISE",
+      "tile_size": 512,
+      "vdb_loaded": 17,
+      "motion_blur": true,
+      "shutter": 0.28,
+      "shutter_source": "table",
+      "format": "PNG8",
+      "color_depth": "8",
+      "color_mode": "RGB",
+      "exr_codec": null,
+      "preview": {
+        "source": "sRGB",
+        "interpretation": "Non-Color",
+        "view": "Raw",
+        "look": "None",
+        "exposure": 0.0,
+        "gamma": 1.0,
+        "quality": 95
+      },
+      "image_settings_restored": true,
+      "temp": "D:\\alpine-mega-arch\\.tmp\\blender_a70868\\",
+      "view_transform": "AgX",
+      "look": "AgX - High Contrast",
+      "exposure": -0.05,
+      "gpu_backend": "CUDA",
+      "gpu_devices": [
+        "NVIDIA GeForce RTX 2070 SUPER (CUDA)"
+      ],
+      "render_seconds": 38.71,
+      "main_path": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\angles_r19_step5\\angle01_cloudline_r19_s5.png",
+      "main_bytes": 831577,
+      "jpg_path": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\angles_r19_step5\\angle01_cloudline_r19_s5.jpg",
+      "jpg_bytes": 194896,
+      "png_path": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\angles_r19_step5\\angle01_cloudline_r19_s5.png",
+      "png_bytes": 831577,
+      "json_bytes": 1475,
+      "json_path": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\angles_r19_step5\\angle01_cloudline_r19_s5.json",
+      "jpg_mean": 136.08491219367284
+    },
+    "02": {
+      "angle": "02",
+      "stem": "angle02_highwire",
+      "source_blend": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\MX_assets_r19_final.blend",
+      "blender_version": "5.3.1",
+      "frame": 182,
+      "camera": "M02  /  High wire",
+      "resolution": [
+        960,
+        540
+      ],
+      "samples": 16,
+      "adaptive_threshold": 0.02,
+      "denoiser": "OPENIMAGEDENOISE",
+      "tile_size": 512,
+      "vdb_loaded": 17,
+      "motion_blur": true,
+      "shutter": 0.3,
+      "shutter_source": "table",
+      "format": "PNG8",
+      "color_depth": "8",
+      "color_mode": "RGB",
+      "exr_codec": null,
+      "preview": {
+        "source": "sRGB",
+        "interpretation": "Non-Color",
+        "view": "Raw",
+        "look": "None",
+        "exposure": 0.0,
+        "gamma": 1.0,
+        "quality": 95
+      },
+      "image_settings_restored": true,
+      "temp": "D:\\alpine-mega-arch\\.tmp\\blender_a70868\\",
+      "view_transform": "AgX",
+      "look": "AgX - High Contrast",
+      "exposure": -0.05,
+      "gpu_backend": "CUDA",
+      "gpu_devices": [
+        "NVIDIA GeForce RTX 2070 SUPER (CUDA)"
+      ],
+      "render_seconds": 38.78,
+      "main_path": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\angles_r19_step5\\angle02_highwire_r19_s5.png",
+      "main_bytes": 833808,
+      "jpg_path": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\angles_r19_step5\\angle02_highwire_r19_s5.jpg",
+      "jpg_bytes": 201404,
+      "png_path": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\angles_r19_step5\\angle02_highwire_r19_s5.png",
+      "png_bytes": 833808,
+      "json_bytes": 1470,
+      "json_path": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\angles_r19_step5\\angle02_highwire_r19_s5.json",
+      "jpg_mean": 114.3251780655864
+    },
+    "03": {
+      "angle": "03",
+      "stem": "angle03_tower_overtake",
+      "source_blend": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\MX_assets_r19_final.blend",
+      "blender_version": "5.3.1",
+      "frame": 286,
+      "camera": "M03  /  Overtake",
+      "resolution": [
+        960,
+        540
+      ],
+      "samples": 16,
+      "adaptive_threshold": 0.02,
+      "denoiser": "OPENIMAGEDENOISE",
+      "tile_size": 512,
+      "vdb_loaded": 17,
+      "motion_blur": true,
+      "shutter": 0.42,
+      "shutter_source": "table",
+      "format": "PNG8",
+      "color_depth": "8",
+      "color_mode": "RGB",
+      "exr_codec": null,
+      "preview": {
+        "source": "sRGB",
+        "interpretation": "Non-Color",
+        "view": "Raw",
+        "look": "None",
+        "exposure": 0.0,
+        "gamma": 1.0,
+        "quality": 95
+      },
+      "image_settings_restored": true,
+      "temp": "D:\\alpine-mega-arch\\.tmp\\blender_a70868\\",
+      "view_transform": "AgX",
+      "look": "AgX - High Contrast",
+      "exposure": -0.05,
+      "gpu_backend": "CUDA",
+      "gpu_devices": [
+        "NVIDIA GeForce RTX 2070 SUPER (CUDA)"
+      ],
+      "render_seconds": 40.93,
+      "main_path": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\angles_r19_step5\\angle03_tower_overtake_r19_s5.png",
+      "main_bytes": 835292,
+      "jpg_path": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\angles_r19_step5\\angle03_tower_overtake_r19_s5.jpg",
+      "jpg_bytes": 201521,
+      "png_path": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\angles_r19_step5\\angle03_tower_overtake_r19_s5.png",
+      "png_bytes": 835292,
+      "json_bytes": 1494,
+      "json_path": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\angles_r19_step5\\angle03_tower_overtake_r19_s5.json",
+      "jpg_mean": 108.08834723109567
+    },
+    "04": {
+      "angle": "04",
+      "stem": "angle04_atlas_berth",
+      "source_blend": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\MX_assets_r19_final.blend",
+      "blender_version": "5.3.1",
+      "frame": 422,
+      "camera": "M04  /  AX 218",
+      "resolution": [
+        960,
+        540
+      ],
+      "samples": 16,
+      "adaptive_threshold": 0.02,
+      "denoiser": "OPENIMAGEDENOISE",
+      "tile_size": 512,
+      "vdb_loaded": 17,
+      "motion_blur": true,
+      "shutter": 0.34,
+      "shutter_source": "table",
+      "format": "PNG8",
+      "color_depth": "8",
+      "color_mode": "RGB",
+      "exr_codec": null,
+      "preview": {
+        "source": "sRGB",
+        "interpretation": "Non-Color",
+        "view": "Raw",
+        "look": "None",
+        "exposure": 0.0,
+        "gamma": 1.0,
+        "quality": 95
+      },
+      "image_settings_restored": true,
+      "temp": "D:\\alpine-mega-arch\\.tmp\\blender_a70868\\",
+      "view_transform": "AgX",
+      "look": "AgX - High Contrast",
+      "exposure": -0.05,
+      "gpu_backend": "CUDA",
+      "gpu_devices": [
+        "NVIDIA GeForce RTX 2070 SUPER (CUDA)"
+      ],
+      "render_seconds": 54.97,
+      "main_path": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\angles_r19_step5\\angle04_atlas_berth_r19_s5.png",
+      "main_bytes": 732946,
+      "jpg_path": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\angles_r19_step5\\angle04_atlas_berth_r19_s5.jpg",
+      "jpg_bytes": 167963,
+      "png_path": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\angles_r19_step5\\angle04_atlas_berth_r19_s5.png",
+      "png_bytes": 732946,
+      "json_bytes": 1480,
+      "json_path": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\angles_r19_step5\\angle04_atlas_berth_r19_s5.json",
+      "jpg_mean": 84.68836462847221
+    },
+    "05": {
+      "angle": "05",
+      "stem": "angle05_b07_dock",
+      "source_blend": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\MX_assets_r19_final.blend",
+      "blender_version": "5.3.1",
+      "frame": 548,
+      "camera": "M05  /  Apron 07",
+      "resolution": [
+        960,
+        540
+      ],
+      "samples": 16,
+      "adaptive_threshold": 0.02,
+      "denoiser": "OPENIMAGEDENOISE",
+      "tile_size": 512,
+      "vdb_loaded": 17,
+      "motion_blur": true,
+      "shutter": 0.28,
+      "shutter_source": "table",
+      "format": "PNG8",
+      "color_depth": "8",
+      "color_mode": "RGB",
+      "exr_codec": null,
+      "preview": {
+        "source": "sRGB",
+        "interpretation": "Non-Color",
+        "view": "Raw",
+        "look": "None",
+        "exposure": 0.0,
+        "gamma": 1.0,
+        "quality": 95
+      },
+      "image_settings_restored": true,
+      "temp": "D:\\alpine-mega-arch\\.tmp\\blender_a70868\\",
+      "view_transform": "AgX",
+      "look": "AgX - High Contrast",
+      "exposure": -0.05,
+      "gpu_backend": "CUDA",
+      "gpu_devices": [
+        "NVIDIA GeForce RTX 2070 SUPER (CUDA)"
+      ],
+      "render_seconds": 50.75,
+      "main_path": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\angles_r19_step5\\angle05_b07_dock_r19_s5.png",
+      "main_bytes": 729377,
+      "jpg_path": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\angles_r19_step5\\angle05_b07_dock_r19_s5.jpg",
+      "jpg_bytes": 160830,
+      "png_path": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\angles_r19_step5\\angle05_b07_dock_r19_s5.png",
+      "png_bytes": 729377,
+      "json_bytes": 1470,
+      "json_path": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\angles_r19_step5\\angle05_b07_dock_r19_s5.json",
+      "jpg_mean": 57.92918577932099
+    },
+    "06": {
+      "angle": "06",
+      "stem": "angle06_master_panorama",
+      "source_blend": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\MX_assets_r19_final.blend",
+      "blender_version": "5.3.1",
+      "frame": 666,
+      "camera": "M06  /  The crossing",
+      "resolution": [
+        960,
+        540
+      ],
+      "samples": 16,
+      "adaptive_threshold": 0.02,
+      "denoiser": "OPENIMAGEDENOISE",
+      "tile_size": 512,
+      "vdb_loaded": 17,
+      "motion_blur": true,
+      "shutter": 0.26,
+      "shutter_source": "table",
+      "format": "PNG8",
+      "color_depth": "8",
+      "color_mode": "RGB",
+      "exr_codec": null,
+      "preview": {
+        "source": "sRGB",
+        "interpretation": "Non-Color",
+        "view": "Raw",
+        "look": "None",
+        "exposure": 0.0,
+        "gamma": 1.0,
+        "quality": 95
+      },
+      "image_settings_restored": true,
+      "temp": "D:\\alpine-mega-arch\\.tmp\\blender_a70868\\",
+      "view_transform": "AgX",
+      "look": "AgX - High Contrast",
+      "exposure": -0.05,
+      "gpu_backend": "CUDA",
+      "gpu_devices": [
+        "NVIDIA GeForce RTX 2070 SUPER (CUDA)"
+      ],
+      "render_seconds": 44.05,
+      "main_path": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\angles_r19_step5\\angle06_master_panorama_r19_s5.png",
+      "main_bytes": 792415,
+      "jpg_path": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\angles_r19_step5\\angle06_master_panorama_r19_s5.jpg",
+      "jpg_bytes": 178578,
+      "png_path": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\angles_r19_step5\\angle06_master_panorama_r19_s5.png",
+      "png_bytes": 792415,
+      "json_bytes": 1502,
+      "json_path": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\angles_r19_step5\\angle06_master_panorama_r19_s5.json",
+      "jpg_mean": 137.21800034837963
+    },
+    "06_EXR16": {
+      "angle": "06",
+      "stem": "angle06_master_panorama",
+      "source_blend": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\MX_assets_r19_final.blend",
+      "blender_version": "5.3.1",
+      "frame": 666,
+      "camera": "M06  /  The crossing",
+      "resolution": [
+        960,
+        540
+      ],
+      "samples": 16,
+      "adaptive_threshold": 0.02,
+      "denoiser": "OPENIMAGEDENOISE",
+      "tile_size": 512,
+      "vdb_loaded": 17,
+      "motion_blur": true,
+      "shutter": 0.26,
+      "shutter_source": "table",
+      "format": "EXR16",
+      "color_depth": "16",
+      "color_mode": "RGB",
+      "exr_codec": "ZIP",
+      "preview": {
+        "source": "Linear Rec.709",
+        "interpretation": "Linear Rec.709",
+        "view": "AgX",
+        "look": "AgX - High Contrast",
+        "exposure": -0.05,
+        "gamma": 1.0,
+        "quality": 95
+      },
+      "image_settings_restored": true,
+      "temp": "D:\\alpine-mega-arch\\.tmp\\blender_a68040\\",
+      "view_transform": "AgX",
+      "look": "AgX - High Contrast",
+      "exposure": -0.05,
+      "gpu_backend": "CUDA",
+      "gpu_devices": [
+        "NVIDIA GeForce RTX 2070 SUPER (CUDA)"
+      ],
+      "render_seconds": 43.93,
+      "main_path": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\angles_r19_step5\\angle06_master_panorama_r19_s5_exr16.exr",
+      "main_bytes": 1808366,
+      "jpg_path": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\angles_r19_step5\\angle06_master_panorama_r19_s5_exr16.jpg",
+      "jpg_bytes": 178065,
+      "json_bytes": 1404,
+      "json_path": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\angles_r19_step5\\angle06_master_panorama_r19_s5_exr16.json",
+      "jpg_mean": 137.21477457098766,
+      "header": {
+        "version": 1026,
+        "channel_types": {
+          "B": 1,
+          "G": 1,
+          "R": 1
+        },
+        "type": "HALF",
+        "bits": 16,
+        "compression_id": 3,
+        "codec": "ZIP",
+        "data_window": [
+          0,
+          0,
+          959,
+          539
+        ]
+      }
+    }
+  },
+  "exr_comparison": {
+    "PNG8": 137.21018006635802,
+    "EXR16_jpg": 137.21477457098766,
+    "PNG8_jpg": 137.21800034837963,
+    "delta_mean": 0.004594504629636731,
+    "delta_jpg": 0.003225777391975271,
+    "pixel_MAE": 0.9162498811728395
+  },
+  "stats": {
+    "01": {
+      "R18.3": {
+        "path": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\angles_r19_step5\\reference_r18_3\\angle01_cloudline_r18_3.png",
+        "mean": 125.41304350617283,
+        "P10": 47.85298,
+        "P50": 130.53979999999999,
+        "P95": 205.24519999999998,
+        "std": 54.51099044725739,
+        "below25": 1.7862654320987654,
+        "above245": 0.0038580246913580245,
+        "span": 157.39221999999998
+      },
+      "S4": {
+        "path": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\angles_r19_step5\\reference_r19_s4\\angle01_cloudline_r19_s4.png",
+        "mean": 128.2005332808642,
+        "P10": 34.4028,
+        "P50": 132.32819999999998,
+        "P95": 231.416,
+        "std": 66.05113556746691,
+        "below25": 5.210262345679012,
+        "above245": 0.02797067901234568,
+        "span": 197.01319999999998
+      },
+      "S5": {
+        "path": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\angles_r19_step5\\angle01_cloudline_r19_s5.png",
+        "mean": 136.0680455162037,
+        "P10": 48.42399999999999,
+        "P50": 140.50529999999998,
+        "P95": 232.8504,
+        "std": 62.97100682952642,
+        "below25": 1.8084490740740742,
+        "above245": 0.02970679012345679,
+        "span": 184.4264
+      },
+      "gain_pct": {
+        "std": 15.51983611535106,
+        "span": 17.176312780898595
+      }
+    },
+    "02": {
+      "R18.3": {
+        "path": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\angles_r19_step5\\reference_r18_3\\angle02_highwire_r18_3.png",
+        "mean": 106.82192487114197,
+        "P10": 28.016,
+        "P50": 105.5036,
+        "P95": 182.7994,
+        "std": 58.04364306684593,
+        "below25": 7.689814814814815,
+        "above245": 0.035493827160493825,
+        "span": 154.7834
+      },
+      "S4": {
+        "path": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\angles_r19_step5\\reference_r19_s4\\angle02_highwire_r19_s4.png",
+        "mean": 106.43317909413581,
+        "P10": 17.070999999999998,
+        "P50": 102.82389999999998,
+        "P95": 197.5868,
+        "std": 68.77796616920044,
+        "below25": 18.214699074074073,
+        "above245": 0.05516975308641975,
+        "span": 180.5158
+      },
+      "S5": {
+        "path": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\angles_r19_step5\\angle02_highwire_r19_s5.png",
+        "mean": 114.31859205169752,
+        "P10": 24.76848000000001,
+        "P50": 111.4188,
+        "P95": 202.58679999999998,
+        "std": 67.17648962864297,
+        "below25": 10.168402777777779,
+        "above245": 0.042631172839506175,
+        "span": 177.81831999999997
+      },
+      "gain_pct": {
+        "std": 15.73444752818014,
+        "span": 14.882035153640484
+      }
+    },
+    "03": {
+      "R18.3": {
+        "path": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\angles_r18_3\\angle03_tower_overtake_r18_3.png",
+        "mean": 101.96235397376543,
+        "P10": 30.608,
+        "P50": 91.6933,
+        "P95": 184.832,
+        "std": 58.021929299262396,
+        "below25": 6.303626543209877,
+        "above245": 0.08159722222222222,
+        "span": 154.224
+      },
+      "S4": {
+        "path": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\angles_r19_step4\\angle03_tower_overtake_r19_s4.png",
+        "mean": 99.47258477353395,
+        "P10": 18.2166,
+        "P50": 84.2864,
+        "P95": 201.30210999999997,
+        "std": 69.40042429411652,
+        "below25": 18.21990740740741,
+        "above245": 0.12229938271604938,
+        "span": 183.08550999999997
+      },
+      "S5": {
+        "path": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\angles_r19_step5\\angle03_tower_overtake_r19_s5.png",
+        "mean": 108.08199908487654,
+        "P10": 27.033199999999997,
+        "P50": 92.79299999999999,
+        "P95": 206.19419999999997,
+        "std": 67.31447446826297,
+        "below25": 8.43576388888889,
+        "above245": 0.11709104938271604,
+        "span": 179.16099999999997
+      },
+      "gain_pct": {
+        "std": 16.015574251369657,
+        "span": 16.169338105612606
+      }
+    },
+    "04": {
+      "R18.3": {
+        "path": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\angles_r18_3\\angle04_atlas_berth_r18_3.png",
+        "mean": 81.53276538888889,
+        "P10": 26.070600000000002,
+        "P50": 58.3128,
+        "P95": 211.69279999999998,
+        "std": 60.70974909129935,
+        "below25": 9.382716049382717,
+        "above245": 0.07542438271604938,
+        "span": 185.62219999999996
+      },
+      "S4": {
+        "path": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\angles_r19_step5\\reference_r19_s4\\angle04_atlas_berth_r19_s4.png",
+        "mean": 75.56046494830247,
+        "P10": 16.4332,
+        "P50": 43.083,
+        "P95": 237.765,
+        "std": 72.09353182791457,
+        "below25": 18.494020061728396,
+        "above245": 0.13290895061728394,
+        "span": 221.3318
+      },
+      "S5": {
+        "path": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\angles_r19_step5\\angle04_atlas_berth_r19_s5.png",
+        "mean": 84.69818301504628,
+        "P10": 24.241799999999998,
+        "P50": 56.312799999999996,
+        "P95": 238.77419999999998,
+        "std": 69.4651095832986,
+        "below25": 10.450617283950617,
+        "above245": 0.13194444444444445,
+        "span": 214.5324
+      },
+      "gain_pct": {
+        "std": 14.42167135105823,
+        "span": 15.574753450826485
+      }
+    },
+    "05": {
+      "R18.3": {
+        "path": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\angles_r18_3\\angle05_b07_dock_r18_3.png",
+        "mean": 56.75098908757715,
+        "P10": 18.32714,
+        "P50": 49.1552,
+        "P95": 139.52826,
+        "std": 39.28550344815123,
+        "below25": 17.353587962962962,
+        "above245": 0.08969907407407407,
+        "span": 121.20111999999999
+      },
+      "S4": {
+        "path": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\angles_r19_step4\\angle05_b07_dock_r19_s4.png",
+        "mean": 48.70930790007716,
+        "P10": 13.761000000000001,
+        "P50": 35.4922,
+        "P95": 146.53408999999996,
+        "std": 44.352171202849846,
+        "below25": 30.983024691358025,
+        "above245": 0.15123456790123457,
+        "span": 132.77308999999997
+      },
+      "S5": {
+        "path": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\angles_r19_step5\\angle05_b07_dock_r19_s5.png",
+        "mean": 57.93229105054012,
+        "P10": 18.382199999999997,
+        "P50": 48.26240000000001,
+        "P95": 153.31679999999997,
+        "std": 43.718376562899465,
+        "below25": 19.027391975308642,
+        "above245": 0.1527777777777778,
+        "span": 134.9346
+      },
+      "gain_pct": {
+        "std": 11.283737576632348,
+        "span": 11.331149415120922
+      }
+    },
+    "06": {
+      "R18.3": {
+        "path": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\angles_r18_3\\angle06_master_panorama_r18_3.png",
+        "mean": 127.17818656751543,
+        "P10": 51.2061,
+        "P50": 124.2466,
+        "P95": 220.2584,
+        "std": 57.9034748763891,
+        "below25": 1.5538194444444444,
+        "above245": 0.041859567901234566,
+        "span": 169.0523
+      },
+      "S4": {
+        "path": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\angles_r19_step4\\angle06_master_panorama_r19_s4.png",
+        "mean": 129.96481476234567,
+        "P10": 36.7982,
+        "P50": 125.56989999999999,
+        "P95": 240.3398,
+        "std": 69.90003645367243,
+        "below25": 4.305555555555555,
+        "above245": 0.3626543209876543,
+        "span": 203.5416
+      },
+      "S5": {
+        "path": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\angles_r19_step5\\angle06_master_panorama_r19_s5.png",
+        "mean": 137.21018006635802,
+        "P10": 50.123799999999996,
+        "P50": 133.5853,
+        "P95": 241.26760000000002,
+        "std": 66.71671943038007,
+        "below25": 1.6612654320987654,
+        "above245": 0.22858796296296294,
+        "span": 191.14380000000003
+      },
+      "gain_pct": {
+        "std": 15.220579719620053,
+        "span": 13.067849417014754
+      }
+    }
+  },
+  "metric": "Full display-referred 960 x 540 PNG, 0.2126 R + 0.7152 G + 0.0722 B, 0..255. span=P95-P10.",
+  "baseline_render_note": "Missing R18.3 01,02 and S4 01,02,04 rendered from the original read-only projects with render_angles_r17.py and matching 0.28 shutter.",
+  "targets": {
+    "M03_dark": true,
+    "M04_dark": true,
+    "M05_dark": true,
+    "M04_P50": true,
+    "M05_P50": true,
+    "exposure": true,
+    "EXR_mean": true,
+    "M04_std": true,
+    "M04_span": true,
+    "M06_std": true,
+    "M06_span": true
+  },
+  "seconds": 312.12,
+  "scripts": {
+    "D:\\alpine-mega-arch\\work\\build_r19_step5_cam_comp.py": 31388,
+    "D:\\alpine-mega-arch\\work\\render_angles_r19.py": 11212
+  },
+  "optics_probe": {
+    "EXR16": {
+      "source": "Linear Rec.709",
+      "interpretation": "Linear Rec.709",
+      "view": "AgX",
+      "look": "AgX - High Contrast",
+      "exposure": -0.05,
+      "gamma": 1.0,
+      "quality": 95
+    },
+    "corners": [
+      [
+        0.92822265625,
+        0.92822265625
+      ],
+      [
+        0.92822265625,
+        0.92822265625
+      ]
+    ],
+    "center": 1.0,
+    "mean": 0.9944215416908264,
+    "header": {
+      "version": 2,
+      "channel_types": {
+        "B": 1,
+        "G": 1,
+        "R": 1
+      },
+      "type": "HALF",
+      "bits": 16,
+      "compression_id": 3,
+      "codec": "ZIP",
+      "data_window": [
+        0,
+        0,
+        959,
+        539
+      ]
+    },
+    "PNG16": {
+      "source": "sRGB",
+      "interpretation": "Non-Color",
+      "view": "Raw",
+      "look": "None",
+      "exposure": 0.0,
+      "gamma": 1.0,
+      "quality": 95
+    }
+  },
+  "first_pass": {
+    "stats": {
+      "01": {
+        "R18.3": {
+          "path": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\angles_r19_step5\\reference_r18_3\\angle01_cloudline_r18_3.png",
+          "mean": 125.41304350617283,
+          "P10": 47.85298,
+          "P50": 130.53979999999999,
+          "P95": 205.24519999999998,
+          "std": 54.51099044725739,
+          "below25": 1.7862654320987654,
+          "above245": 0.0038580246913580245,
+          "span": 157.39221999999998
+        },
+        "S4": {
+          "path": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\angles_r19_step5\\reference_r19_s4\\angle01_cloudline_r19_s4.png",
+          "mean": 128.2005332808642,
+          "P10": 34.4028,
+          "P50": 132.32819999999998,
+          "P95": 231.416,
+          "std": 66.05113556746691,
+          "below25": 5.210262345679012,
+          "above245": 0.02797067901234568,
+          "span": 197.01319999999998
+        },
+        "S5": {
+          "path": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\angles_r19_step5\\angle01_cloudline_r19_s5.png",
+          "mean": 135.6380894876543,
+          "P10": 46.13908,
+          "P50": 140.5328,
+          "P95": 232.8504,
+          "std": 63.55826974814202,
+          "below25": 2.2511574074074074,
+          "above245": 0.029899691358024692,
+          "span": 186.71132
+        },
+        "gain_pct": {
+          "std": 16.597165501218324,
+          "span": 18.628049086543164
+        }
+      },
+      "02": {
+        "R18.3": {
+          "path": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\angles_r19_step5\\reference_r18_3\\angle02_highwire_r18_3.png",
+          "mean": 106.82192487114197,
+          "P10": 28.016,
+          "P50": 105.5036,
+          "P95": 182.7994,
+          "std": 58.04364306684593,
+          "below25": 7.689814814814815,
+          "above245": 0.035493827160493825,
+          "span": 154.7834
+        },
+        "S4": {
+          "path": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\angles_r19_step5\\reference_r19_s4\\angle02_highwire_r19_s4.png",
+          "mean": 106.43317909413581,
+          "P10": 17.070999999999998,
+          "P50": 102.82389999999998,
+          "P95": 197.5868,
+          "std": 68.77796616920044,
+          "below25": 18.214699074074073,
+          "above245": 0.05516975308641975,
+          "span": 180.5158
+        },
+        "S5": {
+          "path": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\angles_r19_step5\\angle02_highwire_r19_s5.png",
+          "mean": 113.66838191396606,
+          "P10": 22.7352,
+          "P50": 111.43480000000001,
+          "P95": 202.6194,
+          "std": 67.90326767110867,
+          "below25": 11.744212962962964,
+          "above245": 0.042631172839506175,
+          "span": 179.88420000000002
+        },
+        "gain_pct": {
+          "std": 16.986570937506286,
+          "span": 16.2167260830296
+        }
+      },
+      "03": {
+        "R18.3": {
+          "path": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\angles_r18_3\\angle03_tower_overtake_r18_3.png",
+          "mean": 101.96235397376543,
+          "P10": 30.608,
+          "P50": 91.6933,
+          "P95": 184.832,
+          "std": 58.021929299262396,
+          "below25": 6.303626543209877,
+          "above245": 0.08159722222222222,
+          "span": 154.224
+        },
+        "S4": {
+          "path": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\angles_r19_step4\\angle03_tower_overtake_r19_s4.png",
+          "mean": 99.47258477353395,
+          "P10": 18.2166,
+          "P50": 84.2864,
+          "P95": 201.30210999999997,
+          "std": 69.40042429411652,
+          "below25": 18.21990740740741,
+          "above245": 0.12229938271604938,
+          "span": 183.08550999999997
+        },
+        "S5": {
+          "path": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\angles_r19_step5\\angle03_tower_overtake_r19_s5.png",
+          "mean": 107.31707193479937,
+          "P10": 24.947799999999997,
+          "P50": 92.75859999999999,
+          "P95": 206.22116999999986,
+          "std": 68.07131101895386,
+          "below25": 10.031635802469136,
+          "above245": 0.11709104938271604,
+          "span": 181.27336999999986
+        },
+        "gain_pct": {
+          "std": 17.319971674604794,
+          "span": 17.539014679945964
+        }
+      },
+      "04": {
+        "R18.3": {
+          "path": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\angles_r18_3\\angle04_atlas_berth_r18_3.png",
+          "mean": 81.53276538888889,
+          "P10": 26.070600000000002,
+          "P50": 58.3128,
+          "P95": 211.69279999999998,
+          "std": 60.70974909129935,
+          "below25": 9.382716049382717,
+          "above245": 0.07542438271604938,
+          "span": 185.62219999999996
+        },
+        "S4": {
+          "path": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\angles_r19_step5\\reference_r19_s4\\angle04_atlas_berth_r19_s4.png",
+          "mean": 75.56046494830247,
+          "P10": 16.4332,
+          "P50": 43.083,
+          "P95": 237.765,
+          "std": 72.09353182791457,
+          "below25": 18.494020061728396,
+          "above245": 0.13290895061728394,
+          "span": 221.3318
+        },
+        "S5": {
+          "path": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\angles_r19_step5\\angle04_atlas_berth_r19_s5.png",
+          "mean": 83.38586298572531,
+          "P10": 22.2968,
+          "P50": 54.36899999999999,
+          "P95": 238.77419999999998,
+          "std": 70.21002164437365,
+          "below25": 11.705825617283951,
+          "above245": 0.13194444444444445,
+          "span": 216.4774
+        },
+        "gain_pct": {
+          "std": 15.648677016910684,
+          "span": 16.622580704247667
+        }
+      },
+      "05": {
+        "R18.3": {
+          "path": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\angles_r18_3\\angle05_b07_dock_r18_3.png",
+          "mean": 56.75098908757715,
+          "P10": 18.32714,
+          "P50": 49.1552,
+          "P95": 139.52826,
+          "std": 39.28550344815123,
+          "below25": 17.353587962962962,
+          "above245": 0.08969907407407407,
+          "span": 121.20111999999999
+        },
+        "S4": {
+          "path": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\angles_r19_step4\\angle05_b07_dock_r19_s4.png",
+          "mean": 48.70930790007716,
+          "P10": 13.761000000000001,
+          "P50": 35.4922,
+          "P95": 146.53408999999996,
+          "std": 44.352171202849846,
+          "below25": 30.983024691358025,
+          "above245": 0.15123456790123457,
+          "span": 132.77308999999997
+        },
+        "S5": {
+          "path": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\angles_r19_step5\\angle05_b07_dock_r19_s5.png",
+          "mean": 56.43669129552469,
+          "P10": 16.9266,
+          "P50": 45.928599999999996,
+          "P95": 153.4148,
+          "std": 44.29225546643912,
+          "below25": 21.243441358024693,
+          "above245": 0.15335648148148148,
+          "span": 136.4882
+        },
+        "gain_pct": {
+          "std": 12.744528079920814,
+          "span": 12.612985754587092
+        }
+      },
+      "06": {
+        "R18.3": {
+          "path": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\angles_r18_3\\angle06_master_panorama_r18_3.png",
+          "mean": 127.17818656751543,
+          "P10": 51.2061,
+          "P50": 124.2466,
+          "P95": 220.2584,
+          "std": 57.9034748763891,
+          "below25": 1.5538194444444444,
+          "above245": 0.041859567901234566,
+          "span": 169.0523
+        },
+        "S4": {
+          "path": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\angles_r19_step4\\angle06_master_panorama_r19_s4.png",
+          "mean": 129.96481476234567,
+          "P10": 36.7982,
+          "P50": 125.56989999999999,
+          "P95": 240.3398,
+          "std": 69.90003645367243,
+          "below25": 4.305555555555555,
+          "above245": 0.3626543209876543,
+          "span": 203.5416
+        },
+        "S5": {
+          "path": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\angles_r19_step5\\angle06_master_panorama_r19_s5.png",
+          "mean": 136.76008669251542,
+          "P10": 47.8876,
+          "P50": 133.5844,
+          "P95": 241.26760000000002,
+          "std": 67.30706208295594,
+          "below25": 2.052854938271605,
+          "above245": 0.22878086419753085,
+          "span": 193.38000000000002
+        },
+        "gain_pct": {
+          "std": 16.24010860598848,
+          "span": 14.390635324097945
+        }
+      }
+    },
+    "ramp": [
+      [
+        0.03999999910593033,
+        [
+          0.7900000214576721,
+          0.7900000214576721,
+          0.7900000214576721,
+          1.0
+        ]
+      ],
+      [
+        0.05656854063272476,
+        [
+          0.6200000047683716,
+          0.6200000047683716,
+          0.6200000047683716,
+          1.0
+        ]
+      ],
+      [
+        0.0707106813788414,
+        [
+          0.48500001430511475,
+          0.48500001430511475,
+          0.48500001430511475,
+          1.0
+        ]
+      ],
+      [
+        0.09695360064506531,
+        [
+          0.4699999988079071,
+          0.4699999988079071,
+          0.4699999988079071,
+          1.0
+        ]
+      ],
+      [
+        0.12247448414564133,
+        [
+          0.47999998927116394,
+          0.47999998927116394,
+          0.47999998927116394,
+          1.0
+        ]
+      ],
+      [
+        0.15165750682353973,
+        [
+          0.47999998927116394,
+          0.47999998927116394,
+          0.47999998927116394,
+          1.0
+        ]
+      ],
+      [
+        0.18973666429519653,
+        [
+          0.5,
+          0.5,
+          0.5,
+          1.0
+        ]
+      ],
+      [
+        0.2529821991920471,
+        [
+          0.5099999904632568,
+          0.5099999904632568,
+          0.5099999904632568,
+          1.0
+        ]
+      ],
+      [
+        0.36055514216423035,
+        [
+          0.5799999833106995,
+          0.5799999833106995,
+          0.5799999833106995,
+          1.0
+        ]
+      ],
+      [
+        0.4472135901451111,
+        [
+          0.7649999856948853,
+          0.7649999856948853,
+          0.7649999856948853,
+          1.0
+        ]
+      ],
+      [
+        0.5,
+        [
+          0.8549999594688416,
+          0.8549999594688416,
+          0.8549999594688416,
+          1.0
+        ]
+      ],
+      [
+        0.5916079878807068,
+        [
+          0.703000009059906,
+          0.703000009059906,
+          0.703000009059906,
+          1.0
+        ]
+      ],
+      [
+        0.6928203105926514,
+        [
+          0.5795000195503235,
+          0.5795000195503235,
+          0.5795000195503235,
+          1.0
+        ]
+      ],
+      [
+        0.800000011920929,
+        [
+          0.4631250202655792,
+          0.4631250202655792,
+          0.4631250202655792,
+          1.0
+        ]
+      ],
+      [
+        1.0,
+        [
+          0.4274999797344208,
+          0.4274999797344208,
+          0.4274999797344208,
+          1.0
+        ]
+      ]
+    ],
+    "decision": "M04 span and M06 std slightly exceeded +16%. Raised only the toe. Cleared default endpoint maps on newly created drivers for sub-1e-4 precision."
+  },
+  "disk": {
+    "tmp_cleaned": true,
+    "baseline_after_cleanup_equal": true,
+    "temporary_directory": "D:\\alpine-mega-arch\\.tmp"
+  }
+}
