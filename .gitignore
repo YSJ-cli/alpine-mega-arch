@@ -61,3 +61,21 @@ Thumbs.db
 /work/*/*
 !/work/*/*.py
 !/work/motion/aircraft_bounds.json
+# Final R16 review delivery
+!/outputs/Alpine_Transit_30s/MX_assets_r14.blend
+!/outputs/Alpine_Transit_30s/MX_assets_r15.blend
+!/outputs/Alpine_Transit_30s/MX_assets_r15.json
+!/outputs/Alpine_Transit_30s/MX_assets_r16.blend
+!/outputs/Alpine_Transit_30s/MX_assets_r16.json
+!/outputs/Alpine_Transit_30s/final_delivery_f0666.jpg
+!/outputs/Alpine_Transit_30s/final_delivery_m0548_r15.jpg
+!/outputs/Alpine_Transit_30s/FINAL_REPORT.md
+!/outputs/Alpine_Transit_30s/angles_r16/
+!/outputs/Alpine_Transit_30s/angles_r16/*.jpg
+!/outputs/Alpine_Transit_30s/angles_r16/*.json
+!/outputs/Alpine_Transit_30s/angles_r16/MX_assets_r16.blend
+# Intermediate R14 and R15 copies stay local
+/outputs/Alpine_Transit_30s/MX_assets_r14.blend
+/outputs/Alpine_Transit_30s/MX_assets_r15.blend
+/outputs/Alpine_Transit_30s/MX_assets_r15.json
+/outputs/Alpine_Transit_30s/angles_r16/MX_assets_r16.blend
