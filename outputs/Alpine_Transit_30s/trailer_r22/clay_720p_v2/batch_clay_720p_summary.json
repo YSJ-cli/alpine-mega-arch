@@ -1,0 +1,134 @@
+{
+  "completed_utc": "2026-12-26T00:48:14.010383+00:00",
+  "total_elapsed_s": 2088.72,
+  "all_ok": true,
+  "leftover_tmps": [],
+  "remaining_blender_processes": 0,
+  "steps": [
+    {
+      "id": "step1_s02_s05",
+      "label": "S02 (60f) + S05 (150f)",
+      "exit_code": 0,
+      "elapsed_s": 1354.13,
+      "tmp_exists_after": false,
+      "outputs": [
+        "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\trailer_r22\\clay_720p_v2\\S02_v2_clay_720p_30fps.mp4",
+        "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\trailer_r22\\clay_720p_v2\\S05_v2_clay_720p_30fps.mp4"
+      ]
+    },
+    {
+      "id": "step2_s01",
+      "label": "S01 (75f clay)",
+      "exit_code": 0,
+      "elapsed_s": 731.81,
+      "tmp_exists_after": false,
+      "outputs": [
+        "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\trailer_r22\\s01_v2_preview\\S01_v2_clay_720p_30fps.mp4"
+      ]
+    }
+  ],
+  "six_shots": [
+    {
+      "shot": "S01",
+      "path": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\trailer_r22\\s01_v2_preview\\S01_v2_clay_720p_30fps.mp4",
+      "exists": true,
+      "bytes": 3448909,
+      "width": 1280,
+      "height": 720,
+      "fps": "30/1",
+      "nb_frames": 75,
+      "duration_s": 2.5,
+      "codec": "h264",
+      "pix_fmt": "yuv420p",
+      "color_space": "bt709",
+      "color_transfer": "bt709",
+      "color_primaries": "bt709",
+      "ok": true
+    },
+    {
+      "shot": "S02",
+      "path": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\trailer_r22\\clay_720p_v2\\S02_v2_clay_720p_30fps.mp4",
+      "exists": true,
+      "bytes": 1064985,
+      "width": 1280,
+      "height": 720,
+      "fps": "30/1",
+      "nb_frames": 60,
+      "duration_s": 2.0,
+      "codec": "h264",
+      "pix_fmt": "yuv420p",
+      "color_space": "bt709",
+      "color_transfer": "bt709",
+      "color_primaries": "bt709",
+      "ok": true
+    },
+    {
+      "shot": "S03",
+      "path": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\trailer_r22\\s03_v2_redbox_3s_clay\\S03_v2_redbox_3s_clay_720p_30fps.mp4",
+      "exists": true,
+      "bytes": 1432211,
+      "width": 1280,
+      "height": 720,
+      "fps": "30/1",
+      "nb_frames": 90,
+      "duration_s": 3.0,
+      "codec": "h264",
+      "pix_fmt": "yuv420p",
+      "color_space": "bt709",
+      "color_transfer": "bt709",
+      "color_primaries": "bt709",
+      "ok": true
+    },
+    {
+      "shot": "S04",
+      "path": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\trailer_r22\\s04_v2_clay_preview\\S04_v2_clay_720p_30fps.mp4",
+      "exists": true,
+      "bytes": 3804452,
+      "width": 1280,
+      "height": 720,
+      "fps": "30/1",
+      "nb_frames": 90,
+      "duration_s": 3.0,
+      "codec": "h264",
+      "pix_fmt": "yuv420p",
+      "color_space": "bt709",
+      "color_transfer": "bt709",
+      "color_primaries": "bt709",
+      "ok": true
+    },
+    {
+      "shot": "S05",
+      "path": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\trailer_r22\\clay_720p_v2\\S05_v2_clay_720p_30fps.mp4",
+      "exists": true,
+      "bytes": 2724550,
+      "width": 1280,
+      "height": 720,
+      "fps": "30/1",
+      "nb_frames": 150,
+      "duration_s": 5.0,
+      "codec": "h264",
+      "pix_fmt": "yuv420p",
+      "color_space": "bt709",
+      "color_transfer": "bt709",
+      "color_primaries": "bt709",
+      "ok": true
+    },
+    {
+      "shot": "S06",
+      "path": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\trailer_r22\\clay_720p_v2\\S06_v2_clay_720p_30fps.mp4",
+      "exists": true,
+      "bytes": 4038496,
+      "width": 1280,
+      "height": 720,
+      "fps": "30/1",
+      "nb_frames": 150,
+      "duration_s": 5.0,
+      "codec": "h264",
+      "pix_fmt": "yuv420p",
+      "color_space": "bt709",
+      "color_transfer": "bt709",
+      "color_primaries": "bt709",
+      "ok": true
+    }
+  ]
+}
