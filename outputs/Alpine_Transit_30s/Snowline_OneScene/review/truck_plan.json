@@ -1,0 +1,39 @@
+{
+  "stage": "带材质定稿候选，未定稿",
+  "handoff": "D:/Snowline-Centre-8101583/review/HANDOFF_1K.json",
+  "revision": "8101583",
+  "selection": "仅以正式交接的五个 T 项为准。下列映射供对照，运行时直接读交接单，核对 Wind、R4 帧账与 W9 原相机表。",
+  "clock": "30 fps。G 从 0 起，F 为镜内帧，outputF 为五镜合版帧，src1 为原视频帧，source 为 Blender 工程帧，后四者从 1 起。两场车流均沿用原 60 Hz 动画，不重定时。",
+  "shots": {
+    "T05": {"G":316, "F":50, "outputF":50, "src1":191, "scene":"01", "source":191, "camera":"A  /  Drift down", "lens_mm":34.0},
+    "T06": {"G":435, "F":70, "outputF":169, "src1":70, "scene":"01", "source":310, "camera":"B  /  Passing freight", "lens_mm":16.899999619},
+    "T08": {"G":569, "F":38, "outputF":276, "src1":204, "scene":"01", "source":444, "camera":"B  /  Passing freight", "lens_mm":16.899999619},
+    "T09": {"G":711, "F":106, "outputF":418, "src1":106, "scene":"01", "source":586, "camera":"C  /  Lift to crown", "lens_mm":20.159704208},
+    "T12": {"G":1052, "F":54, "outputF":552, "src1":654, "scene":"02", "source":654, "camera":"F   /   East gate", "lens_mm":26.628025055}
+  },
+  "root": "D:/alpine-mega-arch-backup-20261227-023304/outputs/Alpine_Transit_30s",
+  "assets": {
+    "01": {"file":"PV_Road_R6/assets/West_313_R6.blend", "bytes":128424666, "sha256":"10e5f0abbfd24b6d6e6c277b78cb2555b21317abee6a5318c85295f37dc963bf", "fleet":"Unit", "count":15},
+    "02": {"file":"PV_Gate_R6/assets/Junction.blend", "bytes":96492408, "sha256":"5281da5069f4c2d65a740c61c7f84bd04fb893ecd853e8c6bd663f7bd23ee056", "fleet":"Junction", "count":23}
+  },
+  "camera_table": "PV_Camera_R4/data/original.json",
+  "tower": {
+    "model": "D:/Snowline-Centre-8101583/S01_Centre.blend",
+    "sha256": "92fc4f3c6e1e8dd39eeb1f908f11eb02d7de2a1231b6638455c701c207e6de73",
+    "method": "沿用 Centre 共享塔座的七个网格及标牌原位。六件结构复用 R6 物体级材质，标牌保留哑光钢和漆。排除白模补光、自发光内壁和近景相机。西跨按 scene.json 隐藏 11.3 至 11.6。桥心隔离旧 R4 低拱厅，使用 Centre 原有塔、板、桥面网格与 11.1、11.2 路基车道，保留 R6 车队、道路材质、镜头与原灯光。"
+  },
+  "materials": "原 R6 工程，保留 313 车漆、车窗、冷藏厢、锁件、轮组与路面材质。只在内存中绑定塔座结构材质。主控负责后续灯光、其他表面细化及风雪。",
+  "visibility": "按源工程帧求值，保留原车队遮挡、旧件隐藏、风雪分层和车身附雪。T09 仅用原 C，排除 R4_09_B、G0606 旧焦点与近景。T12 使用独立桥心时间。",
+  "evidence": ["D:/Snowline-Wind-8101583/tools/truck_wind.py", "D:/Snowline-Truck-Select-8101583/prepare.py", "D:/Snowline-Centre-8101583/tools/b_centre.py", "PV_Assembly_R4/frames.csv", "PV_Road_R6/stage.py", "PV_Road_R6/surface.py", "PV_Gate_R6/build.py", "PV_Stormlight_R13/bridge/shoot.py"],
+  "status": {
+    "handoff": "正式交接清单已收到，五镜帧号、原机位和工程路径已按文本核对。哈希来自上游记录，本次未重算工程哈希。",
+    "runtime": "未启动 Blender，未渲染。主控在共享队列中调用 truck.prepare(shot)，返回元数据后再做细化与单帧渲染。",
+    "visual": "未验。",
+    "pending": [
+      "运行时核对实际工程摘要、机位、车队、轮轴、材质槽、塔座集合及雪层。交接清障记录只覆盖上游模型。",
+      "T09 复查门楣、双肋、车道透光。T12 复查新旧几何接缝、东口净空、灯光遮挡和逆光下的车辆接触。配角简化材质仍需检查。",
+      "T06、T08 的 Wind 修正属于视频局部后处理，无法随 .blend 自动继承。保留三维挡雪，主控另验左向右雪线、背风区与原雪层叠加。单帧无法验证运动连续性。",
+      "1024×576、每张小于 1000000 字节、成图哈希、真实感和用户定稿均待后续验收。"
+    ]
+  }
+}

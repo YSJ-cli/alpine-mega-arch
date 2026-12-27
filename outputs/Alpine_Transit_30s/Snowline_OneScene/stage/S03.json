@@ -1,0 +1,258 @@
+{
+ "cores": [
+  14,
+  15
+ ],
+ "priority": 64,
+ "engine": "CYCLES",
+ "device": "CPU",
+ "gpu": false,
+ "version": "5.2.4 LTS",
+ "started": "2026-12-27T07:32:58.880547",
+ "shot": "S03",
+ "source": {
+  "shot": "S03",
+  "F": 40,
+  "G": 640,
+  "source": 269.0,
+  "document": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\trailer_r22\\s03_v2_redbox_3s_clay\\s03_v2_redbox_3s_audit.json",
+  "expected": {
+   "camera_location": [
+    -295.99981689453125,
+    -135.98121643066406,
+    88.72364807128906
+   ],
+   "rotation_wxyz": [
+    0.05517641827464104,
+    0.1003747209906578,
+    0.8379597067832947,
+    0.5335767865180969
+   ],
+   "lens_mm": 20.0
+  },
+  "shutter": 0.21,
+  "rail_objects": 12,
+  "aircraft": {
+   "asset": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\MX_f22_raptor_pbr.blend",
+   "sha256": "b09fe511d289bcd30bb1c81b2ac6f02a7d0e3d6a176f612585eb278064d435c5",
+   "group": "F22 / Raptor PBR",
+   "parts": 1150,
+   "instances": [
+    {
+     "name": "F22_S03",
+     "position": [
+      -302.51220703125,
+      -165.6998748779297,
+      110.1721420288086
+     ],
+     "rotation": [
+      0.9716138243675232,
+      0.20611651241779327,
+      -0.11610352247953415,
+      -0.0016121752560138702
+     ],
+     "translation_error_m": 0.0,
+     "quaternion_dot": 1.0
+    }
+   ]
+  },
+  "shared_build": "D:\\Snowline-Final-1K-8101583\\S02_Unified_T09.blend",
+  "skin": {
+   "shot": "S03",
+   "group": "F22 / Raptor PBR",
+   "applied": true,
+   "revision": "pv_skin_s03_v1",
+   "new_materials": 19,
+   "slots_changed": 986,
+   "slots_by_surface": {
+    "01": 17,
+    "02": 10,
+    "03": 53,
+    "04": 60,
+    "05": 8,
+    "06": 2,
+    "07": 50,
+    "08": 38,
+    "09": 24,
+    "Cooled slot walls": 59,
+    "F119 | carburised ribs": 62,
+    "F119 | ceramic thermal barrier": 40,
+    "F119 | refractory vector leaves": 4,
+    "Fluorosilicone seals": 132,
+    "Graphite panel breaks": 184,
+    "Shadow gasket": 25,
+    "Unpainted fittings": 218
+   },
+   "ventral_srgb": [
+    "758087",
+    "899298"
+   ],
+   "hull_dry_roughness": 0.775,
+   "hull_dry_metallic": 0.045,
+   "edge_mask_gain": 0.36,
+   "method": "Local -Z matte RAM, axial weathering, original scour/ice, conformal foil and F119 oxide masks"
+  },
+  "exhaust": {
+   "shot": "S03",
+   "collection": "F22_Afterburner_FX",
+   "disabled_shells": 26,
+   "nozzles": {
+    "L": "L | PV F119 thermal wake",
+    "R": "R | PV F119 thermal wake"
+   },
+   "material": "PV F119 | short thermal wake",
+   "lip_xyz_m": {
+    "L": [
+     -9.136,
+     0.991,
+     -0.119
+    ],
+    "R": [
+     -9.136,
+     -0.991,
+     -0.119
+    ]
+   },
+   "fade_end_m": 2.65,
+   "integration_steps": 8,
+   "transparent_faces_per_jet": 2,
+   "method": "camera-only additive chord integration, neutral transmission"
+  },
+  "snow_exposure": {
+   "method": "pv_air / camera-only shutter mesh, tapered point RGBA",
+   "object": "PV / Spindrift / S03",
+   "seed": 8104623,
+   "wind_source": "D:\\Snowline-Wind-8101583\\review\\S03.json",
+   "frame": 40,
+   "angle_down_right_deg": 8.645,
+   "shutter_s": 0.007,
+   "raster_px": [
+    1024,
+    576
+   ],
+   "depth_groups": [
+    1120,
+    668,
+    353,
+    135,
+    52
+   ],
+   "depth_ranges_m": [
+    [
+     31.0,
+     78.0
+    ],
+    [
+     13.0,
+     31.0
+    ],
+    [
+     5.6,
+     13.0
+    ],
+    [
+     2.3,
+     5.6
+    ],
+    [
+     0.9,
+     2.3
+    ]
+   ],
+   "bounds_max_snow_layers": 2,
+   "bounds_max_peak_sum": 0.56998,
+   "vertices": 46400,
+   "quads": 27808,
+   "rejected": {
+    "aircraft": 231,
+    "exhaust": 146,
+    "bounds_or_overlap": 2316
+   }
+  },
+  "camera_error_m": 0.0,
+  "rotation_dot": 1.0000000951886046
+ },
+ "blend": "D:\\Snowline-Final-1K-8101583\\S02_Unified_T09.blend",
+ "camera": "S03 / Wind / F040",
+ "eye": [
+  -295.99981689453125,
+  -135.98121643066406,
+  88.72364807128906
+ ],
+ "quaternion": [
+  0.05517640709877014,
+  0.10037470608949661,
+  0.8379596471786499,
+  0.5335767269134521
+ ],
+ "lens": 20.0,
+ "blender_frame": 269.0,
+ "samples_max": 18,
+ "materials": 324,
+ "lights": 214,
+ "world": "Oxygen",
+ "exposure": 0.07999999821186066,
+ "view": "AgX",
+ "grids": {
+  "ashdust.001": [
+   "density"
+  ],
+  "clearjet": [
+   "density"
+  ],
+  "cornice": [
+   "density"
+  ],
+  "Entrained ice": [
+   "density"
+  ],
+  "Flue": [
+   "density"
+  ],
+  "plumes.001": [
+   "density"
+  ],
+  "Rift · Altocumulus": [
+   "density"
+  ],
+  "Rift · Inversion": [
+   "density"
+  ],
+  "Rift · Spindles": [
+   "density"
+  ],
+  "Rift · Updraft": [
+   "density"
+  ],
+  "SnowBanner": [
+   "density"
+  ],
+  "Stormlight · Cloudbreak": [
+   "density"
+  ],
+  "Stormlight · Foehn": [
+   "density"
+  ],
+  "Stormlight · Front": [
+   "density"
+  ],
+  "Stormlight · Front.001": [
+   "density"
+  ],
+  "summit": [
+   "density"
+  ],
+  "summit.001": [
+   "density"
+  ]
+ },
+ "blur": false,
+ "material_override": false,
+ "render_script": "532a32dec02f14fb17a26ac76aa04a4eae7d5ef7dda090d4dfff29e4793e3954",
+ "build": "S02-unified-v1",
+ "finished": "2026-12-27T07:42:52.070028",
+ "render_sec": 593.18,
+ "total_sec": 654.46,
+ "bytes": 267489,
+ "sha256": "a198ed91a595c1161bd3458a30c925466b95bcc9286717478de721b8105f1073"
+}

@@ -1,0 +1,131 @@
+{
+ "cores": [
+  14,
+  15
+ ],
+ "priority": 64,
+ "engine": "CYCLES",
+ "device": "CPU",
+ "gpu": false,
+ "version": "5.2.4 LTS",
+ "started": "2026-12-27T06:26:17.137529",
+ "shot": "S02",
+ "source": {
+  "shot": "S02",
+  "F": 31,
+  "G": 211,
+  "source": 184.40677966101694,
+  "document": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\trailer_r22\\clay_720p_v2\\s02_s05_clay_geometry_audit.json",
+  "expected": {
+   "camera_location": [
+    -32.02485656738281,
+    -377.5555114746094,
+    299.6161193847656
+   ],
+   "rotation_wxyz": [
+    0.6948742866516113,
+    0.7187250852584839,
+    0.017249802127480507,
+    0.01692504808306694
+   ],
+   "lens_mm": 48.0
+  },
+  "shutter": 0.24,
+  "snow_exposure": {
+   "seed": 229680,
+   "angle_down_right_deg": 7.8027,
+   "depth_groups": [
+    2350,
+    1510,
+    645,
+    165,
+    49
+   ],
+   "method": "camera-relative shutter meshes, actual depth occlusion, transparent scattering"
+  },
+  "camera_error_m": 0.0,
+  "rotation_dot": 0.9999999952635494
+ },
+ "blend": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\MX_assets_r22_1_master_30fps.blend",
+ "camera": "S02 / Wind / F031",
+ "eye": [
+  -32.02485656738281,
+  -377.5555114746094,
+  299.6161193847656
+ ],
+ "quaternion": [
+  0.6948741674423218,
+  0.7187251448631287,
+  0.01724979840219021,
+  0.01692504622042179
+ ],
+ "lens": 48.0,
+ "blender_frame": 184.4067840576172,
+ "samples_max": 12,
+ "materials": 207,
+ "lights": 212,
+ "world": "Oxygen",
+ "exposure": 0.07999999821186066,
+ "view": "AgX",
+ "grids": {
+  "ashdust.001": [
+   "density"
+  ],
+  "clearjet": [
+   "density"
+  ],
+  "cornice": [
+   "density"
+  ],
+  "Entrained ice": [
+   "density"
+  ],
+  "Flue": [
+   "density"
+  ],
+  "plumes.001": [
+   "density"
+  ],
+  "Rift · Altocumulus": [
+   "density"
+  ],
+  "Rift · Inversion": [
+   "density"
+  ],
+  "Rift · Spindles": [
+   "density"
+  ],
+  "Rift · Updraft": [
+   "density"
+  ],
+  "SnowBanner": [
+   "density"
+  ],
+  "Stormlight · Cloudbreak": [
+   "density"
+  ],
+  "Stormlight · Foehn": [
+   "density"
+  ],
+  "Stormlight · Front": [
+   "density"
+  ],
+  "Stormlight · Front.001": [
+   "density"
+  ],
+  "summit": [
+   "density"
+  ],
+  "summit.001": [
+   "density"
+  ]
+ },
+ "blur": false,
+ "material_override": false,
+ "render_script": "ee3e6387b89a6271dee3c181f0773918576b9352782bf30d544b81c6da7d6f3b",
+ "finished": "2026-12-27T06:41:04.431809",
+ "render_sec": 887.27,
+ "total_sec": 897.57,
+ "bytes": 374083,
+ "sha256": "5d6ecb54c94357077de2cdd32b7b5fab56f68e6fa13ce01a9153ca5b9386cd31"
+}

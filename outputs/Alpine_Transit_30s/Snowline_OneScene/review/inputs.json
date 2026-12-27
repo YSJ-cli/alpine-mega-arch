@@ -1,0 +1,225 @@
+{
+  "assets": {
+    "D:/alpine-mega-arch/outputs/Alpine_Transit_30s/MX_assets_r22_1_master_30fps.blend": {
+      "sha256": "082ca01e3ceafeaaebce962099957238f87cd9bbae05030d59ee20f04f4dddee",
+      "bytes": 776250106,
+      "mtime": 1798299941732657900
+    },
+    "D:/Snowline-Wind-8101583/review/assembly.json": {
+      "sha256": "91f10eec12fc62109ad04271095a56e8b00df27800cacb3a331261ce3b422eef",
+      "bytes": 85208,
+      "mtime": 1798372038117246400
+    },
+    "D:/Snowline-Wind-8101583/selection/selected.json": {
+      "sha256": "b3874cf4d9a8f603a399da690a9901894ec58d6e64449f632962b5b2b9a81bc0",
+      "bytes": 31371,
+      "mtime": 1798371108010936600
+    },
+    "D:/Snowline-Wind-8101583/selection/wind.json": {
+      "sha256": "09b12f22d4cbdf1b619a4a509fba230206f65fe8b1828681fc853cf85d410b25",
+      "bytes": 83162,
+      "mtime": 1798373390891501100
+    },
+    "D:/alpine-mega-arch/outputs/Alpine_Transit_30s/volumes/Altocumulus.vdb": {
+      "sha256": "88ffd98ae864908754bb531d350d54518d5ab4a674e08854504b6efc7b692bd3",
+      "bytes": 1488605,
+      "mtime": 1798299384180483100
+    },
+    "D:/alpine-mega-arch/outputs/Alpine_Transit_30s/volumes/ashdust.vdb": {
+      "sha256": "e591d1d4d86b268981b200f0339184e883b4f61f1a2dc615b8724e186fdfe249",
+      "bytes": 1155198,
+      "mtime": 1798299384170878800
+    },
+    "D:/alpine-mega-arch/outputs/Alpine_Transit_30s/volumes/clearjet.vdb": {
+      "sha256": "68f47dc909393b12ebff847977ed6508912130b07fe36de0e8349a8a74cab4a2",
+      "bytes": 8010635,
+      "mtime": 1798299341881072000
+    },
+    "D:/alpine-mega-arch/outputs/Alpine_Transit_30s/volumes/Cloudbreak.vdb": {
+      "sha256": "04e691d046bd6a032870bd19094edef55ffd3099f89c0b97d832e75b0c33f775",
+      "bytes": 1872114,
+      "mtime": 1798299377502641800
+    },
+    "D:/alpine-mega-arch/outputs/Alpine_Transit_30s/volumes/cornice.vdb": {
+      "sha256": "d17d0bad6c6a8c74fc2f794af2922d5c76087f7c21e211f9ae7edef48d698c14",
+      "bytes": 6359472,
+      "mtime": 1798299340214470800
+    },
+    "D:/alpine-mega-arch/outputs/Alpine_Transit_30s/volumes/Entrained ice.vdb": {
+      "sha256": "7c6a01160cf67d36b783aeb281b89f80d9930e8e0150e419c9ded8d307d76296",
+      "bytes": 287030,
+      "mtime": 1798299386531927800
+    },
+    "D:/alpine-mega-arch/outputs/Alpine_Transit_30s/volumes/Flue.vdb": {
+      "sha256": "64bf63db19c5047b702f0b8c613566c667b1b7a9d56445455b830c0ea208084c",
+      "bytes": 451144,
+      "mtime": 1798299387648002100
+    },
+    "D:/alpine-mega-arch/outputs/Alpine_Transit_30s/volumes/Foehn.vdb": {
+      "sha256": "1ab99cc920eb5153e07756f3358ab7692946aacf520a53cedb53e0c9fa61b3fb",
+      "bytes": 2904507,
+      "mtime": 1798299370560949800
+    },
+    "D:/alpine-mega-arch/outputs/Alpine_Transit_30s/volumes/Front.vdb": {
+      "sha256": "2496135ee9d61e3b4dfd4d5c29c3f12c05ef6bab05df90f78dbfa3f2115a5b4c",
+      "bytes": 3344942,
+      "mtime": 1798299361701250000
+    },
+    "D:/alpine-mega-arch/outputs/Alpine_Transit_30s/volumes/Inversion.vdb": {
+      "sha256": "4a89b6825644f5326bcbc1929191edc2de02e83a4e81ca49dcb8c4ee1e4e35b7",
+      "bytes": 15259337,
+      "mtime": 1798299332979653200
+    },
+    "D:/alpine-mega-arch/outputs/Alpine_Transit_30s/volumes/plumes.vdb": {
+      "sha256": "2a18862755a5b21ef424a64ad27d05ab6ca9e1f72f471b134f10254f68f5dd1a",
+      "bytes": 14544178,
+      "mtime": 1798299331734885500
+    },
+    "D:/alpine-mega-arch/outputs/Alpine_Transit_30s/volumes/SnowBanner.vdb": {
+      "sha256": "1de75097556d201ed5fee86b1817b65c66a77e24d679f980c5d34dce5aca539d",
+      "bytes": 1710439,
+      "mtime": 1798299376379553600
+    },
+    "D:/alpine-mega-arch/outputs/Alpine_Transit_30s/volumes/Spindles.vdb": {
+      "sha256": "7902b7c5c720900c61ee837759c842c4a25d8c88070f89242da8305c2456b481",
+      "bytes": 2241709,
+      "mtime": 1798299369945251300
+    },
+    "D:/alpine-mega-arch/outputs/Alpine_Transit_30s/volumes/summit.vdb": {
+      "sha256": "7cab8cde347a87bf7244a08e5edc50e30de4ad2b9594283c91cde47a2882e0a6",
+      "bytes": 4708604,
+      "mtime": 1798299352559306100
+    },
+    "D:/alpine-mega-arch/outputs/Alpine_Transit_30s/volumes/Updraft.vdb": {
+      "sha256": "164793cdf76fed2283a105ba80067cb08e831a0a3591e9669bfe51d03d8663a0",
+      "bytes": 59449518,
+      "mtime": 1798299404571880400
+    },
+    "D:/alpine-mega-arch/outputs/Alpine_Transit_30s/trailer_r22/clay_720p_v2/s02_s05_clay_geometry_audit.json": {
+      "sha256": "5ea6599dd04af3b71dec5d320cbf8c2cf33b09d2b7c6473d2685aa6ea108dc5d",
+      "bytes": 273394,
+      "mtime": 1798299313629207200
+    },
+    "D:/alpine-mega-arch/outputs/Alpine_Transit_30s/trailer_r22/s01_v3_6s_preview/s01_v3_6s_geometry_audit.json": {
+      "sha256": "d7299b48610576bbd0adc2173b3dfcb3c18d21f6c1a3f1fe5e618efbc638f0ab",
+      "bytes": 2666906,
+      "mtime": 1798299313677067900
+    },
+    "D:/alpine-mega-arch/outputs/Alpine_Transit_30s/trailer_r22/s03_v2_redbox_3s_clay/s03_v2_redbox_3s_audit.json": {
+      "sha256": "d1faf3b145b1b4d0689d91997704a00974342f7502298fc544373df2d02e4a5c",
+      "bytes": 851034,
+      "mtime": 1798299313701870000
+    },
+    "D:/alpine-mega-arch/outputs/Alpine_Transit_30s/trailer_r22/s04_v2_clay_preview/s04_v2_clay_audit.json": {
+      "sha256": "9e3f2f107b838264d062209fd942d6d64017afb513d0a87a4258bd58066b43dd",
+      "bytes": 1633075,
+      "mtime": 1798299313724434400
+    },
+    "D:/alpine-mega-arch/outputs/Alpine_Transit_30s/trailer_r22/s06_v3_straight_clay/s06_v3_straight_clay_geometry_audit.json": {
+      "sha256": "dd7a1124946e58ef2d549650f1234fa7e535788eb977a1071448d8b047685a40",
+      "bytes": 4201411,
+      "mtime": 1798299313759612900
+    }
+  },
+  "reference": {
+    "width": 3840,
+    "height": 2160,
+    "r_frame_rate": "30/1",
+    "nb_frames": "75"
+  },
+  "luma": [
+    {
+      "reference_F": 9,
+      "mean_rgb": [
+        136.7,
+        156.04,
+        176.7
+      ],
+      "p05_50_95_99": [
+        50.98,
+        164.76,
+        208.95,
+        226.59
+      ],
+      "zones": [
+        [
+          77.24,
+          106.68,
+          136.74
+        ],
+        [
+          155.11,
+          171.43,
+          189.79
+        ],
+        [
+          177.75,
+          190.01,
+          203.56
+        ]
+      ]
+    },
+    {
+      "reference_F": 33,
+      "mean_rgb": [
+        134.88,
+        154.44,
+        175.37
+      ],
+      "p05_50_95_99": [
+        49.84,
+        163.55,
+        209.81,
+        226.02
+      ],
+      "zones": [
+        [
+          74.04,
+          103.44,
+          133.5
+        ],
+        [
+          151.04,
+          168.32,
+          187.87
+        ],
+        [
+          179.58,
+          191.55,
+          204.72
+        ]
+      ]
+    },
+    {
+      "reference_F": 62,
+      "mean_rgb": [
+        123.56,
+        145.54,
+        168.78
+      ],
+      "p05_50_95_99": [
+        46.98,
+        151.13,
+        207.44,
+        226.95
+      ],
+      "zones": [
+        [
+          73.16,
+          101.9,
+          131.24
+        ],
+        [
+          127.65,
+          151.28,
+          176.92
+        ],
+        [
+          169.88,
+          183.46,
+          198.17
+        ]
+      ]
+    }
+  ]
+}

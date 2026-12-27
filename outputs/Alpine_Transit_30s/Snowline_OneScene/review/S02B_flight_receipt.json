@@ -1,0 +1,54 @@
+{
+  "shot": "S02B",
+  "revision": "8101583",
+  "source_thread": "01a2b67f-f930-7e81-a877-da489dd88826",
+  "source_blend": "D:/Snowline-Flight-8101583/S02B_on_S03.blend",
+  "sha256": "34066eea3aeec9a848ca82ba445e61b4541beb1c7795d89bd71f1c12d5fd89f1",
+  "read_only": true,
+  "status": "仅登记，继续停渲，等待用户明确放行",
+  "render_authorized": false,
+  "rendered": false,
+  "visual_review": false,
+  "local_verification": "核对文件 SHA-256、上游报告目标路径、450 条帧号及分镜映射。位姿、眼位和切点采用上游报告结论，未在 Blender 复算。",
+  "S02B_frames_inclusive": [
+    1,
+    360
+  ],
+  "duration_seconds": 12,
+  "preserved": [
+    1,
+    252
+  ],
+  "rerouted": [
+    253,
+    360
+  ],
+  "reference_only": {
+    "shot": "S03",
+    "project_frames": [
+      361,
+      450
+    ],
+    "local_frames": [
+      1,
+      90
+    ],
+    "include_in_S02B": false
+  },
+  "exclude_temporary_frames": 34,
+  "upstream_sha": "34066eea3aeec9a848ca82ba445e61b4541beb1c7795d89bd71f1c12d5fd89f1",
+  "reports": {
+    "D:/Snowline-Flight-8101583/review/route.json": "f95df7e2ea1d305191536246e9aeeab6d483905d11765a9b889259a0c04d34ac",
+    "D:/Snowline-Flight-8101583/review/evaluated.json": "ae7652e982b223160ed35de7ee522a5238c239b2d2d89736b6b06edfb7d95932",
+    "D:/Snowline-Flight-8101583/review/independent.json": "fa6fb62d02d5aff3a089c2d76876ebe1ae321bf60ff97b2ed1ba5612e864276e"
+  },
+  "upstream_check_names": [
+    "body_1_252",
+    "relative_eye_1_360",
+    "s03_1_90_at_361_450"
+  ],
+  "route_records_checked": 450,
+  "fps": 30,
+  "inserted_frames": 0,
+  "upstream_reports_pass": true
+}

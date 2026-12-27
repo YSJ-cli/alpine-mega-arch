@@ -121,3 +121,7 @@ Thumbs.db
 /outputs/Alpine_Transit_30s/trailer_r22/s06_v3_straight_clay/*
 !/outputs/Alpine_Transit_30s/trailer_r22/s06_v3_straight_clay/S06_v3_straight_clay_720p_30fps.mp4
 !/outputs/Alpine_Transit_30s/trailer_r22/s06_v3_straight_clay/s06_v3_straight_clay_geometry_audit.json
+
+# Snowline single-scene source and selected review artifacts
+!/outputs/Alpine_Transit_30s/Snowline_OneScene/
+!/outputs/Alpine_Transit_30s/Snowline_OneScene/**

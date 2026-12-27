@@ -1,0 +1,24 @@
+{
+  "project": "D:/Snowline-Final-1K-8101583/Snowline_OneScene.blend",
+  "validated_sha256": "e44205730fa9912455079e11c8b80bec7ccad01dbb963b0da334ab8f17d965f3",
+  "released": "2026-12-27T07:58:36.867118",
+  "held": [
+    "S02B"
+  ],
+  "shots": [
+    "S01",
+    "S02",
+    "S02B",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "T05",
+    "T06",
+    "T08",
+    "T09",
+    "T12"
+  ],
+  "alternate_receipt": "D:/Snowline-Final-1K-8101583/review/S02B_V5_LONG_receipt.json",
+  "last_verified": "2026-12-27T08:52:14.016465"
+}

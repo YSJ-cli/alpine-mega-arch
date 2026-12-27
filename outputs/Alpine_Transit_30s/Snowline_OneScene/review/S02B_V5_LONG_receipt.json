@@ -1,0 +1,290 @@
+{
+  "id": "S02B_V5_LONG",
+  "version": 1,
+  "stage": "白模动作稿，未定稿",
+  "reopened": true,
+  "passed": true,
+  "blender": "5.2.4 LTS",
+  "scene_count": 1,
+  "scene": "雪线巨拱 | ONE",
+  "world": "Oxygen",
+  "source_files": {
+    "V5_Long.blend": {
+      "path": "D:/Snowline-V5-Long-8101583/shot/V5_Long.blend",
+      "bytes": 5830410,
+      "sha256": "f5707baedbcdfb719f028a72bc7a51b4f04c27589ba2ee95ceb6c82e73bef2e0"
+    },
+    "motion.json": {
+      "path": "D:/Snowline-V5-Long-8101583/shot/motion.json",
+      "bytes": 922294,
+      "sha256": "f1a98d9d4fcd0e805d0524fd2f1a52954d25b5ccc49bd52e8e0ec98e6a79c2e0"
+    },
+    "rig_check.json": {
+      "path": "D:/Snowline-V5-Long-8101583/shot/rig_check.json",
+      "bytes": 775,
+      "sha256": "add164aa0699a5d0b4dff494118807fd3ca68c54da9dbb82e25fb93810550980"
+    }
+  },
+  "base_sha256": "06bca78ee00bffeeff56c4e6648915cdc11442adeff839c260b0559b85ceba11",
+  "backup": "D:/Snowline-Final-1K-8101583/archive/pre-v5-long-06bca78ee00b/Snowline_OneScene.blend",
+  "candidate": "D:/Snowline-Final-1K-8101583/Snowline_OneScene.blend",
+  "bytes": 835681324,
+  "sha256": "e44205730fa9912455079e11c8b80bec7ccad01dbb963b0da334ab8f17d965f3",
+  "original_shots": 12,
+  "original_range": [
+    1,
+    1632
+  ],
+  "original_markers_unchanged": true,
+  "original_timeline_unchanged": true,
+  "original_samples_checked": [
+    78,
+    211,
+    240,
+    241,
+    474,
+    492,
+    493,
+    600,
+    601,
+    640,
+    723,
+    855,
+    1002,
+    1080,
+    1081,
+    1130,
+    1249,
+    1356,
+    1498,
+    1578,
+    1579,
+    1631,
+    1632
+  ],
+  "original_mesh_material_bindings_unchanged": true,
+  "materials": 491,
+  "meshes": 11758,
+  "alternate": {
+    "shot": "S02B_V5_LONG",
+    "source": "D:/Snowline-V5-Long-8101583/shot/motion.json",
+    "sha256": "f1a98d9d4fcd0e805d0524fd2f1a52954d25b5ccc49bd52e8e0ec98e6a79c2e0",
+    "start": 1633,
+    "end": 2082,
+    "frame": 1868,
+    "source_F": 236,
+    "fps": 30,
+    "held": true,
+    "render_authorized": false,
+    "body": "V5L | 机身动作",
+    "existing_body": "S01B  /  Raptor datum",
+    "eye_parent": "V5L | 飞行员眼位",
+    "camera": "V5L | 01 座舱",
+    "optional_camera": "V5L | 02 机外",
+    "climb_start": 1993,
+    "source_offset": 1632
+  },
+  "frames_checked": 450,
+  "cuts_within_alternate": 0,
+  "source_V5": [
+    1633,
+    1992
+  ],
+  "climb": [
+    1993,
+    2082
+  ],
+  "world_registration": "identity",
+  "max_errors_position_m_and_rotation_component": {
+    "body": [
+      3.083288982596876e-05,
+      1.7881393432617188e-07
+    ],
+    "eye": [
+      8.376366800342257e-05,
+      5.364418029785156e-07
+    ],
+    "rear": [
+      2.1819259162407974e-05,
+      2.5776280992984013e-07
+    ],
+    "local": [
+      2.4387580593563975e-07,
+      4.4899029667810897e-07
+    ]
+  },
+  "airframe_controls_visible": 1,
+  "shared_collections": [
+    "01  /  S01B   •   COCKPIT",
+    "02  /  F-22 • airframe and canopy"
+  ],
+  "camera_offset_test_m": 0.12505887924726536,
+  "optional_camera_swap_test": true,
+  "tests_restored_without_save": true,
+  "samples": {
+    "1633": {
+      "source": 1,
+      "camera": "V5L | 01 座舱",
+      "body": [
+        -2513.9765625,
+        -1357.17529296875,
+        580.3923950195312
+      ],
+      "eye": [
+        -2509.869140625,
+        -1354.9063720703125,
+        580.6619873046875
+      ],
+      "rear": [
+        -526.4979248046875,
+        -273.86767578125,
+        571.4320068359375
+      ],
+      "single_instance_meshes": 3402,
+      "other_airframe_instances": 0,
+      "sample_mesh": "Pressed cockpit tub",
+      "vehicle_313": [
+        104.05313873291016,
+        -17.452999114990234,
+        102.56500244140625
+      ]
+    },
+    "1868": {
+      "source": 236,
+      "camera": "V5L | 01 座舱",
+      "body": [
+        -1227.23974609375,
+        -671.5199584960938,
+        414.20269775390625
+      ],
+      "eye": [
+        -1223.5233154296875,
+        -668.9469604492188,
+        415.5675964355469
+      ],
+      "rear": [
+        -526.4979248046875,
+        -273.86767578125,
+        571.4320068359375
+      ],
+      "single_instance_meshes": 3402,
+      "other_airframe_instances": 0,
+      "sample_mesh": "Pressed cockpit tub",
+      "vehicle_313": [
+        104.05313873291016,
+        -17.452999114990234,
+        102.56500244140625
+      ]
+    },
+    "1992": {
+      "source": 360,
+      "camera": "V5L | 01 座舱",
+      "body": [
+        -485.248779296875,
+        -218.4554901123047,
+        563.4320068359375
+      ],
+      "eye": [
+        -481.7373046875,
+        -216.44696044921875,
+        565.8204956054688
+      ],
+      "rear": [
+        -526.4979248046875,
+        -273.86767578125,
+        571.4320068359375
+      ],
+      "single_instance_meshes": 3402,
+      "other_airframe_instances": 0,
+      "sample_mesh": "Pressed cockpit tub",
+      "vehicle_313": [
+        104.05313873291016,
+        -17.452999114990234,
+        102.56500244140625
+      ]
+    },
+    "1993": {
+      "source": 361,
+      "camera": "V5L | 01 座舱",
+      "body": [
+        -478.587646484375,
+        -214.4171600341797,
+        565.4111328125
+      ],
+      "eye": [
+        -475.0758361816406,
+        -212.4090118408203,
+        567.79931640625
+      ],
+      "rear": [
+        -526.4979248046875,
+        -273.86767578125,
+        571.4320068359375
+      ],
+      "single_instance_meshes": 3402,
+      "other_airframe_instances": 0,
+      "sample_mesh": "Pressed cockpit tub",
+      "vehicle_313": [
+        104.05313873291016,
+        -17.452999114990234,
+        102.56500244140625
+      ]
+    },
+    "2082": {
+      "source": 450,
+      "camera": "V5L | 01 座舱",
+      "body": [
+        150.05413818359375,
+        165.50961303710938,
+        800.5646362304688
+      ],
+      "eye": [
+        153.22531127929688,
+        167.4125213623047,
+        803.4609985351562
+      ],
+      "rear": [
+        -526.4979248046875,
+        -273.86767578125,
+        571.4320068359375
+      ],
+      "single_instance_meshes": 3402,
+      "other_airframe_instances": 0,
+      "sample_mesh": "Pressed cockpit tub",
+      "vehicle_313": [
+        104.05313873291016,
+        -17.452999114990234,
+        102.56500244140625
+      ]
+    }
+  },
+  "climb_distance_m": 780.1446167518965,
+  "rendered": false,
+  "visual_review": false,
+  "render_queue_started": false,
+  "held": [
+    "S02B",
+    "S02B_V5_LONG"
+  ],
+  "limitations": [
+    "加长段未增加专用暴雪、风挡光学、撞雪及融水效果。",
+    "车辆延续原时间线末态，未新增车流动作。",
+    "未进行视觉验收。"
+  ],
+  "verified_at": "2026-12-27T08:52:14.016465",
+  "project": "D:/Snowline-Final-1K-8101583/Snowline_OneScene.blend",
+  "status": "master_integrated",
+  "candidate_at_verification": "D:/Snowline-Final-1K-8101583/Snowline_OneScene_V5_candidate.blend",
+  "safety_checks": {
+    "unmodified": true,
+    "no_editor_or_project_job": true,
+    "exclusive_file_check": true,
+    "same_mtime": true
+  },
+  "delivered_at": "2026-12-27T08:52:21.804789",
+  "original_queue_changed": false,
+  "vehicle_roots_with_Unit_prefix_checked": 15,
+  "vehicle_count_in_original_manifest": 35,
+  "vehicle_manifest": "one_traffic.json",
+  "vehicle_verification_scope": "工程接入前后原 12 镜共 23 帧抽查 Unit 313 位姿，核对 Unit 前缀的 15 个根对象列表和全场景网格材质绑定。35 辆为原车队清单去重计数，本次未逐车复测动作。"
+}

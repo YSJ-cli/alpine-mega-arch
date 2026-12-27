@@ -1,0 +1,33 @@
+{
+  "id": "S02B_V5_LONG",
+  "files": {
+    "V5_Long.blend": {
+      "path": "D:/Snowline-V5-Long-8101583/shot/V5_Long.blend",
+      "bytes": 5830410,
+      "sha256": "f5707baedbcdfb719f028a72bc7a51b4f04c27589ba2ee95ceb6c82e73bef2e0"
+    },
+    "motion.json": {
+      "path": "D:/Snowline-V5-Long-8101583/shot/motion.json",
+      "bytes": 922294,
+      "sha256": "f1a98d9d4fcd0e805d0524fd2f1a52954d25b5ccc49bd52e8e0ec98e6a79c2e0"
+    },
+    "rig_check.json": {
+      "path": "D:/Snowline-V5-Long-8101583/shot/rig_check.json",
+      "bytes": 775,
+      "sha256": "add164aa0699a5d0b4dff494118807fd3ca68c54da9dbb82e25fb93810550980"
+    }
+  },
+  "rig_hashes_match": true,
+  "source_frames": [
+    1,
+    450
+  ],
+  "fps": 30,
+  "master": "D:/Snowline-Final-1K-8101583/Snowline_OneScene.blend",
+  "initial_sha256": "06bca78ee00bffeeff56c4e6648915cdc11442adeff839c260b0559b85ceba11",
+  "initial_mtime_ns": 1798386994743801100,
+  "same_as_delivered": true,
+  "backup": "D:/Snowline-Final-1K-8101583/archive/pre-v5-long-06bca78ee00b/Snowline_OneScene.blend",
+  "time": "2026-12-27T08:46:33.268310",
+  "rendered": false
+}

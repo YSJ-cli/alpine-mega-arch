@@ -1,0 +1,282 @@
+{
+ "cores": [
+  14,
+  15
+ ],
+ "priority": 64,
+ "engine": "CYCLES",
+ "device": "CPU",
+ "gpu": false,
+ "version": "5.2.4 LTS",
+ "project_mtime_ns": 1798390154990675400,
+ "project_sha256": "e44205730fa9912455079e11c8b80bec7ccad01dbb963b0da334ab8f17d965f3",
+ "scene_name": "雪线巨拱 | ONE",
+ "tile_px": 256,
+ "started": "2026-12-27T09:03:35.871376",
+ "shot": "S06",
+ "source": {
+  "shot": "S06",
+  "start": 931,
+  "end": 1080,
+  "frame": 1002,
+  "F": 72,
+  "G": 1002,
+  "source": 657.7046979865772,
+  "shutter": 0.21,
+  "document": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\trailer_r22\\s06_v3_straight_clay\\s06_v3_straight_clay_geometry_audit.json",
+  "held": false,
+  "dof": false,
+  "sw": 36.0,
+  "clip": [
+   0.08,
+   68000.0
+  ],
+  "camera": "S06 | 拍摄机位",
+  "expected": {
+   "camera_location": [
+    -1188.2406005859375,
+    -783.8883056640625,
+    458.61993408203125
+   ],
+   "rotation_wxyz": [
+    0.6991978287696838,
+    0.5805110335350037,
+    -0.26655715703964233,
+    -0.32105550169944763
+   ],
+   "lens_mm": 30.850000381469727
+  },
+  "camera_error_m": 0.0,
+  "rotation_dot": 1.0000000169526588,
+  "shared_build": "D:\\Snowline-Final-1K-8101583\\Snowline_OneScene.blend",
+  "timeline_frame": 1002,
+  "aircraft": {
+   "group": "F22 / Raptor PBR",
+   "asset": "D:/alpine-mega-arch/outputs/Alpine_Transit_30s/MX_f22_raptor_pbr.blend",
+   "sha256": "b09fe511d289bcd30bb1c81b2ac6f02a7d0e3d6a176f612585eb278064d435c5",
+   "instances": [
+    {
+     "name": "F22 / 01 Main / S03 S04 S06 WE Arch",
+     "position": [
+      18.9599609375,
+      -192.0151824951172,
+      187.052001953125
+     ],
+     "rotation": [
+      0.9726532101631165,
+      0.14953920245170593,
+      -0.003239210695028305,
+      -0.17768877744674683
+     ],
+     "translation_error_m": 0.0,
+     "quaternion_dot": 1.000000104797001
+    },
+    {
+     "name": "F22 / 02 / S06_EW_Deck",
+     "position": [
+      -235.8525390625,
+      -10.01568603515625,
+      143.0
+     ],
+     "rotation": [
+      0.3540525436401367,
+      -0.08173947781324387,
+      -0.20957490801811218,
+      0.9077686071395874
+     ],
+     "translation_error_m": 0.0,
+     "quaternion_dot": 1.0000000320701794
+    },
+    {
+     "name": "F22 / 03 / S06_Diag_SW_NE",
+     "position": [
+      -401.95562744140625,
+      -242.75146484375,
+      263.8698425292969
+     ],
+     "rotation": [
+      0.8290887475013733,
+      -0.07108977437019348,
+      -0.11287462711334229,
+      0.5429708957672119
+     ],
+     "translation_error_m": 0.0,
+     "quaternion_dot": 1.0000001152302564
+    },
+    {
+     "name": "F22 / 04 / S06_Diag_NW_SE",
+     "position": [
+      -497.8788146972656,
+      268.939453125,
+      247.79165649414062
+     ],
+     "rotation": [
+      0.8637437224388123,
+      0.18657831847667694,
+      -0.07356192916631699,
+      -0.46230292320251465
+     ],
+     "translation_error_m": 0.0,
+     "quaternion_dot": 0.999999986267242
+    }
+   ]
+  },
+  "skin": {
+   "shot": "S03",
+   "group": "F22 / Raptor PBR",
+   "applied": true,
+   "revision": "pv_skin_s03_v1",
+   "new_materials": 19,
+   "slots_changed": 986,
+   "slots_by_surface": {
+    "01": 17,
+    "02": 10,
+    "03": 53,
+    "04": 60,
+    "05": 8,
+    "06": 2,
+    "07": 50,
+    "08": 38,
+    "09": 24,
+    "Cooled slot walls": 59,
+    "F119 | carburised ribs": 62,
+    "F119 | ceramic thermal barrier": 40,
+    "F119 | refractory vector leaves": 4,
+    "Fluorosilicone seals": 132,
+    "Graphite panel breaks": 184,
+    "Shadow gasket": 25,
+    "Unpainted fittings": 218
+   },
+   "ventral_srgb": [
+    "758087",
+    "899298"
+   ],
+   "hull_dry_roughness": 0.775,
+   "hull_dry_metallic": 0.045,
+   "edge_mask_gain": 0.36,
+   "method": "Local -Z matte RAM, axial weathering, original scour/ice, conformal foil and F119 oxide masks"
+  },
+  "exhaust": {
+   "shot": "S03",
+   "collection": "F22_Afterburner_FX",
+   "disabled_shells": 26,
+   "nozzles": {
+    "L": "L | PV F119 thermal wake",
+    "R": "R | PV F119 thermal wake"
+   },
+   "material": "PV F119 | short thermal wake",
+   "lip_xyz_m": {
+    "L": [
+     -9.136,
+     0.991,
+     -0.119
+    ],
+    "R": [
+     -9.136,
+     -0.991,
+     -0.119
+    ]
+   },
+   "fade_end_m": 2.65,
+   "integration_steps": 8,
+   "transparent_faces_per_jet": 2,
+   "method": "camera-only additive chord integration, neutral transmission"
+  },
+  "snow_exposure": {
+   "seed": 229892,
+   "angle_down_right_deg": 8.9507,
+   "depth_groups": [
+    2350,
+    1510,
+    645,
+    162,
+    45
+   ],
+   "method": "camera-relative shutter meshes, actual depth occlusion, transparent scattering",
+   "object": "Wind / snow exposure S06"
+  }
+ },
+ "blend": "D:\\Snowline-Final-1K-8101583\\Snowline_OneScene.blend",
+ "camera": "S06 | 拍摄机位",
+ "eye": [
+  -1188.2406005859375,
+  -783.8883056640625,
+  458.61993408203125
+ ],
+ "quaternion": [
+  0.6991978287696838,
+  0.5805110335350037,
+  -0.26655715703964233,
+  -0.32105550169944763
+ ],
+ "lens": 30.850000381469727,
+ "blender_frame": 1002.0,
+ "samples_max": 18,
+ "materials": 491,
+ "lights": 214,
+ "world": "Oxygen",
+ "exposure": 0.07999999821186066,
+ "view": "AgX",
+ "grids": {
+  "ashdust.001": [
+   "density"
+  ],
+  "clearjet": [
+   "density"
+  ],
+  "cornice": [
+   "density"
+  ],
+  "Entrained ice": [
+   "density"
+  ],
+  "Flue": [
+   "density"
+  ],
+  "plumes.001": [
+   "density"
+  ],
+  "Rift · Altocumulus": [
+   "density"
+  ],
+  "Rift · Inversion": [
+   "density"
+  ],
+  "Rift · Spindles": [
+   "density"
+  ],
+  "Rift · Updraft": [
+   "density"
+  ],
+  "SnowBanner": [
+   "density"
+  ],
+  "Stormlight · Cloudbreak": [
+   "density"
+  ],
+  "Stormlight · Foehn": [
+   "density"
+  ],
+  "Stormlight · Front": [
+   "density"
+  ],
+  "Stormlight · Front.001": [
+   "density"
+  ],
+  "summit": [
+   "density"
+  ],
+  "summit.001": [
+   "density"
+  ]
+ },
+ "blur": false,
+ "material_override": false,
+ "render_script": "4adc56c3f170cce605cc840afe7661024300a27124a998092168a7621ae154ff",
+ "build": "S02-unified-v1",
+ "finished": "2026-12-27T09:14:47.905933",
+ "render_sec": 672.03,
+ "total_sec": 695.99,
+ "bytes": 386198,
+ "sha256": "fdfe1ae52d622764531ac15b39c6b9dc22bb2ecef0b874cb8f02bf2cabd6e2a5"
+}

@@ -1,0 +1,221 @@
+{
+ "S01": {
+  "seed": 229627,
+  "angle_down_right_deg": 9.0,
+  "depth_groups": [
+   2350,
+   1510,
+   645,
+   157,
+   50
+  ],
+  "method": "camera-relative shutter meshes, actual depth occlusion, transparent scattering",
+  "object": "Wind / snow exposure S01"
+ },
+ "S02": {
+  "seed": 229680,
+  "angle_down_right_deg": 7.8027,
+  "depth_groups": [
+   2350,
+   1510,
+   645,
+   165,
+   49
+  ],
+  "method": "camera-relative shutter meshes, actual depth occlusion, transparent scattering",
+  "object": "Wind / snow exposure S02"
+ },
+ "S03": {
+  "method": "pv_air / camera-only shutter mesh, tapered point RGBA",
+  "object": "PV / Spindrift / S03",
+  "seed": 8104623,
+  "wind_source": "D:\\Snowline-Wind-8101583\\review\\S03.json",
+  "frame": 40,
+  "angle_down_right_deg": 8.645,
+  "shutter_s": 0.007,
+  "raster_px": [
+   1024,
+   576
+  ],
+  "depth_groups": [
+   1120,
+   668,
+   353,
+   135,
+   52
+  ],
+  "depth_ranges_m": [
+   [
+    31.0,
+    78.0
+   ],
+   [
+    13.0,
+    31.0
+   ],
+   [
+    5.6,
+    13.0
+   ],
+   [
+    2.3,
+    5.6
+   ],
+   [
+    0.9,
+    2.3
+   ]
+  ],
+  "bounds_max_snow_layers": 2,
+  "bounds_max_peak_sum": 0.56998,
+  "vertices": 46400,
+  "quads": 27808,
+  "rejected": {
+   "aircraft": 231,
+   "exhaust": 146,
+   "bounds_or_overlap": 2316
+  }
+ },
+ "S04": {
+  "method": "pv_air / camera-only shutter mesh, tapered point RGBA",
+  "object": "PV / Spindrift / S04",
+  "seed": 8105616,
+  "wind_source": "D:\\Snowline-Wind-8101583\\review\\S04.json",
+  "frame": 33,
+  "angle_down_right_deg": 8.8854,
+  "shutter_s": 0.005333333333333333,
+  "raster_px": [
+   1024,
+   576
+  ],
+  "depth_groups": [
+   1103,
+   726,
+   371,
+   149,
+   48
+  ],
+  "depth_ranges_m": [
+   [
+    31.0,
+    78.0
+   ],
+   [
+    13.0,
+    31.0
+   ],
+   [
+    5.6,
+    13.0
+   ],
+   [
+    2.3,
+    5.6
+   ],
+   [
+    0.9,
+    2.3
+   ]
+  ],
+  "bounds_max_snow_layers": 2,
+  "bounds_max_peak_sum": 0.56992,
+  "vertices": 47375,
+  "quads": 28312,
+  "rejected": {
+   "aircraft": 137,
+   "exhaust": 56,
+   "bounds_or_overlap": 2355
+  }
+ },
+ "S05": {
+  "seed": 229839,
+  "angle_down_right_deg": 7.1485,
+  "depth_groups": [
+   2350,
+   1510,
+   645,
+   152,
+   48
+  ],
+  "method": "camera-relative shutter meshes, actual depth occlusion, transparent scattering",
+  "object": "Wind / snow exposure S05"
+ },
+ "S06": {
+  "seed": 229892,
+  "angle_down_right_deg": 8.9507,
+  "depth_groups": [
+   2350,
+   1510,
+   645,
+   162,
+   45
+  ],
+  "method": "camera-relative shutter meshes, actual depth occlusion, transparent scattering",
+  "object": "Wind / snow exposure S06"
+ },
+ "T05": {
+  "seed": 229890,
+  "angle_down_right_deg": 9.0,
+  "depth_groups": [
+   2350,
+   1510,
+   645,
+   161,
+   46
+  ],
+  "method": "camera-relative shutter meshes, actual depth occlusion, transparent scattering",
+  "object": "Wind / snow exposure T05"
+ },
+ "T06": {
+  "seed": 229943,
+  "angle_down_right_deg": 9.0,
+  "depth_groups": [
+   2350,
+   1510,
+   645,
+   155,
+   52
+  ],
+  "method": "camera-relative shutter meshes, actual depth occlusion, transparent scattering",
+  "object": "Wind / snow exposure T06"
+ },
+ "T08": {
+  "seed": 230049,
+  "angle_down_right_deg": 9.0,
+  "depth_groups": [
+   2350,
+   1510,
+   645,
+   156,
+   49
+  ],
+  "method": "camera-relative shutter meshes, actual depth occlusion, transparent scattering",
+  "object": "Wind / snow exposure T08"
+ },
+ "T09": {
+  "seed": 230102,
+  "angle_down_right_deg": 9.0,
+  "depth_groups": [
+   2350,
+   1510,
+   645,
+   154,
+   49
+  ],
+  "method": "camera-relative shutter meshes, actual depth occlusion, transparent scattering",
+  "object": "Wind / snow exposure T09"
+ },
+ "T12": {
+  "seed": 229783,
+  "angle_down_right_deg": 9.0,
+  "depth_groups": [
+   2350,
+   1510,
+   645,
+   163,
+   47
+  ],
+  "method": "camera-relative shutter meshes, actual depth occlusion, transparent scattering",
+  "object": "Wind / snow exposure T12"
+ }
+}

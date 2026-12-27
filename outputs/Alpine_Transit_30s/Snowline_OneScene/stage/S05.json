@@ -1,0 +1,150 @@
+{
+ "cores": [
+  14,
+  15
+ ],
+ "priority": 64,
+ "engine": "CYCLES",
+ "device": "CPU",
+ "gpu": false,
+ "version": "5.2.4 LTS",
+ "project_mtime_ns": 1798386994743801100,
+ "project_sha256": "06bca78ee00bffeeff56c4e6648915cdc11442adeff839c260b0559b85ceba11",
+ "scene_name": "雪线巨拱 | ONE",
+ "tile_px": 256,
+ "started": "2026-12-27T08:16:30.574160",
+ "shot": "S05",
+ "source": {
+  "shot": "S05",
+  "start": 781,
+  "end": 930,
+  "frame": 855,
+  "F": 75,
+  "G": 855,
+  "source": 502.4026845637584,
+  "shutter": 0.24,
+  "document": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\trailer_r22\\clay_720p_v2\\s02_s05_clay_geometry_audit.json",
+  "held": false,
+  "dof": false,
+  "sw": 36.0,
+  "clip": [
+   0.08,
+   68000.0
+  ],
+  "camera": "S05 | 拍摄机位",
+  "expected": {
+   "camera_location": [
+    -260.1427001953125,
+    -589.76220703125,
+    135.53219604492188
+   ],
+   "rotation_wxyz": [
+    0.7333366274833679,
+    0.6012082695960999,
+    -0.2012544572353363,
+    -0.24548441171646118
+   ],
+   "lens_mm": 38.0
+  },
+  "camera_error_m": 0.0,
+  "rotation_dot": 1.000000025137358,
+  "shared_build": "D:\\Snowline-Final-1K-8101583\\Snowline_OneScene.blend",
+  "timeline_frame": 855,
+  "snow_exposure": {
+   "seed": 229839,
+   "angle_down_right_deg": 7.1485,
+   "depth_groups": [
+    2350,
+    1510,
+    645,
+    152,
+    48
+   ],
+   "method": "camera-relative shutter meshes, actual depth occlusion, transparent scattering",
+   "object": "Wind / snow exposure S05"
+  }
+ },
+ "blend": "D:\\Snowline-Final-1K-8101583\\Snowline_OneScene.blend",
+ "camera": "S05 | 拍摄机位",
+ "eye": [
+  -260.1427001953125,
+  -589.76220703125,
+  135.53219604492188
+ ],
+ "quaternion": [
+  0.7333366870880127,
+  0.6012083292007446,
+  -0.2012544572353363,
+  -0.24548441171646118
+ ],
+ "lens": 38.0,
+ "blender_frame": 855.0,
+ "samples_max": 12,
+ "materials": 491,
+ "lights": 214,
+ "world": "Oxygen",
+ "exposure": 0.07999999821186066,
+ "view": "AgX",
+ "grids": {
+  "ashdust.001": [
+   "density"
+  ],
+  "clearjet": [
+   "density"
+  ],
+  "cornice": [
+   "density"
+  ],
+  "Entrained ice": [
+   "density"
+  ],
+  "Flue": [
+   "density"
+  ],
+  "plumes.001": [
+   "density"
+  ],
+  "Rift · Altocumulus": [
+   "density"
+  ],
+  "Rift · Inversion": [
+   "density"
+  ],
+  "Rift · Spindles": [
+   "density"
+  ],
+  "Rift · Updraft": [
+   "density"
+  ],
+  "SnowBanner": [
+   "density"
+  ],
+  "Stormlight · Cloudbreak": [
+   "density"
+  ],
+  "Stormlight · Foehn": [
+   "density"
+  ],
+  "Stormlight · Front": [
+   "density"
+  ],
+  "Stormlight · Front.001": [
+   "density"
+  ],
+  "summit": [
+   "density"
+  ],
+  "summit.001": [
+   "density"
+  ]
+ },
+ "blur": false,
+ "material_override": false,
+ "render_script": "4adc56c3f170cce605cc840afe7661024300a27124a998092168a7621ae154ff",
+ "build": "S02-unified-v1",
+ "finished": "2026-12-27T08:26:32.463112",
+ "render_sec": 601.89,
+ "total_sec": 630.09,
+ "bytes": 319614,
+ "sha256": "90195498d3064f912c1fe31e11bb07ce14925162c83f63a6d803c19e71c150e0"
+}

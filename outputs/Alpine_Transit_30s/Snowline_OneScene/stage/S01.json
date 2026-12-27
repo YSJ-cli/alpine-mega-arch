@@ -1,0 +1,162 @@
+{
+ "cores": [
+  14,
+  15
+ ],
+ "priority": 64,
+ "engine": "CYCLES",
+ "device": "CPU",
+ "gpu": false,
+ "version": "5.2.4 LTS",
+ "started": "2026-12-27T05:51:10.783257",
+ "shot": "S01",
+ "source": {
+  "shot": "S01",
+  "F": 78,
+  "G": 78,
+  "source": 652.1899441340782,
+  "shutter": 0.21,
+  "expected": {
+   "sample_index": 77,
+   "src_frame": 652.1899441340782,
+   "camera_location": [
+    -1234.544921875,
+    -654.8335571289062,
+    407.6955871582031
+   ],
+   "rotation_wxyz": [
+    0.6449339985847473,
+    0.6072937846183777,
+    -0.31744611263275146,
+    -0.3383523225784302
+   ],
+   "lens_mm": 43.923683166503906,
+   "focus_m": 3.463653087615967,
+   "diopter": 0.28871251672848686,
+   "fstop": 2.625438690185547,
+   "scarf_ndc": [
+    0.1307102437278499,
+    0.45771171602969973,
+    0.49628557223392483,
+    0.6745870373928231
+   ],
+   "head_ndc": [
+    0.19205893576145172,
+    0.7866722941398621,
+    2.2374401092529297
+   ],
+   "head_center_ndc": [
+    0.20392286777496338,
+    0.6723808646202087,
+    2.2848873138427734
+   ],
+   "tower_ndc": [
+    0.6011189222335815,
+    0.48383668065071106,
+    1391.194580078125
+   ],
+   "ray_count": 64,
+   "nearest": {
+    "ray": 63,
+    "distance_m": 1.4818325643945198,
+    "object": "R21 / OTS Sastrugi Ridge"
+   },
+   "collisions": [],
+   "solids": 103189
+  },
+  "scarf": [
+   "R22.3 / S01 Explorer Scarf",
+   "R22.3 / S01 Explorer Scarf / main",
+   "R22.3 / S01 Explorer Scarf / secondary"
+  ],
+  "crystals": [
+   3200,
+   240
+  ],
+  "document": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\trailer_r22\\s01_v3_6s_preview\\s01_v3_6s_geometry_audit.json",
+  "camera_error_m": 0.0,
+  "rotation_dot": 0.9999999883513873
+ },
+ "blend": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\MX_assets_r22_1_master_30fps.blend",
+ "camera": "S01 / OTS Explorer",
+ "eye": [
+  -1234.544921875,
+  -654.8335571289062,
+  407.6955871582031
+ ],
+ "quaternion": [
+  0.6449339985847473,
+  0.6072938442230225,
+  -0.31744611263275146,
+  -0.33835238218307495
+ ],
+ "lens": 43.923683166503906,
+ "blender_frame": 652.18994140625,
+ "samples_max": 12,
+ "materials": 202,
+ "lights": 212,
+ "world": "Oxygen",
+ "exposure": 0.07999999821186066,
+ "view": "AgX",
+ "grids": {
+  "ashdust.001": [
+   "density"
+  ],
+  "clearjet": [
+   "density"
+  ],
+  "cornice": [
+   "density"
+  ],
+  "Entrained ice": [
+   "density"
+  ],
+  "Flue": [
+   "density"
+  ],
+  "plumes.001": [
+   "density"
+  ],
+  "Rift · Altocumulus": [
+   "density"
+  ],
+  "Rift · Inversion": [
+   "density"
+  ],
+  "Rift · Spindles": [
+   "density"
+  ],
+  "Rift · Updraft": [
+   "density"
+  ],
+  "SnowBanner": [
+   "density"
+  ],
+  "Stormlight · Cloudbreak": [
+   "density"
+  ],
+  "Stormlight · Foehn": [
+   "density"
+  ],
+  "Stormlight · Front": [
+   "density"
+  ],
+  "Stormlight · Front.001": [
+   "density"
+  ],
+  "summit": [
+   "density"
+  ],
+  "summit.001": [
+   "density"
+  ]
+ },
+ "blur": true,
+ "material_override": false,
+ "render_script": "9c8a4519bf0c787e75f3b243b239b2f34e00aa38a9818ab1cca86bcc65c377b2",
+ "finished": "2026-12-27T06:04:02.848238",
+ "render_sec": 772.05,
+ "total_sec": 859.25,
+ "bytes": 242177,
+ "sha256": "20f9183e408d664fe9da358e1756458c1312f4bc4db2e132bab2bad59a94365c"
+}

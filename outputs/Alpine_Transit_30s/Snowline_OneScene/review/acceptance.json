@@ -1,0 +1,218 @@
+{
+  "checked_at": "2026-12-27T06:04:08.547853",
+  "handoff": "D:/Snowline-Centre-8101583/review/HANDOFF_1K.json",
+  "handoff_sha256": "970228e89ad50ae5101a9feb3938e261e005ef49246474d559553186f3b6e3e8",
+  "tower": "92fc4f3c6e1e8dd39eeb1f908f11eb02d7de2a1231b6638455c701c207e6de73",
+  "tower_reference_hashes": true,
+  "upstream_clearance": {
+    "ok": true,
+    "traffic_clear": true,
+    "reserve_clear": true,
+    "objects": 7,
+    "triangles": 33389,
+    "tolerance_m": 0.001,
+    "hits": {
+      "traffic": [],
+      "reserve": []
+    }
+  },
+  "master": "082ca01e3ceafeaaebce962099957238f87cd9bbae05030d59ee20f04f4dddee",
+  "checks": {
+    "S01": {
+      "clip_sha256": "3c33ee213e7a4c7d8501f9e5714b587a1dc9ad9111daed6402e39ed4cf5c6036",
+      "duration_frames": 180,
+      "start0": 0
+    },
+    "S02": {
+      "clip_sha256": "163a5668f5c12f1019c7106142917cb2dc4494642161fb5dc3bde4343802fce2",
+      "duration_frames": 60,
+      "start0": 180
+    },
+    "S02B": {
+      "clip_sha256": "23153c97ee74862c9fa0fb3196512612ff59cf0c76eef83d921257e98550663c",
+      "duration_frames": 360,
+      "start0": 240
+    },
+    "S03": {
+      "clip_sha256": "7f960e93e23160983086c5e49bba1dedb4acd3e6fdb954a887cd7c764420b316",
+      "duration_frames": 90,
+      "start0": 600
+    },
+    "S04": {
+      "clip_sha256": "4ec37eaac5f6be99273a8efbb4a5deca93b79d5482e8e38b9d8e104bccca1536",
+      "duration_frames": 90,
+      "start0": 690
+    },
+    "S05": {
+      "clip_sha256": "8c27ced29ac281828fbdb59e68fec12bef3e5d0fb04663a747260a2ae9c29853",
+      "duration_frames": 150,
+      "start0": 780
+    },
+    "S06": {
+      "clip_sha256": "8933ed8797ffcd8bb693adc8ae30b69ced9a473f88dd696b765dae5f79a642ca",
+      "duration_frames": 150,
+      "start0": 930
+    },
+    "T05": {
+      "G": 316,
+      "source": 191,
+      "ledger": {
+        "rec_0": "316",
+        "shot": "05",
+        "src_0": "190",
+        "src_1": "191",
+        "scene_1": "191",
+        "W9_ext_1": "",
+        "audio_in": "505600",
+        "audio_out": "507200",
+        "audio_peak": "5180",
+        "is_first": "0",
+        "is_last": "0",
+        "is_IDR": "0",
+        "src_yuv_sha256": "ba03b46e1a4004f361f239ad94479fd02d40c69125e0dd252b4cb4a174da1626",
+        "clean_yuv_sha256": "d57065cd53af2081f39fdf062f52bb22e99ac22b01a6c22f47e5bfb5a2efae98",
+        "src_Y_mean": "143.0563",
+        "clean_Y_mean": "143.0836",
+        "Y_bias": "0.02731",
+        "Y_MAE": "0.55083",
+        "Y_PSNR_dB": "48.2482",
+        "UV_PSNR_dB": "51.2622",
+        "ref_edge": "1.99246",
+        "clean_edge": "1.99529",
+        "Y_grid_MSE": "0.902847",
+        "nearest_adjacent_MSE": "382.720694"
+      },
+      "outputF": 50
+    },
+    "T06": {
+      "G": 435,
+      "source": 310,
+      "ledger": {
+        "rec_0": "435",
+        "shot": "06",
+        "src_0": "69",
+        "src_1": "70",
+        "scene_1": "310",
+        "W9_ext_1": "",
+        "audio_in": "696000",
+        "audio_out": "697600",
+        "audio_peak": "5373",
+        "is_first": "0",
+        "is_last": "0",
+        "is_IDR": "0",
+        "src_yuv_sha256": "43b0e5fa037fbe60b844e7b61cc65c4eba914e366c310fa37a05e8b3a0d93458",
+        "clean_yuv_sha256": "711e9f05833309d740b605021d067e9d4287b637f90eafd8ea3b4cf857e6d8b0",
+        "src_Y_mean": "166.0635",
+        "clean_Y_mean": "166.0731",
+        "Y_bias": "0.00968",
+        "Y_MAE": "0.45358",
+        "Y_PSNR_dB": "49.1465",
+        "UV_PSNR_dB": "52.2366",
+        "ref_edge": "1.90651",
+        "clean_edge": "1.95041",
+        "Y_grid_MSE": "0.768889",
+        "nearest_adjacent_MSE": "204.196042"
+      },
+      "outputF": 169
+    },
+    "T08": {
+      "G": 569,
+      "source": 444,
+      "ledger": {
+        "rec_0": "569",
+        "shot": "08",
+        "src_0": "203",
+        "src_1": "204",
+        "scene_1": "444",
+        "W9_ext_1": "",
+        "audio_in": "910400",
+        "audio_out": "912000",
+        "audio_peak": "12340",
+        "is_first": "0",
+        "is_last": "0",
+        "is_IDR": "0",
+        "src_yuv_sha256": "072edb8e59038c214f838e771995ef0d3723957d141cf532d20ac684ffb6bd77",
+        "clean_yuv_sha256": "a1968709acc817221af9c0f77be4d9c1e2726986f3e84b60a8cb6105b6ca9c15",
+        "src_Y_mean": "159.9384",
+        "clean_Y_mean": "159.9578",
+        "Y_bias": "0.01936",
+        "Y_MAE": "0.47488",
+        "Y_PSNR_dB": "48.8185",
+        "UV_PSNR_dB": "52.0344",
+        "ref_edge": "2.29572",
+        "clean_edge": "2.32265",
+        "Y_grid_MSE": "0.804549",
+        "nearest_adjacent_MSE": "418.6825"
+      },
+      "outputF": 276
+    },
+    "T09": {
+      "G": 711,
+      "source": 586,
+      "ledger": {
+        "rec_0": "711",
+        "shot": "09",
+        "src_0": "105",
+        "src_1": "106",
+        "scene_1": "586",
+        "W9_ext_1": "",
+        "audio_in": "1137600",
+        "audio_out": "1139200",
+        "audio_peak": "7384",
+        "is_first": "0",
+        "is_last": "0",
+        "is_IDR": "0",
+        "src_yuv_sha256": "83d618408e1e07acfff2914da5470d96117c66ff4b4f7cbffcb434e07b607a03",
+        "clean_yuv_sha256": "144ebcc5c1c9a15f79f360784d8eea3b01b3c22e48c016a7dbb7a6f667784cd4",
+        "src_Y_mean": "151.393",
+        "clean_Y_mean": "151.4131",
+        "Y_bias": "0.02012",
+        "Y_MAE": "0.59827",
+        "Y_PSNR_dB": "47.4696",
+        "UV_PSNR_dB": "51.4269",
+        "ref_edge": "2.86288",
+        "clean_edge": "2.89884",
+        "Y_grid_MSE": "1.104184",
+        "nearest_adjacent_MSE": "496.723194"
+      },
+      "outputF": 418
+    },
+    "T12": {
+      "G": 1052,
+      "source": 654,
+      "ledger": {
+        "rec_0": "1052",
+        "shot": "12",
+        "src_0": "653",
+        "src_1": "654",
+        "scene_1": "654",
+        "W9_ext_1": "",
+        "audio_in": "1683200",
+        "audio_out": "1684800",
+        "audio_peak": "6759",
+        "is_first": "0",
+        "is_last": "1",
+        "is_IDR": "0",
+        "src_yuv_sha256": "9f1c8e2105ee1cb09eaf18c830fce20174c3d2a1a2113003859fbc637df4e8d4",
+        "clean_yuv_sha256": "045689064a2bd3e7ec106e7226daca4af6f17385fc76287b207fe77a0e39e6f0",
+        "src_Y_mean": "141.7434",
+        "clean_Y_mean": "141.7718",
+        "Y_bias": "0.02837",
+        "Y_MAE": "0.77757",
+        "Y_PSNR_dB": "45.5985",
+        "UV_PSNR_dB": "50.0009",
+        "ref_edge": "3.13525",
+        "clean_edge": "3.16848",
+        "Y_grid_MSE": "1.708611",
+        "nearest_adjacent_MSE": "426.553542"
+      },
+      "outputF": 552
+    }
+  },
+  "visual": "待逐镜验收",
+  "limits": [
+    "原 S02B 与 S03 航线不连续。排除 Match 短片 F079 至 F112 的临时座舱，保留 S03 原航迹。",
+    "几何和静帧技术检查已经通过。带材质出片、真实感、片间风向和接缝需独立验收。",
+    "货车 05、06、08、09、12 是独立保留的五镜。注意低亮环境下门楣不能变成一条黑带。"
+  ]
+}

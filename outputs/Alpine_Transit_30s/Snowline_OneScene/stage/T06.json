@@ -1,0 +1,263 @@
+{
+ "cores": [
+  14,
+  15
+ ],
+ "priority": 64,
+ "engine": "CYCLES",
+ "device": "CPU",
+ "gpu": false,
+ "version": "5.2.4 LTS",
+ "project_mtime_ns": 1798390154990675400,
+ "project_sha256": "e44205730fa9912455079e11c8b80bec7ccad01dbb963b0da334ab8f17d965f3",
+ "scene_name": "雪线巨拱 | ONE",
+ "tile_px": 256,
+ "started": "2026-12-27T09:37:17.285195",
+ "shot": "T06",
+ "source": {
+  "shot": "T06",
+  "start": 1180,
+  "end": 1318,
+  "frame": 1249,
+  "F": 70,
+  "G": 435,
+  "source": 310,
+  "shutter": 0.17,
+  "document": "D:\\alpine-mega-arch-backup-20261227-023304\\outputs\\Alpine_Transit_30s\\PV_Camera_R4\\data\\original.json",
+  "held": false,
+  "dof": false,
+  "sw": 36.0,
+  "clip": [
+   0.05700000002980232,
+   38000.0
+  ],
+  "camera": "T06 | 拍摄机位",
+  "expected": {
+   "camera_location": [
+    -476.2572021484375,
+    -25.348716735839844,
+    104.58270263671875
+   ],
+   "rotation_wxyz": [
+    0.7002443671226501,
+    0.7001975774765015,
+    0.0983121246099472,
+    0.09856945276260376
+   ],
+   "lens_mm": 16.899999618530273
+  },
+  "camera_error_m": 0.0,
+  "rotation_dot": 1.0000000327886027,
+  "shared_build": "D:\\Snowline-Final-1K-8101583\\Snowline_OneScene.blend",
+  "timeline_frame": 1249,
+  "source_blend": "D:\\alpine-mega-arch-backup-20261227-023304\\outputs\\Alpine_Transit_30s\\PV_Road_R6\\assets\\West_313_R6.blend",
+  "source_sha256": "10e5f0abbfd24b6d6e6c277b78cb2555b21317abee6a5318c85295f37dc963bf",
+  "fleet": {
+   "047": [
+    -595.9933471679688,
+    -12.847000122070312,
+    102.56500244140625
+   ],
+   "128": [
+    -548.3133544921875,
+    -12.847000122070312,
+    102.56500244140625
+   ],
+   "192": [
+    -196.85499572753906,
+    -12.847000122070312,
+    102.56500244140625
+   ],
+   "208": [
+    -642.5050048828125,
+    -12.847000122070312,
+    102.56500244140625
+   ],
+   "241": [
+    -434.3133239746094,
+    -17.452999114990234,
+    102.56500244140625
+   ],
+   "286": [
+    -449.40167236328125,
+    -12.847000122070312,
+    102.56500244140625
+   ],
+   "313": [
+    -482.3133239746094,
+    -17.452999114990234,
+    102.56500244140625
+   ],
+   "357": [
+    -302.32000732421875,
+    -12.847000122070312,
+    102.56500244140625
+   ],
+   "456": [
+    -143.30331420898438,
+    -12.847000122070312,
+    102.56500244140625
+   ],
+   "516": [
+    -497.2733154296875,
+    -12.847000122070312,
+    102.56500244140625
+   ],
+   "620": [
+    -248.66665649414062,
+    -12.847000122070312,
+    102.56500244140625
+   ],
+   "632": [
+    -535.3133544921875,
+    -17.452999114990234,
+    102.56500244140625
+   ],
+   "705": [
+    -398.26336669921875,
+    -12.847000122070312,
+    102.56500244140625
+   ],
+   "804": [
+    -350.9933166503906,
+    -12.847000122070312,
+    102.56500244140625
+   ],
+   "961": [
+    -685.6600341796875,
+    -12.847000122070312,
+    102.56500244140625
+   ]
+  },
+  "vehicle": "Unit 313",
+  "vehicle_xyz": [
+   -482.3133239746094,
+   -17.452999114990234,
+   102.56500244140625
+  ],
+  "tower": {
+   "model": "D:/Snowline-Centre-8101583/S01_Centre.blend",
+   "sha256": "92fc4f3c6e1e8dd39eeb1f908f11eb02d7de2a1231b6638455c701c207e6de73",
+   "source": "S02 master building, Centre road and lining only",
+   "bound": {
+    "Opening | S01 pale inner face": "MX / PBR Concrete049 / RC / glacial pier lifts",
+    "Opening | returns": "MX / PBR Concrete049 / RC / glacial pier lifts",
+    "West | projected carriageway": "R22 / S04 / PylonPlinth Satin"
+   },
+   "width_m": 43,
+   "clear_height_m": 12.535,
+   "lining_clearance_rays": 4428,
+   "road_collections": [
+    "11.1   /   Transfer table and viaducts",
+    "11.2   /   Four-way freight routes"
+   ]
+  },
+  "lighting": {
+   "world": "Oxygen",
+   "rebound_centre": {
+    "Opening | S01 pale inner face": "MX / PBR Concrete049 / RC / glacial pier lifts",
+    "Opening | returns": "MX / PBR Concrete049 / RC / glacial pier lifts",
+    "West | projected carriageway": "R22 / S04 / PylonPlinth Satin"
+   },
+   "reference": "S02",
+   "retained_master_lights": 212,
+   "override_world": false
+  },
+  "snow_exposure": {
+   "seed": 229943,
+   "angle_down_right_deg": 9.0,
+   "depth_groups": [
+    2350,
+    1510,
+    645,
+    155,
+    52
+   ],
+   "method": "camera-relative shutter meshes, actual depth occlusion, transparent scattering",
+   "object": "Wind / snow exposure T06"
+  }
+ },
+ "blend": "D:\\Snowline-Final-1K-8101583\\Snowline_OneScene.blend",
+ "camera": "T06 | 拍摄机位",
+ "eye": [
+  -476.2572021484375,
+  -25.348716735839844,
+  104.58270263671875
+ ],
+ "quaternion": [
+  0.7002443671226501,
+  0.7001975774765015,
+  0.0983121246099472,
+  0.09856946021318436
+ ],
+ "lens": 16.899999618530273,
+ "blender_frame": 1249.0,
+ "samples_max": 12,
+ "materials": 491,
+ "lights": 214,
+ "world": "Oxygen",
+ "exposure": 0.07999999821186066,
+ "view": "AgX",
+ "grids": {
+  "ashdust.001": [
+   "density"
+  ],
+  "clearjet": [
+   "density"
+  ],
+  "cornice": [
+   "density"
+  ],
+  "Entrained ice": [
+   "density"
+  ],
+  "Flue": [
+   "density"
+  ],
+  "plumes.001": [
+   "density"
+  ],
+  "Rift · Altocumulus": [
+   "density"
+  ],
+  "Rift · Inversion": [
+   "density"
+  ],
+  "Rift · Spindles": [
+   "density"
+  ],
+  "Rift · Updraft": [
+   "density"
+  ],
+  "SnowBanner": [
+   "density"
+  ],
+  "Stormlight · Cloudbreak": [
+   "density"
+  ],
+  "Stormlight · Foehn": [
+   "density"
+  ],
+  "Stormlight · Front": [
+   "density"
+  ],
+  "Stormlight · Front.001": [
+   "density"
+  ],
+  "summit": [
+   "density"
+  ],
+  "summit.001": [
+   "density"
+  ]
+ },
+ "blur": true,
+ "material_override": false,
+ "render_script": "141ec4600972f2f030e6e3056d865c08cd34879ec56da14a7307765a2591e433",
+ "build": "S02-unified-v1",
+ "finished": "2026-12-27T09:49:02.122743",
+ "render_sec": 704.84,
+ "total_sec": 730.32,
+ "bytes": 354192,
+ "sha256": "622913997b830d2b732b1eb817bbb6e6d7c7615258cb4302173eedfd8f067968"
+}

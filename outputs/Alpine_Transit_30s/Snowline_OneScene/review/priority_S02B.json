@@ -1,0 +1,12 @@
+{
+  "shot": "S02B",
+  "F": 234,
+  "G": 474,
+  "frame": 474,
+  "authorized": true,
+  "limit": 1,
+  "project_sha256": "e44205730fa9912455079e11c8b80bec7ccad01dbb963b0da334ab8f17d965f3",
+  "held_alternates": [
+    "S02B_V5_LONG"
+  ]
+}

@@ -1,0 +1,429 @@
+{
+  "approved_frame": "5d6ecb54c94357077de2cdd32b7b5fab56f68e6fa13ce01a9153ca5b9386cd31",
+  "master": "D:/alpine-mega-arch/outputs/Alpine_Transit_30s/MX_assets_r22_1_master_30fps.blend",
+  "shared": "D:/Snowline-Final-1K-8101583/S02_Unified_T09.blend",
+  "shared_sha256": "5bfea892f18d2fb675dd48154e29293bd181bd3b1f7081b0090c6e022cd27132",
+  "date": "2026-12-27T07:31:13.345634",
+  "build": "S02-unified-v1",
+  "node_graphs_tested": 198,
+  "graph_differences": [],
+  "source_bindings_tested": 2012,
+  "binding_differences": [],
+  "lights_checked": 212,
+  "lighting_changes": [],
+  "world_matches": true,
+  "world": [
+    "Oxygen",
+    "b5b088c2d8085f18c992792c4b3ba3a66f2647b80056b2e7d997cfae33406180",
+    0.07999999821186066,
+    "AgX",
+    "AgX - High Contrast"
+  ],
+  "refined_areas": {
+    "MX / PBR Concrete049 / RC / dark foundation": "f6bd3755aba6696190d5b019332035e8c8b52b8a8b4b38520d18389fa8e10e8a",
+    "MX / PBR Concrete049 / RC / glacial pier lifts": "6328dbbcc809dc1866b6ea4d07d1784b8b1d678b70959e960e51dc6484b0ffe1",
+    "MX / PBR Concrete049 / RC / salt stained caissons": "e034091cdc823fbc2742abe2a50e5db3eaaf80982ba8ea6bc4dbfc47e08d05f7",
+    "R22 / S04 / PylonPlinth Satin": "dae86b65ef057ca2af65312a3f8f7f8873b8036cc096caac3d31beff269c6083",
+    "Steel / Blackened inserts": "89e9c32d31f12f230883580f5c5254ad3c65f5de8eef79b0efc5fe8c453dc54c",
+    "Steel / Exposed satin edges": "ace572ab286d291c187dce020ac0ec22c5a809baeacef5420a47477c6d29267d",
+    "Steel / Gunmetal saddles": "93a60071ada5e5259e14855270568a7d9b55cfb0811c0275b23000a217fb0310",
+    "Steel / Weathering plate": "42d4696e7eb78df3bf6cfe69ecd15b451ef3c79048785075cbaac24c2f04471c",
+    "Steel / Zinc and blasted steel": "109945b5154b5ce023b972478cbbef6087089c2a46e314d6b07957ddd451583e",
+    "T237 / Blue black split castings": "02983daffcbbc1bd47e140cece96dad9031198552638869042cdd2a642693744",
+    "T237 / Cast in lifts / mineral aggregate": "c8f4ca3d80f764ab92b081b093d8d9b714d10ac5bd1a1a24f1df16ae9ca9bec4",
+    "T237 / Exposed pressure plates": "1ee428427a81d7e0cffd012578160858cd94ed8c33832aea931f370ae059357f",
+    "T237 / Galvanized edge channels": "1b951bec64a558fdabd96cd5350d6c7e78ee149d83ef4184c54c2fe2af0d4679",
+    "T237 / Spiral wrap / locked coil": "55c3869f6016f70875d1ab8dc34708a780f8a3a389f29d3e672dd19728ae9eb0"
+  },
+  "cut_bindings": {
+    "Cold cast foundation": [
+      "MX / PBR Concrete049 / RC / dark foundation"
+    ],
+    "Axial fluted core": [
+      "MX / PBR Concrete049 / RC / dark foundation"
+    ],
+    "Deck distribution flange.008": [
+      "MX / PBR Concrete049 / RC / glacial pier lifts"
+    ],
+    "Stepped gusset.009": [
+      "MX / PBR Concrete049 / RC / dark foundation"
+    ],
+    "Stepped gusset.010": [
+      "MX / PBR Concrete049 / RC / dark foundation"
+    ],
+    "Armored riser": [
+      "pipe"
+    ],
+    "Armored riser.001": [
+      "pipe"
+    ],
+    "Stepped gusset.028": [
+      "MX / PBR Concrete049 / RC / dark foundation"
+    ],
+    "Stepped gusset.029": [
+      "MX / PBR Concrete049 / RC / dark foundation"
+    ],
+    "Armored riser.002": [
+      "pipe"
+    ],
+    "Armored riser.003": [
+      "pipe"
+    ],
+    "Stepped gusset.047": [
+      "MX / PBR Concrete049 / RC / dark foundation"
+    ],
+    "Stepped gusset.048": [
+      "MX / PBR Concrete049 / RC / dark foundation"
+    ],
+    "Armored riser.004": [
+      "pipe"
+    ],
+    "Armored riser.005": [
+      "pipe"
+    ],
+    "Stepped gusset.066": [
+      "MX / PBR Concrete049 / RC / dark foundation"
+    ],
+    "Stepped gusset.067": [
+      "MX / PBR Concrete049 / RC / dark foundation"
+    ],
+    "Armored riser.006": [
+      "pipe"
+    ],
+    "Armored riser.007": [
+      "pipe"
+    ],
+    "Stepped gusset.085": [
+      "MX / PBR Concrete049 / RC / dark foundation"
+    ],
+    "Stepped gusset.086": [
+      "MX / PBR Concrete049 / RC / dark foundation"
+    ],
+    "Armored riser.008": [
+      "pipe"
+    ],
+    "Armored riser.009": [
+      "pipe"
+    ],
+    "Stepped gusset.104": [
+      "MX / PBR Concrete049 / RC / dark foundation"
+    ],
+    "Stepped gusset.105": [
+      "MX / PBR Concrete049 / RC / dark foundation"
+    ],
+    "Armored riser.010": [
+      "pipe"
+    ],
+    "Armored riser.011": [
+      "pipe"
+    ],
+    "Stepped gusset.123": [
+      "MX / PBR Concrete049 / RC / dark foundation"
+    ],
+    "Stepped gusset.124": [
+      "MX / PBR Concrete049 / RC / dark foundation"
+    ],
+    "Armored riser.012": [
+      "pipe"
+    ],
+    "Armored riser.013": [
+      "pipe"
+    ],
+    "Stepped gusset.142": [
+      "MX / PBR Concrete049 / RC / dark foundation"
+    ],
+    "Stepped gusset.143": [
+      "MX / PBR Concrete049 / RC / dark foundation"
+    ],
+    "Armored riser.014": [
+      "pipe"
+    ],
+    "Armored riser.015": [
+      "pipe"
+    ],
+    "bright · box × 456": [
+      "Steel / Exposed satin edges"
+    ],
+    "ash · box × 44": [
+      "Steel / Zinc and blasted steel"
+    ],
+    "steel · box × 184": [
+      "Steel / Weathering plate"
+    ],
+    "ash · box × 152": [
+      "Steel / Zinc and blasted steel"
+    ],
+    "dark · box × 38": [
+      "dark"
+    ],
+    "bright · box × 456.001": [
+      "Steel / Exposed satin edges"
+    ],
+    "ash · box × 44.001": [
+      "Steel / Zinc and blasted steel"
+    ],
+    "steel · box × 184.001": [
+      "Steel / Weathering plate"
+    ],
+    "ash · box × 152.001": [
+      "Steel / Zinc and blasted steel"
+    ],
+    "dark · box × 38.001": [
+      "dark"
+    ],
+    "bright · box × 456.002": [
+      "Steel / Exposed satin edges"
+    ],
+    "ash · box × 44.002": [
+      "Steel / Zinc and blasted steel"
+    ],
+    "steel · box × 184.002": [
+      "Steel / Weathering plate"
+    ],
+    "ash · box × 152.002": [
+      "Steel / Zinc and blasted steel"
+    ],
+    "dark · box × 38.002": [
+      "dark"
+    ],
+    "bright · box × 456.003": [
+      "Steel / Exposed satin edges"
+    ],
+    "ash · box × 44.003": [
+      "Steel / Zinc and blasted steel"
+    ],
+    "steel · box × 184.003": [
+      "Steel / Weathering plate"
+    ],
+    "ash · box × 152.003": [
+      "Steel / Zinc and blasted steel"
+    ],
+    "dark · box × 38.003": [
+      "dark"
+    ],
+    "Pylon plinth": [
+      "R22 / S04 / PylonPlinth Satin"
+    ],
+    "Upper plinth belt": [
+      "steel"
+    ],
+    "RC compression ring · octagonal bearing seat": [
+      "MX / PBR Concrete049 / RC / dark foundation"
+    ],
+    "RC compression ring · exposed upper lift": [
+      "MX / PBR Concrete049 / RC / glacial pier lifts"
+    ],
+    "RC transfer haunch 00": [
+      "MX / PBR Concrete049 / RC / salt stained caissons"
+    ],
+    "Steel edge rail 00 -1": [
+      "Steel / Weathering plate"
+    ],
+    "Steel edge rail 00 1": [
+      "Steel / Weathering plate"
+    ],
+    "Bearing anchor 00 -1": [
+      "Steel / Blackened inserts"
+    ],
+    "Diagonal compression cleat 00 -1": [
+      "Steel / Zinc and blasted steel"
+    ],
+    "Bearing anchor 00 1": [
+      "Steel / Blackened inserts"
+    ],
+    "Diagonal compression cleat 00 1": [
+      "Steel / Zinc and blasted steel"
+    ],
+    "Concrete shear key 00 -1": [
+      "MX / PBR Concrete049 / RC / glacial pier lifts"
+    ],
+    "Shear key face plate 00 -1": [
+      "Steel / Weathering plate"
+    ],
+    "Concrete shear key 00 1": [
+      "MX / PBR Concrete049 / RC / glacial pier lifts"
+    ],
+    "Shear key face plate 00 1": [
+      "Steel / Weathering plate"
+    ],
+    "Drain channel 00 -1": [
+      "Steel / Blackened inserts"
+    ],
+    "Drain channel 00 1": [
+      "Steel / Blackened inserts"
+    ],
+    "RC transfer haunch 01": [
+      "MX / PBR Concrete049 / RC / salt stained caissons"
+    ],
+    "Bearing anchor 01 -1": [
+      "Steel / Blackened inserts"
+    ],
+    "Diagonal compression cleat 01 -1": [
+      "Steel / Zinc and blasted steel"
+    ],
+    "Bearing anchor 01 1": [
+      "Steel / Blackened inserts"
+    ],
+    "Diagonal compression cleat 01 1": [
+      "Steel / Zinc and blasted steel"
+    ],
+    "Concrete shear key 01 -1": [
+      "MX / PBR Concrete049 / RC / glacial pier lifts"
+    ],
+    "Shear key face plate 01 -1": [
+      "Steel / Weathering plate"
+    ],
+    "Concrete shear key 01 1": [
+      "MX / PBR Concrete049 / RC / glacial pier lifts"
+    ],
+    "Shear key face plate 01 1": [
+      "Steel / Weathering plate"
+    ],
+    "Drain channel 01 -1": [
+      "Steel / Blackened inserts"
+    ],
+    "Drain channel 01 1": [
+      "Steel / Blackened inserts"
+    ],
+    "RC transfer haunch 02": [
+      "MX / PBR Concrete049 / RC / salt stained caissons"
+    ],
+    "Steel edge rail 02 -1": [
+      "Steel / Weathering plate"
+    ],
+    "Steel edge rail 02 1": [
+      "Steel / Weathering plate"
+    ],
+    "Bearing anchor 02 -1": [
+      "Steel / Blackened inserts"
+    ],
+    "Diagonal compression cleat 02 -1": [
+      "Steel / Zinc and blasted steel"
+    ],
+    "Bearing anchor 02 1": [
+      "Steel / Blackened inserts"
+    ],
+    "Diagonal compression cleat 02 1": [
+      "Steel / Zinc and blasted steel"
+    ],
+    "Concrete shear key 02 -1": [
+      "MX / PBR Concrete049 / RC / glacial pier lifts"
+    ],
+    "Shear key face plate 02 -1": [
+      "Steel / Weathering plate"
+    ],
+    "Concrete shear key 02 1": [
+      "MX / PBR Concrete049 / RC / glacial pier lifts"
+    ],
+    "Shear key face plate 02 1": [
+      "Steel / Weathering plate"
+    ],
+    "Drain channel 02 -1": [
+      "Steel / Blackened inserts"
+    ],
+    "Drain channel 02 1": [
+      "Steel / Blackened inserts"
+    ],
+    "RC transfer haunch 03": [
+      "MX / PBR Concrete049 / RC / salt stained caissons"
+    ],
+    "Bearing anchor 03 -1": [
+      "Steel / Blackened inserts"
+    ],
+    "Diagonal compression cleat 03 -1": [
+      "Steel / Zinc and blasted steel"
+    ],
+    "Bearing anchor 03 1": [
+      "Steel / Blackened inserts"
+    ],
+    "Diagonal compression cleat 03 1": [
+      "Steel / Zinc and blasted steel"
+    ],
+    "Concrete shear key 03 -1": [
+      "MX / PBR Concrete049 / RC / glacial pier lifts"
+    ],
+    "Shear key face plate 03 -1": [
+      "Steel / Weathering plate"
+    ],
+    "Concrete shear key 03 1": [
+      "MX / PBR Concrete049 / RC / glacial pier lifts"
+    ],
+    "Shear key face plate 03 1": [
+      "Steel / Weathering plate"
+    ],
+    "Drain channel 03 -1": [
+      "Steel / Blackened inserts"
+    ],
+    "Drain channel 03 1": [
+      "Steel / Blackened inserts"
+    ],
+    "Visible RC front transfer crosshead": [
+      "MX / PBR Concrete049 / RC / salt stained caissons"
+    ],
+    "Visible RC upper bearing ledge": [
+      "MX / PBR Concrete049 / RC / glacial pier lifts"
+    ],
+    "Visible steel compression cap": [
+      "Steel / Weathering plate"
+    ],
+    "Visible black expansion reveal": [
+      "Steel / Blackened inserts"
+    ],
+    "Visible concrete haunch -1": [
+      "MX / PBR Concrete049 / RC / dark foundation"
+    ],
+    "Visible steel haunch cap -1": [
+      "Steel / Zinc and blasted steel"
+    ],
+    "Visible concrete haunch 1": [
+      "MX / PBR Concrete049 / RC / dark foundation"
+    ],
+    "Visible steel haunch cap 1": [
+      "Steel / Zinc and blasted steel"
+    ],
+    "Front contact RC crosshead": [
+      "MX / PBR Concrete049 / RC / salt stained caissons"
+    ],
+    "Front contact RC upper lift": [
+      "MX / PBR Concrete049 / RC / glacial pier lifts"
+    ],
+    "Front contact steel cap": [
+      "Steel / Weathering plate"
+    ],
+    "Front contact expansion gap": [
+      "Steel / Blackened inserts"
+    ]
+  },
+  "cut_differences": [],
+  "portal": {
+    "Opening | S01 pale inner face": "MX / PBR Concrete049 / RC / glacial pier lifts",
+    "Opening | returns": "MX / PBR Concrete049 / RC / glacial pier lifts",
+    "West | projected carriageway": "R22 / S04 / PylonPlinth Satin"
+  },
+  "opening_matches": true,
+  "road_collections": [
+    "11.1   /   Transfer table and viaducts",
+    "11.2   /   Four-way freight routes"
+  ],
+  "road_objects": 9,
+  "vehicle_errors_m": {
+    "Unit 313": 0.0,
+    "Unit 047": 0.0,
+    "Unit 128": 0.0,
+    "Unit 241": 0.0,
+    "Unit 632": 0.0,
+    "Unit 961": 0.0,
+    "Unit 208": 0.0,
+    "Unit 516": 0.0,
+    "Unit 286": 0.0,
+    "Unit 705": 0.0,
+    "Unit 804": 0.0,
+    "Unit 357": 0.0,
+    "Unit 620": 0.0,
+    "Unit 192": 0.0,
+    "Unit 456": 0.0
+  },
+  "camera_error_m": 0.0,
+  "camera": "C  /  Lift to crown",
+  "pass": true
+}

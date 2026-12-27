@@ -1,0 +1,24 @@
+{
+  "held": [],
+  "retained": {
+    "S01": "20f9183e408d664fe9da358e1756458c1312f4bc4db2e132bab2bad59a94365c",
+    "S02": "5d6ecb54c94357077de2cdd32b7b5fab56f68e6fa13ce01a9153ca5b9386cd31"
+  },
+  "order": [
+    "T09",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "T05",
+    "S02B",
+    "T06",
+    "T08",
+    "T12"
+  ],
+  "reason": "仅放行正式 S02B 第 474 帧。V5 加长段仍停渲。锁定 S01、S02。",
+  "revision": "S02-unified-v1",
+  "held_alternates": [
+    "S02B_V5_LONG"
+  ]
+}

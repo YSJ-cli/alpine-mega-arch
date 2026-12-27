@@ -1,0 +1,209 @@
+{
+ "group": "F22 / Raptor PBR",
+ "asset": "D:/alpine-mega-arch/outputs/Alpine_Transit_30s/MX_f22_raptor_pbr.blend",
+ "collection": "F22 / Flight controls",
+ "main": "F22 / 01 Main / S03 S04 S06 WE Arch",
+ "others": [
+  "F22 / 02 / S06_EW_Deck",
+  "F22 / 03 / S06_Diag_SW_NE",
+  "F22 / 04 / S06_Diag_NW_SE"
+ ],
+ "instances": [
+  {
+   "name": "F22 / 01 Main / S03 S04 S06 WE Arch",
+   "s06_track": "F22_S06_WE_Arch",
+   "poses": 330,
+   "shots": [
+    "S03",
+    "S04",
+    "S06"
+   ],
+   "visible": [
+    [
+     601,
+     690
+    ],
+    [
+     691,
+     780
+    ],
+    [
+     931,
+     1080
+    ]
+   ]
+  },
+  {
+   "name": "F22 / 02 / S06_EW_Deck",
+   "s06_track": "F22_S06_EW_Deck",
+   "poses": 150,
+   "shots": [
+    "S06"
+   ],
+   "visible": [
+    [
+     931,
+     1080
+    ]
+   ]
+  },
+  {
+   "name": "F22 / 03 / S06_Diag_SW_NE",
+   "s06_track": "F22_S06_Diag_SW_NE",
+   "poses": 150,
+   "shots": [
+    "S06"
+   ],
+   "visible": [
+    [
+     931,
+     1080
+    ]
+   ]
+  },
+  {
+   "name": "F22 / 04 / S06_Diag_NW_SE",
+   "s06_track": "F22_S06_Diag_NW_SE",
+   "poses": 150,
+   "shots": [
+    "S06"
+   ],
+   "visible": [
+    [
+     931,
+     1080
+    ]
+   ]
+  }
+ ],
+ "audits": {
+  "S03": {
+   "path": "D:/alpine-mega-arch/outputs/Alpine_Transit_30s/trailer_r22/s03_v2_redbox_3s_clay/s03_v2_redbox_3s_audit.json",
+   "frames": 90,
+   "global_range": [
+    601,
+    690
+   ],
+   "source_range": [
+    230.0,
+    319.0
+   ]
+  },
+  "S04": {
+   "path": "D:/alpine-mega-arch/outputs/Alpine_Transit_30s/trailer_r22/s04_v2_clay_preview/s04_v2_clay_audit.json",
+   "frames": 90,
+   "global_range": [
+    691,
+    780
+   ],
+   "source_range": [
+    235.0,
+    310.0
+   ]
+  },
+  "S06": {
+   "path": "D:/alpine-mega-arch/outputs/Alpine_Transit_30s/trailer_r22/s06_v3_straight_clay/s06_v3_straight_clay_geometry_audit.json",
+   "frames": 150,
+   "global_range": [
+    931,
+    1080
+   ],
+   "source_range": [
+    601.0,
+    720.0
+   ]
+  }
+ },
+ "prototype": {
+  "holder": "F22 / Edit prototype here",
+  "root": "F22_Raptor_Root",
+  "local": true,
+  "source_parts": 1150,
+  "parts": 1152,
+  "materials": 40,
+  "meshes": 1151,
+  "instances": 4
+ },
+ "skin": {
+  "shot": "S03",
+  "group": "F22 / Raptor PBR",
+  "applied": true,
+  "revision": "pv_skin_s03_v1",
+  "new_materials": 19,
+  "slots_changed": 986,
+  "slots_by_surface": {
+   "01": 17,
+   "02": 10,
+   "03": 53,
+   "04": 60,
+   "05": 8,
+   "06": 2,
+   "07": 50,
+   "08": 38,
+   "09": 24,
+   "Cooled slot walls": 59,
+   "F119 | carburised ribs": 62,
+   "F119 | ceramic thermal barrier": 40,
+   "F119 | refractory vector leaves": 4,
+   "Fluorosilicone seals": 132,
+   "Graphite panel breaks": 184,
+   "Shadow gasket": 25,
+   "Unpainted fittings": 218
+  },
+  "ventral_srgb": [
+   "758087",
+   "899298"
+  ],
+  "hull_dry_roughness": 0.775,
+  "hull_dry_metallic": 0.045,
+  "edge_mask_gain": 0.36,
+  "method": "Local -Z matte RAM, axial weathering, original scour/ice, conformal foil and F119 oxide masks"
+ },
+ "exhaust": {
+  "shot": "S03",
+  "collection": "F22_Afterburner_FX",
+  "disabled_shells": 26,
+  "nozzles": {
+   "L": "L | PV F119 thermal wake",
+   "R": "R | PV F119 thermal wake"
+  },
+  "material": "PV F119 | short thermal wake",
+  "lip_xyz_m": {
+   "L": [
+    -9.136,
+    0.991,
+    -0.119
+   ],
+   "R": [
+    -9.136,
+    -0.991,
+    -0.119
+   ]
+  },
+  "fade_end_m": 2.65,
+  "integration_steps": 8,
+  "transparent_faces_per_jet": 2,
+  "method": "camera-only additive chord integration, neutral transmission"
+ },
+ "legacy": {
+  "roots": [
+   "Atlas_Freight",
+   "Kestrel.0",
+   "Kestrel.1",
+   "Kestrel.2",
+   "Pika",
+   "Pika_Service",
+   "Tern"
+  ],
+  "hidden": 681,
+  "atlas_present": true
+ },
+ "rail": {
+  "collection": "R22.3 / RedBox Edge Rail",
+  "objects": 12,
+  "visible": [
+   601,
+   690
+  ]
+ }
+}

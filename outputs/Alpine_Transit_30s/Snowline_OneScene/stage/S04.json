@@ -1,0 +1,272 @@
+{
+ "cores": [
+  14,
+  15
+ ],
+ "priority": 64,
+ "engine": "CYCLES",
+ "device": "CPU",
+ "gpu": false,
+ "version": "5.2.4 LTS",
+ "project_mtime_ns": 1798386994743801100,
+ "project_sha256": "06bca78ee00bffeeff56c4e6648915cdc11442adeff839c260b0559b85ceba11",
+ "scene_name": "雪线巨拱 | ONE",
+ "tile_px": 256,
+ "started": "2026-12-27T08:04:23.988241",
+ "shot": "S04",
+ "source": {
+  "shot": "S04",
+  "start": 691,
+  "end": 780,
+  "frame": 723,
+  "F": 33,
+  "G": 723,
+  "source": 261.96629213483146,
+  "shutter": 0.16,
+  "document": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\trailer_r22\\s04_v2_clay_preview\\s04_v2_clay_audit.json",
+  "held": false,
+  "dof": false,
+  "sw": 36.0,
+  "clip": [
+   0.08,
+   68000.0
+  ],
+  "camera": "S04 | 拍摄机位",
+  "expected": {
+   "camera_location": [
+    -84.00605773925781,
+    -533.7515258789062,
+    129.98463439941406
+   ],
+   "rotation_wxyz": [
+    0.6796505451202393,
+    0.7329869270324707,
+    -0.021205561235547066,
+    -0.01886342652142048
+   ],
+   "lens_mm": 24.0
+  },
+  "camera_error_m": 0.0,
+  "rotation_dot": 1.0000001628247213,
+  "shared_build": "D:\\Snowline-Final-1K-8101583\\Snowline_OneScene.blend",
+  "timeline_frame": 723,
+  "aircraft": {
+   "group": "F22 / Raptor PBR",
+   "asset": "D:/alpine-mega-arch/outputs/Alpine_Transit_30s/MX_f22_raptor_pbr.blend",
+   "sha256": "b09fe511d289bcd30bb1c81b2ac6f02a7d0e3d6a176f612585eb278064d435c5",
+   "instances": [
+    {
+     "name": "F22 / 01 Main / S03 S04 S06 WE Arch",
+     "position": [
+      -90.60607147216797,
+      -483.8444519042969,
+      132.3678741455078
+     ],
+     "rotation": [
+      0.628364086151123,
+      -0.25197237730026245,
+      -0.3479088246822357,
+      0.6485583782196045
+     ],
+     "translation_error_m": 0.0,
+     "quaternion_dot": 1.0000000821279
+    }
+   ]
+  },
+  "skin": {
+   "shot": "S03",
+   "group": "F22 / Raptor PBR",
+   "applied": true,
+   "revision": "pv_skin_s03_v1",
+   "new_materials": 19,
+   "slots_changed": 986,
+   "slots_by_surface": {
+    "01": 17,
+    "02": 10,
+    "03": 53,
+    "04": 60,
+    "05": 8,
+    "06": 2,
+    "07": 50,
+    "08": 38,
+    "09": 24,
+    "Cooled slot walls": 59,
+    "F119 | carburised ribs": 62,
+    "F119 | ceramic thermal barrier": 40,
+    "F119 | refractory vector leaves": 4,
+    "Fluorosilicone seals": 132,
+    "Graphite panel breaks": 184,
+    "Shadow gasket": 25,
+    "Unpainted fittings": 218
+   },
+   "ventral_srgb": [
+    "758087",
+    "899298"
+   ],
+   "hull_dry_roughness": 0.775,
+   "hull_dry_metallic": 0.045,
+   "edge_mask_gain": 0.36,
+   "method": "Local -Z matte RAM, axial weathering, original scour/ice, conformal foil and F119 oxide masks"
+  },
+  "exhaust": {
+   "shot": "S03",
+   "collection": "F22_Afterburner_FX",
+   "disabled_shells": 26,
+   "nozzles": {
+    "L": "L | PV F119 thermal wake",
+    "R": "R | PV F119 thermal wake"
+   },
+   "material": "PV F119 | short thermal wake",
+   "lip_xyz_m": {
+    "L": [
+     -9.136,
+     0.991,
+     -0.119
+    ],
+    "R": [
+     -9.136,
+     -0.991,
+     -0.119
+    ]
+   },
+   "fade_end_m": 2.65,
+   "integration_steps": 8,
+   "transparent_faces_per_jet": 2,
+   "method": "camera-only additive chord integration, neutral transmission"
+  },
+  "snow_exposure": {
+   "method": "pv_air / camera-only shutter mesh, tapered point RGBA",
+   "object": "PV / Spindrift / S04",
+   "seed": 8105616,
+   "wind_source": "D:\\Snowline-Wind-8101583\\review\\S04.json",
+   "frame": 33,
+   "angle_down_right_deg": 8.8854,
+   "shutter_s": 0.005333333333333333,
+   "raster_px": [
+    1024,
+    576
+   ],
+   "depth_groups": [
+    1103,
+    726,
+    371,
+    149,
+    48
+   ],
+   "depth_ranges_m": [
+    [
+     31.0,
+     78.0
+    ],
+    [
+     13.0,
+     31.0
+    ],
+    [
+     5.6,
+     13.0
+    ],
+    [
+     2.3,
+     5.6
+    ],
+    [
+     0.9,
+     2.3
+    ]
+   ],
+   "bounds_max_snow_layers": 2,
+   "bounds_max_peak_sum": 0.56992,
+   "vertices": 47375,
+   "quads": 28312,
+   "rejected": {
+    "aircraft": 137,
+    "exhaust": 56,
+    "bounds_or_overlap": 2355
+   }
+  }
+ },
+ "blend": "D:\\Snowline-Final-1K-8101583\\Snowline_OneScene.blend",
+ "camera": "S04 | 拍摄机位",
+ "eye": [
+  -84.00605773925781,
+  -533.7515258789062,
+  129.98463439941406
+ ],
+ "quaternion": [
+  0.6796504855155945,
+  0.7329869270324707,
+  -0.021205561235547066,
+  -0.01886342465877533
+ ],
+ "lens": 24.0,
+ "blender_frame": 723.0,
+ "samples_max": 18,
+ "materials": 491,
+ "lights": 214,
+ "world": "Oxygen",
+ "exposure": 0.07999999821186066,
+ "view": "AgX",
+ "grids": {
+  "ashdust.001": [
+   "density"
+  ],
+  "clearjet": [
+   "density"
+  ],
+  "cornice": [
+   "density"
+  ],
+  "Entrained ice": [
+   "density"
+  ],
+  "Flue": [
+   "density"
+  ],
+  "plumes.001": [
+   "density"
+  ],
+  "Rift · Altocumulus": [
+   "density"
+  ],
+  "Rift · Inversion": [
+   "density"
+  ],
+  "Rift · Spindles": [
+   "density"
+  ],
+  "Rift · Updraft": [
+   "density"
+  ],
+  "SnowBanner": [
+   "density"
+  ],
+  "Stormlight · Cloudbreak": [
+   "density"
+  ],
+  "Stormlight · Foehn": [
+   "density"
+  ],
+  "Stormlight · Front": [
+   "density"
+  ],
+  "Stormlight · Front.001": [
+   "density"
+  ],
+  "summit": [
+   "density"
+  ],
+  "summit.001": [
+   "density"
+  ]
+ },
+ "blur": false,
+ "material_override": false,
+ "render_script": "4adc56c3f170cce605cc840afe7661024300a27124a998092168a7621ae154ff",
+ "build": "S02-unified-v1",
+ "finished": "2026-12-27T08:15:59.934270",
+ "render_sec": 695.94,
+ "total_sec": 723.12,
+ "bytes": 397056,
+ "sha256": "1f870c434a5cd0dee35b666a8d94eb6bc3cc38047d7c7cb76cc487efdd939ddd"
+}

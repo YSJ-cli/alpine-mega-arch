@@ -1,0 +1,178 @@
+{
+ "cores": [
+  14,
+  15
+ ],
+ "priority": 64,
+ "engine": "CYCLES",
+ "device": "CPU",
+ "gpu": false,
+ "version": "5.2.4 LTS",
+ "project_mtime_ns": 1798390154990675400,
+ "project_sha256": "e44205730fa9912455079e11c8b80bec7ccad01dbb963b0da334ab8f17d965f3",
+ "scene_name": "雪线巨拱 | ONE",
+ "tile_px": 256,
+ "started": "2026-12-27T09:25:59.860953",
+ "shot": "S02B",
+ "source": {
+  "shot": "S02B",
+  "start": 241,
+  "end": 600,
+  "frame": 474,
+  "F": 234,
+  "G": 474,
+  "source": 234,
+  "shutter": 0.255,
+  "document": "D:\\Snowline-Flight-8101583\\review\\evaluated.json",
+  "held": false,
+  "dof": false,
+  "sw": 36.0,
+  "clip": [
+   0.012,
+   68000.0
+  ],
+  "camera": "S02B | 舱内参考 · 停渲",
+  "expected": {
+   "camera_location": [
+    -1235.00537109375,
+    -675.843994140625,
+    415.13446044921875
+   ],
+   "rotation_wxyz": [
+    0.8439550995826721,
+    0.53033846616745,
+    -0.07763982564210892,
+    -0.0212838314473629
+   ],
+   "lens_mm": 17.799999237060547
+  },
+  "camera_error_m": 0.0,
+  "rotation_dot": 1.0000000428152582,
+  "shared_build": "D:\\Snowline-Final-1K-8101583\\Snowline_OneScene.blend",
+  "timeline_frame": 474,
+  "source_blend": "D:/Snowline-Flight-8101583/S02B_on_S03.blend",
+  "source_sha256": "34066eea3aeec9a848ca82ba445e61b4541beb1c7795d89bd71f1c12d5fd89f1",
+  "pose_errors": {
+   "body": 0.0,
+   "eye": 0.0
+  },
+  "canopy": "MX  /  Single piece smoke canopy",
+  "canopy_materials": [
+   "Optics  /  clear canopy",
+   "Ash  /  casework"
+  ],
+  "original_weather_frame": 234,
+  "snow_exposure": "Wind / native F234 impact, water and refraction",
+  "postprocess": {
+   "required": true,
+   "state": "applied",
+   "frame": 234,
+   "add_other_snow": false,
+   "audit": {
+    "state": "applied",
+    "F": 234,
+    "G": 474,
+    "events": 15584,
+    "contacts": 294,
+    "bursts": 12,
+    "water_px_1280": 22121,
+    "water_px_1024": 13703,
+    "ice_px_1024": 28253,
+    "refraction_px": 124616,
+    "hud_leak": 0,
+    "protected_leak": 0,
+    "air_leak": 0,
+    "wind_deg": 8.9283,
+    "min_dx_1280": 16.602,
+    "changed_before_encoding": 491225
+   }
+  }
+ },
+ "blend": "D:\\Snowline-Final-1K-8101583\\Snowline_OneScene.blend",
+ "camera": "S02B | 舱内参考 · 停渲",
+ "eye": [
+  -1235.00537109375,
+  -675.843994140625,
+  415.13446044921875
+ ],
+ "quaternion": [
+  0.8439550995826721,
+  0.53033846616745,
+  -0.07763982564210892,
+  -0.0212838314473629
+ ],
+ "lens": 17.799999237060547,
+ "blender_frame": 474.0,
+ "samples_max": 20,
+ "materials": 491,
+ "lights": 214,
+ "world": "Oxygen",
+ "exposure": 0.07999999821186066,
+ "view": "AgX",
+ "grids": {
+  "ashdust.001": [
+   "density"
+  ],
+  "clearjet": [
+   "density"
+  ],
+  "cornice": [
+   "density"
+  ],
+  "Entrained ice": [
+   "density"
+  ],
+  "Flue": [
+   "density"
+  ],
+  "plumes.001": [
+   "density"
+  ],
+  "Rift · Altocumulus": [
+   "density"
+  ],
+  "Rift · Inversion": [
+   "density"
+  ],
+  "Rift · Spindles": [
+   "density"
+  ],
+  "Rift · Updraft": [
+   "density"
+  ],
+  "SnowBanner": [
+   "density"
+  ],
+  "Stormlight · Cloudbreak": [
+   "density"
+  ],
+  "Stormlight · Foehn": [
+   "density"
+  ],
+  "Stormlight · Front": [
+   "density"
+  ],
+  "Stormlight · Front.001": [
+   "density"
+  ],
+  "summit": [
+   "density"
+  ],
+  "summit.001": [
+   "density"
+  ]
+ },
+ "blur": false,
+ "material_override": false,
+ "render_script": "141ec4600972f2f030e6e3056d865c08cd34879ec56da14a7307765a2591e433",
+ "build": "S02-unified-v1",
+ "finished": "2026-12-27T09:34:46.164564",
+ "render_sec": 523.07,
+ "total_sec": 545.2,
+ "bytes": 423753,
+ "sha256": "9169ee99c0feb20a9cafab45e14003a4b6f5694ba348a9396261d96d3037a428",
+ "dry_sha256": "44f5b0fc32f7e0aa7f2711e50b886d3f03b4218fdc234430820cd32b2f67d5ab",
+ "dry_bytes": 307877,
+ "encoder_quality": 99,
+ "post_script_sha256": "fe3498586e88db9521591f7fb03f6110c0d6ac8a5f16aaa310af35f4a500d23e"
+}
