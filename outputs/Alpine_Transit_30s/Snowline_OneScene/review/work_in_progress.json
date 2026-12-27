@@ -1,0 +1,29 @@
+{
+  "frozen": "2026-12-27T10:13:36-08:00",
+  "status": "开发中，未合并到主工程，未定稿",
+  "files": [
+    "clay_motion/cabin/prepare.py",
+    "clay_motion/cabin/ready.json",
+    "clay_motion/main/prepare.py",
+    "clay_motion/main/ready.json",
+    "clay_motion/tools/assemble.py",
+    "clay_motion/tools/controller.py",
+    "clay_motion/tools/render.py",
+    "clay_motion/truck/prepare.py",
+    "clay_motion/truck/ready.json",
+    "aircraft_v2/b_make.py",
+    "aircraft_v2/b_probe.py",
+    "aircraft_v2/compare.html",
+    "aircraft_v2/driver.py",
+    "aircraft_v2/glass.py",
+    "aircraft_v2/glass_metrics.py",
+    "aircraft_v2/publish.py",
+    "aircraft_v2/review/glass_before.json",
+    "aircraft_v2/review/glass_hits.json",
+    "aircraft_v2/review/optics_nodes.json",
+    "aircraft_v2/seam_compare.py",
+    "aircraft_v2/skin/inspect_focus.json",
+    "aircraft_v2/skin/inspect_focus.py",
+    "aircraft_v2/skin/inspect_s03.py"
+  ]
+}

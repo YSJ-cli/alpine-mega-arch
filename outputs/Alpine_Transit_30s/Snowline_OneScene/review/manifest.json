@@ -1,9 +1,9 @@
 {
   "title": "雪线巨拱 · 带材质定稿候选，未定稿",
   "revision": "8101583",
-  "updated": "2026-12-27T09:49:02-08:00",
+  "updated": "2026-12-27T10:04:34-08:00",
   "accepted_inputs": true,
-  "verified_frames": 10,
+  "verified_frames": 11,
   "items": [
     {
       "id": "S01",
@@ -428,14 +428,42 @@
       "G": 569,
       "source": 444,
       "focus": "罐体反射与路面接触",
-      "materials": "罐体与箱门采用不同的湿润清漆，保留薄冰路面、胎纹与冷光反射。",
-      "status": "新版待渲染",
+      "materials": "S02 原塔身、锚具、桥索、山体和 Oxygen 天光。保留车道、车流与机位。",
+      "status": "技术通过",
       "visual": "未验",
-      "file": "",
-      "bytes": null,
-      "sha256": "",
+      "file": "T/T08_G0569_1K.jpg",
+      "bytes": 321974,
+      "sha256": "12ce3f802ad50abb107924172c4db39c835412aec7a8c35b205013995589556d",
+      "timeline_frame": 1356,
+      "editor": "Snowline_OneScene.blend",
+      "project_sha256": "e44205730fa9912455079e11c8b80bec7ccad01dbb963b0da334ab8f17d965f3",
+      "render_origin": "本轮补渲 · 单场景主工程",
+      "resolution": [
+        1024,
+        576
+      ],
+      "luma_p05_50_95": [
+        9,
+        91,
+        228
+      ],
+      "mean_rgb": [
+        82.41,
+        100.28,
+        119.79
+      ],
+      "render_sec": 788.85,
+      "camera": "T08 | 拍摄机位",
+      "lens_mm": 16.9,
+      "source_blend": "D:\\Snowline-Final-1K-8101583\\Snowline_OneScene.blend",
+      "blender_frame": 1356.0,
+      "receipt": "stage/T08.json",
+      "light": "Oxygen",
+      "exposure": 0.08,
+      "view": "AgX",
+      "max_samples": 12,
       "batch_requested": true,
-      "batch_ok": false
+      "batch_ok": true
     },
     {
       "id": "T09",

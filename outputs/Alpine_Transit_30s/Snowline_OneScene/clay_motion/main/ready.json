@@ -1,0 +1,13 @@
+{
+  "group": "main",
+  "shots": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06"
+  ],
+  "prepare_sha256": "f60f285b2262ef4f973979a5ac7c98a18c162797f82e05247434f31295ccb64c",
+  "status": "ready"
+}

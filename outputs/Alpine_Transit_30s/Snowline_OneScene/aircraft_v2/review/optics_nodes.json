@@ -1,0 +1,1780 @@
+[
+ {
+  "name": "MX / Atlas B / Smoked Armored Canopy",
+  "users": 8,
+  "nodes": [
+   {
+    "name": "Principled BSDF",
+    "kind": "BSDF_PRINCIPLED",
+    "label": "Finish",
+    "op": "",
+    "sub": null,
+    "inputs": [
+     [
+      "Base Color",
+      [
+       0.012,
+       0.02,
+       0.03,
+       1.0
+      ]
+     ],
+     [
+      "Metallic",
+      0.11999999731779099
+     ],
+     [
+      "IOR",
+      1.5199999809265137
+     ],
+     [
+      "Alpha",
+      1.0
+     ],
+     [
+      "Thin Wall",
+      false
+     ],
+     [
+      "Normal",
+      [
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     [
+      "Diffuse Roughness",
+      0.0
+     ],
+     [
+      "Subsurface Weight",
+      0.0
+     ],
+     [
+      "Subsurface Radius",
+      [
+       1.0,
+       0.2,
+       0.1
+      ]
+     ],
+     [
+      "Subsurface Scale",
+      0.004999999888241291
+     ],
+     [
+      "Subsurface Anisotropy",
+      0.0
+     ],
+     [
+      "Specular IOR Level",
+      0.5
+     ],
+     [
+      "Specular Tint",
+      [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     ],
+     [
+      "Anisotropic",
+      0.0
+     ],
+     [
+      "Anisotropic Rotation",
+      0.0
+     ],
+     [
+      "Tangent",
+      [
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     [
+      "Transmission Weight",
+      0.0
+     ],
+     [
+      "Coat Weight",
+      0.8799999952316284
+     ],
+     [
+      "Coat Roughness",
+      0.08500000089406967
+     ],
+     [
+      "Coat IOR",
+      1.5
+     ],
+     [
+      "Coat Tint",
+      [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     ],
+     [
+      "Coat Normal",
+      [
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     [
+      "Sheen Weight",
+      0.0
+     ],
+     [
+      "Sheen Roughness",
+      0.5
+     ],
+     [
+      "Sheen Tint",
+      [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     ],
+     [
+      "Emission Color",
+      [
+       0.68,
+       0.251,
+       0.084,
+       1.0
+      ]
+     ],
+     [
+      "Thin Film Thickness",
+      0.0
+     ],
+     [
+      "Thin Film IOR",
+      1.3300000429153442
+     ]
+    ]
+   },
+   {
+    "name": "Material Output",
+    "kind": "OUTPUT_MATERIAL",
+    "label": "Surface",
+    "op": "",
+    "sub": null,
+    "inputs": [
+     [
+      "Displacement",
+      [
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     [
+      "Thickness",
+      0.0
+     ]
+    ]
+   },
+   {
+    "name": "Texture Coordinate",
+    "kind": "TEX_COORD",
+    "label": "Panel space",
+    "op": "",
+    "sub": null,
+    "inputs": []
+   },
+   {
+    "name": "Separate XYZ",
+    "kind": "SEPXYZ",
+    "label": "Sill light",
+    "op": "",
+    "sub": null,
+    "inputs": []
+   },
+   {
+    "name": "Noise Texture",
+    "kind": "TEX_NOISE",
+    "label": "Grain",
+    "op": "",
+    "sub": null,
+    "inputs": [
+     [
+      "Scale",
+      2.5
+     ],
+     [
+      "Detail",
+      3.0
+     ],
+     [
+      "Roughness",
+      0.6399999856948853
+     ],
+     [
+      "Lacunarity",
+      2.0
+     ],
+     [
+      "Distortion",
+      0.0
+     ]
+    ]
+   },
+   {
+    "name": "Map Range",
+    "kind": "MAP_RANGE",
+    "label": "Remap",
+    "op": "",
+    "sub": null,
+    "inputs": [
+     [
+      "From Min",
+      0.25
+     ],
+     [
+      "From Max",
+      0.75
+     ],
+     [
+      "To Min",
+      0.07000000029802322
+     ],
+     [
+      "To Max",
+      0.10999999940395355
+     ]
+    ]
+   },
+   {
+    "name": "Map Range.001",
+    "kind": "MAP_RANGE",
+    "label": "Remap",
+    "op": "",
+    "sub": null,
+    "inputs": [
+     [
+      "From Min",
+      1.3600000143051147
+     ],
+     [
+      "From Max",
+      0.5899999737739563
+     ],
+     [
+      "To Min",
+      0.0
+     ],
+     [
+      "To Max",
+      0.04100000113248825
+     ]
+    ]
+   }
+  ],
+  "links": [
+   [
+    "Principled BSDF",
+    "BSDF",
+    "Material Output",
+    "Surface"
+   ],
+   [
+    "Texture Coordinate",
+    "Object",
+    "Separate XYZ",
+    "Vector"
+   ],
+   [
+    "Texture Coordinate",
+    "Object",
+    "Noise Texture",
+    "Vector"
+   ],
+   [
+    "Noise Texture",
+    "Factor",
+    "Map Range",
+    "Value"
+   ],
+   [
+    "Separate XYZ",
+    "Z",
+    "Map Range.001",
+    "Value"
+   ],
+   [
+    "Map Range",
+    "Result",
+    "Principled BSDF",
+    "Roughness"
+   ],
+   [
+    "Map Range.001",
+    "Result",
+    "Principled BSDF",
+    "Emission Strength"
+   ]
+  ]
+ },
+ {
+  "name": "MX22 | Canopy bedding",
+  "users": 33,
+  "nodes": [
+   {
+    "name": "Principled BSDF",
+    "kind": "BSDF_PRINCIPLED",
+    "label": "",
+    "op": "",
+    "sub": null,
+    "inputs": [
+     [
+      "Base Color",
+      [
+       0.017642,
+       0.022174,
+       0.031896,
+       1.0
+      ]
+     ],
+     [
+      "Metallic",
+      0.5199999809265137
+     ],
+     [
+      "Roughness",
+      0.3400000035762787
+     ],
+     [
+      "IOR",
+      1.5
+     ],
+     [
+      "Alpha",
+      1.0
+     ],
+     [
+      "Thin Wall",
+      false
+     ],
+     [
+      "Normal",
+      [
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     [
+      "Diffuse Roughness",
+      0.0
+     ],
+     [
+      "Subsurface Weight",
+      0.0
+     ],
+     [
+      "Subsurface Radius",
+      [
+       1.0,
+       0.2,
+       0.1
+      ]
+     ],
+     [
+      "Subsurface Scale",
+      0.004999999888241291
+     ],
+     [
+      "Subsurface Anisotropy",
+      0.0
+     ],
+     [
+      "Specular IOR Level",
+      0.5
+     ],
+     [
+      "Specular Tint",
+      [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     ],
+     [
+      "Anisotropic",
+      0.0
+     ],
+     [
+      "Anisotropic Rotation",
+      0.0
+     ],
+     [
+      "Tangent",
+      [
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     [
+      "Transmission Weight",
+      0.0
+     ],
+     [
+      "Coat Weight",
+      0.0
+     ],
+     [
+      "Coat Roughness",
+      0.029999999329447746
+     ],
+     [
+      "Coat IOR",
+      1.5
+     ],
+     [
+      "Coat Tint",
+      [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     ],
+     [
+      "Coat Normal",
+      [
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     [
+      "Sheen Weight",
+      0.0
+     ],
+     [
+      "Sheen Roughness",
+      0.5
+     ],
+     [
+      "Sheen Tint",
+      [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     ],
+     [
+      "Emission Color",
+      [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     ],
+     [
+      "Emission Strength",
+      0.0
+     ],
+     [
+      "Thin Film Thickness",
+      0.0
+     ],
+     [
+      "Thin Film IOR",
+      1.3300000429153442
+     ]
+    ]
+   },
+   {
+    "name": "Material Output",
+    "kind": "OUTPUT_MATERIAL",
+    "label": "",
+    "op": "",
+    "sub": null,
+    "inputs": [
+     [
+      "Displacement",
+      [
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     [
+      "Thickness",
+      0.0
+     ]
+    ]
+   }
+  ],
+  "links": [
+   [
+    "Principled BSDF",
+    "BSDF",
+    "Material Output",
+    "Surface"
+   ]
+  ]
+ },
+ {
+  "name": "MX22 | Canopy | gold interference and smoke quartz",
+  "users": 1,
+  "nodes": [
+   {
+    "name": "Layer Weight",
+    "kind": "LAYER_WEIGHT",
+    "label": "",
+    "op": "",
+    "sub": null,
+    "inputs": [
+     [
+      "Blend",
+      0.5
+     ],
+     [
+      "Normal",
+      [
+       0.0,
+       0.0,
+       0.0
+      ]
+     ]
+    ]
+   },
+   {
+    "name": "Color Ramp",
+    "kind": "VALTORGB",
+    "label": "Sputtered gold film",
+    "op": "",
+    "sub": null,
+    "inputs": [],
+    "colours": [
+     [
+      0.0,
+      [
+       0.027320891618728638,
+       0.015208514407277107,
+       0.0043914420530200005,
+       1.0
+      ]
+     ],
+     [
+      0.36000001430511475,
+      [
+       0.14126329123973846,
+       0.07818742096424103,
+       0.022173885256052017,
+       1.0
+      ]
+     ],
+     [
+      0.6800000071525574,
+      [
+       0.3967552185058594,
+       0.22322796285152435,
+       0.05951123684644699,
+       1.0
+      ]
+     ],
+     [
+      0.8899999856948853,
+      [
+       0.577580451965332,
+       0.4125426113605499,
+       0.18116424977779388,
+       1.0
+      ]
+     ],
+     [
+      1.0,
+      [
+       0.13563333451747894,
+       0.2015562504529953,
+       0.25015828013420105,
+       1.0
+      ]
+     ]
+    ]
+   },
+   {
+    "name": "Principled BSDF",
+    "kind": "BSDF_PRINCIPLED",
+    "label": "",
+    "op": "",
+    "sub": null,
+    "inputs": [
+     [
+      "Metallic",
+      0.6209999918937683
+     ],
+     [
+      "Roughness",
+      0.21699999272823334
+     ],
+     [
+      "IOR",
+      1.5
+     ],
+     [
+      "Alpha",
+      1.0
+     ],
+     [
+      "Thin Wall",
+      false
+     ],
+     [
+      "Normal",
+      [
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     [
+      "Diffuse Roughness",
+      0.0
+     ],
+     [
+      "Subsurface Weight",
+      0.0
+     ],
+     [
+      "Subsurface Radius",
+      [
+       1.0,
+       0.2,
+       0.1
+      ]
+     ],
+     [
+      "Subsurface Scale",
+      0.004999999888241291
+     ],
+     [
+      "Subsurface Anisotropy",
+      0.0
+     ],
+     [
+      "Specular IOR Level",
+      0.5
+     ],
+     [
+      "Specular Tint",
+      [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     ],
+     [
+      "Anisotropic",
+      0.0
+     ],
+     [
+      "Anisotropic Rotation",
+      0.0
+     ],
+     [
+      "Tangent",
+      [
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     [
+      "Transmission Weight",
+      0.0
+     ],
+     [
+      "Coat Weight",
+      0.5400000214576721
+     ],
+     [
+      "Coat Roughness",
+      0.14100000262260437
+     ],
+     [
+      "Coat IOR",
+      1.4800000190734863
+     ],
+     [
+      "Coat Tint",
+      [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     ],
+     [
+      "Coat Normal",
+      [
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     [
+      "Sheen Weight",
+      0.0
+     ],
+     [
+      "Sheen Roughness",
+      0.5
+     ],
+     [
+      "Sheen Tint",
+      [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     ],
+     [
+      "Emission Color",
+      [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     ],
+     [
+      "Emission Strength",
+      0.0
+     ],
+     [
+      "Thin Film Thickness",
+      291.0
+     ],
+     [
+      "Thin Film IOR",
+      1.1749999523162842
+     ]
+    ]
+   },
+   {
+    "name": "Transparent BSDF",
+    "kind": "BSDF_TRANSPARENT",
+    "label": "",
+    "op": "",
+    "sub": null,
+    "inputs": [
+     [
+      "Color",
+      [
+       0.731,
+       0.672,
+       0.502,
+       1.0
+      ]
+     ]
+    ]
+   },
+   {
+    "name": "Map Range",
+    "kind": "MAP_RANGE",
+    "label": "",
+    "op": "",
+    "sub": null,
+    "inputs": [
+     [
+      "From Min",
+      0.07500000298023224
+     ],
+     [
+      "From Max",
+      0.9660000205039978
+     ],
+     [
+      "To Min",
+      0.41600000858306885
+     ],
+     [
+      "To Max",
+      0.9200000166893005
+     ]
+    ]
+   },
+   {
+    "name": "Mix Shader",
+    "kind": "MIX_SHADER",
+    "label": "",
+    "op": "",
+    "sub": null,
+    "inputs": []
+   },
+   {
+    "name": "Material Output",
+    "kind": "OUTPUT_MATERIAL",
+    "label": "",
+    "op": "",
+    "sub": null,
+    "inputs": [
+     [
+      "Displacement",
+      [
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     [
+      "Thickness",
+      0.0
+     ]
+    ]
+   }
+  ],
+  "links": [
+   [
+    "Layer Weight",
+    "Facing",
+    "Color Ramp",
+    "Factor"
+   ],
+   [
+    "Color Ramp",
+    "Color",
+    "Principled BSDF",
+    "Base Color"
+   ],
+   [
+    "Layer Weight",
+    "Facing",
+    "Map Range",
+    "Value"
+   ],
+   [
+    "Map Range",
+    "Result",
+    "Mix Shader",
+    "Factor"
+   ],
+   [
+    "Transparent BSDF",
+    "BSDF",
+    "Mix Shader",
+    "Shader"
+   ],
+   [
+    "Principled BSDF",
+    "BSDF",
+    "Mix Shader",
+    "Shader"
+   ],
+   [
+    "Mix Shader",
+    "Shader",
+    "Material Output",
+    "Surface"
+   ]
+  ]
+ },
+ {
+  "name": "MX22 | HUD | faint combiner",
+  "users": 2,
+  "nodes": [
+   {
+    "name": "Principled BSDF",
+    "kind": "BSDF_PRINCIPLED",
+    "label": "",
+    "op": "",
+    "sub": null,
+    "inputs": [
+     [
+      "Base Color",
+      [
+       0.004391,
+       0.088656,
+       0.095307,
+       1.0
+      ]
+     ],
+     [
+      "Metallic",
+      0.3700000047683716
+     ],
+     [
+      "Roughness",
+      0.1899999976158142
+     ],
+     [
+      "IOR",
+      1.5
+     ],
+     [
+      "Alpha",
+      1.0
+     ],
+     [
+      "Thin Wall",
+      false
+     ],
+     [
+      "Normal",
+      [
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     [
+      "Diffuse Roughness",
+      0.0
+     ],
+     [
+      "Subsurface Weight",
+      0.0
+     ],
+     [
+      "Subsurface Radius",
+      [
+       1.0,
+       0.2,
+       0.1
+      ]
+     ],
+     [
+      "Subsurface Scale",
+      0.004999999888241291
+     ],
+     [
+      "Subsurface Anisotropy",
+      0.0
+     ],
+     [
+      "Specular IOR Level",
+      0.5
+     ],
+     [
+      "Specular Tint",
+      [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     ],
+     [
+      "Anisotropic",
+      0.0
+     ],
+     [
+      "Anisotropic Rotation",
+      0.0
+     ],
+     [
+      "Tangent",
+      [
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     [
+      "Transmission Weight",
+      0.0
+     ],
+     [
+      "Coat Weight",
+      0.4099999964237213
+     ],
+     [
+      "Coat Roughness",
+      0.029999999329447746
+     ],
+     [
+      "Coat IOR",
+      1.5
+     ],
+     [
+      "Coat Tint",
+      [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     ],
+     [
+      "Coat Normal",
+      [
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     [
+      "Sheen Weight",
+      0.0
+     ],
+     [
+      "Sheen Roughness",
+      0.5
+     ],
+     [
+      "Sheen Tint",
+      [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     ],
+     [
+      "Emission Color",
+      [
+       0.1,
+       0.86,
+       0.72,
+       1.0
+      ]
+     ],
+     [
+      "Emission Strength",
+      1.2799999713897705
+     ],
+     [
+      "Thin Film Thickness",
+      0.0
+     ],
+     [
+      "Thin Film IOR",
+      1.3300000429153442
+     ]
+    ]
+   },
+   {
+    "name": "Transparent BSDF",
+    "kind": "BSDF_TRANSPARENT",
+    "label": "",
+    "op": "",
+    "sub": null,
+    "inputs": [
+     [
+      "Color",
+      [
+       0.65,
+       0.88,
+       0.91,
+       1.0
+      ]
+     ]
+    ]
+   },
+   {
+    "name": "Mix Shader",
+    "kind": "MIX_SHADER",
+    "label": "",
+    "op": "",
+    "sub": null,
+    "inputs": [
+     [
+      "Factor",
+      0.4099999964237213
+     ]
+    ]
+   },
+   {
+    "name": "Material Output",
+    "kind": "OUTPUT_MATERIAL",
+    "label": "",
+    "op": "",
+    "sub": null,
+    "inputs": [
+     [
+      "Displacement",
+      [
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     [
+      "Thickness",
+      0.0
+     ]
+    ]
+   }
+  ],
+  "links": [
+   [
+    "Transparent BSDF",
+    "BSDF",
+    "Mix Shader",
+    "Shader"
+   ],
+   [
+    "Principled BSDF",
+    "BSDF",
+    "Mix Shader",
+    "Shader"
+   ],
+   [
+    "Mix Shader",
+    "Shader",
+    "Material Output",
+    "Surface"
+   ]
+  ]
+ },
+ {
+  "name": "Optics  /  clear canopy",
+  "users": 1,
+  "nodes": [
+   {
+    "name": "Principled BSDF",
+    "kind": "BSDF_PRINCIPLED",
+    "label": "",
+    "op": "",
+    "sub": null,
+    "inputs": [
+     [
+      "Metallic",
+      0.6399999856948853
+     ],
+     [
+      "Roughness",
+      0.10499999672174454
+     ],
+     [
+      "IOR",
+      1.5
+     ],
+     [
+      "Alpha",
+      1.0
+     ],
+     [
+      "Thin Wall",
+      false
+     ],
+     [
+      "Normal",
+      [
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     [
+      "Diffuse Roughness",
+      0.0
+     ],
+     [
+      "Subsurface Weight",
+      0.0
+     ],
+     [
+      "Subsurface Radius",
+      [
+       1.0,
+       0.2,
+       0.1
+      ]
+     ],
+     [
+      "Subsurface Scale",
+      0.004999999888241291
+     ],
+     [
+      "Subsurface Anisotropy",
+      0.0
+     ],
+     [
+      "Specular IOR Level",
+      0.5
+     ],
+     [
+      "Specular Tint",
+      [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     ],
+     [
+      "Anisotropic",
+      0.0
+     ],
+     [
+      "Anisotropic Rotation",
+      0.0
+     ],
+     [
+      "Tangent",
+      [
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     [
+      "Transmission Weight",
+      0.0
+     ],
+     [
+      "Coat Weight",
+      0.7200000286102295
+     ],
+     [
+      "Coat Roughness",
+      0.054999999701976776
+     ],
+     [
+      "Coat IOR",
+      1.5
+     ],
+     [
+      "Coat Tint",
+      [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     ],
+     [
+      "Coat Normal",
+      [
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     [
+      "Sheen Weight",
+      0.0
+     ],
+     [
+      "Sheen Roughness",
+      0.5
+     ],
+     [
+      "Sheen Tint",
+      [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     ],
+     [
+      "Emission Color",
+      [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     ],
+     [
+      "Emission Strength",
+      0.0
+     ],
+     [
+      "Thin Film Thickness",
+      0.0
+     ],
+     [
+      "Thin Film IOR",
+      1.3300000429153442
+     ]
+    ]
+   },
+   {
+    "name": "Material Output",
+    "kind": "OUTPUT_MATERIAL",
+    "label": "",
+    "op": "",
+    "sub": null,
+    "inputs": [
+     [
+      "Displacement",
+      [
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     [
+      "Thickness",
+      0.0
+     ]
+    ]
+   },
+   {
+    "name": "Transparent BSDF",
+    "kind": "BSDF_TRANSPARENT",
+    "label": "",
+    "op": "",
+    "sub": null,
+    "inputs": [
+     [
+      "Color",
+      [
+       0.965,
+       0.981,
+       0.993,
+       1.0
+      ]
+     ]
+    ]
+   },
+   {
+    "name": "Fresnel",
+    "kind": "FRESNEL",
+    "label": "",
+    "op": "",
+    "sub": null,
+    "inputs": [
+     [
+      "IOR",
+      1.4600000381469727
+     ],
+     [
+      "Normal",
+      [
+       0.0,
+       0.0,
+       0.0
+      ]
+     ]
+    ]
+   },
+   {
+    "name": "Mix Shader",
+    "kind": "MIX_SHADER",
+    "label": "",
+    "op": "",
+    "sub": null,
+    "inputs": []
+   },
+   {
+    "name": "Math",
+    "kind": "MATH",
+    "label": "",
+    "op": "MULTIPLY_ADD",
+    "sub": null,
+    "inputs": [
+     [
+      "Value",
+      0.5400000214576721
+     ],
+     [
+      "Value",
+      0.11500000208616257
+     ]
+    ]
+   },
+   {
+    "name": "Layer Weight",
+    "kind": "LAYER_WEIGHT",
+    "label": "",
+    "op": "",
+    "sub": null,
+    "inputs": [
+     [
+      "Blend",
+      0.5
+     ],
+     [
+      "Normal",
+      [
+       0.0,
+       0.0,
+       0.0
+      ]
+     ]
+    ]
+   },
+   {
+    "name": "Color Ramp",
+    "kind": "VALTORGB",
+    "label": "",
+    "op": "",
+    "sub": null,
+    "inputs": [],
+    "colours": [
+     [
+      0.0,
+      [
+       0.3400000035762787,
+       0.5,
+       0.5699999928474426,
+       1.0
+      ]
+     ],
+     [
+      1.0,
+      [
+       0.8600000143051147,
+       0.5600000023841858,
+       0.25999999046325684,
+       1.0
+      ]
+     ]
+    ]
+   }
+  ],
+  "links": [
+   [
+    "Fresnel",
+    "Factor",
+    "Math",
+    "Value"
+   ],
+   [
+    "Math",
+    "Value",
+    "Mix Shader",
+    "Factor"
+   ],
+   [
+    "Transparent BSDF",
+    "BSDF",
+    "Mix Shader",
+    "Shader"
+   ],
+   [
+    "Principled BSDF",
+    "BSDF",
+    "Mix Shader",
+    "Shader"
+   ],
+   [
+    "Mix Shader",
+    "Shader",
+    "Material Output",
+    "Surface"
+   ],
+   [
+    "Layer Weight",
+    "Facing",
+    "Color Ramp",
+    "Factor"
+   ],
+   [
+    "Color Ramp",
+    "Color",
+    "Principled BSDF",
+    "Base Color"
+   ]
+  ]
+ },
+ {
+  "name": "Optics  /  combiner",
+  "users": 1,
+  "nodes": [
+   {
+    "name": "Principled BSDF",
+    "kind": "BSDF_PRINCIPLED",
+    "label": "",
+    "op": "",
+    "sub": null,
+    "inputs": [
+     [
+      "Base Color",
+      [
+       0.31,
+       0.69,
+       0.68,
+       1.0
+      ]
+     ],
+     [
+      "Metallic",
+      0.4000000059604645
+     ],
+     [
+      "Roughness",
+      0.125
+     ],
+     [
+      "IOR",
+      1.5
+     ],
+     [
+      "Alpha",
+      1.0
+     ],
+     [
+      "Thin Wall",
+      false
+     ],
+     [
+      "Normal",
+      [
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     [
+      "Diffuse Roughness",
+      0.0
+     ],
+     [
+      "Subsurface Weight",
+      0.0
+     ],
+     [
+      "Subsurface Radius",
+      [
+       1.0,
+       0.2,
+       0.1
+      ]
+     ],
+     [
+      "Subsurface Scale",
+      0.004999999888241291
+     ],
+     [
+      "Subsurface Anisotropy",
+      0.0
+     ],
+     [
+      "Specular IOR Level",
+      0.5
+     ],
+     [
+      "Specular Tint",
+      [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     ],
+     [
+      "Anisotropic",
+      0.0
+     ],
+     [
+      "Anisotropic Rotation",
+      0.0
+     ],
+     [
+      "Tangent",
+      [
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     [
+      "Transmission Weight",
+      0.0
+     ],
+     [
+      "Coat Weight",
+      0.0
+     ],
+     [
+      "Coat Roughness",
+      0.029999999329447746
+     ],
+     [
+      "Coat IOR",
+      1.5
+     ],
+     [
+      "Coat Tint",
+      [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     ],
+     [
+      "Coat Normal",
+      [
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     [
+      "Sheen Weight",
+      0.0
+     ],
+     [
+      "Sheen Roughness",
+      0.5
+     ],
+     [
+      "Sheen Tint",
+      [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     ],
+     [
+      "Emission Color",
+      [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     ],
+     [
+      "Emission Strength",
+      0.0
+     ],
+     [
+      "Thin Film Thickness",
+      0.0
+     ],
+     [
+      "Thin Film IOR",
+      1.3300000429153442
+     ]
+    ]
+   },
+   {
+    "name": "Material Output",
+    "kind": "OUTPUT_MATERIAL",
+    "label": "",
+    "op": "",
+    "sub": null,
+    "inputs": [
+     [
+      "Displacement",
+      [
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     [
+      "Thickness",
+      0.0
+     ]
+    ]
+   },
+   {
+    "name": "Transparent BSDF",
+    "kind": "BSDF_TRANSPARENT",
+    "label": "",
+    "op": "",
+    "sub": null,
+    "inputs": [
+     [
+      "Color",
+      [
+       0.979,
+       0.995,
+       1.0,
+       1.0
+      ]
+     ]
+    ]
+   },
+   {
+    "name": "Fresnel",
+    "kind": "FRESNEL",
+    "label": "",
+    "op": "",
+    "sub": null,
+    "inputs": [
+     [
+      "IOR",
+      1.4600000381469727
+     ],
+     [
+      "Normal",
+      [
+       0.0,
+       0.0,
+       0.0
+      ]
+     ]
+    ]
+   },
+   {
+    "name": "Mix Shader",
+    "kind": "MIX_SHADER",
+    "label": "",
+    "op": "",
+    "sub": null,
+    "inputs": []
+   },
+   {
+    "name": "Math",
+    "kind": "MATH",
+    "label": "",
+    "op": "MULTIPLY_ADD",
+    "sub": null,
+    "inputs": [
+     [
+      "Value",
+      0.23999999463558197
+     ],
+     [
+      "Value",
+      0.09200000017881393
+     ]
+    ]
+   }
+  ],
+  "links": [
+   [
+    "Fresnel",
+    "Factor",
+    "Math",
+    "Value"
+   ],
+   [
+    "Math",
+    "Value",
+    "Mix Shader",
+    "Factor"
+   ],
+   [
+    "Transparent BSDF",
+    "BSDF",
+    "Mix Shader",
+    "Shader"
+   ],
+   [
+    "Principled BSDF",
+    "BSDF",
+    "Mix Shader",
+    "Shader"
+   ],
+   [
+    "Mix Shader",
+    "Shader",
+    "Material Output",
+    "Surface"
+   ]
+  ]
+ }
+]
