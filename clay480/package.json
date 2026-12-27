@@ -1,0 +1,39 @@
+{
+  "scene": "outputs/Alpine_Transit_30s/Snowline_OneScene/Snowline_OneScene.blend",
+  "plan": "review/plan.json",
+  "controller": "tools/controller.py",
+  "directories": [
+    "cabin",
+    "delivery",
+    "logs",
+    "main",
+    "review",
+    "tmp",
+    "tools",
+    "truck"
+  ],
+  "run_keys": [
+    "project",
+    "controller"
+  ],
+  "source_key": "source",
+  "hash_key": "sha256",
+  "fps_key": "fps",
+  "size_key": "size",
+  "shots_key": "shots",
+  "first": "start",
+  "last": "end",
+  "template_hashes": {
+    "cabin/ready.json": "dcbfc732608f95e4f9a8ca805491e69d67af1644e5400dcfbb7248ceaa436c18",
+    "cabin/prepare.py": "3d38546c4a83f53e03ac7a7cddc42020621112e23571b964e486b15eb14a8fd5",
+    "main/ready.json": "0f7a1db59afb5c8df98d9fca467378d8b7bcf245eb843e14e890778a71facc67",
+    "main/prepare.py": "f60f285b2262ef4f973979a5ac7c98a18c162797f82e05247434f31295ccb64c",
+    "tools/assemble.py": "950d6542b8411c51edd2cea409caeaa10ffde2004a743aa012ffcad99e5ef3a9",
+    "tools/audit_progress.py": "78b0a444df9038e4320e9c1302c5ff621276e747d155c3ecb616a35d1c7120c4",
+    "tools/controller.py": "23a9dab5d6ff3542db73c1f6c3bb31a192395d40a83061556662b493937659cb",
+    "tools/render.py": "e1a9bd28b556f4431cfa07d97c4bea3b01c583597f1cd884e6bccaa11c853147",
+    "truck/ready.json": "167d00a6562f1abf4e9eed0f870dc12d30099171d779ff448eb456cae2567776",
+    "truck/prepare.py": "0c93f6edc638a30db51d3f346ae6f22373ad1555e5ddba2e25e154a5405237c4",
+    "review/plan.json": "281800cdf2c1f64da70e8e654bc071e22d572a806c5fc691dada15c1b0b50a55"
+  }
+}

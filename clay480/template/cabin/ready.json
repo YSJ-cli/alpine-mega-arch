@@ -1,0 +1,9 @@
+{
+  "group": "cabin",
+  "shots": [
+    "S02B",
+    "S02B_V5_LONG"
+  ],
+  "prepare_sha256": "3d38546c4a83f53e03ac7a7cddc42020621112e23571b964e486b15eb14a8fd5",
+  "status": "ready"
+}
