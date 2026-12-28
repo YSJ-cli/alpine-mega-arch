@@ -1,0 +1,199 @@
+{
+  "format": 1,
+  "scene": "Snowline_OneScene.blend",
+  "source_sha256": "e44205730fa9912455079e11c8b80bec7ccad01dbb963b0da334ab8f17d965f3",
+  "guard": "tools/slot.py",
+  "guard_sha256": "2ef158bb31020910a252cfd3963121c3e6fe0ecf97548007cb5011e9eff0fe05",
+  "plan": "review/plan.json",
+  "controller": "tools/controller_hybrid.py",
+  "pause": "PAUSE",
+  "state": "review/status.json",
+  "roots": [
+    "cabin",
+    "cabin/S02B",
+    "cabin/S02B_V5_LONG",
+    "delivery",
+    "delivery/shots",
+    "logs",
+    "main",
+    "main/S01",
+    "main/S02",
+    "main/S03",
+    "main/S04",
+    "main/S05",
+    "main/S06",
+    "review",
+    "tmp",
+    "tools",
+    "truck",
+    "truck/T05",
+    "truck/T06",
+    "truck/T08",
+    "truck/T09",
+    "truck/T12"
+  ],
+  "packages": [
+    {
+      "name": "frames-1.zip",
+      "count": 377,
+      "sha256": "afde05bd41654a36d485d7bdedcc9d470961ced7c9860d240d2e90928e45fc67"
+    },
+    {
+      "name": "frames-2.zip",
+      "count": 378,
+      "sha256": "a35d44070b17266ed8aca50ed1f9792cde64dd8391a3defc788b4eb5732f6c4b"
+    }
+  ],
+  "groups": [
+    {
+      "folder": "main/S01",
+      "start": 1,
+      "end": 180,
+      "stored": 58,
+      "digits": 4,
+      "part": 1
+    },
+    {
+      "folder": "main/S02",
+      "start": 181,
+      "end": 240,
+      "stored": 60,
+      "digits": 4,
+      "part": 1
+    },
+    {
+      "folder": "cabin/S02B",
+      "start": 241,
+      "end": 600,
+      "stored": 133,
+      "digits": 4,
+      "part": 1
+    },
+    {
+      "folder": "main/S03",
+      "start": 601,
+      "end": 690,
+      "stored": 79,
+      "digits": 4,
+      "part": 1
+    },
+    {
+      "folder": "main/S04",
+      "start": 691,
+      "end": 780,
+      "stored": 72,
+      "digits": 4,
+      "part": 1
+    },
+    {
+      "folder": "main/S05",
+      "start": 781,
+      "end": 930,
+      "stored": 49,
+      "digits": 4,
+      "part": 1
+    },
+    {
+      "folder": "main/S06",
+      "start": 931,
+      "end": 1080,
+      "stored": 42,
+      "digits": 4,
+      "part": 1
+    },
+    {
+      "folder": "truck/T05",
+      "start": 1081,
+      "end": 1179,
+      "stored": 43,
+      "digits": 4,
+      "part": 1
+    },
+    {
+      "folder": "truck/T06",
+      "start": 1180,
+      "end": 1318,
+      "stored": 47,
+      "digits": 4,
+      "part": 1
+    },
+    {
+      "folder": "truck/T08",
+      "start": 1319,
+      "end": 1392,
+      "stored": 74,
+      "digits": 4,
+      "part": 1
+    },
+    {
+      "folder": "truck/T09",
+      "start": 1393,
+      "end": 1578,
+      "stored": 33,
+      "digits": 4,
+      "part": 1
+    },
+    {
+      "folder": "truck/T12",
+      "start": 1579,
+      "end": 1632,
+      "stored": 33,
+      "digits": 4,
+      "part": 1
+    },
+    {
+      "folder": "cabin/S02B_V5_LONG",
+      "start": 1633,
+      "end": 2082,
+      "stored": 32,
+      "digits": 4,
+      "part": 2
+    }
+  ],
+  "alerts": [
+    [
+      7,
+      968
+    ],
+    [
+      7,
+      969
+    ],
+    [
+      7,
+      970
+    ],
+    [
+      7,
+      971
+    ],
+    [
+      7,
+      972
+    ]
+  ],
+  "device": "OPTIX+CPU",
+  "metadata": [
+    "shot",
+    "frame",
+    "bytes",
+    "sha256",
+    "project"
+  ],
+  "reference": "review/one_weather.json",
+  "reference_sha256": "af6dfe6b650989e31bf445309aac27bf735c43aa434acfbc8631a4430f6bb83e",
+  "files": {
+    "cabin/prepare.py": "3d38546c4a83f53e03ac7a7cddc42020621112e23571b964e486b15eb14a8fd5",
+    "cabin/ready.json": "dcbfc732608f95e4f9a8ca805491e69d67af1644e5400dcfbb7248ceaa436c18",
+    "main/prepare.py": "f60f285b2262ef4f973979a5ac7c98a18c162797f82e05247434f31295ccb64c",
+    "main/ready.json": "0f7a1db59afb5c8df98d9fca467378d8b7bcf245eb843e14e890778a71facc67",
+    "review/plan.json": "a216b0df5299546a564b466477c351e7d6a1516ffeff54cff16ebf4b5c6c74db",
+    "tools/assemble.py": "feae23b4ab09c8dee4b60a99370ca7b6af842f1d28e37958218f15e74a20611a",
+    "tools/clay_four.py": "a822d6aa944f8d1eff9238f6ccd85ad8d42d1071172b5620204b3d3dfa0e47af",
+    "tools/controller_hybrid.py": "6865c818afbba6a3f2abf9ef0ac4200de0af29da5fc10d2a1fc29629a95978ed",
+    "tools/render_clay_fast.py": "37e0b0d7fc509817c7f6b9e8dcff8b9357a0628c9d4fbb9252963e81206f02a4",
+    "tools/render_hybrid.py": "5ef0e7fdde655f8ddcf5c3d194286f78083b9442f2a1f5b81652b8b6844d76e5",
+    "truck/prepare.py": "0c93f6edc638a30db51d3f346ae6f22373ad1555e5ddba2e25e154a5405237c4",
+    "truck/ready.json": "167d00a6562f1abf4e9eed0f870dc12d30099171d779ff448eb456cae2567776"
+  }
+}
