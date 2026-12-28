@@ -1,0 +1,104 @@
+{
+  "S02B": {
+    "step": "组合",
+    "local_error": 0.00012207,
+    "recomputed_error": 0.0,
+    "static_parent": true,
+    "strokes": 324,
+    "boundary_validation": {
+      "visited": 283,
+      "cached_bad": 12,
+      "mesh_bad": 0,
+      "sentinel": 0,
+      "discrepancy": 12,
+      "max_cache_error": 0.0001259158569340002,
+      "max_mesh_error": 4.92034912813466e-08,
+      "max_mesh_offset": 0.000125885009765625,
+      "cache_ok_mesh_bad": 0,
+      "nearest_error": 0.0,
+      "min_axis": [
+        0,
+        0,
+        0
+      ],
+      "max_axis": [
+        0,
+        0,
+        0
+      ],
+      "bad_sizes": [],
+      "bad_delta": [],
+      "comparison": "vertex_bounds"
+    },
+    "physical_count": 94,
+    "duplicate_count": 0,
+    "direct_count": 0,
+    "unique_count": 94,
+    "parent_count": 1,
+    "single_slot": 94,
+    "eligible_geometry": 94,
+    "wear": 94,
+    "wear_state": [
+      true,
+      94,
+      94,
+      94,
+      true,
+      false,
+      true
+    ],
+    "ok": true,
+    "local": 234
+  },
+  "S02B_V5_LONG": {
+    "step": "组合",
+    "local_error": 0.00012207,
+    "recomputed_error": 0.0,
+    "static_parent": true,
+    "strokes": 170,
+    "boundary_validation": {
+      "visited": 283,
+      "cached_bad": 12,
+      "mesh_bad": 0,
+      "sentinel": 0,
+      "discrepancy": 12,
+      "max_cache_error": 0.0001259158569340002,
+      "max_mesh_error": 4.92034912813466e-08,
+      "max_mesh_offset": 0.000125885009765625,
+      "cache_ok_mesh_bad": 0,
+      "nearest_error": 0.0,
+      "min_axis": [
+        0,
+        0,
+        0
+      ],
+      "max_axis": [
+        0,
+        0,
+        0
+      ],
+      "bad_sizes": [],
+      "bad_delta": [],
+      "comparison": "vertex_bounds"
+    },
+    "physical_count": 94,
+    "duplicate_count": 0,
+    "direct_count": 0,
+    "unique_count": 94,
+    "parent_count": 1,
+    "single_slot": 94,
+    "eligible_geometry": 94,
+    "wear": 94,
+    "wear_state": [
+      true,
+      94,
+      94,
+      94,
+      false,
+      true,
+      true
+    ],
+    "ok": true,
+    "local": 236
+  }
+}

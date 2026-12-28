@@ -1,0 +1,37 @@
+{
+  "S01": {
+    "step": "组合",
+    "ok": true,
+    "local": 78
+  },
+  "S04": {
+    "step": "组合",
+    "ok": true,
+    "local": 33
+  },
+  "S05": {
+    "step": "组合",
+    "ok": true,
+    "local": 110
+  },
+  "S06": {
+    "step": "组合",
+    "ok": true,
+    "local": 72
+  },
+  "T05": {
+    "step": "组合",
+    "ok": true,
+    "local": 73
+  },
+  "T08": {
+    "step": "组合",
+    "ok": true,
+    "local": 59
+  },
+  "T12": {
+    "step": "组合",
+    "ok": true,
+    "local": 54
+  }
+}

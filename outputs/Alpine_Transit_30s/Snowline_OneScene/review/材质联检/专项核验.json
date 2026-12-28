@@ -1,0 +1,168 @@
+{
+  "一": {
+    "代码": {
+      "measure.py": "546c1b5572ec66f884fac6990946142b3ece832ddf0feb7c5858d74b941cc886",
+      "patch.py": "35953252ae9b82567deb197831e6349154db42536d91f4b29cbf7fed596597eb",
+      "test_patch.py": "7b00a47b09717730708a1e78c8ab0d7da51f582506a5cecfdf7d5342fb0616ba",
+      "verify.py": "b9fd9b4681c1c526505e9b1c79f984b8a1ff9590a3064fecbb91916fd7f7d6c3"
+    },
+    "交件": true,
+    "断点": true,
+    "通过": true,
+    "检查": {
+      "机位抽样": 239,
+      "实例射线": 360,
+      "提前命中": 0
+    },
+    "测试版": "4c8db7398c252c0180488d45d8701cde028310e48e43b419d8a1550cb199d19f",
+    "时点": "2026-12-27T12:39:06"
+  },
+  "二": {
+    "代码": {
+      "patch.py": "2b75b0b38160dfbb0bd979d223d91b7e55df44401518898d09c28db3875d9db0",
+      "只读核验.py": "1ac9a19537bb140574a0c8d9cae053320e309478fa74b2844d4df8a5921ff66f",
+      "离线验证.py": "53683d44eccc43806aeee71a5ffc89546c5c8ca0ab3ca3a4e82193a33dbb72bc"
+    },
+    "交件": true,
+    "断点": true,
+    "通过": true,
+    "检查": {
+      "离线验证": 1
+    },
+    "时点": "2026-12-27T12:38:14"
+  },
+  "三": {
+    "代码": {
+      "offline.py": "e91ab7f19f58971db7e7348369e9aac063577b4e1bfc3e2b33f0f94a0644c89e",
+      "patch.py": "dfb0dc08e65641a57fede5fa25fe228d96a2a6782226c2d7ddc7af5a6fee5abd"
+    },
+    "交件": true,
+    "断点": true,
+    "通过": true,
+    "检查": {
+      "旧镜名直接适用": 0,
+      "主镜绑定": 186,
+      "错误镜头拒绝": 5,
+      "中心线性百分比": 85.053,
+      "外区差值": 0.0
+    },
+    "测试版": "4c8db7398c252c0180488d45d8701cde028310e48e43b419d8a1550cb199d19f",
+    "时点": "2026-12-27T12:39:17"
+  },
+  "四": {
+    "代码": {
+      "patch.py": "7e8d965d0119f8fa3a58daa85621a70344c25215c62f91bd000c39e9948afe9d",
+      "verify.py": "c0618a05db74fcf671e236b2933677eaf1dcec2535768bd95641be4db8e291ea"
+    },
+    "交件": true,
+    "断点": true,
+    "通过": true,
+    "检查": {
+      "离线验证": 1
+    },
+    "时点": "2026-12-27T12:38:14"
+  },
+  "五": {
+    "代码": {
+      "patch.py": "c472bb1a3190afe0af26a577d6213d1d6a3e35d57cc2ced5dc00675118fb198c",
+      "接口模拟.py": "e66900f362449175829dcb17b9fa72d655dbf8704a558d20b57d2e56d59807b4",
+      "离线复测.py": "e0b700830e18196ec1d43c90a439df4b80dc0f6bf747f899f23f1c31a2d40b71"
+    },
+    "交件": true,
+    "断点": true,
+    "通过": true,
+    "检查": {
+      "离线验证": 1
+    },
+    "测试版": "4c8db7398c252c0180488d45d8701cde028310e48e43b419d8a1550cb199d19f",
+    "时点": "2026-12-27T12:39:20"
+  },
+  "六": {
+    "代码": {
+      "audit.py": "a61f6bef7f16f898787e4e514b9562a251efa0ad5dfbe24bc1eb9c62405a431b",
+      "extract.py": "59e05142a61a5c5c97f92a639579dbdd0a42df8f0937585e2ebfca6bfb3605f1",
+      "patch.py": "91e531e557ce1498207b03d62f4b42a00c60f3610f663251e87679a277787808",
+      "test_patch.py": "93aaa1c3b9f9fa1faa0d6dfbf8244e4f6ec031781ddfed633b092c78b109e9d3"
+    },
+    "交件": true,
+    "断点": true,
+    "通过": true,
+    "检查": {
+      "日照样本": 2082,
+      "变焦投影": 186,
+      "误差百万分之": 6.62
+    },
+    "时点": "2026-12-27T12:42:29",
+    "测试版": "01ac1b720999042bcb98bc7b21cde457486e3095910577388cfd54c19f41caec"
+  },
+  "七": {
+    "代码": {
+      "patch.py": "c06e0190d3a9aae4afb880001241a2f34bf6c852bc8be594b1f35db100f748b0",
+      "verify.py": "5b1580ef4898258824b3add6e21ddaf333cb1095e23f61d1b065b574fa25e5ca",
+      "工程读取.py": "c9f5fe3ebf1702e5ea2c854733eeb54deb862d1079acc64a0dd68ceea9b48236"
+    },
+    "交件": true,
+    "断点": true,
+    "通过": true,
+    "检查": {
+      "姿态": 276,
+      "太阳入画": 34,
+      "子帧": 267,
+      "跟踪样本": 32,
+      "远区衰减百分比": 88.0
+    },
+    "测试版": "4c8db7398c252c0180488d45d8701cde028310e48e43b419d8a1550cb199d19f",
+    "时点": "2026-12-27T12:39:22"
+  },
+  "八": {
+    "代码": {
+      "inspect_scene.py": "02326f22e1065355b46fe7ecaa20682f100c9e657cd9e4d175561fc1176c01d6",
+      "optics.py": "d4f2c168829c7b83bcc1876943ecd4ca6a5a2a4f47a41b6cfcb0766396dc11e2",
+      "patch.py": "8f7de9d5ff8133ea83f30ed5687e00642c6a23694017bfdde52316a745d46b3e",
+      "verify.py": "76609ba9b3ef383bd9abc79631e680c12a9920fdcde12c8ebd90597cad263709"
+    },
+    "交件": true,
+    "断点": true,
+    "通过": true,
+    "检查": {
+      "离线验证": 1
+    },
+    "测试版": "4c8db7398c252c0180488d45d8701cde028310e48e43b419d8a1550cb199d19f",
+    "时点": "2026-12-27T12:42:43"
+  },
+  "九": {
+    "代码": {
+      "extract.py": "6363c5e770065c028a4ddbbd443d9cc459d2e4f41fa362c65e4be107b715a347",
+      "impact.py": "45467adf6a228c385f037b5c843390e8682050b9ecc7fb12868d1dc31eb7a27f",
+      "patch.py": "e7632a26fdc919dd46fd6d3122aece8e5efa888dd511d9bceac096d11d3dcef0",
+      "sightlines.py": "f01e1e19e0a552a5062885a413a6b8c333d10d2d04dc1350798f57fd59bdf739",
+      "verify.py": "56b058e30dfe4c5d90079624e29291eeb1bccecc3833404ac1fdc49f4478c7cd"
+    },
+    "交件": true,
+    "断点": true,
+    "通过": true,
+    "检查": {
+      "双版帧数": 810,
+      "正式接触": 15744,
+      "独立接触": 16640
+    },
+    "测试版": "4c8db7398c252c0180488d45d8701cde028310e48e43b419d8a1550cb199d19f",
+    "时点": "2026-12-27T12:42:30"
+  },
+  "十": {
+    "代码": {
+      "geometry_check.py": "ac5624a4d973c66492dbbb086f2618a5e78dba9d9bf33fe3c2e7c8b9fc9921df",
+      "inspect_scene.py": "33dd675e147000e324bc04baa69b3201f591a170c886824e521448511a6ddeef",
+      "offline_check.py": "ed5963b93f9f0c209fa149a52671e1fe7f1838acf2737ea4621028545b0d1c7c",
+      "patch.py": "ff2b93b69cbcc350ae1f5ce521187074f980025e56534651b15a892af9564018"
+    },
+    "交件": true,
+    "断点": true,
+    "通过": true,
+    "检查": {
+      "离线验证": 1
+    },
+    "测试版": "4c8db7398c252c0180488d45d8701cde028310e48e43b419d8a1550cb199d19f",
+    "时点": "2026-12-27T12:42:31"
+  }
+}

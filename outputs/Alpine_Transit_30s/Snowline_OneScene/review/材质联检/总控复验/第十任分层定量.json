@@ -1,0 +1,334 @@
+{
+  "source_digest": "0696bbdf3921e970df1aec7abe16ba1d458057d9604b05acf005979322c4514c",
+  "frame": 474,
+  "sun": [
+    0.9512513,
+    0.2548867,
+    0.1736481
+  ],
+  "unit": 1.0,
+  "camera_near": 0.009,
+  "camera_far": 18000.0,
+  "evidence": {
+    "counts": {
+      "near_hit": 0,
+      "initial_back": 39,
+      "initial_hidden": 0,
+      "bypassed": 0,
+      "clear": 0,
+      "first_material_missing": 0,
+      "next_opaque": 12,
+      "ambiguous_then_opaque": 9,
+      "view_origin_match": 3,
+      "oriented_sun": 1,
+      "raw_sun": 1,
+      "epsilon_sensitive": 0,
+      "disk_all_clear": 0,
+      "disk_all_opaque": 1,
+      "disk_all_below": 2,
+      "sky_reachable": 3,
+      "geometric_disk_reflection": 0,
+      "glossy_escapes": 0
+    },
+    "status": {
+      "mixture": 39,
+      "unknown": 3,
+      "opaque": 3
+    },
+    "unique_first_objects": 7,
+    "dominant_first_object": 39,
+    "depth": [
+      0.3243051,
+      0.4261102,
+      0.5674349,
+      0.7488999,
+      1.8376165
+    ],
+    "opaque_materials": 3,
+    "half_separation": [
+      20.9070014246522,
+      48.255725702964895,
+      75.6044499812776,
+      79.88833666074831,
+      84.17222334021902
+    ],
+    "reflection_separation": [
+      41.4514516,
+      47.700434349999995,
+      53.9494171,
+      101.55764905000001,
+      149.165881
+    ],
+    "sun_visibility_mean_bounds": [
+      0.0,
+      0.0
+    ],
+    "sky_visibility_mean_bounds": [
+      0.5104166666666666,
+      0.5833333333333334
+    ],
+    "shadow_uncertain": {},
+    "grid": [
+      {
+        "grid": [
+          1,
+          3
+        ],
+        "back": false,
+        "face_sun": -0.1717452,
+        "half_angle": 75.6044499812776,
+        "center": "below",
+        "disk_bounds": [
+          0.0,
+          0.0
+        ],
+        "sky_bounds": [
+          0.75,
+          0.78125
+        ],
+        "refl": "mixture",
+        "refl_angle": 53.9494171
+      },
+      {
+        "grid": [
+          1,
+          4
+        ],
+        "back": false,
+        "face_sun": -0.8232087,
+        "half_angle": 84.17222334021902,
+        "center": "below",
+        "disk_bounds": [
+          0.0,
+          0.0
+        ],
+        "sky_bounds": [
+          0.34375,
+          0.4375
+        ],
+        "refl": "opaque",
+        "refl_angle": 149.165881
+      },
+      {
+        "grid": [
+          3,
+          4
+        ],
+        "back": false,
+        "face_sun": 0.2364672,
+        "half_angle": 20.9070014246522,
+        "center": "opaque",
+        "disk_bounds": [
+          0.0,
+          0.0
+        ],
+        "sky_bounds": [
+          0.4375,
+          0.53125
+        ],
+        "refl": "opaque",
+        "refl_angle": 41.4514516
+      }
+    ]
+  },
+  "lamps": {
+    "total": 187,
+    "flags": {
+      "shadow": 187,
+      "linked": 12,
+      "node_tree": 187,
+      "diffuse": 187,
+      "glossy": 186,
+      "group": 0,
+      "through": 187,
+      "active_emission": 187,
+      "connected_energy_unknown": 0,
+      "near_geometry": 78,
+      "no_near_hit": 69,
+      "no_shadow": 0,
+      "no_shadow_and_diffuse": 0,
+      "no_shadow_and_glossy": 0
+    },
+    "labels_only": {
+      "3": 14,
+      "-1": 172,
+      "0": 1
+    },
+    "groups": {
+      "POINT": {
+        "n": 176,
+        "shadow": 176,
+        "energy": [
+          39.2000008,
+          298.97290039999996,
+          389.371048,
+          503.358749375,
+          5465.2890625
+        ],
+        "emission": 176,
+        "shared": 176
+      },
+      "AREA": {
+        "n": 11,
+        "shadow": 11,
+        "energy": [
+          94.0,
+          827.5,
+          1779.0500488,
+          2443.5,
+          43000.0
+        ],
+        "emission": 11,
+        "shared": 11
+      }
+    }
+  },
+  "profiles": {
+    "flags": {
+      "maps": 0,
+      "bump_nodes": 40,
+      "shader_normals": 32
+    },
+    "kind": {
+      "mixture": 8,
+      "unknown": 7,
+      "opaque": 30,
+      "transmission": 1,
+      "empty": 1
+    },
+    "normal": {
+      "none": 14,
+      "bump": 32,
+      "unknown": 1
+    },
+    "basis": "includes auxiliary hits"
+  },
+  "brdf": [
+    {
+      "roughness": 0.035,
+      "tilt_degrees": [
+        0,
+        0.1,
+        0.25,
+        0.5,
+        1.0,
+        2.0
+      ],
+      "ratio": [
+        0.999999999980541,
+        0.938699760575597,
+        0.1787803950531146,
+        0.0048804777569295505,
+        0.0002434562988449509,
+        1.4420579594854234e-05
+      ],
+      "finite_over_point": 0.1072505302492837
+    },
+    {
+      "roughness": 0.07,
+      "tilt_degrees": [
+        0,
+        0.1,
+        0.25,
+        0.5,
+        1.0,
+        2.0
+      ],
+      "ratio": [
+        0.9999999999987003,
+        0.8947134552866844,
+        0.49447585956616125,
+        0.10220774589180406,
+        0.008694037686503373,
+        0.0005797779925037594
+      ],
+      "finite_over_point": 0.6577926096349042
+    },
+    {
+      "roughness": 0.13,
+      "tilt_degrees": [
+        0,
+        0.1,
+        0.25,
+        0.5,
+        1.0,
+        2.0
+      ],
+      "ratio": [
+        0.9999999999999089,
+        0.9806976003387777,
+        0.8876499512033957,
+        0.6422070905080332,
+        0.24731415293446865,
+        0.03815032725815772
+      ],
+      "finite_over_point": 0.9581090252824713
+    },
+    {
+      "roughness": 0.25,
+      "tilt_degrees": [
+        0,
+        0.1,
+        0.25,
+        0.5,
+        1.0,
+        2.0
+      ],
+      "ratio": [
+        0.9999999999999936,
+        0.9984596114824075,
+        0.990430571156967,
+        0.9625309611061335,
+        0.8619277163536798,
+        0.5839964987762932
+      ],
+      "finite_over_point": 0.9968248419468838
+    },
+    {
+      "roughness": 0.45,
+      "tilt_degrees": [
+        0,
+        0.1,
+        0.25,
+        0.5,
+        1.0,
+        2.0
+      ],
+      "ratio": [
+        0.9999999999999993,
+        0.9998590814787558,
+        0.9991197557042357,
+        0.9964860988544145,
+        0.9860566036906192,
+        0.9459594246830128
+      ],
+      "finite_over_point": 0.9997077043122644
+    },
+    {
+      "roughness": 0.7,
+      "tilt_degrees": [
+        0,
+        0.1,
+        0.25,
+        0.5,
+        1.0,
+        2.0
+      ],
+      "ratio": [
+        1.0,
+        0.9999818775312377,
+        0.9998867436531733,
+        0.999547104325939,
+        0.9981904900294667,
+        0.99279495269105
+      ],
+      "finite_over_point": 0.9999589683637704
+    }
+  ],
+  "guard": {
+    "no_scene_changes": true,
+    "no_render": true,
+    "no_photometric_acceptance": true,
+    "no_source_assignment": true
+  }
+}

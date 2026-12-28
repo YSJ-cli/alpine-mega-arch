@@ -1,0 +1,67 @@
+{
+  "T09": {
+    "step": "逆光",
+    "tree_api": 2,
+    "domain": true,
+    "group": true,
+    "center": [
+      0.4386331750775654,
+      0.5761052049945984
+    ],
+    "ok": false,
+    "error": "TypeError",
+    "line": [
+      119,
+      80,
+      278,
+      141
+    ],
+    "reason": 0
+  },
+  "S02B": {
+    "step": "磨损",
+    "local_error": 0.00012207,
+    "recomputed_error": 0.0,
+    "static_parent": true,
+    "strokes": 324,
+    "wear": 0,
+    "wear_state": [
+      true,
+      94,
+      0,
+      0,
+      true
+    ],
+    "ok": false,
+    "error": "ValueError",
+    "line": [
+      119,
+      97,
+      17
+    ],
+    "reason": 132
+  },
+  "S02B_V5_LONG": {
+    "step": "磨损",
+    "local_error": 0.00012207,
+    "recomputed_error": 0.0,
+    "static_parent": true,
+    "strokes": 170,
+    "wear": 0,
+    "wear_state": [
+      true,
+      94,
+      0,
+      0,
+      false
+    ],
+    "ok": false,
+    "error": "ValueError",
+    "line": [
+      119,
+      97,
+      17
+    ],
+    "reason": 132
+  }
+}

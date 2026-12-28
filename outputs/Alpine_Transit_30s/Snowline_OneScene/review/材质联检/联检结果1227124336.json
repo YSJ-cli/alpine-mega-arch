@@ -1,0 +1,63 @@
+{
+  "S02": {
+    "step": "组合",
+    "arc_count": 9,
+    "arc_gap": 7.869765839185963e-06,
+    "arc_rot": 4.696136923776351e-09,
+    "ok": true,
+    "local": 61
+  },
+  "T09": {
+    "step": "逆光",
+    "domain": true,
+    "group": false,
+    "center": [
+      0.4386331750775654,
+      0.5761052049945984
+    ],
+    "ok": false,
+    "error": "ValueError",
+    "line": [
+      118,
+      79,
+      17
+    ],
+    "reason": 128
+  },
+  "S02B": {
+    "step": "撞雪",
+    "ok": false,
+    "error": "ValueError",
+    "line": [
+      118,
+      85,
+      245,
+      215,
+      102
+    ],
+    "reason": 0
+  },
+  "S03": {
+    "step": "组合",
+    "ok": true,
+    "local": 40
+  },
+  "T06": {
+    "step": "组合",
+    "ok": true,
+    "local": 70
+  },
+  "S02B_V5_LONG": {
+    "step": "撞雪",
+    "ok": false,
+    "error": "ValueError",
+    "line": [
+      118,
+      85,
+      245,
+      215,
+      102
+    ],
+    "reason": 0
+  }
+}

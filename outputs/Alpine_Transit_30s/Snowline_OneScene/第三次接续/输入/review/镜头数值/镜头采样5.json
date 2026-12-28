@@ -1,0 +1,1084 @@
+{
+  "frames": [
+    {
+      "frame": 1,
+      "camera_location": [
+        -84.0,
+        -541.3707885742188,
+        130.0
+      ],
+      "ndc": {
+        "inside": false,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 2,
+      "camera_location": [
+        -84.0,
+        -541.1348266601562,
+        130.0
+      ],
+      "ndc": {
+        "inside": false,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 3,
+      "camera_location": [
+        -84.0,
+        -540.8988647460938,
+        130.0
+      ],
+      "ndc": {
+        "inside": false,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 4,
+      "camera_location": [
+        -84.0,
+        -540.6629028320312,
+        130.0
+      ],
+      "ndc": {
+        "inside": false,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 5,
+      "camera_location": [
+        -84.0,
+        -540.4269409179688,
+        130.0
+      ],
+      "ndc": {
+        "inside": false,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 6,
+      "camera_location": [
+        -84.0,
+        -540.1910400390625,
+        130.0
+      ],
+      "ndc": {
+        "inside": false,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 7,
+      "camera_location": [
+        -84.0,
+        -539.955078125,
+        130.0
+      ],
+      "ndc": {
+        "inside": false,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 8,
+      "camera_location": [
+        -84.0,
+        -539.7191162109375,
+        130.0
+      ],
+      "ndc": {
+        "inside": false,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 9,
+      "camera_location": [
+        -84.0,
+        -539.483154296875,
+        130.0
+      ],
+      "ndc": {
+        "inside": false,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 10,
+      "camera_location": [
+        -84.0,
+        -539.2471923828125,
+        130.0
+      ],
+      "ndc": {
+        "inside": false,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 11,
+      "camera_location": [
+        -84.0,
+        -539.01123046875,
+        130.0
+      ],
+      "ndc": {
+        "inside": false,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 12,
+      "camera_location": [
+        -84.0,
+        -538.7752685546875,
+        130.0
+      ],
+      "ndc": {
+        "inside": false,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 13,
+      "camera_location": [
+        -84.0,
+        -538.539306640625,
+        130.0
+      ],
+      "ndc": {
+        "inside": false,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 14,
+      "camera_location": [
+        -84.0,
+        -538.3033447265625,
+        130.0
+      ],
+      "ndc": {
+        "inside": false,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 15,
+      "camera_location": [
+        -84.0,
+        -538.0674438476562,
+        130.0
+      ],
+      "ndc": {
+        "inside": false,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 16,
+      "camera_location": [
+        -84.0,
+        -537.8314819335938,
+        130.0
+      ],
+      "ndc": {
+        "inside": false,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 17,
+      "camera_location": [
+        -84.0,
+        -537.5955200195312,
+        130.0
+      ],
+      "ndc": {
+        "inside": false,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 18,
+      "camera_location": [
+        -84.0,
+        -537.3595581054688,
+        130.0
+      ],
+      "ndc": {
+        "inside": false,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 19,
+      "camera_location": [
+        -84.0,
+        -537.1235961914062,
+        130.0
+      ],
+      "ndc": {
+        "inside": false,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 20,
+      "camera_location": [
+        -84.0,
+        -536.8876342773438,
+        130.0
+      ],
+      "ndc": {
+        "inside": false,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 21,
+      "camera_location": [
+        -84.0,
+        -536.6516723632812,
+        130.0
+      ],
+      "ndc": {
+        "inside": false,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 22,
+      "camera_location": [
+        -84.0,
+        -536.4157104492188,
+        130.0
+      ],
+      "ndc": {
+        "inside": false,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 23,
+      "camera_location": [
+        -84.0,
+        -536.1797485351562,
+        130.0
+      ],
+      "ndc": {
+        "inside": false,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 24,
+      "camera_location": [
+        -84.0,
+        -535.94384765625,
+        130.0
+      ],
+      "ndc": {
+        "inside": false,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 25,
+      "camera_location": [
+        -84.0,
+        -535.7078857421875,
+        130.0
+      ],
+      "ndc": {
+        "inside": false,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 26,
+      "camera_location": [
+        -84.0,
+        -535.471923828125,
+        130.0
+      ],
+      "ndc": {
+        "inside": false,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 27,
+      "camera_location": [
+        -84.0,
+        -535.2359619140625,
+        130.0
+      ],
+      "ndc": {
+        "inside": false,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 28,
+      "camera_location": [
+        -84.0,
+        -535.0,
+        130.0
+      ],
+      "ndc": {
+        "inside": false,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 29,
+      "camera_location": [
+        -83.84503173828125,
+        -535.0220336914062,
+        129.8402557373047
+      ],
+      "ndc": {
+        "inside": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 30,
+      "camera_location": [
+        -83.95240783691406,
+        -534.643310546875,
+        129.96292114257812
+      ],
+      "ndc": {
+        "inside": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 31,
+      "camera_location": [
+        -84.05860137939453,
+        -534.2486572265625,
+        130.07080078125
+      ],
+      "ndc": {
+        "inside": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 32,
+      "camera_location": [
+        -84.06356811523438,
+        -533.9512329101562,
+        130.05117797851562
+      ],
+      "ndc": {
+        "inside": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 33,
+      "camera_location": [
+        -84.00605773925781,
+        -533.7515258789062,
+        129.98463439941406
+      ],
+      "ndc": {
+        "inside": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 34,
+      "camera_location": [
+        -83.96710205078125,
+        -533.5836791992188,
+        129.96743774414062
+      ],
+      "ndc": {
+        "inside": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 35,
+      "camera_location": [
+        -83.9755859375,
+        -533.3872680664062,
+        129.99549865722656
+      ],
+      "ndc": {
+        "inside": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 36,
+      "camera_location": [
+        -84.00347137451172,
+        -533.146728515625,
+        130.01513671875
+      ],
+      "ndc": {
+        "inside": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 37,
+      "camera_location": [
+        -84.01643371582031,
+        -532.8841552734375,
+        130.0074005126953
+      ],
+      "ndc": {
+        "inside": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 38,
+      "camera_location": [
+        -84.00867462158203,
+        -532.6278686523438,
+        129.99417114257812
+      ],
+      "ndc": {
+        "inside": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 39,
+      "camera_location": [
+        -83.99614715576172,
+        -532.389404296875,
+        129.9939422607422
+      ],
+      "ndc": {
+        "inside": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 40,
+      "camera_location": [
+        -83.9934310913086,
+        -532.1632690429688,
+        130.00120544433594
+      ],
+      "ndc": {
+        "inside": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 41,
+      "camera_location": [
+        -83.99847412109375,
+        -531.9342651367188,
+        130.00234985351562
+      ],
+      "ndc": {
+        "inside": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 42,
+      "camera_location": [
+        -84.00052642822266,
+        -531.6978759765625,
+        130.0001678466797
+      ],
+      "ndc": {
+        "inside": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 43,
+      "camera_location": [
+        -84.00006866455078,
+        -531.4607543945312,
+        129.9999542236328
+      ],
+      "ndc": {
+        "inside": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 44,
+      "camera_location": [
+        -84.0,
+        -531.2247314453125,
+        130.0
+      ],
+      "ndc": {
+        "inside": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 45,
+      "camera_location": [
+        -84.0,
+        -530.98876953125,
+        130.0
+      ],
+      "ndc": {
+        "inside": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 46,
+      "camera_location": [
+        -84.0,
+        -530.7528076171875,
+        130.0
+      ],
+      "ndc": {
+        "inside": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 47,
+      "camera_location": [
+        -84.0,
+        -530.516845703125,
+        130.0
+      ],
+      "ndc": {
+        "inside": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 48,
+      "camera_location": [
+        -84.0,
+        -530.2808837890625,
+        130.0
+      ],
+      "ndc": {
+        "inside": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 49,
+      "camera_location": [
+        -84.0,
+        -530.044921875,
+        130.0
+      ],
+      "ndc": {
+        "inside": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 50,
+      "camera_location": [
+        -84.0,
+        -529.8089599609375,
+        130.0
+      ],
+      "ndc": {
+        "inside": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 51,
+      "camera_location": [
+        -84.0,
+        -529.5730590820312,
+        130.0
+      ],
+      "ndc": {
+        "inside": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 52,
+      "camera_location": [
+        -84.0,
+        -529.3370971679688,
+        130.0
+      ],
+      "ndc": {
+        "inside": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 53,
+      "camera_location": [
+        -84.0,
+        -529.1011352539062,
+        130.0
+      ],
+      "ndc": {
+        "inside": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 54,
+      "camera_location": [
+        -84.0,
+        -528.8651733398438,
+        130.0
+      ],
+      "ndc": {
+        "inside": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 55,
+      "camera_location": [
+        -84.0,
+        -528.6292114257812,
+        130.0
+      ],
+      "ndc": {
+        "inside": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 56,
+      "camera_location": [
+        -84.0,
+        -528.3932495117188,
+        130.0
+      ],
+      "ndc": {
+        "inside": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 57,
+      "camera_location": [
+        -84.0,
+        -528.1572875976562,
+        130.0
+      ],
+      "ndc": {
+        "inside": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 58,
+      "camera_location": [
+        -84.0,
+        -527.9213256835938,
+        130.0
+      ],
+      "ndc": {
+        "inside": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 59,
+      "camera_location": [
+        -84.0,
+        -527.6853637695312,
+        130.0
+      ],
+      "ndc": {
+        "inside": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 60,
+      "camera_location": [
+        -84.0,
+        -527.449462890625,
+        130.0
+      ],
+      "ndc": {
+        "inside": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 61,
+      "camera_location": [
+        -84.0,
+        -527.2135009765625,
+        130.0
+      ],
+      "ndc": {
+        "inside": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 62,
+      "camera_location": [
+        -84.0,
+        -526.9775390625,
+        130.0
+      ],
+      "ndc": {
+        "inside": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 63,
+      "camera_location": [
+        -84.0,
+        -526.7415771484375,
+        130.0
+      ],
+      "ndc": {
+        "inside": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 64,
+      "camera_location": [
+        -84.0,
+        -526.505615234375,
+        130.0
+      ],
+      "ndc": {
+        "inside": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 65,
+      "camera_location": [
+        -84.0,
+        -526.2696533203125,
+        130.0
+      ],
+      "ndc": {
+        "inside": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 66,
+      "camera_location": [
+        -84.0,
+        -526.03369140625,
+        130.0
+      ],
+      "ndc": {
+        "inside": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 67,
+      "camera_location": [
+        -84.0,
+        -525.7977294921875,
+        130.0
+      ],
+      "ndc": {
+        "inside": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 68,
+      "camera_location": [
+        -84.0,
+        -525.561767578125,
+        130.0
+      ],
+      "ndc": {
+        "inside": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 69,
+      "camera_location": [
+        -84.0,
+        -525.3258666992188,
+        130.0
+      ],
+      "ndc": {
+        "inside": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 70,
+      "camera_location": [
+        -84.0,
+        -525.0899047851562,
+        130.0
+      ],
+      "ndc": {
+        "inside": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 71,
+      "camera_location": [
+        -84.0,
+        -524.8539428710938,
+        130.0
+      ],
+      "ndc": {
+        "inside": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 72,
+      "camera_location": [
+        -84.0,
+        -524.6179809570312,
+        130.0
+      ],
+      "ndc": {
+        "inside": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 73,
+      "camera_location": [
+        -84.0,
+        -524.3820190429688,
+        130.0
+      ],
+      "ndc": {
+        "inside": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 74,
+      "camera_location": [
+        -84.0,
+        -524.1460571289062,
+        130.0
+      ],
+      "ndc": {
+        "inside": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 75,
+      "camera_location": [
+        -84.0,
+        -523.9100952148438,
+        130.0
+      ],
+      "ndc": {
+        "inside": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 76,
+      "camera_location": [
+        -84.0,
+        -523.6741333007812,
+        130.0
+      ],
+      "ndc": {
+        "inside": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 77,
+      "camera_location": [
+        -84.0,
+        -523.438232421875,
+        130.0
+      ],
+      "ndc": {
+        "inside": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 78,
+      "camera_location": [
+        -84.0,
+        -523.2022705078125,
+        130.0
+      ],
+      "ndc": {
+        "inside": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 79,
+      "camera_location": [
+        -84.0,
+        -522.96630859375,
+        130.0
+      ],
+      "ndc": {
+        "inside": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 80,
+      "camera_location": [
+        -84.0,
+        -522.7303466796875,
+        130.0
+      ],
+      "ndc": {
+        "inside": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 81,
+      "camera_location": [
+        -84.0,
+        -522.494384765625,
+        130.0
+      ],
+      "ndc": {
+        "inside": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 82,
+      "camera_location": [
+        -84.0,
+        -522.2584228515625,
+        130.0
+      ],
+      "ndc": {
+        "inside": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 83,
+      "camera_location": [
+        -84.0,
+        -522.0224609375,
+        130.0
+      ],
+      "ndc": {
+        "inside": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 84,
+      "camera_location": [
+        -84.0,
+        -521.7864990234375,
+        130.0
+      ],
+      "ndc": {
+        "inside": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 85,
+      "camera_location": [
+        -84.0,
+        -521.550537109375,
+        130.0
+      ],
+      "ndc": {
+        "inside": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 86,
+      "camera_location": [
+        -84.0,
+        -521.3146362304688,
+        130.0
+      ],
+      "ndc": {
+        "inside": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 87,
+      "camera_location": [
+        -84.0,
+        -521.0786743164062,
+        130.0
+      ],
+      "ndc": {
+        "inside": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 88,
+      "camera_location": [
+        -84.0,
+        -520.8427124023438,
+        130.0
+      ],
+      "ndc": {
+        "inside": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 89,
+      "camera_location": [
+        -84.0,
+        -520.6067504882812,
+        130.0
+      ],
+      "ndc": {
+        "inside": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 90,
+      "camera_location": [
+        -84.0,
+        -520.3707885742188,
+        130.0
+      ],
+      "ndc": {
+        "inside": true,
+        "occluder": null
+      }
+    }
+  ]
+}

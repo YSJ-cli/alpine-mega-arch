@@ -1,0 +1,72 @@
+{
+  "S02B": {
+    "step": "磨损",
+    "local_error": 0.00012207,
+    "recomputed_error": 0.0,
+    "static_parent": true,
+    "strokes": 324,
+    "physical_count": 94,
+    "duplicate_count": 0,
+    "direct_count": 0,
+    "unique_count": 94,
+    "parent_count": 1,
+    "single_slot": 94,
+    "eligible_geometry": 94,
+    "排除项数": {
+      "161_1": 4
+    },
+    "wear": 90,
+    "wear_state": [
+      true,
+      94,
+      90,
+      90,
+      true,
+      false,
+      false
+    ],
+    "ok": false,
+    "error": "ValueError",
+    "line": [
+      119,
+      97,
+      17
+    ],
+    "reason": 132
+  },
+  "S02B_V5_LONG": {
+    "step": "磨损",
+    "local_error": 0.00012207,
+    "recomputed_error": 0.0,
+    "static_parent": true,
+    "strokes": 170,
+    "physical_count": 94,
+    "duplicate_count": 0,
+    "direct_count": 0,
+    "unique_count": 94,
+    "parent_count": 1,
+    "single_slot": 94,
+    "eligible_geometry": 94,
+    "排除项数": {
+      "161_1": 4
+    },
+    "wear": 90,
+    "wear_state": [
+      true,
+      94,
+      90,
+      90,
+      false,
+      true,
+      false
+    ],
+    "ok": false,
+    "error": "ValueError",
+    "line": [
+      119,
+      97,
+      17
+    ],
+    "reason": 132
+  }
+}

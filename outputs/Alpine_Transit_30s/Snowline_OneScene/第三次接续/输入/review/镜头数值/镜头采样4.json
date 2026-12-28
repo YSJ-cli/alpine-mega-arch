@@ -1,0 +1,1264 @@
+{
+  "frames": [
+    {
+      "frame": 1,
+      "source": 230.0,
+      "camera_location": [
+        -295.9947509765625,
+        -135.99447631835938,
+        88.73600006103516
+      ],
+      "camera": {},
+      "ndc": {
+        "in_frame": false,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 2,
+      "source": 231.0,
+      "camera_location": [
+        -295.9932556152344,
+        -135.99569702148438,
+        88.73731994628906
+      ],
+      "camera": {},
+      "ndc": {
+        "in_frame": false,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 3,
+      "source": 232.0,
+      "camera_location": [
+        -295.993896484375,
+        -135.99594116210938,
+        88.73861694335938
+      ],
+      "camera": {},
+      "ndc": {
+        "in_frame": false,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 4,
+      "source": 233.0,
+      "camera_location": [
+        -295.9943542480469,
+        -135.99598693847656,
+        88.7398910522461
+      ],
+      "camera": {},
+      "ndc": {
+        "in_frame": false,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 5,
+      "source": 234.0,
+      "camera_location": [
+        -295.994140625,
+        -135.9964599609375,
+        88.7411117553711
+      ],
+      "camera": {},
+      "ndc": {
+        "in_frame": false,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 6,
+      "source": 235.0,
+      "camera_location": [
+        -295.99444580078125,
+        -135.9966278076172,
+        88.74227142333984
+      ],
+      "camera": {},
+      "ndc": {
+        "in_frame": false,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 7,
+      "source": 236.0,
+      "camera_location": [
+        -295.9950256347656,
+        -135.99620056152344,
+        88.74335479736328
+      ],
+      "camera": {},
+      "ndc": {
+        "in_frame": false,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 8,
+      "source": 237.0,
+      "camera_location": [
+        -295.99444580078125,
+        -135.9965362548828,
+        88.74435424804688
+      ],
+      "camera": {},
+      "ndc": {
+        "in_frame": false,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 9,
+      "source": 238.0,
+      "camera_location": [
+        -295.9935302734375,
+        -135.9982452392578,
+        88.74524688720703
+      ],
+      "camera": {},
+      "ndc": {
+        "in_frame": false,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 10,
+      "source": 239.0,
+      "camera_location": [
+        -295.9945373535156,
+        -135.9996795654297,
+        88.74603271484375
+      ],
+      "camera": {},
+      "ndc": {
+        "in_frame": false,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 11,
+      "source": 240.0,
+      "camera_location": [
+        -295.9973449707031,
+        -135.99920654296875,
+        88.74669647216797
+      ],
+      "camera": {},
+      "ndc": {
+        "in_frame": false,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 12,
+      "source": 241.0,
+      "camera_location": [
+        -295.9989929199219,
+        -135.9976806640625,
+        88.74723052978516
+      ],
+      "camera": {},
+      "ndc": {
+        "in_frame": false,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 13,
+      "source": 242.0,
+      "camera_location": [
+        -295.9981994628906,
+        -135.9968719482422,
+        88.74762725830078
+      ],
+      "camera": {},
+      "ndc": {
+        "in_frame": false,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 14,
+      "source": 243.0,
+      "camera_location": [
+        -295.9966735839844,
+        -135.99684143066406,
+        88.74787902832031
+      ],
+      "camera": {},
+      "ndc": {
+        "in_frame": false,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 15,
+      "source": 244.0,
+      "camera_location": [
+        -295.9958801269531,
+        -135.99684143066406,
+        88.74799346923828
+      ],
+      "camera": {},
+      "ndc": {
+        "in_frame": false,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 16,
+      "source": 245.0,
+      "camera_location": [
+        -295.99505615234375,
+        -135.9973907470703,
+        88.74796295166016
+      ],
+      "camera": {},
+      "ndc": {
+        "in_frame": false,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 17,
+      "source": 246.0,
+      "camera_location": [
+        -295.99407958984375,
+        -135.99928283691406,
+        88.74778747558594
+      ],
+      "camera": {},
+      "ndc": {
+        "in_frame": false,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 18,
+      "source": 247.0,
+      "camera_location": [
+        -295.9947204589844,
+        -136.0014190673828,
+        88.74746704101562
+      ],
+      "camera": {},
+      "ndc": {
+        "in_frame": false,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 19,
+      "source": 248.0,
+      "camera_location": [
+        -295.9974365234375,
+        -136.0020751953125,
+        88.74700927734375
+      ],
+      "camera": {},
+      "ndc": {
+        "in_frame": false,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 20,
+      "source": 249.0,
+      "camera_location": [
+        -295.99981689453125,
+        -136.00164794921875,
+        88.74642181396484
+      ],
+      "camera": {},
+      "ndc": {
+        "in_frame": false,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 21,
+      "source": 250.0,
+      "camera_location": [
+        -295.9999694824219,
+        -136.00209045410156,
+        88.7457046508789
+      ],
+      "camera": {},
+      "ndc": {
+        "in_frame": false,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 22,
+      "source": 251.0,
+      "camera_location": [
+        -295.9995422363281,
+        -136.00384521484375,
+        88.74486541748047
+      ],
+      "camera": {},
+      "ndc": {
+        "in_frame": false,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 23,
+      "source": 252.0,
+      "camera_location": [
+        -296.0008239746094,
+        -136.0054168701172,
+        88.74392700195312
+      ],
+      "camera": {},
+      "ndc": {
+        "in_frame": false,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 24,
+      "source": 253.0,
+      "camera_location": [
+        -296.00323486328125,
+        -136.00613403320312,
+        88.74288940429688
+      ],
+      "camera": {},
+      "ndc": {
+        "in_frame": false,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 25,
+      "source": 254.0,
+      "camera_location": [
+        -296.0051574707031,
+        -136.0066680908203,
+        88.74176788330078
+      ],
+      "camera": {},
+      "ndc": {
+        "in_frame": false,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 26,
+      "source": 255.0,
+      "camera_location": [
+        -296.0068359375,
+        -136.00694274902344,
+        88.7405776977539
+      ],
+      "camera": {},
+      "ndc": {
+        "in_frame": false,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 27,
+      "source": 256.0,
+      "camera_location": [
+        -296.0089416503906,
+        -136.0057373046875,
+        88.73933410644531
+      ],
+      "camera": {},
+      "ndc": {
+        "in_frame": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 28,
+      "source": 257.0,
+      "camera_location": [
+        -296.01007080078125,
+        -136.00326538085938,
+        88.73805236816406
+      ],
+      "camera": {},
+      "ndc": {
+        "in_frame": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 29,
+      "source": 258.0,
+      "camera_location": [
+        -296.0084228515625,
+        -136.00161743164062,
+        88.73674011230469
+      ],
+      "camera": {},
+      "ndc": {
+        "in_frame": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 30,
+      "source": 259.0,
+      "camera_location": [
+        -296.0053405761719,
+        -136.00181579589844,
+        88.73542022705078
+      ],
+      "camera": {},
+      "ndc": {
+        "in_frame": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 31,
+      "source": 260.0,
+      "camera_location": [
+        -296.0038757324219,
+        -136.00245666503906,
+        88.7341079711914
+      ],
+      "camera": {},
+      "ndc": {
+        "in_frame": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 32,
+      "source": 261.0,
+      "camera_location": [
+        -296.0043029785156,
+        -136.00209045410156,
+        88.73281860351562
+      ],
+      "camera": {},
+      "ndc": {
+        "in_frame": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 33,
+      "source": 262.0,
+      "camera_location": [
+        -296.0044860839844,
+        -136.00132751464844,
+        88.7315673828125
+      ],
+      "camera": {},
+      "ndc": {
+        "in_frame": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 34,
+      "source": 263.0,
+      "camera_location": [
+        -296.003662109375,
+        -136.0010528564453,
+        88.7303695678711
+      ],
+      "camera": {},
+      "ndc": {
+        "in_frame": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 35,
+      "source": 264.0,
+      "camera_location": [
+        -296.0030822753906,
+        -136.0006866455078,
+        88.72924041748047
+      ],
+      "camera": {},
+      "ndc": {
+        "in_frame": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 36,
+      "source": 265.0,
+      "camera_location": [
+        -296.00286865234375,
+        -135.99972534179688,
+        88.72819519042969
+      ],
+      "camera": {},
+      "ndc": {
+        "in_frame": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 37,
+      "source": 266.0,
+      "camera_location": [
+        -296.0016784667969,
+        -135.9993896484375,
+        88.72724151611328
+      ],
+      "camera": {},
+      "ndc": {
+        "in_frame": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 38,
+      "source": 267.0,
+      "camera_location": [
+        -295.9998474121094,
+        -136.00062561035156,
+        88.72639465332031
+      ],
+      "camera": {},
+      "ndc": {
+        "in_frame": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 39,
+      "source": 268.0,
+      "camera_location": [
+        -296.0001525878906,
+        -136.00149536132812,
+        88.72532653808594
+      ],
+      "camera": {},
+      "ndc": {
+        "in_frame": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 40,
+      "source": 269.0,
+      "camera_location": [
+        -295.99981689453125,
+        -135.98121643066406,
+        88.72364807128906
+      ],
+      "camera": {},
+      "ndc": {
+        "in_frame": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 41,
+      "source": 270.0,
+      "camera_location": [
+        -295.9979553222656,
+        -135.9319610595703,
+        88.6982421875
+      ],
+      "camera": {},
+      "ndc": {
+        "in_frame": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 42,
+      "source": 271.0,
+      "camera_location": [
+        -296.01055908203125,
+        -135.8865966796875,
+        88.6863021850586
+      ],
+      "camera": {},
+      "ndc": {
+        "in_frame": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 43,
+      "source": 272.0,
+      "camera_location": [
+        -295.998779296875,
+        -135.87181091308594,
+        88.68604278564453
+      ],
+      "camera": {},
+      "ndc": {
+        "in_frame": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 44,
+      "source": 273.0,
+      "camera_location": [
+        -295.9981994628906,
+        -135.87071228027344,
+        88.68181610107422
+      ],
+      "camera": {},
+      "ndc": {
+        "in_frame": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 45,
+      "source": 274.0,
+      "camera_location": [
+        -296.00048828125,
+        -135.87179565429688,
+        88.6830825805664
+      ],
+      "camera": {},
+      "ndc": {
+        "in_frame": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 46,
+      "source": 275.0,
+      "camera_location": [
+        -295.9948425292969,
+        -135.87742614746094,
+        88.6873550415039
+      ],
+      "camera": {},
+      "ndc": {
+        "in_frame": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 47,
+      "source": 276.0,
+      "camera_location": [
+        -295.99261474609375,
+        -135.88746643066406,
+        88.68864440917969
+      ],
+      "camera": {},
+      "ndc": {
+        "in_frame": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 48,
+      "source": 277.0,
+      "camera_location": [
+        -295.99609375,
+        -135.8998565673828,
+        88.6936264038086
+      ],
+      "camera": {},
+      "ndc": {
+        "in_frame": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 49,
+      "source": 278.0,
+      "camera_location": [
+        -295.99395751953125,
+        -135.91375732421875,
+        88.70035552978516
+      ],
+      "camera": {},
+      "ndc": {
+        "in_frame": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 50,
+      "source": 279.0,
+      "camera_location": [
+        -295.993408203125,
+        -135.92999267578125,
+        88.70539855957031
+      ],
+      "camera": {},
+      "ndc": {
+        "in_frame": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 51,
+      "source": 280.0,
+      "camera_location": [
+        -295.9913330078125,
+        -135.94808959960938,
+        88.71229553222656
+      ],
+      "camera": {},
+      "ndc": {
+        "in_frame": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 52,
+      "source": 281.0,
+      "camera_location": [
+        -295.9902038574219,
+        -135.9654083251953,
+        88.71849060058594
+      ],
+      "camera": {},
+      "ndc": {
+        "in_frame": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 53,
+      "source": 282.0,
+      "camera_location": [
+        -295.9912414550781,
+        -135.97976684570312,
+        88.7235336303711
+      ],
+      "camera": {},
+      "ndc": {
+        "in_frame": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 54,
+      "source": 283.0,
+      "camera_location": [
+        -295.9932861328125,
+        -135.9907989501953,
+        88.72784423828125
+      ],
+      "camera": {},
+      "ndc": {
+        "in_frame": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 55,
+      "source": 284.0,
+      "camera_location": [
+        -295.9943542480469,
+        -135.9982147216797,
+        88.73119354248047
+      ],
+      "camera": {},
+      "ndc": {
+        "in_frame": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 56,
+      "source": 285.0,
+      "camera_location": [
+        -295.9974060058594,
+        -136.0010223388672,
+        88.73298645019531
+      ],
+      "camera": {},
+      "ndc": {
+        "in_frame": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 57,
+      "source": 286.0,
+      "camera_location": [
+        -296.0,
+        -136.0001678466797,
+        88.73455810546875
+      ],
+      "camera": {},
+      "ndc": {
+        "in_frame": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 58,
+      "source": 287.0,
+      "camera_location": [
+        -296.0001525878906,
+        -135.99920654296875,
+        88.7358627319336
+      ],
+      "camera": {},
+      "ndc": {
+        "in_frame": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 59,
+      "source": 288.0,
+      "camera_location": [
+        -295.99853515625,
+        -135.99993896484375,
+        88.73714447021484
+      ],
+      "camera": {},
+      "ndc": {
+        "in_frame": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 60,
+      "source": 289.0,
+      "camera_location": [
+        -295.99810791015625,
+        -136.00128173828125,
+        88.73845672607422
+      ],
+      "camera": {},
+      "ndc": {
+        "in_frame": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 61,
+      "source": 290.0,
+      "camera_location": [
+        -295.9994201660156,
+        -136.00164794921875,
+        88.7397689819336
+      ],
+      "camera": {},
+      "ndc": {
+        "in_frame": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 62,
+      "source": 291.0,
+      "camera_location": [
+        -296.0008239746094,
+        -136.0013427734375,
+        88.7409439086914
+      ],
+      "camera": {},
+      "ndc": {
+        "in_frame": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 63,
+      "source": 292.0,
+      "camera_location": [
+        -296.0009765625,
+        -136.0014190673828,
+        88.74214935302734
+      ],
+      "camera": {},
+      "ndc": {
+        "in_frame": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 64,
+      "source": 293.0,
+      "camera_location": [
+        -296.0010070800781,
+        -136.00155639648438,
+        88.74323272705078
+      ],
+      "camera": {},
+      "ndc": {
+        "in_frame": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 65,
+      "source": 294.0,
+      "camera_location": [
+        -296.0014343261719,
+        -136.0011444091797,
+        88.74423217773438
+      ],
+      "camera": {},
+      "ndc": {
+        "in_frame": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 66,
+      "source": 295.0,
+      "camera_location": [
+        -296.0009765625,
+        -136.001220703125,
+        88.74514770507812
+      ],
+      "camera": {},
+      "ndc": {
+        "in_frame": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 67,
+      "source": 296.0,
+      "camera_location": [
+        -295.9996032714844,
+        -136.00308227539062,
+        88.7459487915039
+      ],
+      "camera": {},
+      "ndc": {
+        "in_frame": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 68,
+      "source": 297.0,
+      "camera_location": [
+        -295.9998474121094,
+        -136.00572204589844,
+        88.74662017822266
+      ],
+      "camera": {},
+      "ndc": {
+        "in_frame": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 69,
+      "source": 298.0,
+      "camera_location": [
+        -296.0028381347656,
+        -136.0069122314453,
+        88.7471694946289
+      ],
+      "camera": {},
+      "ndc": {
+        "in_frame": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 70,
+      "source": 299.0,
+      "camera_location": [
+        -296.0063171386719,
+        -136.00636291503906,
+        88.7475814819336
+      ],
+      "camera": {},
+      "ndc": {
+        "in_frame": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 71,
+      "source": 300.0,
+      "camera_location": [
+        -296.0078125,
+        -136.005615234375,
+        88.74785614013672
+      ],
+      "camera": {},
+      "ndc": {
+        "in_frame": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 72,
+      "source": 301.0,
+      "camera_location": [
+        -296.0079345703125,
+        -136.00521850585938,
+        88.74798583984375
+      ],
+      "camera": {},
+      "ndc": {
+        "in_frame": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 73,
+      "source": 302.0,
+      "camera_location": [
+        -296.0081481933594,
+        -136.00437927246094,
+        88.74797058105469
+      ],
+      "camera": {},
+      "ndc": {
+        "in_frame": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 74,
+      "source": 303.0,
+      "camera_location": [
+        -296.0080871582031,
+        -136.00318908691406,
+        88.74781036376953
+      ],
+      "camera": {},
+      "ndc": {
+        "in_frame": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 75,
+      "source": 304.0,
+      "camera_location": [
+        -296.0068359375,
+        -136.0028076171875,
+        88.74751281738281
+      ],
+      "camera": {},
+      "ndc": {
+        "in_frame": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 76,
+      "source": 305.0,
+      "camera_location": [
+        -296.0057678222656,
+        -136.00302124023438,
+        88.7470703125
+      ],
+      "camera": {},
+      "ndc": {
+        "in_frame": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 77,
+      "source": 306.0,
+      "camera_location": [
+        -296.00628662109375,
+        -136.0020294189453,
+        88.74649810791016
+      ],
+      "camera": {},
+      "ndc": {
+        "in_frame": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 78,
+      "source": 307.0,
+      "camera_location": [
+        -296.00689697265625,
+        -135.99945068359375,
+        88.74579620361328
+      ],
+      "camera": {},
+      "ndc": {
+        "in_frame": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 79,
+      "source": 308.0,
+      "camera_location": [
+        -296.00506591796875,
+        -135.99720764160156,
+        88.7449722290039
+      ],
+      "camera": {},
+      "ndc": {
+        "in_frame": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 80,
+      "source": 309.0,
+      "camera_location": [
+        -296.00140380859375,
+        -135.99671936035156,
+        88.7440414428711
+      ],
+      "camera": {},
+      "ndc": {
+        "in_frame": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 81,
+      "source": 310.0,
+      "camera_location": [
+        -295.9986572265625,
+        -135.99713134765625,
+        88.7430191040039
+      ],
+      "camera": {},
+      "ndc": {
+        "in_frame": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 82,
+      "source": 311.0,
+      "camera_location": [
+        -295.9976501464844,
+        -135.9973907470703,
+        88.74190521240234
+      ],
+      "camera": {},
+      "ndc": {
+        "in_frame": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 83,
+      "source": 312.0,
+      "camera_location": [
+        -295.9971008300781,
+        -135.9979248046875,
+        88.74072265625
+      ],
+      "camera": {},
+      "ndc": {
+        "in_frame": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 84,
+      "source": 313.0,
+      "camera_location": [
+        -295.9967956542969,
+        -135.9989776611328,
+        88.73948669433594
+      ],
+      "camera": {},
+      "ndc": {
+        "in_frame": true,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 85,
+      "source": 314.0,
+      "camera_location": [
+        -295.99786376953125,
+        -135.9992218017578,
+        88.73820495605469
+      ],
+      "camera": {},
+      "ndc": {
+        "in_frame": false,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 86,
+      "source": 315.0,
+      "camera_location": [
+        -295.9995422363281,
+        -135.99786376953125,
+        88.73690032958984
+      ],
+      "camera": {},
+      "ndc": {
+        "in_frame": false,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 87,
+      "source": 316.0,
+      "camera_location": [
+        -295.9993896484375,
+        -135.9963836669922,
+        88.73558044433594
+      ],
+      "camera": {},
+      "ndc": {
+        "in_frame": false,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 88,
+      "source": 317.0,
+      "camera_location": [
+        -295.99725341796875,
+        -135.9964599609375,
+        88.73426055908203
+      ],
+      "camera": {},
+      "ndc": {
+        "in_frame": false,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 89,
+      "source": 318.0,
+      "camera_location": [
+        -295.99578857421875,
+        -135.99740600585938,
+        88.73297119140625
+      ],
+      "camera": {},
+      "ndc": {
+        "in_frame": false,
+        "occluder": null
+      }
+    },
+    {
+      "frame": 90,
+      "source": 319.0,
+      "camera_location": [
+        -295.9964294433594,
+        -135.99746704101562,
+        88.7317123413086
+      ],
+      "camera": {},
+      "ndc": {
+        "in_frame": false,
+        "occluder": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+*.py -text
+*.csv -text
+*.json -text
+*.npz -text -diff -merge

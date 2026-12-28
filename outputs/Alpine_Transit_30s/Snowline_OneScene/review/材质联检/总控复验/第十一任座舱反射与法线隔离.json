@@ -1,0 +1,1269 @@
+{
+  "frame": 474,
+  "sun_elevation": 9.999995843942475,
+  "sun_azimuth": 14.999982149843778,
+  "diameter_deg": 0.81,
+  "grid_n": 45,
+  "first_kind_counts": [
+    3,
+    3,
+    39
+  ],
+  "behind_kind_counts": [
+    12,
+    14,
+    19
+  ],
+  "opaque": {
+    "n": 3,
+    "sun_same_side": 1,
+    "above_horizon": 2,
+    "depth": [
+      0.6614286,
+      0.677859,
+      0.7435806,
+      0.8612936,
+      0.8907219
+    ],
+    "cos_v": [
+      0.3603411,
+      0.4519449,
+      0.8183605,
+      0.8912822,
+      0.9095126
+    ],
+    "sun_gap_deg": [
+      41.4514546,
+      43.9510465,
+      53.9494139,
+      130.1225819,
+      149.165874
+    ],
+    "sun_tilt_lower_deg": [
+      20.5232273,
+      21.7730232,
+      26.772207,
+      64.858791,
+      74.380437
+    ],
+    "next_consistent": 3,
+    "next_distance": [
+      0.0023501,
+      0.0081253,
+      0.0312265,
+      0.0731521,
+      0.0836335
+    ],
+    "tilt_possible": {
+      "0": 0,
+      "0.25": 0,
+      "0.5": 0,
+      "1": 0,
+      "2": 0,
+      "5": 0
+    },
+    "side_ambiguous": {
+      "0": 0,
+      "0.25": 0,
+      "0.5": 0,
+      "1": 0,
+      "2": 0,
+      "5": 0
+    }
+  },
+  "glass_proxy": {
+    "n": 39,
+    "sun_same_side": 36,
+    "above_horizon": 0,
+    "depth": [
+      0.3243051,
+      0.3577968,
+      0.5509592,
+      1.0170433,
+      1.8376165
+    ],
+    "cos_v": [
+      0.3126975,
+      0.4024106,
+      0.6815856,
+      0.862166,
+      0.8891948
+    ],
+    "sun_gap_deg": [
+      32.8103089,
+      35.6782985,
+      62.955513,
+      88.4717304,
+      95.4481527
+    ],
+    "sun_tilt_lower_deg": [
+      16.2026545,
+      17.6366493,
+      31.2752565,
+      44.0333652,
+      47.5215764
+    ],
+    "next_consistent": 39,
+    "next_distance": [
+      0.0482941,
+      16.7141047,
+      37.6738935,
+      395.6802257,
+      4991.2289359
+    ],
+    "tilt_possible": {
+      "0": 0,
+      "0.25": 0,
+      "0.5": 0,
+      "1": 0,
+      "2": 0,
+      "5": 0
+    },
+    "side_ambiguous": {
+      "0": 0,
+      "0.25": 1,
+      "0.5": 1,
+      "1": 2,
+      "2": 3,
+      "5": 6
+    }
+  },
+  "rear": {
+    "n": 39,
+    "sun_same_side": 36,
+    "above_horizon": 0,
+    "depth": [
+      0.3243051,
+      0.3577968,
+      0.5509592,
+      1.0170433,
+      1.8376165
+    ],
+    "cos_v": [
+      0.3126975,
+      0.4024106,
+      0.6815856,
+      0.862166,
+      0.8891948
+    ],
+    "sun_gap_deg": [
+      32.8103089,
+      35.6782985,
+      62.955513,
+      88.4717304,
+      95.4481527
+    ],
+    "sun_tilt_lower_deg": [
+      16.2026545,
+      17.6366493,
+      31.2752565,
+      44.0333652,
+      47.5215764
+    ],
+    "next_consistent": 39,
+    "next_distance": [
+      0.0482941,
+      16.7141047,
+      37.6738935,
+      395.6802257,
+      4991.2289359
+    ],
+    "tilt_possible": {
+      "0": 0,
+      "0.25": 0,
+      "0.5": 0,
+      "1": 0,
+      "2": 0,
+      "5": 0
+    },
+    "side_ambiguous": {
+      "0": 0,
+      "0.25": 1,
+      "0.5": 1,
+      "1": 2,
+      "2": 3,
+      "5": 6
+    }
+  },
+  "fresnel": [
+    {
+      "ior": 1.45,
+      "single": [
+        0.0346528,
+        0.035238,
+        0.0457721,
+        0.1218272,
+        0.1857511
+      ],
+      "flat_parallel_plate": [
+        0.0669843,
+        0.0680771,
+        0.0875374,
+        0.2171857,
+        0.3133053
+      ]
+    },
+    {
+      "ior": 1.5,
+      "single": [
+        0.0409936,
+        0.0416247,
+        0.0528256,
+        0.1311883,
+        0.1957509
+      ],
+      "flat_parallel_plate": [
+        0.0787586,
+        0.0799226,
+        0.1003501,
+        0.2319392,
+        0.3274108
+      ]
+    },
+    {
+      "ior": 1.52,
+      "single": [
+        0.0436009,
+        0.0442481,
+        0.0556769,
+        0.1347456,
+        0.1994443
+      ],
+      "flat_parallel_plate": [
+        0.0835586,
+        0.0847464,
+        0.1054809,
+        0.2374818,
+        0.3325611
+      ]
+    }
+  ],
+  "ggx": [
+    {
+      "roughness": 0.035,
+      "half_peak_deg": 0.0451722007256649,
+      "relative_peak": [
+        0.1089266806603873,
+        0.005338054996268143,
+        0.00037344670522569765,
+        2.4035632470890686e-05,
+        1.514256690245022e-06
+      ],
+      "offset_80pct_deg": 0.024113630487295885
+    },
+    {
+      "roughness": 0.07,
+      "half_peak_deg": 0.1806911173287002,
+      "relative_peak": [
+        0.7875062234092214,
+        0.3110843363135965,
+        0.05746329729260203,
+        0.005339219924344184,
+        0.000373742220440578
+      ],
+      "offset_80pct_deg": 0.09645565024747772
+    },
+    {
+      "roughness": 0.105,
+      "half_peak_deg": 0.4065775819832628,
+      "relative_peak": [
+        0.9517069126819904,
+        0.7475245017691661,
+        0.3780318015087441,
+        0.08137502500797165,
+        0.008235849983020273
+      ],
+      "offset_80pct_deg": 0.21703621499594952
+    },
+    {
+      "roughness": 0.13,
+      "half_peak_deg": 0.6232927690060259,
+      "relative_peak": [
+        0.9790113870882623,
+        0.8789503127281848,
+        0.6233789550102536,
+        0.23425108416714666,
+        0.03609872828266483
+      ],
+      "offset_80pct_deg": 0.3327188053218179
+    },
+    {
+      "roughness": 0.25,
+      "half_peak_deg": 2.3098423793561937,
+      "relative_peak": [
+        0.9984482609954406,
+        0.9903606339502926,
+        0.9622649460935118,
+        0.8610507952837427,
+        0.582197782805568
+      ],
+      "offset_80pct_deg": 1.2327913939310473
+    },
+    {
+      "roughness": 0.45,
+      "half_peak_deg": 7.647902586489652,
+      "relative_peak": [
+        0.9998575365015016,
+        0.9991101071061418,
+        0.9964476114513189,
+        0.9859043477906138,
+        0.9453763861517617
+      ],
+      "offset_80pct_deg": 4.073890129385811
+    },
+    {
+      "roughness": 0.7,
+      "half_peak_deg": 21.20880786977177,
+      "relative_peak": [
+        0.9999807184344193,
+        0.9998795000060813,
+        0.9995181398484355,
+        0.9980747936605141,
+        0.992334737056074
+      ],
+      "offset_80pct_deg": 11.13476811939423
+    }
+  ],
+  "rays": [
+    {
+      "grid": [
+        0,
+        0
+      ],
+      "back": true,
+      "depth": 0.9385984,
+      "cos_v": 0.4046104906214504,
+      "cos_s": -0.07896241378335193,
+      "glint_gap": 36.287210960769656,
+      "center_half": 50.316488018046996,
+      "tilt_floor": 17.941105480384827,
+      "sky_direction": false,
+      "sun_same_side": false,
+      "cos_abs_s": 0.07896241378335193,
+      "ray_z": -0.4179879488746019,
+      "next_distance": 186.98564834336239,
+      "lateral": 9.153187244407976e-06,
+      "next_agrees": true
+    },
+    {
+      "grid": [
+        1,
+        0
+      ],
+      "back": true,
+      "depth": 0.7488999,
+      "cos_v": 0.4592209417705641,
+      "cos_s": 0.020331382132679238,
+      "glint_gap": 35.41275548661907,
+      "center_half": 41.290966505900414,
+      "tilt_floor": 17.503877743309534,
+      "sky_direction": false,
+      "sun_same_side": true,
+      "cos_abs_s": 0.020331382132679238,
+      "ray_z": -0.3920568107807567,
+      "next_distance": 0.9900528359135453,
+      "lateral": 7.957344849718822e-05,
+      "next_agrees": true
+    },
+    {
+      "grid": [
+        2,
+        0
+      ],
+      "back": true,
+      "depth": 0.5897576,
+      "cos_v": 0.5348010652074031,
+      "cos_s": 0.09140167556103146,
+      "glint_gap": 38.103994300931156,
+      "center_half": 37.42374417825115,
+      "tilt_floor": 18.849497150465577,
+      "sky_direction": false,
+      "sun_same_side": true,
+      "cos_abs_s": 0.09140167556103146,
+      "ray_z": -0.4257788416687535,
+      "next_distance": 277.570368897297,
+      "lateral": 4.03038591317723e-05,
+      "next_agrees": true
+    },
+    {
+      "grid": [
+        3,
+        0
+      ],
+      "back": true,
+      "depth": 0.4780395,
+      "cos_v": 0.6432555970430966,
+      "cos_s": 0.1398102009631258,
+      "glint_gap": 43.66060560682206,
+      "center_half": 34.955905118994686,
+      "tilt_floor": 21.62780280341103,
+      "sky_direction": false,
+      "sun_same_side": true,
+      "cos_abs_s": 0.1398102009631258,
+      "ray_z": -0.47205501863828436,
+      "next_distance": 426.8204043453315,
+      "lateral": 3.9085220496304384e-05,
+      "next_agrees": true
+    },
+    {
+      "grid": [
+        4,
+        0
+      ],
+      "back": true,
+      "depth": 0.4041301,
+      "cos_v": 0.7442834943743278,
+      "cos_s": 0.1576096361844904,
+      "glint_gap": 53.15087816086497,
+      "center_half": 36.83530492493197,
+      "tilt_floor": 26.372939080432484,
+      "sky_direction": false,
+      "sun_same_side": true,
+      "cos_abs_s": 0.1576096361844904,
+      "ray_z": -0.5718166675257369,
+      "next_distance": 1119.0460740834656,
+      "lateral": 0.00010404417461105686,
+      "next_agrees": true
+    },
+    {
+      "grid": [
+        5,
+        0
+      ],
+      "back": true,
+      "depth": 0.3599165,
+      "cos_v": 0.8217926969417323,
+      "cos_s": 0.17210721474592597,
+      "glint_gap": 62.955513037575706,
+      "center_half": 39.44290031162478,
+      "tilt_floor": 31.275256518787852,
+      "sky_direction": false,
+      "sun_same_side": true,
+      "cos_abs_s": 0.17210721474592597,
+      "ray_z": -0.6551762424873298,
+      "next_distance": 4991.228935888364,
+      "lateral": 0.00020484365784117988,
+      "next_agrees": true
+    },
+    {
+      "grid": [
+        6,
+        0
+      ],
+      "back": true,
+      "depth": 0.3364411,
+      "cos_v": 0.8680557955640107,
+      "cos_s": 0.18413521370414254,
+      "glint_gap": 72.15855173791637,
+      "center_half": 42.343981539437294,
+      "tilt_floor": 35.876775868958184,
+      "sky_direction": false,
+      "sun_same_side": true,
+      "cos_abs_s": 0.18413521370414254,
+      "ray_z": -0.7150055227820357,
+      "next_distance": 1536.4651409394746,
+      "lateral": 8.583613121865497e-05,
+      "next_agrees": true
+    },
+    {
+      "grid": [
+        7,
+        0
+      ],
+      "back": true,
+      "depth": 0.3264253,
+      "cos_v": 0.8867560974075663,
+      "cos_s": 0.1930411433910445,
+      "glint_gap": 80.3049936528683,
+      "center_half": 45.195108812036395,
+      "tilt_floor": 39.94999682643415,
+      "sky_direction": false,
+      "sun_same_side": true,
+      "cos_abs_s": 0.1930411433910445,
+      "ray_z": -0.7524207661764897,
+      "next_distance": 101.73076029601829,
+      "lateral": 8.147709406156587e-05,
+      "next_agrees": true
+    },
+    {
+      "grid": [
+        8,
+        0
+      ],
+      "back": true,
+      "depth": 0.3243051,
+      "cos_v": 0.8891947717907015,
+      "cos_s": 0.2052311692398046,
+      "glint_gap": 86.55036493839967,
+      "center_half": 47.352809472476565,
+      "tilt_floor": 43.07268246919983,
+      "sky_direction": false,
+      "sun_same_side": true,
+      "cos_abs_s": 0.2052311692398046,
+      "ray_z": -0.7642996744397292,
+      "next_distance": 81.05418295494034,
+      "lateral": 3.5131881775163844e-05,
+      "next_agrees": true
+    },
+    {
+      "grid": [
+        0,
+        1
+      ],
+      "back": true,
+      "depth": 1.3013572,
+      "cos_v": 0.3463980832025978,
+      "cos_s": -0.08184066717529404,
+      "glint_gap": 35.7446843038558,
+      "center_half": 58.966892492751334,
+      "tilt_floor": 17.6698421519279,
+      "sky_direction": false,
+      "sun_same_side": false,
+      "cos_abs_s": 0.08184066717529404,
+      "ray_z": -0.4042640377306209,
+      "next_distance": 177.38451679806542,
+      "lateral": 3.09687327121975e-05,
+      "next_agrees": true
+    },
+    {
+      "grid": [
+        1,
+        1
+      ],
+      "back": true,
+      "depth": 0.9846881,
+      "cos_v": 0.3936112228579756,
+      "cos_s": 0.03720718637301138,
+      "glint_gap": 34.48279513061039,
+      "center_half": 47.71374965205437,
+      "tilt_floor": 17.038897565305195,
+      "sky_direction": false,
+      "sun_same_side": true,
+      "cos_abs_s": 0.03720718637301138,
+      "ray_z": -0.3813752740389672,
+      "next_distance": 203.94623851109327,
+      "lateral": 6.431702461662727e-05,
+      "next_agrees": true
+    },
+    {
+      "grid": [
+        2,
+        1
+      ],
+      "back": true,
+      "depth": 0.7348339,
+      "cos_v": 0.47955699939275886,
+      "cos_s": 0.11251737731382712,
+      "glint_gap": 37.519973144417534,
+      "center_half": 41.736945797958526,
+      "tilt_floor": 18.557486572208767,
+      "sky_direction": false,
+      "sun_same_side": true,
+      "cos_abs_s": 0.11251737731382712,
+      "ray_z": -0.41519714252815537,
+      "next_distance": 256.9241550880419,
+      "lateral": 1.5354798596706863e-05,
+      "next_agrees": true
+    },
+    {
+      "grid": [
+        3,
+        1
+      ],
+      "back": true,
+      "depth": 0.5674349,
+      "cos_v": 0.5840189734704306,
+      "cos_s": 0.15050708496519694,
+      "glint_gap": 44.9236158495502,
+      "center_half": 40.58634099271952,
+      "tilt_floor": 22.2593079247751,
+      "sky_direction": false,
+      "sun_same_side": true,
+      "cos_abs_s": 0.15050708496519694,
+      "ray_z": -0.5059480307445539,
+      "next_distance": 387.89518104285077,
+      "lateral": 9.613401859644284e-05,
+      "next_agrees": true
+    },
+    {
+      "grid": [
+        4,
+        1
+      ],
+      "back": true,
+      "depth": 0.4634761,
+      "cos_v": 0.686967870754917,
+      "cos_s": 0.18557302658604707,
+      "glint_gap": 53.37415330025408,
+      "center_half": 40.50193411024282,
+      "tilt_floor": 26.48457665012704,
+      "sky_direction": false,
+      "sun_same_side": true,
+      "cos_abs_s": 0.18557302658604707,
+      "ray_z": -0.5905751717566766,
+      "next_distance": 122.3591499456484,
+      "lateral": 3.030220856845108e-05,
+      "next_agrees": true
+    },
+    {
+      "grid": [
+        5,
+        1
+      ],
+      "back": true,
+      "depth": 0.4032072,
+      "cos_v": 0.7790529566972648,
+      "cos_s": 0.19518239866899562,
+      "glint_gap": 63.94251331901848,
+      "center_half": 42.203375314210405,
+      "tilt_floor": 31.76875665950924,
+      "sky_direction": false,
+      "sun_same_side": true,
+      "cos_abs_s": 0.19518239866899562,
+      "ray_z": -0.6643701624701748,
+      "next_distance": 31.386326502519374,
+      "lateral": 7.998973916472064e-05,
+      "next_agrees": true
+    },
+    {
+      "grid": [
+        6,
+        1
+      ],
+      "back": true,
+      "depth": 0.3722435,
+      "cos_v": 0.8349642614163351,
+      "cos_s": 0.20384986280427447,
+      "glint_gap": 73.68135037622372,
+      "center_half": 44.4672891641775,
+      "tilt_floor": 36.63817518811186,
+      "sky_direction": false,
+      "sun_same_side": true,
+      "cos_abs_s": 0.20384986280427447,
+      "ray_z": -0.7081983700292391,
+      "next_distance": 34.43964869921093,
+      "lateral": 0.00018650388931306132,
+      "next_agrees": true
+    },
+    {
+      "grid": [
+        7,
+        1
+      ],
+      "back": true,
+      "depth": 0.3585364,
+      "cos_v": 0.8614471209589964,
+      "cos_s": 0.21410273696417448,
+      "glint_gap": 81.67404436970617,
+      "center_half": 46.57503401320337,
+      "tilt_floor": 40.63452218485308,
+      "sky_direction": false,
+      "sun_same_side": true,
+      "cos_abs_s": 0.21410273696417448,
+      "ray_z": -0.7212282339396683,
+      "next_distance": 37.673893514528515,
+      "lateral": 4.3159482944761837e-05,
+      "next_agrees": true
+    },
+    {
+      "grid": [
+        8,
+        1
+      ],
+      "back": true,
+      "depth": 0.3548384,
+      "cos_v": 0.8650417435630635,
+      "cos_s": 0.2199291559416994,
+      "glint_gap": 88.51095922839237,
+      "center_half": 48.761715460260326,
+      "tilt_floor": 44.05297961419618,
+      "sky_direction": false,
+      "sun_same_side": true,
+      "cos_abs_s": 0.2199291559416994,
+      "ray_z": -0.7248859149192926,
+      "next_distance": 38.95822358235521,
+      "lateral": 2.4494876332393224e-05,
+      "next_agrees": true
+    },
+    {
+      "grid": [
+        0,
+        2
+      ],
+      "back": true,
+      "depth": 1.8376165,
+      "cos_v": 0.31269754459850274,
+      "cos_s": -0.008964748360078458,
+      "glint_gap": 33.14314802070344,
+      "center_half": 57.187910212419915,
+      "tilt_floor": 16.36907401035172,
+      "sky_direction": false,
+      "sun_same_side": false,
+      "cos_abs_s": 0.008964748360078458,
+      "ray_z": -0.3307229188083383,
+      "next_distance": 172.55558171179928,
+      "lateral": 3.885584088728165e-05,
+      "next_agrees": true
+    },
+    {
+      "grid": [
+        1,
+        2
+      ],
+      "back": true,
+      "depth": 1.312608,
+      "cos_v": 0.35168380019384715,
+      "cos_s": 0.1045469226585691,
+      "glint_gap": 32.81030892017956,
+      "center_half": 48.068889690394826,
+      "tilt_floor": 16.20265446008978,
+      "sky_direction": false,
+      "sun_same_side": true,
+      "cos_abs_s": 0.1045469226585691,
+      "ray_z": -0.34081790094070524,
+      "next_distance": 197.4686700436869,
+      "lateral": 4.918207704495434e-05,
+      "next_agrees": true
+    },
+    {
+      "grid": [
+        2,
+        2
+      ],
+      "back": true,
+      "depth": 0.9319824,
+      "cos_v": 0.4341523147631862,
+      "cos_s": 0.14834929043086204,
+      "glint_gap": 38.525587535208004,
+      "center_half": 45.59321906657006,
+      "tilt_floor": 19.060293767604,
+      "sky_direction": false,
+      "sun_same_side": true,
+      "cos_abs_s": 0.14834929043086204,
+      "ray_z": -0.4240598236344103,
+      "next_distance": 246.88911992839232,
+      "lateral": 1.654837997360239e-05,
+      "next_agrees": true
+    },
+    {
+      "grid": [
+        3,
+        2
+      ],
+      "back": true,
+      "depth": 0.6946207,
+      "cos_v": 0.5527838638428528,
+      "cos_s": 0.1818799776334144,
+      "glint_gap": 45.83277085205422,
+      "center_half": 42.98717110236788,
+      "tilt_floor": 22.713885426027108,
+      "sky_direction": false,
+      "sun_same_side": true,
+      "cos_abs_s": 0.1818799776334144,
+      "ray_z": -0.49126020978878804,
+      "next_distance": 367.8654910629166,
+      "lateral": 3.414191842287875e-05,
+      "next_agrees": true
+    },
+    {
+      "grid": [
+        4,
+        2
+      ],
+      "back": true,
+      "depth": 0.5509592,
+      "cos_v": 0.6478441513330592,
+      "cos_s": 0.20317835583168048,
+      "glint_gap": 55.74759790870721,
+      "center_half": 44.0254190153872,
+      "tilt_floor": 27.671298954353606,
+      "sky_direction": false,
+      "sun_same_side": true,
+      "cos_abs_s": 0.20317835583168048,
+      "ray_z": -0.5990986486068499,
+      "next_distance": 21.544256934850416,
+      "lateral": 9.456491328083842e-05,
+      "next_agrees": true
+    },
+    {
+      "grid": [
+        5,
+        2
+      ],
+      "back": true,
+      "depth": 0.4691115,
+      "cos_v": 0.7178205422034554,
+      "cos_s": 0.21498320652815076,
+      "glint_gap": 66.57468566980897,
+      "center_half": 46.28844842786251,
+      "tilt_floor": 33.084842834904485,
+      "sky_direction": false,
+      "sun_same_side": true,
+      "cos_abs_s": 0.21498320652815076,
+      "ray_z": -0.699595607501484,
+      "next_distance": 19.610735641204215,
+      "lateral": 7.278449486294649e-06,
+      "next_agrees": true
+    },
+    {
+      "grid": [
+        6,
+        2
+      ],
+      "back": true,
+      "depth": 0.4261102,
+      "cos_v": 0.7833146677323537,
+      "cos_s": 0.22085367406900505,
+      "glint_gap": 76.17324979294372,
+      "center_half": 47.55644774803633,
+      "tilt_floor": 37.88412489647186,
+      "sky_direction": false,
+      "sun_same_side": true,
+      "cos_abs_s": 0.22085367406900505,
+      "ray_z": -0.7216119067114932,
+      "next_distance": 19.726342550515408,
+      "lateral": 1.0512955856087354e-05,
+      "next_agrees": true
+    },
+    {
+      "grid": [
+        7,
+        2
+      ],
+      "back": true,
+      "depth": 0.4060392,
+      "cos_v": 0.8176719718214372,
+      "cos_s": 0.22846156472827217,
+      "glint_gap": 84.05968824417913,
+      "center_half": 48.97628700106875,
+      "tilt_floor": 41.82734412208956,
+      "sky_direction": false,
+      "sun_same_side": true,
+      "cos_abs_s": 0.22846156472827217,
+      "ray_z": -0.7147952752557102,
+      "next_distance": 21.609598618631807,
+      "lateral": 3.538235068742789e-05,
+      "next_agrees": true
+    },
+    {
+      "grid": [
+        8,
+        2
+      ],
+      "back": true,
+      "depth": 0.3981576,
+      "cos_v": 0.796734225450314,
+      "cos_s": 0.22226872879624593,
+      "glint_gap": 92.47186835531431,
+      "center_half": 52.44250218986667,
+      "tilt_floor": 46.033434177657156,
+      "sky_direction": false,
+      "sun_same_side": true,
+      "cos_abs_s": 0.22226872879624593,
+      "ray_z": -0.7726082101363512,
+      "next_distance": 23.035293736185302,
+      "lateral": 1.9324396224627462e-05,
+      "next_agrees": true
+    },
+    {
+      "grid": [
+        0,
+        3
+      ],
+      "back": false,
+      "depth": 0.5769613,
+      "cos_v": 0.9306918548279548,
+      "cos_s": -0.5951227738494551,
+      "glint_gap": 108.29326963062871,
+      "center_half": 58.49092790695447,
+      "tilt_floor": 53.94413481531436,
+      "sky_direction": true,
+      "sun_same_side": false,
+      "cos_abs_s": 0.5951227738494551,
+      "ray_z": 0.8768657031235663,
+      "next_distance": 0.0019067318353179095,
+      "lateral": 2.151831789720801e-05,
+      "next_agrees": true
+    },
+    {
+      "grid": [
+        1,
+        3
+      ],
+      "back": false,
+      "depth": 0.6614286,
+      "cos_v": 0.3603410645558961,
+      "cos_s": -0.1717452694155569,
+      "glint_gap": 53.949413922299314,
+      "center_half": 75.60444998127758,
+      "tilt_floor": 26.772206961149656,
+      "sky_direction": true,
+      "sun_same_side": false,
+      "cos_abs_s": 0.1717452694155569,
+      "ray_z": 0.08693326592102402,
+      "next_distance": 0.031226454727533992,
+      "lateral": 1.3894147613254659e-05,
+      "next_agrees": true,
+      "disk": {
+        "below": 37
+      },
+      "sky": {
+        "clear": 24,
+        "mixture": 1,
+        "ground": 4,
+        "opaque": 3
+      },
+      "normal_offset_stable": true
+    },
+    {
+      "grid": [
+        2,
+        3
+      ],
+      "back": true,
+      "depth": 1.1464639,
+      "cos_v": 0.4418480672496836,
+      "cos_s": 0.19199013493400136,
+      "glint_gap": 40.1638266963954,
+      "center_half": 45.26190257287064,
+      "tilt_floor": 19.879413348197698,
+      "sky_direction": false,
+      "sun_same_side": true,
+      "cos_abs_s": 0.19199013493400136,
+      "ray_z": -0.3915163972054281,
+      "next_distance": 247.55620590157727,
+      "lateral": 1.0840639094239272e-05,
+      "next_agrees": true
+    },
+    {
+      "grid": [
+        3,
+        3
+      ],
+      "back": true,
+      "depth": 0.8505861,
+      "cos_v": 0.5340357782908275,
+      "cos_s": 0.20092658848219042,
+      "glint_gap": 49.44769550713209,
+      "center_half": 46.23327981526086,
+      "tilt_floor": 24.521347753566044,
+      "sky_direction": false,
+      "sun_same_side": true,
+      "cos_abs_s": 0.20092658848219042,
+      "ray_z": -0.49993074803880155,
+      "next_distance": 0.4655443562772598,
+      "lateral": 3.357204506471698e-05,
+      "next_agrees": true
+    },
+    {
+      "grid": [
+        4,
+        3
+      ],
+      "back": true,
+      "depth": 0.668988,
+      "cos_v": 0.5978814728372128,
+      "cos_s": 0.23082580604833217,
+      "glint_gap": 58.759796643020174,
+      "center_half": 47.67545010247925,
+      "tilt_floor": 29.177398321510086,
+      "sky_direction": false,
+      "sun_same_side": true,
+      "cos_abs_s": 0.23082580604833217,
+      "ray_z": -0.6215135185223101,
+      "next_distance": 19.72688463394654,
+      "lateral": 1.9010364383991604e-05,
+      "next_agrees": true
+    },
+    {
+      "grid": [
+        5,
+        3
+      ],
+      "back": true,
+      "depth": 0.5606929,
+      "cos_v": 0.6738161867040198,
+      "cos_s": 0.24014384456945803,
+      "glint_gap": 68.77258094214335,
+      "center_half": 48.771754040199696,
+      "tilt_floor": 34.183790471071674,
+      "sky_direction": false,
+      "sun_same_side": true,
+      "cos_abs_s": 0.24014384456945803,
+      "ray_z": -0.6892166797451291,
+      "next_distance": 17.3317585363134,
+      "lateral": 1.4257445040187803e-05,
+      "next_agrees": true
+    },
+    {
+      "grid": [
+        6,
+        3
+      ],
+      "back": true,
+      "depth": 0.5020788,
+      "cos_v": 0.7184791381436704,
+      "cos_s": 0.23595331664027938,
+      "glint_gap": 79.10920155268724,
+      "center_half": 51.001354269161475,
+      "tilt_floor": 39.35210077634362,
+      "sky_direction": false,
+      "sun_same_side": true,
+      "cos_abs_s": 0.23595331664027938,
+      "ray_z": -0.7415457868536001,
+      "next_distance": 16.377962302029385,
+      "lateral": 4.671539493141312e-05,
+      "next_agrees": true
+    },
+    {
+      "grid": [
+        7,
+        3
+      ],
+      "back": true,
+      "depth": 0.4713963,
+      "cos_v": 0.7601611005445751,
+      "cos_s": 0.244085384842048,
+      "glint_gap": 86.31428206420519,
+      "center_half": 51.5973844427419,
+      "tilt_floor": 42.95464103210259,
+      "sky_direction": false,
+      "sun_same_side": true,
+      "cos_abs_s": 0.244085384842048,
+      "ray_z": -0.7204404856462187,
+      "next_distance": 16.798140280994623,
+      "lateral": 7.03817859754738e-05,
+      "next_agrees": true
+    },
+    {
+      "grid": [
+        8,
+        3
+      ],
+      "back": true,
+      "depth": 0.456348,
+      "cos_v": 0.7499141961067008,
+      "cos_s": 0.23499730016756074,
+      "glint_gap": 94.38803471133716,
+      "center_half": 54.366311009313264,
+      "tilt_floor": 46.99151735566858,
+      "sky_direction": false,
+      "sun_same_side": true,
+      "cos_abs_s": 0.23499730016756074,
+      "ray_z": -0.7529171234853078,
+      "next_distance": 17.792946800790517,
+      "lateral": 4.460192940234993e-05,
+      "next_agrees": true
+    },
+    {
+      "grid": [
+        0,
+        4
+      ],
+      "back": false,
+      "depth": 0.7376883,
+      "cos_v": 0.8846299252978197,
+      "cos_s": -0.9552783394629019,
+      "glint_gap": 164.41562841489184,
+      "center_half": 95.48545487539951,
+      "tilt_floor": 82.00531420744592,
+      "sky_direction": false,
+      "sun_same_side": false,
+      "cos_abs_s": 0.9552783394629019,
+      "ray_z": -0.2980119814244846,
+      "next_distance": 0.003580894677289217,
+      "lateral": 1.7238348240803453e-05,
+      "next_agrees": true
+    },
+    {
+      "grid": [
+        1,
+        4
+      ],
+      "back": false,
+      "depth": 0.7435806,
+      "cos_v": 0.9095126066007154,
+      "cos_s": -0.823208693367328,
+      "glint_gap": 149.1658739524519,
+      "center_half": 84.17222334021902,
+      "tilt_floor": 74.38043697622595,
+      "sky_direction": false,
+      "sun_same_side": false,
+      "cos_abs_s": 0.823208693367328,
+      "ray_z": -0.2074796392391473,
+      "next_distance": 0.0023500715172044325,
+      "lateral": 7.381920000528008e-05,
+      "next_agrees": true,
+      "disk": {
+        "below": 37
+      },
+      "sky": {
+        "opaque": 5,
+        "ground": 13,
+        "clear": 11,
+        "mixture": 1,
+        "unknown": 2
+      },
+      "normal_offset_stable": true
+    },
+    {
+      "grid": [
+        2,
+        4
+      ],
+      "back": false,
+      "depth": 0.7631861,
+      "cos_v": 0.7682553904851306,
+      "cos_s": 0.0760011262439995,
+      "glint_gap": 50.59275040487846,
+      "center_half": 30.692140088313348,
+      "tilt_floor": 25.09387520243923,
+      "sky_direction": true,
+      "sun_same_side": true,
+      "cos_abs_s": 0.0760011262439995,
+      "ray_z": 0.4147066143215472,
+      "next_distance": 0.047485866415197454,
+      "lateral": 0.00010837496244845617,
+      "next_agrees": false
+    },
+    {
+      "grid": [
+        3,
+        4
+      ],
+      "back": false,
+      "depth": 0.8907219,
+      "cos_v": 0.8183604808712138,
+      "cos_s": 0.23646720478394095,
+      "glint_gap": 41.451454612278134,
+      "center_half": 20.90700142465222,
+      "tilt_floor": 20.523227306139066,
+      "sky_direction": true,
+      "sun_same_side": true,
+      "cos_abs_s": 0.23646720478394095,
+      "ray_z": 0.6361942240438196,
+      "next_distance": 0.08363352136953091,
+      "lateral": 4.469667029923634e-05,
+      "next_agrees": true,
+      "disk": {
+        "opaque": 37
+      },
+      "sky": {
+        "opaque": 13,
+        "clear": 14,
+        "unknown": 3,
+        "ground": 2
+      },
+      "normal_offset_stable": true
+    },
+    {
+      "grid": [
+        4,
+        4
+      ],
+      "back": true,
+      "depth": 0.8088381,
+      "cos_v": 0.5829000829008414,
+      "cos_s": 0.2583626469436527,
+      "glint_gap": 61.2192705179261,
+      "center_half": 48.92701436544516,
+      "tilt_floor": 30.40713525896305,
+      "sky_direction": false,
+      "sun_same_side": true,
+      "cos_abs_s": 0.2583626469436527,
+      "ray_z": -0.5873589303801083,
+      "next_distance": 0.04829406519099089,
+      "lateral": 1.929118245451171e-05,
+      "next_agrees": true
+    },
+    {
+      "grid": [
+        5,
+        4
+      ],
+      "back": true,
+      "depth": 0.6762958,
+      "cos_v": 0.6327382969225371,
+      "cos_s": 0.2614657229879204,
+      "glint_gap": 71.2403115338774,
+      "center_half": 50.99528171383231,
+      "tilt_floor": 35.4176557669387,
+      "sky_direction": false,
+      "sun_same_side": true,
+      "cos_abs_s": 0.2614657229879204,
+      "ray_z": -0.6734065688310668,
+      "next_distance": 18.85358765705198,
+      "lateral": 2.576652312455027e-05,
+      "next_agrees": true
+    },
+    {
+      "grid": [
+        6,
+        4
+      ],
+      "back": true,
+      "depth": 0.5988926,
+      "cos_v": 0.6815856219998002,
+      "cos_s": 0.2592001051676742,
+      "glint_gap": 80.27253290609102,
+      "center_half": 52.318760604769665,
+      "tilt_floor": 39.93376645304551,
+      "sky_direction": false,
+      "sun_same_side": true,
+      "cos_abs_s": 0.2592001051676742,
+      "ray_z": -0.6998667407973848,
+      "next_distance": 17.54938403495969,
+      "lateral": 3.9688251118461397e-05,
+      "next_agrees": true
+    },
+    {
+      "grid": [
+        7,
+        4
+      ],
+      "back": true,
+      "depth": 0.5550138,
+      "cos_v": 0.7020613266268314,
+      "cos_s": 0.2552067648692341,
+      "glint_gap": 88.4619231482021,
+      "center_half": 54.083333979092785,
+      "tilt_floor": 44.02846157410105,
+      "sky_direction": false,
+      "sun_same_side": true,
+      "cos_abs_s": 0.2552067648692341,
+      "ray_z": -0.7190795677699586,
+      "next_distance": 17.46539460622008,
+      "lateral": 6.602706667267397e-05,
+      "next_agrees": true
+    },
+    {
+      "grid": [
+        8,
+        4
+      ],
+      "back": true,
+      "depth": 0.5300688,
+      "cos_v": 0.7015624380021598,
+      "cos_s": 0.2515269346940281,
+      "glint_gap": 95.44815274194279,
+      "center_half": 55.93831466614721,
+      "tilt_floor": 47.521576370971395,
+      "sky_direction": false,
+      "sun_same_side": true,
+      "cos_abs_s": 0.2515269346940281,
+      "ray_z": -0.7356293163532934,
+      "next_distance": 17.916994944370913,
+      "lateral": 5.496649825825129e-05,
+      "next_agrees": true
+    }
+  ],
+  "interpretation": [
+    "分位为最小、十分位、中位、九十分位、最大。每点等权，不推为逐像素覆盖率。",
+    "背面与未决材质保持不确定。下一层只检查几何共线，不穿透代替实际着色。",
+    "只分析几何反射方向与遮挡。入射方向、表面偏向和天空朝向都不能替代实际出射亮度。",
+    "折射率为假设扫描，平行板忽略吸收。粗糙度响应只取各向同性微表面分布项，偏转上界以峰值保留八成为敏感度参考，不作为项目准入。",
+    "未更改太阳、天空、法线、灯或场景。"
+  ],
+  "source": "0696bbdf3921e970df1aec7abe16ba1d458057d9604b05acf005979322c4514c",
+  "verification": "ecf539f726c324d421ba5d5d1453b15d85460e876abc0432c2872ec56ba75b72"
+}
