@@ -1,0 +1,198 @@
+[
+  {
+    "scene": "01   Atlas B   /   雪线夜航",
+    "file": "atlas/Atlas_B_雪线夜航.blend",
+    "source": "Atlas B   /   AX 218    ·    雪线夜航",
+    "camera": "04   /   夜航",
+    "objects": 907,
+    "frames": [
+      1,
+      1,
+      250,
+      24
+    ],
+    "images": 2
+  },
+  {
+    "scene": "02   F-22   /   机身外观",
+    "file": "f22/MX_f22_raptor_pbr.blend",
+    "source": "MX-22  |  Polar flight • scheme C",
+    "camera": "01_f22_pbr_front_34",
+    "objects": 1161,
+    "frames": [
+      1,
+      1,
+      5,
+      24
+    ],
+    "images": 1
+  },
+  {
+    "scene": "03   F-22   /   磨砂座舱",
+    "file": "f22/D_磨砂座舱与凸透镜.blend",
+    "source": "D1 / 磨砂座舱与旧皮革",
+    "camera": "14 / 原眼位 · 短暂低头",
+    "objects": 2598,
+    "frames": [
+      241,
+      1917,
+      2082,
+      30
+    ],
+    "images": 70
+  },
+  {
+    "scene": "04   F-22   /   折射检视",
+    "file": "f22/D_磨砂座舱与凸透镜.blend",
+    "source": "D2 / 凸镜折射检视",
+    "camera": "29 / 凸镜检视",
+    "objects": 2603,
+    "frames": [
+      241,
+      1917,
+      2082,
+      30
+    ],
+    "images": 70
+  },
+  {
+    "scene": "05   履带双车   /   日景",
+    "file": "tracked/Tracked_Pair_PBR.blend",
+    "source": "01  日景  /  Day",
+    "camera": "Overview",
+    "objects": 120,
+    "frames": [
+      1,
+      1,
+      250,
+      24
+    ],
+    "images": 12
+  },
+  {
+    "scene": "06   履带双车   /   暗场",
+    "file": "tracked/Tracked_Pair_PBR.blend",
+    "source": "02  暗场  /  Night",
+    "camera": "Night.Overview",
+    "objects": 120,
+    "frames": [
+      1,
+      1,
+      250,
+      24
+    ],
+    "images": 12
+  },
+  {
+    "scene": "07   雪线车队   /   薄雪",
+    "file": "convoy/Snowline_Surface.blend",
+    "source": "雪线车队  /  S03    ·    Snowfall",
+    "camera": "Survey camera",
+    "objects": 269,
+    "frames": [
+      1,
+      1,
+      180,
+      30
+    ],
+    "images": 22
+  },
+  {
+    "scene": "08   S01   /   装备风动 V06",
+    "file": "explorer/S01_Explorer_Storm_V06.blend",
+    "source": "巨构 | S01 • V06 / 装备风动",
+    "camera": "M | Wind • full kit",
+    "objects": 459,
+    "frames": [
+      1,
+      180,
+      180,
+      30
+    ],
+    "images": 6
+  },
+  {
+    "scene": "09   BR   /   26 米桥面与吊索",
+    "file": "bridge/01_桥面护栏与吊索.blend",
+    "source": "雪线巨拱  /  西跨 · 失修桥段 01",
+    "camera": "01_护栏",
+    "objects": 27,
+    "frames": [
+      1,
+      1,
+      7,
+      24
+    ],
+    "images": 7
+  },
+  {
+    "scene": "10   TW   /   十字口四向墙体",
+    "file": "bridge/02_十字口四向墙体.blend",
+    "source": "雪线巨拱  /  十字口 · 四向洞壁",
+    "camera": "08_东口出桥",
+    "objects": 226,
+    "frames": [
+      1,
+      1,
+      9,
+      24
+    ],
+    "images": 15
+  },
+  {
+    "scene": "11   AV   /   塔脚与主索支承",
+    "file": "bridge/03_鸟瞰包边与主索支承.blend",
+    "source": "雪线巨拱  /  包边与索座 · 原位鸟瞰",
+    "camera": "18_塔脚包边",
+    "objects": 31446,
+    "frames": [
+      1,
+      2,
+      5,
+      24
+    ],
+    "images": 17
+  },
+  {
+    "scene": "12   Kestrel   /   双发穿梭机",
+    "file": "studies/Kestrel_clay.blend",
+    "source": "Scene",
+    "camera": "View.1",
+    "objects": 83,
+    "frames": [
+      1,
+      1,
+      4,
+      24
+    ],
+    "images": 0
+  },
+  {
+    "scene": "13   Tern   /   长翼测绘机",
+    "file": "studies/Tern_clay.blend",
+    "source": "Scene",
+    "camera": "View.1",
+    "objects": 32,
+    "frames": [
+      1,
+      1,
+      4,
+      24
+    ],
+    "images": 0
+  },
+  {
+    "scene": "14   Pika   /   四旋翼检修机",
+    "file": "studies/Pika_clay.blend",
+    "source": "Scene",
+    "camera": "View.1",
+    "objects": 101,
+    "frames": [
+      1,
+      1,
+      4,
+      24
+    ],
+    "images": 0
+  }
+]

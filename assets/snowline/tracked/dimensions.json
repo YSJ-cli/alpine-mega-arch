@@ -1,0 +1,58 @@
+[
+  {
+    "vehicle": "01   履带吊车   /   SALVAGE-04",
+    "file": "SALVAGE-04",
+    "objects": 60,
+    "triangles": 217892,
+    "bounds": [
+      [
+        -0.21700000762939453,
+        -2.19852352142334,
+        0.0
+      ],
+      [
+        8.614999771118164,
+        2.19852352142334,
+        5.216288089752197
+      ]
+    ],
+    "dimensions": [
+      8.832,
+      4.397,
+      5.216
+    ],
+    "links_each_side": 88,
+    "road_wheels_each_side": 8,
+    "base_triangles": 207180,
+    "lights": 8,
+    "textured_meshes": 46
+  },
+  {
+    "vehicle": "02   极地探测车   /   EXPLORER-07",
+    "file": "EXPLORER-07",
+    "objects": 55,
+    "triangles": 172316,
+    "bounds": [
+      [
+        -0.17579150199890137,
+        -2.177185535430908,
+        0.0
+      ],
+      [
+        7.503000259399414,
+        2.1771857738494873,
+        5.296999931335449
+      ]
+    ],
+    "dimensions": [
+      7.679,
+      4.354,
+      5.297
+    ],
+    "links_each_side": 86,
+    "road_wheels_each_side": 6,
+    "base_triangles": 160964,
+    "lights": 8,
+    "textured_meshes": 40
+  }
+]
