@@ -1,0 +1,54 @@
+{
+  "归档相对目录": "outputs/Alpine_Transit_30s/Snowline_OneScene/02与06联合精修",
+  "主文件": "雪线巨拱_几何与贴图.blend",
+  "核验关联": {
+    "master_merge_product": "34aa0df14bda681b0609461a4e3e7f8de8a98d1e478ac7406a42c021002c07e0",
+    "reopen_sha256": "34aa0df14bda681b0609461a4e3e7f8de8a98d1e478ac7406a42c021002c07e0",
+    "after_merge_sha256": "34aa0df14bda681b0609461a4e3e7f8de8a98d1e478ac7406a42c021002c07e0",
+    "geometry02_source_sha256": "0d1bda1cc259dc6f2628decc055ad5db35b067af2a7e285ac9a68697f28803ff",
+    "geometry02_archived_sha256": "c1503db9e35eacd83314545efb2739a2616ba278763bf469366e759371217df7"
+  },
+  "文件": {
+    "geometry02.py": {
+      "bytes": 29833,
+      "sha256": "c1503db9e35eacd83314545efb2739a2616ba278763bf469366e759371217df7"
+    },
+    "images/A700.jpg": {
+      "bytes": 820374,
+      "sha256": "edd0894899ab579b97f62716acd4a32ea7cb68ddd80ac9c598e569befd903a22"
+    },
+    "images/A752.jpg": {
+      "bytes": 840986,
+      "sha256": "9d4ded7d66b8634b74b265067c77b4fca237185889e984f126e8b81a39c3c2c1"
+    },
+    "images/A778.jpg": {
+      "bytes": 834436,
+      "sha256": "e9210384437d8db7e5dd7d3b27e8aec41f125504bf75cdbd47e6d87dadee402f"
+    },
+    "images/W01.jpg": {
+      "bytes": 819686,
+      "sha256": "9ce71f601b3a29d046080d156aa07b0c886c953383bfc6ea9b8d8706052fe237"
+    },
+    "images/W02.jpg": {
+      "bytes": 830875,
+      "sha256": "633b8b6c00929a4fe9707b4a1e06fabae9438ebf4429f42609a91fcdc430d10b"
+    },
+    "images/W03.jpg": {
+      "bytes": 805651,
+      "sha256": "577dbc6aaa088f5d68d147576ab855f5ae02e2d07092d35e9869ff1381d01935"
+    },
+    "README.md": {
+      "bytes": 1231,
+      "sha256": "a0852979ac5d0503cd254a5f3385d542a0aeb273c9c935895ca77d7910b51540"
+    },
+    "两组审片.html": {
+      "bytes": 9294,
+      "sha256": "74dd33f8479e3035e19cff150d5f8ad3ae3e78370c30b36b2e3751610bda3b54"
+    },
+    "雪线巨拱_几何与贴图.blend": {
+      "bytes": 846609346,
+      "sha256": "34aa0df14bda681b0609461a4e3e7f8de8a98d1e478ac7406a42c021002c07e0",
+      "lfs": true
+    }
+  }
+}
