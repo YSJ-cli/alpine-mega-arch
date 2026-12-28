@@ -1,72 +1,102 @@
 <!doctype html>
-<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>雪线巨拱 · 独立美术资产</title>
-<style>
-*{box-sizing:border-box}html{background:#101518;color:#edf1f3;color-scheme:dark;font:15px/1.6 system-ui,"Microsoft YaHei",sans-serif}body{width:min(96%,1560px);margin:0 auto;padding:0 14px 18px}header,nav,footer,.bar,.line,.links{display:flex;align-items:center;gap:14px}header{height:82px;border-bottom:1px solid #394045}h1{font-size:22px;letter-spacing:.08em;margin:0}h2{font-size:21px;font-weight:550;margin:5px 0}small,.tag,output{font:12px/1.4 Consolas,monospace;letter-spacing:.08em;color:#acb9c0}.tag,output{color:#ffab68}a{color:#dce5e9;text-decoration:underline;text-underline-offset:4px;text-decoration-color:#67767d}header a{margin-left:auto;text-decoration:none;border:1px solid #62717a;padding:7px 15px;border-radius:4px}button{border:0;color:inherit;font:inherit;background:none;cursor:pointer;padding:0}button:hover,a:hover{color:#ffb475}button:focus-visible,a:focus-visible{outline:2px solid #ffac6c;outline-offset:3px}nav{gap:0;margin:10px 0 18px;overflow:auto}nav button{white-space:nowrap;padding:10px 25px 11px 1px;margin-right:16px;display:flex;align-items:center;gap:9px;border-bottom:2px solid transparent;color:#bac7ce}nav button[aria-pressed=true]{color:#fff;border-bottom-color:#ff994b}nav button[aria-pressed=true] small{color:#ffa965}main{display:grid;grid-template-columns:minmax(0,1fr) clamp(256px,23%,330px);gap:clamp(20px,2.4vw,46px)}figure{width:100%;margin:0;min-width:0}.stage{background:#080c0e;display:grid;place-items:center;height:min(65vh,51vw);overflow:hidden}.stage>*{display:block;width:100%;height:100%;min-height:0;object-fit:contain}.bar{padding:14px 0;justify-content:space-between}.bar a{font-size:13px}.line button{width:39px;height:34px;background:#20292e;border-radius:3px;font:19px system-ui}aside{padding:7px 0}p{font-size:14px;color:#adbbc2;line-height:1.8;margin:10px 0 18px}.links{gap:8px 18px;font-size:14px;flex-wrap:wrap}.grid{margin-top:22px;padding:19px 2px 5px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 12px;border-top:1px solid #384046;max-height:calc(65vh - 105px);overflow:auto}.grid button{font-size:12px;color:#a9b9c1;text-align:left;line-height:1.5}.grid button[aria-pressed=true]{color:#ffae6c}.grid img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;margin:0 0 6px}.grid button[aria-pressed=true] img{outline:2px solid #ffa55f}footer{justify-content:space-between;color:#87969c;font-size:12px;border-top:1px solid #323b40;padding:13px 0;margin-top:15px}[hidden]{display:none!important}
-@media(max-width:840px){body{padding:0 8px}header{height:64px;gap:9px}h1{font-size:17px}header small{display:none}header a{font-size:13px;padding:5px 9px}main{display:block}.stage{height:54vw}nav{margin:6px 0 12px}nav button{margin-right:13px;padding:9px 5px 9px 0;font-size:14px}.grid{grid-template-columns:repeat(3,minmax(0,1fr));max-height:none}.line{gap:7px}.bar{gap:7px}aside{border-top:1px solid #323b40;padding-top:12px}footer span:first-child{display:none}}
-nav{gap:clamp(10px,1.65vw,32px);flex-wrap:wrap;row-gap:0}nav button{margin:0;padding-right:4px}.grid{max-height:calc(65vh - 72px)}
-@media(max-width:840px){nav{display:grid;grid-template-columns:repeat(3,1fr);gap:0 6px}nav button{gap:5px;font-size:13px;padding:7px 0}nav small{font-size:10px}.grid{max-height:none}.bar strong{font-size:13px}}
-</style>
-<header><svg aria-hidden="true" width="44" height="31" viewBox="0 0 44 31" fill="none" stroke="#ffa565" stroke-width="2"><path d="M1 28Q22 -20 43 28 M4 28Q22 -12 40 28 M0 22H44 M12 13V22M22 8V22M32 13V22"/></svg><h1>雪线巨拱</h1><small>独立美术资产　/　2026.12.28</small><a href="Snowline_Catalog.blend" download>Blender 总览 ↓</a></header>
-<nav aria-label="资产组"></nav>
-<main><figure><div class="stage"><img id="photo" alt=""><video id="motion" hidden controls playsinline muted loop></video></div>
-<figcaption class="bar"><div class="line"><output></output><strong aria-live="polite"></strong></div><div class="line"><a target="_blank" id="full">原图</a><button id="prev" aria-label="上一张">←</button><button id="next" aria-label="下一张">→</button></div></figcaption></figure>
-<aside><div class="tag"></div><h2></h2><p></p><div class="links"></div><div class="grid" aria-label="预览列表"></div></aside></main>
-<footer><span>方向键切换画面　·　数字键切换前九组</span><span>请保留总览与各资产的相对路径　·　<a href="README.md">全部清单</a></span></footer>
-<script>
-const groups=[
- ['Atlas 运输机','AX 218   /   ATLAS B','雪线夜航','机头下方的双探照灯随飞机转动。切换日景查看哑光旧漆、补漆色差与融雪流痕。',
- [['独立工程','atlas/Atlas_B_雪线夜航.blend'],['涂装对照','atlas/Atlas_灯光与涂装.html']],
- [['夜航全景','atlas/C1_雪线夜航.jpg'],['机头探照灯','atlas/C2_双探照灯.jpg'],['尾部示廓灯','atlas/C3_尾部示廓灯.jpg'],['侧前方','atlas/C4_侧前方.jpg'],['旧化涂装','atlas/B1_旧涂装.jpg'],['机头近景','atlas/B2_旧机头.jpg'],['涵道细节','atlas/B3_旧涵道.jpg']]],
- ['F-22 猛禽','MX-22   /   RAPTOR','猛禽外观','保留原库极地涂装、翼尖灯和五个观察机位。机体与新版驾驶舱各自独立，可分镜使用。',
- [['整机外观','f22/MX_f22_raptor_pbr.blend']], [['左前方俯视','f22/MX-22.jpg']]],
- ['驾驶舱','D1 + D2   /   COCKPIT','驾驶舱与光学检视','D1 保留双手操纵和仪表联动。D2 用桥梁与标杆展示凸镜折射，检视背景只供比较。',
- [['D 版座舱','f22/D_磨砂座舱与凸透镜.blend']],
- [['驾驶员眼位','f22/D_座舱全景.jpg'],['镜片折射对比','f22/D_凸透镜切换对照.gif','f22/D_微凸折射.jpg'],['镜框与顶面','f22/D_镜框与顶面.jpg'],['手套与握把','f22/D_手套与握把.jpg'],['覆面与包边','f22/D_覆面与包边.jpg']]],
- ['履带双车','V02   /   TRACKED','吊车与极地探测车','两辆车共用日景和暗场。选中各自的根对象，可独立控制前照灯、尾灯、示廓灯和车顶工作灯。',
- [['双车工程','tracked/Tracked_Pair_PBR.blend'],['吊车 GLB','tracked/GLB/SALVAGE-04.glb'],['探测车 GLB','tracked/GLB/EXPLORER-07.glb']],
- [['双车总览','tracked/预览/Pair.jpg'],['暗场前灯','tracked/预览/Night_Front.jpg'],['暗场尾灯','tracked/预览/Night_Rear.jpg'],['履带吊车','tracked/预览/SALVAGE-04_hero.jpg'],['极地探测车','tracked/预览/EXPLORER-07_hero.jpg'],['吊车四视图','tracked/SALVAGE-04_四视图.jpg'],['探测车四视图','tracked/EXPLORER-07_四视图.jpg']]],
- ['轮式车队','V03   /   CONVOY','四车薄雪涂装','车身、货架和玻璃分别呈现薄雪、遮挡与雨刷扫痕。四车共享积雪量，灯光、雨刷和风动可单独调整。',
- [['车队工程','convoy/Snowline_Surface.blend'],['操作说明','convoy/使用说明.md']],
- [['四车总览','convoy/预览/车队总览.jpg'],['守望','convoy/预览/整车/01_Surv.jpg'],['开路','convoy/预览/整车/02_Salvage.jpg'],['极昼','convoy/预览/整车/03_Arctic.jpg'],['重载','convoy/预览/整车/04_Tanker.jpg'],['积雪近景','convoy/预览/积雪近景.jpg'],['雪量对比','convoy/预览/雪量对比.jpg'],['暮色灯光','convoy/预览/暮色灯光.jpg']]],
- ['探险者','V06   /   S01 EXPLORER','极地探险者','防寒服采用 B02 防撕裂布，围巾采用 B03 羊毛。新增背包装备风动，和围巾、帽毛共用 0–6 倍风速控制。',
- [['人物工程 V06','explorer/S01_Explorer_Storm_V06.blend'],['追加与风动说明','explorer/使用说明.md']],
- [['背影近景','explorer/01_Back.jpg'],['整身风动｜6 秒','explorer/S01_Storm_V06_6x.mp4','explorer/05_Motion.jpg'],['装备风动｜6 秒','explorer/S01_Gear_V06_6x.mp4','explorer/02_Gear.jpg'],['围巾调整对比','explorer/00_Scarf_Compare.jpg'],['背包装备','explorer/02_Gear.jpg'],['后颈与围巾','explorer/03_Nape.jpg'],['全身正背','explorer/04_Rear.jpg'],['风动机位','explorer/05_Motion.jpg'],['侧后全身','explorer/06_Full.jpg']]],
- ['桥体结构','BR   /   TW   /   AV','桥面、墙体与索塔','三个独立工程分别覆盖西跨 26 米样段、十字口四向洞壁及塔脚包边与主索支承。鸟瞰工程包含静态对位参照，全桥路网仍沿用原样。',
- [['桥体 21 机位审片','bridge/雪线巨拱_资产审片.html'],['取用与替换说明','bridge/资产说明.md'],['桥段','bridge/01_桥面护栏与吊索.blend'],['四向墙体','bridge/02_十字口四向墙体.blend'],['包边与支承','bridge/03_鸟瞰包边与主索支承.blend']],
- [['全桥鸟瞰','bridge/预览/17_全桥鸟瞰.jpg'],['桥段与车同框','bridge/预览/07_同框.jpg'],['车道积雪','bridge/预览/02_车道.jpg'],['上夹座','bridge/预览/03_上夹座.jpg'],['下锚座','bridge/预览/04_下锚座.jpg'],['北口洞壁','bridge/预览/09_北口逆拍.jpg'],['塔脚包边','bridge/预览/18_塔脚包边.jpg'],['索塔支承','bridge/预览/19_索塔支承.jpg'],['销端锁片','bridge/预览/21_销端锁片.jpg']]],
- ['飞行器白模','STUDIES   /   AIRCRAFT','原库飞行器','左上为 Kestrel，左下为 Tern，右下为 Pika。右上是早期 Atlas 白模，最新版本见第一组。',
- [['Kestrel','studies/Kestrel_clay.blend'],['Tern','studies/Tern_clay.blend'],['Pika','studies/Pika_clay.blend']], [['四机方案','studies/Flight_studies.jpg']]],
- ['片名字卡','V01 + V02   /   TITLES','六套字形方向','钢拱、宋体、黑体、极昼、重载、风痕均可离线试排。另有透明 4K 图层、可编辑矢量字标以及带许可说明的字体。',
- [['V01 试排','titles/V01/00_字卡试排.html'],['V02 试排','titles/V02/00_字卡试排.html'],['剪辑说明','titles/V02/排版与剪辑说明.md']],
- [['极昼 / 重载 / 风痕','titles/V02/01_上镜预览/00_极昼_重载_风痕.jpg'],['钢拱 / 宋体 / 黑体','titles/V01/01_上镜预览/00_钢拱_宋体_黑体.jpg'],['极昼 · 雪原','titles/V02/01_上镜预览/01_极昼_雪线巨拱_雪原.jpg'],['重载 · 车队','titles/V02/01_上镜预览/02_重载_雪线巨拱_车队.jpg'],['风痕 · 塔下','titles/V02/01_上镜预览/03_风痕_雪线巨拱_塔下.jpg']]],
- ['共用材质','A01–06   /   B01–04','共用材质底图','十张基础色图覆盖钢、漆面、橡胶、路面、织物与山岩。按材质编号浏览缩略图，可在贴图检查页对照接缝和参考尺寸。',
- [['贴图检查','materials/贴图检查.html']],
- [['材质总览','materials/十张总览.jpg'],...['A01 镀锌钢','A02 轧制钢','A03 铸钢','A04 缎面钢','A05 面漆','A06 橡胶','B01 路面','B02 防撕裂布','B03 羊毛','B04 片麻岩'].map(n=>[n,'materials/材质用图/'+n.slice(0,3)+'_BaseColor.jpg'])]],
-];
-const $=s=>document.querySelector(s), num=i=>String(i+1).padStart(2,'0');
-let group=0, index=0;
-function button(parent, label, click){const b=document.createElement('button');b.type='button';b.textContent=label;b.onclick=click;$(parent).append(b);return b}
-function select(parent,i){Array.from($(parent).children).forEach((b,n)=>b.setAttribute('aria-pressed',n===i))}
-function show(i){
- const slides=groups[group][5];index=(i+slides.length)%slides.length;
- const [label,src]=slides[index], video=src.endsWith('.mp4'), player=$('#motion'), photo=$('#photo');
- player.pause();player.hidden=!video;photo.hidden=video;
- if(video){player.src=src;player.setAttribute('aria-label',label)}else{photo.src=src;photo.alt=label}
- $('#full').href=src;$('#full').textContent=video?'原片':'原图';$('output').textContent=num(index)+' / '+slides.length;$('strong').textContent=label;
- select('.grid',index);const tile=$('.grid').children[index];const panel=$('.grid');
- if(tile.offsetTop-panel.offsetTop<panel.scrollTop||tile.offsetTop+tile.offsetHeight>panel.offsetTop+panel.scrollTop+panel.clientHeight)panel.scrollTop=tile.offsetTop-panel.offsetTop-8;
- history.replaceState(null,'','#'+(group+1)+'-'+(index+1));
-}
-function openGroup(i,j=0){
- group=i;select('nav',i);const [,tag,title,desc,links,slides]=groups[i];
- $('.tag').textContent=tag;$('h2').textContent=title;$('p').textContent=desc;
- $('.links').replaceChildren();$('.grid').replaceChildren();$('.grid').scrollTop=0;
- for(const [text,href] of links){const a=document.createElement('a');a.href=href;a.textContent=text;if(/\.(blend|glb)$/.test(href))a.download='';$('.links').append(a)}
- slides.forEach(([name,src,poster],k)=>{const b=button('.grid',name,()=>show(k)),image=new Image();image.alt='';image.src=poster||src;b.prepend(image)});show(j)
-}
-groups.forEach(([name],i)=>{const b=button('nav',name,()=>openGroup(i)),s=document.createElement('small');s.textContent=num(i);b.prepend(s)});
-$('#prev').onclick=()=>show(index-1);$('#next').onclick=()=>show(index+1);
-document.addEventListener('keydown',e=>{if(e.target.tagName==='VIDEO'||e.ctrlKey||e.metaKey||e.altKey)return;if(/^[1-9]$/.test(e.key)&&groups[Number(e.key)-1])openGroup(Number(e.key)-1);if(e.key==='ArrowRight')show(index+1);if(e.key==='ArrowLeft')show(index-1)});
-const [g,j]=location.hash.slice(1).split('-').map(Number);openGroup(groups[g-1]?g-1:0,j>0?j-1:0);
-</script></html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0a1016">
+<title>雪线巨拱 · 交互机库</title>
+<link rel="icon" href="viewer/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="viewer/hangar.css">
+<script defer src="assets.js"></script>
+<script defer src="viewer/stage.js"></script>
+<script defer src="viewer/gallery.js"></script>
+</head>
+<body>
+<svg class="icons" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="cube" viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7zM3 7l9 5 9-5M12 12v10M7.5 4.5l9 5"/></symbol>
+  <symbol id="frame" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><circle cx="8" cy="10" r="1.5"/><path d="m3 18 5-4 3 2 5-6 6 7"/></symbol>
+  <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+  <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+  <symbol id="book" viewBox="0 0 24 24"><path d="M4 19V5a2 2 0 0 1 2-2h13v14H6a2 2 0 0 0 0 4h13M9 7h6M9 11h4"/></symbol>
+  <symbol id="reset" viewBox="0 0 24 24"><path d="M4 11a8 8 0 1 1 1.8 6.2M4 5v6h6"/></symbol>
+  <symbol id="spin" viewBox="0 0 24 24"><path d="M15 7c4 .6 7 2.5 7 5 0 3-4.5 5-10 5S2 15 2 12c0-2 2-3.5 5-4.5M6 4l3 3-2 4M12 10v4"/></symbol>
+  <symbol id="light" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2.4 2.4m11.2 11.2L20 20M20 4l-2.4 2.4M6.4 17.6 4 20"/></symbol>
+  <symbol id="iconWire" viewBox="0 0 24 24"><path d="m12 2 10 8-4 10H6L2 10zM2 10h20L12 2 6 20l16-10m-20 0 16 10-6-18"/></symbol>
+  <symbol id="expand" viewBox="0 0 24 24"><path d="M3 9V3h6M3 15v6h6M15 3h6v6m0 6v6h-6"/></symbol>
+  <symbol id="right" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+  <symbol id="mouse" viewBox="0 0 24 24"><rect x="5.5" y="2" width="13" height="20" rx="6.5"/><path d="M12 6v4"/></symbol>
+  <symbol id="search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6.6"/><path d="m15 15 6 6"/></symbol>
+  <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" d="m7 4 12 8-12 8z"/></symbol>
+</svg>
+<header>
+ <div class="identity">
+  <svg class="mark" aria-hidden="true" viewBox="0 0 64 40"><path fill="currentColor" d="M1 36 24 5h10L12 36zm16 0L39 5h5l19 31H52L40 16 27 36zM34 36l6-9 6 9z"/></svg>
+  <div><div class="brand">雪线巨拱</div><div class="brand-en">SNOWLINE ARCH</div></div>
+ </div>
+ <div class="switch" aria-label="浏览模式">
+  <button id="mode3"><svg><use href="#cube"/></svg>立体展台</button>
+  <button id="mode2"><svg><use href="#frame"/></svg>影像审片</button>
+ </div>
+ <div class="utilities">
+  <button id="find" aria-label="搜索资产" title="搜索资产（/）"><svg><use href="#search"/></svg></button>
+  <a class="manual" href="README.md" target="_blank"><svg><use href="#book"/></svg>资产清单</a>
+  <a class="catalog" href="Snowline_Catalog.blend" download aria-label="下载 Blender 总览"><svg><use href="#down"/></svg><span>Blender 总览</span></a>
+ </div>
+</header>
+<main>
+ <section class="theater" aria-label="资产展示">
+  <div id="world" hidden></div>
+  <div id="still" hidden>
+   <img id="photo" alt="">
+   <video id="motion" controls playsinline muted loop preload="metadata" hidden></video>
+   <div id="empty" hidden>画面待更新</div>
+  </div>
+  <div class="veil"></div>
+  <div class="info">
+   <div class="kicker"><i></i><span id="code"></span></div>
+   <h1></h1><h2></h2>
+   <div class="variants" hidden></div>
+   <p id="summary"></p>
+  </div>
+  <div class="links"></div>
+  <div class="tools">
+   <div class="only3">
+    <button id="auto" aria-label="自动环绕" aria-pressed="false"><svg><use href="#spin"/></svg></button>
+    <button id="night" aria-label="切换夜灯" aria-pressed="false"><svg><use href="#light"/></svg></button>
+    <button id="wire" aria-label="线框模式" aria-pressed="false"><svg><use href="#iconWire"/></svg></button>
+    <button id="home" aria-label="恢复全景"><svg><use href="#reset"/></svg></button>
+   </div>
+   <button id="expandView" aria-label="沉浸查看" aria-pressed="false"><svg><use href="#expand"/></svg></button>
+  </div>
+  <div class="gesture only3"><svg><use href="#mouse"/></svg><span class="desktop">拖动旋转　·　滚轮缩放</span><span class="touch">单指旋转　·　双指缩放</span><span id="hint"></span></div>
+  <div id="focusPanel" hidden><button id="return"><svg class="back"><use href="#right"/></svg>全景</button><span></span><button id="detailLink">看特写<svg><use href="#out"/></svg></button></div>
+  <div id="busy" role="status" hidden>载入模型</div>
+  <div id="notice" role="status" hidden></div>
+ </section>
+ <div class="review" hidden>
+  <div class="bar">
+   <button id="prev" aria-label="上一张"><svg class="back"><use href="#right"/></svg></button>
+   <output></output><button id="next" aria-label="下一张"><svg><use href="#right"/></svg></button>
+   <strong aria-live="polite"></strong>
+   <a id="full" target="_blank" rel="noopener">原图<svg><use href="#out"/></svg></a>
+  </div>
+  <div class="grid" aria-label="预览列表"></div>
+ </div>
+</main>
+<footer>
+ <div class="rail">
+  <div class="railLabel"><span>资产目录</span><span id="total"></span></div>
+  <div class="rule"></div>
+  <div class="railKeys"><kbd>←</kbd><kbd>→</kbd><span id="keys">切换资产</span></div>
+  <button class="pageArrow" id="back" aria-label="上一组"><svg class="back"><use href="#right"/></svg></button>
+  <button class="pageArrow" id="forward" aria-label="下一组"><svg><use href="#right"/></svg></button>
+ </div>
+ <nav aria-label="资产组"></nav>
+</footer>
+<dialog id="searchBox">
+ <form method="dialog"><svg><use href="#search"/></svg><input type="search" placeholder="搜索资产、型号或机位" aria-label="搜索资产、型号或机位" autocomplete="off"><button value="close" aria-label="关闭"><svg><use href="#close"/></svg></button></form>
+ <div class="results"></div>
+</dialog>
+<noscript>请启用 JavaScript 以查看模型和影像。</noscript>
+</body></html>

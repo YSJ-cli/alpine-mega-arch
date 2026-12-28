@@ -1,8 +1,33 @@
-# 雪线巨拱 · 独立美术资产
+# 雪线巨拱 · 交互机库
 
-[离线看图与动作](index.html)　·　[Blender 总览](Snowline_Catalog.blend)　·　[分场景数据](scenes.json)　·　[十张材质底图](materials/贴图检查.html)
+[打开机库](index.html)　·　[Blender 总览](Snowline_Catalog.blend)　·　[分场景数据](scenes.json)　·　[贴图检查](materials/贴图检查.html)
 
-在本地双击 **index.html** 浏览各组预览。打开 **Snowline_Catalog.blend** 后，在右上角场景列表切换机位。总览通过相对路径关联源文件，移动时请保留整个 snowline 目录。修改模型、灯光或动画请打开表中的独立工程。总览默认实体模式，按 Z 选择「渲染」查看材质、折射和灯光。
+请先按[取回步骤](#仅取回本套资产)下载完整目录，再用近期版本的 Chrome 或 Edge 打开 **index.html**。整套文件可离线使用，移动时保留目录结构。立体展台使用 WebGL 2，设备不支持时自动打开影像审片。
+
+## 浏览和操作
+
+- 底栏有 10 组资产，带立方体标记的组可切换到立体展台。7 个可旋转模型包括 Atlas B、F-22、两辆履带车和 Kestrel、Tern、Pika 三架白模机。履带双车和飞行器白模可以直接点型号切换。其余资产可在影像审片里浏览。
+- 拖动或单指滑动旋转，滚轮或双指捏合缩放。双击画布或按 R 复位。右侧工具依次控制自动环绕、夜灯、线框、复位及沉浸查看。点 Atlas 的圆点可聚焦探照灯、涵道风扇或尾部示廓灯，再点「看特写」对照渲染图。
+- 审片模式包含 61 张图片（含一张动图）和 2 段无声视频。点图进入沉浸查看，左右滑动切换图片。按 F 进入或退出沉浸查看，Esc 返回。
+- 按 / 搜索，数字键 1 至 9 和 0 对应前十组。左右方向键在展台切换组，在审片中切换画面。Shift 配合方向键可以跨组。
+- 实时模型由原工程提取，使用简化材质与专用灯光。造型、视角和交互可在展台检查。颜色、反射、风动与动画请对照原始影像和 Blender 工程。立体展台里的夜灯调整展示环境，原有灯具动画保留在源工程。
+
+## 换图与调整样式
+
+1. 同路径换图时覆盖相应的预览副本，保留原稿，刷新页面。建议单张图片小于 1,000,000 字节。只更换预览不会修改 Blender 内嵌贴图或展台网格。
+2. 增删机位或调整顺序时编辑 [assets.js](assets.js) 的对应组。每条 slides 记录使用 label 和 src，动图与视频可加 poster。路径相对 index.html，使用正斜线。留空数组时会显示「画面待更新」。
+3. 封面默认取第一条预览，可用组内 cover 单独指定。下载、说明及对照页面记录在 links。热点用 pins 内的 slide 匹配预览名称，改名时请同步更新。
+4. [界面样式](viewer/hangar.css) 管理颜色、字体与布局，[浏览逻辑](viewer/gallery.js) 管理搜索、审片与交互，均可直接编辑。只改图片、文字或样式时可跳过构建。
+5. [三维源码](viewer/src/stage.js) 和 [灯光与地台](viewer/src/environment.js) 位于 viewer/src。修改后在该目录执行一次 npm install，再执行 npm run build。运行成品无需安装依赖。使用的 Three.js 许可见 [许可文件](viewer/three-LICENSE.txt)。
+6. Windows 下使用的网格导出脚本为 [pack.py](viewer/src/pack.py)。只有在模型更新并需要重做实时代理时才运行。例如在机库根目录运行下面的命令会覆盖 Atlas 的网页预览，先备份已有预览。
+
+```sh
+blender -b --factory-startup --disable-autoexec --python-exit-code 1 -P viewer/src/pack.py -- atlas
+```
+
+## 使用原始工程
+
+打开 **Snowline_Catalog.blend** 后在右上角场景列表切换机位。总览通过相对路径关联源文件，移动时请保留整个机库文件夹。修改模型、灯光或动画请打开表中的独立工程。总览默认实体模式，按 Z 选择「渲染」查看材质、折射和灯光。
 
 本次归档包含 **16 项独立 3D 资产**，其中有 5 款飞行器、1 套驾驶舱、6 辆车、1 名人物和 3 组桥体结构。另附两辑片名字卡和十张共用材质底图。
 
@@ -81,6 +106,6 @@ git lfs pull --include="assets/snowline/**" --exclude=""
 cd assets/snowline
 ```
 
-在本目录运行 `python verify.py` 检查清单与文件内容。已安装 Blender 命令行的环境可运行 `blender -b --factory-startup --disable-autoexec --python-exit-code 1 -P check_catalog.py`，核对源工程、场景、对象、相机和打包贴图。
+双击 **index.html** 进入机库。在本目录运行 `python verify.py` 检查清单与文件内容。自行换图或修改样式后，校验会列出改动的文件。已安装 Blender 命令行的环境可运行 `blender -b --factory-startup --disable-autoexec --python-exit-code 1 -P check_catalog.py`，核对源工程、场景、对象、相机和打包贴图。
 
 总览在 Blender 5.2.4 LTS 制作。原库部分飞行器由较新的 Blender 5.3 写入，5.2 打开时可能显示版本提醒。保留原始工程字节，编辑这些飞行器建议使用 5.3 或更高版本。
