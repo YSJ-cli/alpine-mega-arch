@@ -1,0 +1,4 @@
+# Preserve archived bytes so the published dependency digests are portable.
+* -text whitespace=cr-at-eol
+*.jpg -diff -merge
+*.npz -diff -merge

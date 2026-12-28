@@ -1,0 +1,10 @@
+{
+  "master": "../../Snowline_OneScene.blend",
+  "review": "../../review",
+  "scene_info": "依赖/场景索引.json",
+  "explorer": "../../review/one_explorer.json",
+  "material_dir": "依赖/材质联检",
+  "night_dir": "依赖/夜间优化",
+  "still_plan": "依赖/材质联检/静帧清单.json",
+  "output_dir": "出图"
+}
