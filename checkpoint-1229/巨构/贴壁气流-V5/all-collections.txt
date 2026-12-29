@@ -1,0 +1,329 @@
+11 False 00 | 分镜相机 · 12
+57 False 01   /   Bow · widened parallel arches
+331 False 01   /   Pressure cell and sill rails
+60 False 01   履带吊车   /   SALVAGE-04
+1 False 01  /  S01B   •   COCKPIT
+12 False 01  •  Chines and blended centrebody
+66 False 01  守望  /  SURV-08
+107 False 01 / Gaiters • trousers • crampon boots
+6 False 01 | V5 加长备选 · 1633–2082
+12 False 02    /    West carriageway  |  R4 surface
+11 False 02   /   Continuous pier · compression
+464 False 02   /   Instrument panel • six LCDs
+223 False 02   /   Tapered blade columns
+55 False 02   极地探测车   /   EXPLORER-07
+56 False 02  /  F-22 • airframe and canopy
+42 False 02  •  Caret lips and inlet trunks
+69 False 02  开路  /  SALVAGE-03
+119 False 02 / Shell • articulation • gloves
+80 False 03   /   Coaming • combiner optics
+180 False 03  •  Diamond wings and flaperons
+64 False 03  极昼  /  ARCTIC-08
+123 False 03 / Expedition pack • webbing
+147 False 04   /   Port • twin throttles
+60 False 04   /   Twin pin suspension
+30 False 04  •  Stabilators and pivot housings
+65 False 04  重载  /  TANKER-09
+55 False 04 / Climbing gear • radio
+0 False 05    /    Convoy   ·   animated
+17 False 05   /   Cantilever 0
+17 False 05   /   Cantilever 1
+17 False 05   /   Cantilever 2
+17 False 05   /   Cantilever 3
+139 False 05   /   Starboard • side stick
+84 False 05  •  Canted fins and rudders
+26 False 05 / Hood • storm flap • goggles
+180 False 06   /   Ejection seat and restraints
+4 False 06   /   Massif · granite & névé
+171 False 06  •  Exhaust transitions and booms
+7 False 06 / Scarf • B03 • wind animation
+1 False 07   /   Aurora · cloud sea
+52 False 07   /   Rear deck and service loops
+112 False 07  •  Recessed cockpit and gold bubble
+3 False 07 / Hood • two lengths of windblown fur
+18 True 08    /    S01 crosswind    •    24–46 m per second
+7 False 08   /   Display graphics • optional
+80 False 08   /   Summit survey · refuge
+145 False 08  •  Dorsal service hatches
+2 False 09    /    Contact    •    ice and road spray
+264 False 09   /   Instrument housings • panel fasteners
+2 True 09   /   Snow tractors
+215 False 09  •  Ventral doors and blade seals
+178 False 10   /   Coaming • hand sewn guards
+3 False 10   /   Watch
+55 False 10  /  机鼻双灯与翼尖灯座
+119 False 10  •  Ventral keel and engine access
+42 False 100 / Frost caps · windward upper edges
+253 False 11   /   Courier flight
+181 False 11   /   Upper rails • mechanical details
+18 False 11  /  探照灯  ·  双束
+4 False 11.1   /   Transfer table and viaducts
+5 False 11.2   /   Four-way freight routes
+0 False 12    /    T237 traffic
+6 False 12   /   Photography
+344 False 12   /   Seat • webbing and stitching
+6 False 12  /  示廓灯  ·  左红右绿尾白
+1 False 13   /   Daylight
+2 False 13  /  近灯薄雾  ·  体积散射
+193 False 13  /  飞行员 · 右手与侧杆
+139 False 14   /   Atlas
+93 False 14   /   Pika
+24 False 14   /   Tern
+0 False 17   /   Cumulus · cloud convection
+8 False 18   /   Practical illumination
+13 False 24  /  Orographic transport
+5 False 24  /  Orographic transport.001
+1 False 25  /  Streaked cornices
+60 False 26  /  Advected snow
+2 False 27  /  Glacier spur
+64 False 28  /  Signal lanterns
+10 False 29  /  Terminal quay
+127 False 30  /  Trussed double deck · 0
+128 False 30  /  Trussed double deck · 1
+127 False 30  /  Trussed double deck · 2
+128 False 30  /  Trussed double deck · 3
+84 False 31  /  Widened transfer table · four arms
+38 False 32  /  Octagon · outer service ledge
+63 False 33  /  Axial bearing housings
+46 False 34  /  Access to the inspection race
+11 False 35  /  Compression straps and lifelines
+6 False 36  /  Ice deposition
+84 False 38  /  East bore · rail alignment
+84 False 38  /  West bore · rail alignment
+50 False 39  /  East portal · hood & intake
+55 False 39  /  West portal · hood & intake
+1 False 40  /  East • buried crown
+1 False 40  /  West • buried crown
+32 False 41  /  Cornices · terminal shoulders
+8 False 42  /  Avalanche rock and snow lips
+34 False 43  /  South arm · twin approach fingers
+4 False 44  /  Rift · four layers of mountain air
+3 False 45  /  Scoured crags · leeward cornices
+23 False 46  /  Berth recess · 0 -1
+23 False 46  /  Berth recess · 1 -1
+23 False 46  /  Berth recess · 1 1
+23 False 46  /  Berth recess · 2 -1
+23 False 46  /  Berth recess · 2 1
+18 False 46  /  Berth recess · 3 -1
+23 False 46  /  Berth recess · 3 1
+66 True 51 / Shift change · surface traffic
+53 False 52 / Flight handling · dispatch gantries
+65 False 53 / Tower · traction lifts and cable galleries
+164 False 54 / Aircraft · departures and arrivals
+23 False 55 / Wind · slope lift, rotor and spindrift
+34 False 56  /  West · transverse saddles
+8 False 57  /  Stormlight · blowing snow and cloud breaks
+27 False 58  /  South · approach lights and wash
+7 False 59  /  Atlas · cargo hold
+155 False 60 / South · steelwork at the gate
+125 False 61 / South · dock shutter and service gantry
+108 False 62 / Slip 07 · knuckle boom, hoist and twist locks
+95 False 63 / Hauler · cab, winter chassis and cargo
+442 False 64 / Atlas AX 218 · nacelles, gear and pressure shell
+149 False 65 / South · floor guides, drainage and maintenance lighting
+6 False 66 / Transit · six cameras
+2 False 67 / Transit · windward spindrift
+34 False 90 / T237 · concrete infill and steel rails
+10 False 91 / Tower · casting joints and inspection shoes
+5 False 92 / Arch · external joint fishplates
+12 False 93 / Viaduct · concrete diaphragms and sliding bearings
+197 False 94 / Tower · compression contact interface
+119 False 95 / Asset refinement · aircraft and service vehicles
+4 False 96 / Atmospheric particles · snow
+2 False 96 / Atmospheric particles · wind grit
+6 False 97 / Asset standardization · LOD1
+2 False 98 / Bake high-low · Atlas
+520 False 99 / Cable contact detail · clamps and rime
+0 False Atlas_Clay_B | 01  Pressure cell and crown
+221 False Atlas_Clay_B | 01  Pressure cell and crown.001
+0 False Atlas_Clay_B | 02  Pressure glazing
+50 False Atlas_Clay_B | 02  Pressure glazing.001
+0 False Atlas_Clay_B | 03  Flank intakes
+20 False Atlas_Clay_B | 03  Flank intakes.001
+0 False Atlas_Clay_B | 04  Shoulders and tip fences
+58 False Atlas_Clay_B | 04  Shoulders and tip fences.001
+0 False Atlas_Clay_B | 05  Canted empennage
+54 False Atlas_Clay_B | 05  Canted empennage.001
+0 False Atlas_Clay_B | 06  Aft ramp and nozzles
+26 False Atlas_Clay_B | 06  Aft ramp and nozzles.001
+1 False Atlas_Clay_B | 07  Port nacelle
+150 False Atlas_Clay_B | 07  Port nacelle.001
+1 False Atlas_Clay_B | 08  Starboard nacelle
+150 False Atlas_Clay_B | 08  Starboard nacelle.001
+0 False Atlas_Clay_B | 09  Polar undercarriage
+76 False Atlas_Clay_B | 09  Polar undercarriage.001
+0 False AV  /  新增 · 包边与主索支承
+12 False AV  A  纵肋折边与搭接
+12 False AV  B  销座与锁固
+8 False AV  C  鞍座护板与雪缘
+809 True AX218 / 初版机身
+6 False BR B  护栏与雪脊
+3 False D / 仪表罩 · 防眩面与收边
+0 True F22 / Edit prototype here
+4 False F22 / Flight controls
+1 False F22 / Raptor PBR
+28 False F22_Afterburner_FX
+7 False F22_Nav_Emissive
+6 False F22_Vortex_FX
+1 False MX / 01  •  Chines and blended centrebody
+40 False MX / 02  •  Caret lips and inlet trunks
+168 False MX / 03  •  Diamond wings and flaperons
+30 False MX / 04  •  Stabilators and pivot housings
+80 False MX / 05  •  Canted fins and rudders
+167 False MX / 06  •  Exhaust transitions and booms
+55 False MX / 07  •  Recessed cockpit and gold bubble
+138 False MX / 08  •  Dorsal service hatches
+215 False MX / 09  •  Ventral doors and blade seals
+111 False MX / 10  •  Ventral keel and engine access
+17 False R18 / Aircraft Turbulence
+7 False R18 / Atmosphere
+1 False R20 / Blizzard Atmosphere
+12 False R20 / Blizzard Pelting
+9 False R21 / Hero Explorer
+2 False R21 / OTS Foreground Ridge
+3 False R21 / Storyboard Cameras
+6 False R21 / Storyboard Pelting
+1 False R21.2 / Atlas Variant B
+7 False R21.2 / Atlas Variant B.001
+120 False R22 / Kestrel Upgrade
+2 False R22 / Pelting S04
+45 False R22 / S04 Deck Dressing
+12 False R22.3 / RedBox Edge Rail
+0 False R4  /  oncoming tankers
+0 False R4  /  Unit 313  /  service kit
+344 True S01 / 原人物
+1 False S01_EXPLORER_STORM_V06
+79 False S02 | clearance only · original surfaces
+5 False S02B | cockpit and flight only
+4 False S04 · Outlying ridges
+4 False S04 · Suspended ice
+65 False SL 047 / 04  重载
+52 False SL 128 / 03  极昼
+57 False SL 192 / 02  开路
+52 False SL 208 / 03  极昼
+64 False SL 241 / 03  极昼
+65 False SL 286 / 04  重载
+69 False SL 313 / 02  开路
+53 False SL 357 / 04  重载
+53 False SL 401 / 04  重载
+54 False SL 402 / 01  守望
+57 False SL 403 / 02  开路
+52 False SL 404 / 03  极昼
+52 False SL 456 / 03  极昼
+53 False SL 510 / 04  重载
+54 False SL 511 / 01  守望
+57 False SL 512 / 02  开路
+52 False SL 513 / 03  极昼
+65 False SL 516 / 04  重载
+53 False SL 610 / 04  重载
+54 False SL 611 / 01  守望
+57 False SL 612 / 02  开路
+52 False SL 613 / 03  极昼
+54 False SL 620 / 01  守望
+66 False SL 632 / 01  守望
+54 False SL 705 / 01  守望
+53 False SL 751 / 04  重载
+54 False SL 752 / 01  守望
+52 False SL 804 / 03  极昼
+57 False SL 810 / 02  开路
+52 False SL 811 / 03  极昼
+53 False SL 812 / 04  重载
+54 False SL 830 / 01  守望
+57 False SL 831 / 02  开路
+52 False SL 832 / 03  极昼
+57 False SL 961 / 02  开路
+0 True SL01  /  已替换原件 · 禁用
+0 False SL01  /  雪线实装
+20 False SL01 / 桥梁细化
+0 False SL01 / 雪线车队
+0 True SL_AIR_01 | 贴壁流雾
+4 False SL_AIR_01 · 承台
+9 False SL_AIR_01 · 拱肋
+8 False SL_AIR_01 · 桥塔
+0 False SL_AIR_04 | 横风 · 沿壁飞雪
+15 False SL_AIR_04 · 塔冠
+16 False SL_AIR_04 · 塔腰
+13 False SL_AIR_04 · 承台
+25 False SL_AIR_04 · 拱肋
+7 False SL_AIR_04 · 试片机位
+5 False T237  /  401
+5 False T237  /  402
+5 False T237  /  403
+5 False T237  /  404
+5 False T237  /  510
+5 False T237  /  511
+5 False T237  /  512
+5 False T237  /  513
+5 False T237  /  610
+5 False T237  /  611
+5 False T237  /  612
+5 False T237  /  613
+5 False T237  /  751
+5 False T237  /  752
+5 False T237  /  810
+5 False T237  /  811
+5 False T237  /  812
+5 False T237  /  830
+5 False T237  /  831
+5 False T237  /  832
+0 False TW  /  十字口 · 四向洞壁
+67 False TW  A  /  原位替换 · 内外壁与结构
+0 False TW  B  /  新增 · 四向构造
+19 False TW  B1  /  东口
+19 False TW  B2  /  北口
+19 False TW  B3  /  西口
+19 False TW  B4  /  南口
+5 False Unit 047  /  pressure tank
+5 False Unit 128  /  cargo
+5 False Unit 192  /  pressure tank
+5 False Unit 208  /  cargo
+5 False Unit 241  /  pressure tank
+5 False Unit 286  /  cargo
+7 False Unit 313  /  cargo
+5 False Unit 357  /  pressure tank
+5 False Unit 456  /  cargo
+5 False Unit 516  /  pressure tank
+5 False Unit 620  /  cargo
+5 False Unit 632  /  cargo
+5 False Unit 705  /  pressure tank
+5 False Unit 804  /  cargo
+5 False Unit 961  /  pressure tank
+0 False V5L | 原机共享集合
+67 True 十字口 / 旧壁
+56 True 原车 047
+66 True 原车 128
+56 True 原车 192
+66 True 原车 208
+56 True 原车 241
+66 True 原车 286
+96 True 原车 313
+56 True 原车 357
+54 True 原车 401
+64 True 原车 402
+54 True 原车 403
+64 True 原车 404
+64 True 原车 456
+64 True 原车 510
+54 True 原车 511
+64 True 原车 512
+54 True 原车 513
+57 True 原车 516
+54 True 原车 610
+64 True 原车 611
+54 True 原车 612
+64 True 原车 613
+66 True 原车 620
+66 True 原车 632
+57 True 原车 705
+54 True 原车 751
+64 True 原车 752
+66 True 原车 804
+54 True 原车 810
+64 True 原车 811
+54 True 原车 812
+54 True 原车 830
+64 True 原车 831
+54 True 原车 832
+56 True 原车 961
+33 True 旧雪地车 / Crawler 0
+33 True 旧雪地车 / Crawler 1

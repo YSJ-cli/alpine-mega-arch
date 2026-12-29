@@ -1,0 +1,38 @@
+00:05.922  blend            | Read blend: "D:\巨构查阅\贴壁气流-V6-5857916\二调-分散版\雪线巨拱_雪雾V6B_可追加.blend"
+verified {'name': '雪线巨拱_雪雾V6B_可追加.blend', 'blender': '5.3.1', 'collection': 'SL_AIR_06 | 横风 · 贴壁雪雾', 'controls': {'Speed': 6.0, 'Density': 0.5, 'Eddy': 1.0, 'Gust': 1.0, 'WindMS': 31.0}, 'times': [1.0, 25.0, 26.0, 27.0, 87.0, 752.0, 765.0, 2082.0], 'missing': [], 'packed_images': 2, 'packed_volumes': 0, 'independent': True, 'domains': 287, 'checksum': '4be26bbfb41fbb0572280dbeeab06f4b7b979007a17c5f60209961bb7bae2443', 'fps': 30, 'resolution': [1600, 900], 'regions': {'SL06 | 拱肋': 18, 'SL06 | 塔腰': 7, 'SL06 | 塔冠': 6, 'SL06 | 承台': 9, 'SL06 | 低空水雾': 36, 'SL06 | 山谷': 20, 'SL06 | 山脊': 27, 'SL06 | 桥面车队': 23, 'SL06 | 营地车辆': 8, 'SL06 | 探险者': 8, 'SL06 | 南北引桥': 13, 'SL06 | 桥间散雾': 47, 'SL06 | 外移雾带': 8, 'SL06 | 横风散片': 49, 'SL06 | 近景保留': 8}, 'gust': [0.85, 2.25, 3.75, 5.15], 'disabled_autoexec': True}
+mat [('VOLUME_COEFFICIENTS', '雪雾消光与天空补光', [('Weight', False), ('Absorption Coefficients', True), ('Scatter Coefficients', False), ('Anisotropy', False), ('IOR', False), ('Backscatter', False), ('Alpha', False), ('Diameter', False), ('Emission Coefficients', True)]), ('OUTPUT_MATERIAL', 'Material Output', [('Surface', False), ('Volume', True), ('Displacement', False), ('Thickness', False)])]
+settings 128 6
+packed True 0.0
+time 752.0 frame 752
+00:47.515  render           | Saved: 'C:\Users\83871\Documents\ChatGPT\巨构\贴壁气流-V6\二调\final-flank-752.exr'
+ok flank
+time 87.0 frame 87
+02:30.906  render           | Saved: 'C:\Users\83871\Documents\ChatGPT\巨构\贴壁气流-V6\二调\final-explorer-87.exr'
+ok explorer
+time 760.0 frame 760
+02:41.703  render           | Saved: 'C:\Users\83871\Documents\ChatGPT\巨构\贴壁气流-V6\二调\final-water-760.exr'
+ok water
+time 752.0 frame 752
+03:21.750  render           | Saved: 'C:\Users\83871\Documents\ChatGPT\巨构\贴壁气流-V6\二调\final-convoy-752.exr'
+ok convoy
+time 797.0 frame 797
+03:42.453  render           | Saved: 'C:\Users\83871\Documents\ChatGPT\巨构\贴壁气流-V6\二调\final-valley-797.exr'
+ok valley
+time 765.0 frame 765
+04:23.718  render           | Saved: 'C:\Users\83871\Documents\ChatGPT\巨构\贴壁气流-V6\二调\final-flank-765.exr'
+ok flank
+time 800.0 frame 800
+05:06.250  render           | Saved: 'C:\Users\83871\Documents\ChatGPT\巨构\贴壁气流-V6\二调\final-crown-800.exr'
+ok crown
+time 752.0 frame 752
+05:20.265  render           | Saved: 'C:\Users\83871\Documents\ChatGPT\巨构\贴壁气流-V6\二调\final-wide-752.exr'
+ok wide
+time 800.0 frame 800
+05:36.781  render           | Saved: 'C:\Users\83871\Documents\ChatGPT\巨构\贴壁气流-V6\二调\final-cross-800.exr'
+ok cross
+time 752.0 frame 752
+06:08.781  render           | Saved: 'C:\Users\83871\Documents\ChatGPT\巨构\贴壁气流-V6\二调\final-waist-752.exr'
+ok waist
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

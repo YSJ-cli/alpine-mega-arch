@@ -1,0 +1,9 @@
+00:04.640  blend            | Read blend: "D:\巨构查阅\制作交接-5857916\outputs\雪线巨拱_四项实装\合并实装.blend"
+MIST R18 / B07 lip contact mist 1 MX / R18 B07 Contact Mist 1 0 [('OUTPUT_MATERIAL', 'Material Output'), ('PRINCIPLED_VOLUME', 'Principled Volume'), ('TEX_COORD', 'Texture Coordinate'), ('VECT_MATH', 'Vector Math'), ('VECT_MATH', 'Vector Math.001'), ('VECT_MATH', 'Vector Math.002'), ('MAP_RANGE', 'Map Range'), ('MATH', 'Math'), ('MATH', 'Math.001'), ('MAPPING', 'Mapping'), ('TEX_NOISE', 'Noise Texture'), ('MAP_RANGE', 'Map Range.001'), ('MATH', 'Math.002'), ('MATH', 'Math.003')]
+MIST R18 / Tower base mist 1 MX / R18 Tower Base Mist 1 0 [('OUTPUT_MATERIAL', 'Material Output'), ('PRINCIPLED_VOLUME', 'Principled Volume'), ('TEX_COORD', 'Texture Coordinate'), ('VECT_MATH', 'Vector Math'), ('VECT_MATH', 'Vector Math.001'), ('VECT_MATH', 'Vector Math.002'), ('MAP_RANGE', 'Map Range'), ('MATH', 'Math'), ('MATH', 'Math.001'), ('MAPPING', 'Mapping'), ('TEX_NOISE', 'Noise Texture'), ('MAP_RANGE', 'Map Range.001'), ('MATH', 'Math.002'), ('MATH', 'Math.003')]
+REPORT ['Crosswind / Flue', 'Crosswind / Flue.001', 'Crosswind / SnowBanner', 'Crosswind / SnowBanner.001', 'Crosswind / SnowBanner.002', 'Crosswind / SnowBanner.003', 'Crosswind / SnowBanner.004', 'Crosswind / SnowBanner.005', 'Crosswind / SnowBanner.006', 'Crosswind / SnowBanner.007', 'Crosswind / SnowBanner.008', 'Crosswind / SnowBanner.009', 'Crosswind / SnowBanner.010', 'Crosswind / SnowBanner.011', 'Crosswind / SnowBanner.012', 'R18 / B07 lip contact mist', 'R18 / Tower base mist'] []
+CHECKS {'blender': '5.3.1', 'scene_objects': 13694, 'unchanged_object_transforms': 13679, 'unchanged_camera_light_data': 339, 'frames': [1, 752, 2082, 0.0], 'timeline_markers': 13, 'second_apply_changes': 0, 'material_deltas': ['MX / R18 B07 Contact Mist', 'MX / R18 Tower Base Mist'], 'max_inlet_error_m': 0.0001490492409007069}
+PASS
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

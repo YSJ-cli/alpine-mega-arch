@@ -1,0 +1,18 @@
+00:02.766  blend            | Read blend: "C:\Users\83871\Documents\ChatGPT\巨构\合片06\雪线巨拱_联合06.blend"
+00:35.297  cycles           | CUEW initialization succeeded
+00:35.297  cycles           | CUDA: Found precompiled kernels
+00:36.000  cycles           | Device has compute preemption or is not used for display.
+00:36.000  cycles           | Added device "NVIDIA GeForce RTX 2070 SUPER" with id "CUDA_NVIDIA GeForce RTX 2070 SUPER_0000:01:00".
+00:36.000  cycles           | Device with id "CUDA_NVIDIA GeForce RTX 2070 SUPER_0000:01:00" supports OpenImageDenoise.
+00:36.016  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+DEVICES [('CPU', 'Intel Core i9-9900K CPU @ 3.60GHz'), ('OPTIX', 'NVIDIA GeForce RTX 2070 SUPER')] 16
+Traceback (most recent call last):
+  File "C:\Users\83871\Documents\ChatGPT\巨构\合片06\rush.py", line 29, in <module>
+    bpy.context.view_layer.update();assert len(bpy.data.scenes)==1 and not bpy.data.libraries
+                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+
+Error: script failed, file: 'C:\Users\83871\Documents\ChatGPT\巨构\合片06/rush.py', exiting.
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

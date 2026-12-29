@@ -1,0 +1,3 @@
+{"frame": 210, "file": "0210.jpg", "width": 1280, "height": 720, "samples": 4, "device": "OPTIX", "seconds": 346.8, "blur": true, "camera": "S02 | 拍摄机位", "sha256": "bb935f3ea3796a111f84b34c80d2a98fb40a1b1b4cce165a4e832e89ad39ce35"}
+{"frame": 1723, "file": "1723.jpg", "width": 2560, "height": 1440, "samples": 3, "device": "OPTIX", "seconds": 132.36, "blur": true, "camera": "V5L | 01 座舱", "sha256": "319d80c3138b5f8b05060f7ee4fa5e4b33602f2d5da39d13e3ee5ce4beda6486"}
+{"frame": 1486, "file": "1486.jpg", "width": 1280, "height": 720, "samples": 4, "device": "OPTIX", "seconds": 73.74, "blur": true, "camera": "T09 | 拍摄机位", "sha256": "0c0df75ddc5f28d5f7aad576da069480c3c67b9dff5f2edc1f61dd0bf05d1dd7"}

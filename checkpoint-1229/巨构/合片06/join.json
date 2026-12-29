@@ -1,0 +1,668 @@
+{
+ "source": "8b9bc03393867c90b5e912762c2a7d1907485d7c99bdee244cff7f7605c88d4c",
+ "patches": {
+  "terrain": {
+   "sha256": "273588cf2f1bea4c1b7c20c33a68f7190a66f3cdb06334544268d7678329f401",
+   "info": {
+    "status": "applied",
+    "material": "SL06 / 雪槽与风蚀片麻岩",
+    "objects": [
+     {
+      "name": "Snow range  /  42 km",
+      "vertices": 1014049,
+      "moved": 594151,
+      "dz_min_m": -17.5152,
+      "dz_max_m": 16.4707
+     },
+     {
+      "name": "Traverse / wind cornice",
+      "vertices": 210320,
+      "moved": 26855,
+      "dz_min_m": -5.1562,
+      "dz_max_m": 5.0245
+     },
+     {
+      "name": "Foreground nunatak · cornice",
+      "vertices": 438306,
+      "moved": 224383,
+      "dz_min_m": -2.0351,
+      "dz_max_m": 2.2056
+     },
+     {
+      "name": "Gneiss · west avalanche roof",
+      "vertices": 106029,
+      "moved": 0,
+      "dz_min_m": 0.0,
+      "dz_max_m": 0.0
+     },
+     {
+      "name": "Gneiss · east avalanche roof",
+      "vertices": 106029,
+      "moved": 0,
+      "dz_min_m": 0.0,
+      "dz_max_m": 0.0
+     },
+     {
+      "name": "Shelf · protected approach",
+      "vertices": 53502,
+      "moved": 0,
+      "dz_min_m": 0.0,
+      "dz_max_m": 0.0
+     },
+     {
+      "name": "East cut",
+      "vertices": 187580,
+      "moved": 0,
+      "dz_min_m": 0.0,
+      "dz_max_m": 0.0
+     },
+     {
+      "name": "Northern abutment",
+      "vertices": 187580,
+      "moved": 0,
+      "dz_min_m": 0.0,
+      "dz_max_m": 0.0
+     }
+    ],
+    "point_attribute_bytes": 9213580,
+    "added_vertices": 0,
+    "added_faces": 0,
+    "added_images": 0
+   }
+  },
+  "optic": {
+   "sha256": "bf5a78624f02c700a9296bcd555643232e5e0cd3908a7202e1bd1c92094ce202",
+   "info": {
+    "object": "HUD • sapphire combiner",
+    "material": "D / HUD / 微凸增透玻璃",
+    "instances": [
+     "S02B | 01  /  S01B   •   COCKPIT",
+     "V5L | 共用机身与座舱"
+    ],
+    "ior": 1.4780000448226929,
+    "surface_rgb": [
+     0.9490000009536743,
+     0.9879999756813049,
+     0.9919999837875366
+    ],
+    "transparent_steps": 2,
+    "ray_step_mm": 0.85,
+    "method": "Cycles / Snell ray portal at each camera interface",
+    "changed": true
+   }
+  },
+  "wind": {
+   "sha256": "bd9820930e87c25e22044c3f10c093f7ddb849b5e7070916ca7cd1ce3520a266",
+   "info": {
+    "axis": [
+     0.25881904510252074,
+     -0.9659258262890683,
+     0
+    ],
+    "yaw_deg": -75.0,
+    "bridge_angle_deg": 75.0,
+    "volumes": [
+     {
+      "name": "Crosswind / Flue",
+      "inlet_xy": [
+       -127.27922092648986,
+       -73.53909351591608
+      ],
+      "initial_deg": -42.08093549532654,
+      "yaw_deg": -73.50000033777654,
+      "inlet_error_m": 3.3655197010504997e-06
+     },
+     {
+      "name": "Crosswind / Flue.001",
+      "inlet_xy": [
+       -73.53910848566944,
+       -127.27920847421859
+      ],
+      "initial_deg": -42.08093549532654,
+      "yaw_deg": -76.49999700616456,
+      "inlet_error_m": 2.9500133916929074e-06
+     },
+     {
+      "name": "Crosswind / SnowBanner",
+      "inlet_xy": [
+       906.9999977248091,
+       3011.0000873230574
+      ],
+      "initial_deg": -42.08093549532654,
+      "yaw_deg": -74.50000150396895,
+      "inlet_error_m": 0.00012033934155850015
+     },
+     {
+      "name": "Crosswind / SnowBanner.001",
+      "inlet_xy": [
+       1028.0000208936888,
+       3008.000096563086
+      ],
+      "initial_deg": -42.08093549532654,
+      "yaw_deg": -75.50000267016134,
+      "inlet_error_m": 5.342739398569221e-05
+     },
+     {
+      "name": "Crosswind / SnowBanner.002",
+      "inlet_xy": [
+       1117.0000203165662,
+       -176.99999406131644
+      ],
+      "initial_deg": -42.08093549532654,
+      "yaw_deg": -74.99999867197056,
+      "inlet_error_m": 4.7951633005115144e-05
+     },
+     {
+      "name": "Crosswind / SnowBanner.003",
+      "inlet_xy": [
+       -723.9999977977167,
+       -19.00000114916776
+      ],
+      "initial_deg": -42.08093549532654,
+      "yaw_deg": -73.99999750577815,
+      "inlet_error_m": 2.6194779533210514e-05
+     },
+     {
+      "name": "Crosswind / SnowBanner.004",
+      "inlet_xy": [
+       -617.0000114401591,
+       11.999999916274252
+      ],
+      "initial_deg": -42.08093549532654,
+      "yaw_deg": -74.99999867197056,
+      "inlet_error_m": 2.584240569598753e-05
+     },
+     {
+      "name": "Crosswind / SnowBanner.005",
+      "inlet_xy": [
+       -422.9999977977167,
+       24.999999804506558
+      ],
+      "initial_deg": -42.08093549532654,
+      "yaw_deg": -75.99999983816295,
+      "inlet_error_m": 1.1114731559483178e-05
+     },
+     {
+      "name": "Crosswind / SnowBanner.006",
+      "inlet_xy": [
+       -2.999998023885853,
+       -568.0000109653301
+      ],
+      "initial_deg": -42.08093549532654,
+      "yaw_deg": -74.50000150396895,
+      "inlet_error_m": 3.6614323829469394e-06
+     },
+     {
+      "name": "Crosswind / SnowBanner.007",
+      "inlet_xy": [
+       109.0000041452351,
+       -37.00000073358778
+      ],
+      "initial_deg": -42.08093549532654,
+      "yaw_deg": -75.50000267016134,
+      "inlet_error_m": 3.0919068502957564e-06
+     },
+     {
+      "name": "Crosswind / SnowBanner.008",
+      "inlet_xy": [
+       -3.9999961482077353,
+       81.99999902578159
+      ],
+      "initial_deg": -42.08093549532654,
+      "yaw_deg": -73.50000033777654,
+      "inlet_error_m": 3.4913428040490697e-06
+     },
+     {
+      "name": "Crosswind / SnowBanner.009",
+      "inlet_xy": [
+       -63.99999145806352,
+       41.000000950225456
+      ],
+      "initial_deg": -42.08093549532654,
+      "yaw_deg": -76.49999700616456,
+      "inlet_error_m": 2.2953192451309133e-06
+     },
+     {
+      "name": "Crosswind / SnowBanner.010",
+      "inlet_xy": [
+       -10.999996177437477,
+       55.999999832548504
+      ],
+      "initial_deg": -42.08093549532654,
+      "yaw_deg": -74.99999867197056,
+      "inlet_error_m": 2.814402841282879e-06
+     },
+     {
+      "name": "Crosswind / SnowBanner.011",
+      "inlet_xy": [
+       -405.999999962905,
+       -604.9999857154294
+      ],
+      "initial_deg": -42.08093549532654,
+      "yaw_deg": -74.99999867197056,
+      "inlet_error_m": 1.547642722516334e-05
+     },
+     {
+      "name": "Crosswind / SnowBanner.012",
+      "inlet_xy": [
+       -1240.000026052192,
+       -665.9999708869109
+      ],
+      "initial_deg": -42.08093549532654,
+      "yaw_deg": -74.99999867197056,
+      "inlet_error_m": 1.378651089554702e-05
+     }
+    ],
+    "static_mist": [
+     "R18 / B07 lip contact mist",
+     "R18 / Tower base mist"
+    ],
+    "changed": [
+     "Crosswind / Flue",
+     "Crosswind / Flue.001",
+     "Crosswind / SnowBanner",
+     "Crosswind / SnowBanner.001",
+     "Crosswind / SnowBanner.002",
+     "Crosswind / SnowBanner.003",
+     "Crosswind / SnowBanner.004",
+     "Crosswind / SnowBanner.005",
+     "Crosswind / SnowBanner.006",
+     "Crosswind / SnowBanner.007",
+     "Crosswind / SnowBanner.008",
+     "Crosswind / SnowBanner.009",
+     "Crosswind / SnowBanner.010",
+     "Crosswind / SnowBanner.011",
+     "Crosswind / SnowBanner.012",
+     "R18 / B07 lip contact mist",
+     "R18 / Tower base mist"
+    ],
+    "skipped": [],
+    "air_collection_present": false,
+    "air_count": 0,
+    "air_reference": "wind/air21.json",
+    "air_action": "separate air21.py only",
+    "snow_objects_changed": 0
+   }
+  },
+  "snow": {
+   "sha256": "156ad2752dc14b4aa16355ce52a39b8e0583411e082f9e0c9c4d28f9b28442ad",
+   "info": {
+    "object": "SL06 · 世界风雪 R2",
+    "axis": [
+     0.25881904510252074,
+     -0.9659258262890683,
+     0.0
+    ],
+    "source": "wind/axis.json",
+    "wind": [
+     0.2559555625165423,
+     -0.9552391637916079,
+     -0.14834045293024462
+    ],
+    "seed": 220301,
+    "seeds": 120520,
+    "shots": [
+     15865,
+     7747,
+     18215,
+     6182,
+     6182,
+     8798,
+     12638,
+     4582,
+     5958,
+     3458,
+     6626,
+     1689,
+     22580
+    ],
+    "nodes": 157,
+    "retired": [
+     "Wind / snow exposure S01",
+     "Wind / snow exposure S02",
+     "Wind / snow exposure S05",
+     "Wind / snow exposure S06",
+     "Wind / snow exposure T05",
+     "Wind / snow exposure T06",
+     "Wind / snow exposure T08",
+     "Wind / snow exposure T09",
+     "Wind / snow exposure T12",
+     "PV / Spindrift / S03",
+     "PV / Spindrift / S04",
+     "R22.3 / S01 Body Crosswind",
+     "R22.3 / S01 Body Impact Spray",
+     "实装雪场 640",
+     "实装雪场 662",
+     "实装雪场 752"
+    ]
+   }
+  },
+  "dusk": {
+   "sha256": "32b4f60b51e67dfb980e8535e4bb557d937e23ac0a49251ab4087a91a85c4cc2",
+   "info": {
+    "reconstruction": true,
+    "control": "暮光 · 太阳直射倍率",
+    "sun": "Stormlight · 10°",
+    "lighting_groups": 304,
+    "rear": {
+     "slots": 588,
+     "mats": 62,
+     "excluded": [
+      "01_Surv / SL_Markers Amber",
+      "01_Surv / SL_Tail Red",
+      "01_Surv / SL_Tail Stop",
+      "02_Salvage / SL_Markers Amber",
+      "02_Salvage / SL_Tail Red",
+      "02_Salvage / SL_Tail Stop",
+      "03_Arctic / SL_Markers Amber",
+      "03_Arctic / SL_Tail Red",
+      "03_Arctic / SL_Tail Stop",
+      "04_Tanker / SL_Markers Amber",
+      "04_Tanker / SL_Tail Red",
+      "04_Tanker / SL_Tail Stop"
+     ]
+    }
+   }
+  }
+ },
+ "measured": {
+  "90": {
+   "cam": "S01 | 拍摄机位",
+   "energy": 4.8,
+   "alt": 10.0,
+   "practicals": 290,
+   "lamp": [
+    52.92,
+    52.92
+   ],
+   "arc": 0.0,
+   "ev": 0.0,
+   "exp": 0.08,
+   "snow": 1536
+  },
+  "193": {
+   "cam": "S02 | 拍摄机位",
+   "energy": 4.8,
+   "alt": 10.0,
+   "practicals": 290,
+   "lamp": [
+    52.92,
+    52.92
+   ],
+   "arc": 0.0,
+   "ev": 0.0,
+   "exp": 0.08,
+   "snow": 3694
+  },
+  "210": {
+   "cam": "S02 | 拍摄机位",
+   "energy": 4.8,
+   "alt": 10.0,
+   "practicals": 290,
+   "lamp": [
+    52.92,
+    52.92
+   ],
+   "arc": 0.0,
+   "ev": 0.0,
+   "exp": 0.08,
+   "snow": 3701
+  },
+  "228": {
+   "cam": "S02 | 拍摄机位",
+   "energy": 4.8,
+   "alt": 10.0,
+   "practicals": 290,
+   "lamp": [
+    52.92,
+    52.92
+   ],
+   "arc": 0.0,
+   "ev": 0.0,
+   "exp": 0.08,
+   "snow": 3803
+  },
+  "420": {
+   "cam": "S02B | 舱内参考 · 停渲",
+   "energy": 4.8,
+   "alt": 10.0,
+   "practicals": 290,
+   "lamp": [
+    52.92,
+    52.92
+   ],
+   "arc": 0.0,
+   "ev": 0.0,
+   "exp": 0.08,
+   "snow": 779
+  },
+  "528": {
+   "cam": "S02B | 舱内参考 · 停渲",
+   "energy": 4.8,
+   "alt": 10.0,
+   "practicals": 290,
+   "lamp": [
+    52.92,
+    52.92
+   ],
+   "arc": 0.0,
+   "ev": 0.0,
+   "exp": 0.08,
+   "snow": 860
+  },
+  "646": {
+   "cam": "S03 | 拍摄机位",
+   "energy": 4.8,
+   "alt": 10.0,
+   "practicals": 290,
+   "lamp": [
+    52.92,
+    52.92
+   ],
+   "arc": 0.0,
+   "ev": 0.0,
+   "exp": 0.08,
+   "snow": 1424
+  },
+  "1179": {
+   "cam": "T05 | 拍摄机位",
+   "energy": 4.8,
+   "alt": 10.0,
+   "practicals": 290,
+   "lamp": [
+    52.92,
+    52.92
+   ],
+   "arc": 0.0,
+   "ev": 0.0,
+   "exp": 0.08,
+   "snow": 899
+  },
+  "1180": {
+   "cam": "T06 | 拍摄机位",
+   "energy": 0.936,
+   "alt": 3.5,
+   "practicals": 23,
+   "lamp": [
+    52.92,
+    52.92
+   ],
+   "arc": 0.0,
+   "ev": 0.0,
+   "exp": 0.08,
+   "evaluated_lamps": [
+    "Refuge lamp",
+    "Refuge lamp.001"
+   ],
+   "snow": 872
+  },
+  "1249": {
+   "cam": "T06 | 拍摄机位",
+   "energy": 0.936,
+   "alt": 3.5,
+   "practicals": 23,
+   "lamp": [
+    52.92,
+    52.92
+   ],
+   "arc": 0.0,
+   "ev": 0.0,
+   "exp": 0.08,
+   "evaluated_lamps": [
+    "Refuge lamp",
+    "Refuge lamp.001"
+   ],
+   "snow": 991
+  },
+  "1377": {
+   "cam": "T08 | 拍摄机位",
+   "energy": 0.936,
+   "alt": 3.5,
+   "practicals": 23,
+   "lamp": [
+    52.92,
+    52.92
+   ],
+   "arc": 0.0,
+   "ev": 0.0,
+   "exp": 0.08,
+   "evaluated_lamps": [
+    "Refuge lamp",
+    "Refuge lamp.001"
+   ],
+   "snow": 982
+  },
+  "1392": {
+   "cam": "T08 | 拍摄机位",
+   "energy": 0.936,
+   "alt": 3.5,
+   "practicals": 23,
+   "lamp": [
+    52.92,
+    52.92
+   ],
+   "arc": 0.0,
+   "ev": 0.0,
+   "exp": 0.08,
+   "evaluated_lamps": [
+    "Refuge lamp",
+    "Refuge lamp.001"
+   ],
+   "snow": 1008
+  },
+  "1393": {
+   "cam": "T09 | 拍摄机位",
+   "energy": 0.936,
+   "alt": 3.5,
+   "practicals": 23,
+   "lamp": [
+    52.92,
+    52.92
+   ],
+   "arc": 1.0,
+   "ev": 1.0,
+   "exp": 0.08,
+   "evaluated_lamps": [
+    "Refuge lamp",
+    "Refuge lamp.001"
+   ],
+   "snow": 766
+  },
+  "1486": {
+   "cam": "T09 | 拍摄机位",
+   "energy": 0.936,
+   "alt": 3.5,
+   "practicals": 23,
+   "lamp": [
+    52.92,
+    52.92
+   ],
+   "arc": 1.0,
+   "ev": 1.0,
+   "exp": 0.08,
+   "evaluated_lamps": [
+    "Refuge lamp",
+    "Refuge lamp.001"
+   ],
+   "snow": 898
+  },
+  "1498": {
+   "cam": "T09 | 拍摄机位",
+   "energy": 0.936,
+   "alt": 3.5,
+   "practicals": 23,
+   "lamp": [
+    52.92,
+    52.92
+   ],
+   "arc": 1.0,
+   "ev": 1.0,
+   "exp": 0.08,
+   "evaluated_lamps": [
+    "Refuge lamp",
+    "Refuge lamp.001"
+   ],
+   "snow": 819
+  },
+  "1578": {
+   "cam": "T09 | 拍摄机位",
+   "energy": 0.936,
+   "alt": 3.5,
+   "practicals": 23,
+   "lamp": [
+    52.92,
+    52.92
+   ],
+   "arc": 1.0,
+   "ev": 1.0,
+   "exp": 0.08,
+   "evaluated_lamps": [
+    "Refuge lamp",
+    "Refuge lamp.001"
+   ],
+   "snow": 912
+  },
+  "1579": {
+   "cam": "T12 | 拍摄机位",
+   "energy": 4.8,
+   "alt": 10.0,
+   "practicals": 260,
+   "lamp": [
+    52.92,
+    52.92
+   ],
+   "arc": 0.0,
+   "ev": 0.0,
+   "exp": 0.08,
+   "snow": 511
+  },
+  "1858": {
+   "cam": "V5L | 01 座舱",
+   "energy": 4.8,
+   "alt": 10.0,
+   "practicals": 260,
+   "lamp": [
+    52.92,
+    52.92
+   ],
+   "arc": 0.0,
+   "ev": 0.0,
+   "exp": 0.08,
+   "snow": 829
+  },
+  "1992": {
+   "cam": "V5L | 01 座舱",
+   "energy": 4.8,
+   "alt": 10.0,
+   "practicals": 260,
+   "lamp": [
+    52.92,
+    52.92
+   ],
+   "arc": 0.0,
+   "ev": 0.0,
+   "exp": 0.08,
+   "snow": 778
+  }
+ }
+}

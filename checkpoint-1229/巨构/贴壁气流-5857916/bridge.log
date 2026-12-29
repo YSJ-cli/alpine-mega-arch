@@ -1,0 +1,9 @@
+00:01.500  blend            | Read blend: "D:\巨构查阅\制作交接-5857916\outputs\雪线巨拱_贴壁气流\雪线巨拱_贴壁气流01.blend"
+COLL 24
+ACTIVE 1451
+BATCHES 949 RAW 502
+amber · orb × 94 [('position', [-815.0029907226562, -32.5, 218.13290405273438]), ('module_Rotation', [0.0, -0.0, 0.0]), ('module_Scale', [0.4399999976158142, 0.4399999976158142, 0.3343999981880188])]
+NODES [('GROUP_INPUT', 'Group Input', '', []), ('GROUP_OUTPUT', 'Group Output', '', []), ('INSTANCE_ON_POINTS', 'Instance on Points', '', []), ('OBJECT_INFO', 'Object Info', '', []), ('INPUT_ATTRIBUTE', 'Named Attribute', '', ['module_Rotation']), ('EULER_TO_ROTATION', 'Euler to Rotation', '', []), ('INPUT_ATTRIBUTE', 'Named Attribute.001', '', ['module_Scale'])]
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

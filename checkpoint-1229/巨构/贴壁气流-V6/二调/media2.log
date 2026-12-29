@@ -1,0 +1,6 @@
+checked all segments 1680
+V5_与_V6B_移位同帧对比.mp4 {'width': 1600, 'height': 900, 'r_frame_rate': '30/1', 'duration': '29.500000', 'nb_frames': '885', 'bytes': 29153283, 'unique_decoded_frames': 885}
+V6_与_V6B_移位同帧对比.mp4 {'width': 1600, 'height': 900, 'r_frame_rate': '30/1', 'duration': '29.500000', 'nb_frames': '885', 'bytes': 30579026, 'unique_decoded_frames': 885}
+雪线巨拱_全景雪雾V6B_十二镜.mp4 {'width': 1600, 'height': 900, 'r_frame_rate': '30/1', 'duration': '56.000000', 'nb_frames': '1680', 'bytes': 46492994, 'unique_decoded_frames': 1680, 'near_and_water_frames_match': 525}
+雪雾V6B_塔身与全景_原速联看.mp4 {'width': 1600, 'height': 900, 'r_frame_rate': '30/1', 'duration': '29.500000', 'nb_frames': '885', 'bytes': 28532333, 'unique_decoded_frames': 885}
+V5 unchanged 42

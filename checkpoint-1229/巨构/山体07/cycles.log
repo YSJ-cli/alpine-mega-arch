@@ -1,0 +1,8 @@
+00:04.032  blend            | Read blend: "C:\Users\83871\Documents\ChatGPT\巨构\山体07\雪线巨拱_联合07_02北壁.blend"
+CHECK07 {1: ['S01 | 拍摄机位', ['Snow range  /  42 km', 'Northern abutment']], 180: ['S01 | 拍摄机位', ['Snow range  /  42 km', 'Northern abutment']], 181: ['S02 | 拍摄机位', ['S02  /  艾格峰 · 北壁', 'S02  /  北侧前坡']], 193: ['S02 | 拍摄机位', ['S02  /  艾格峰 · 北壁', 'S02  /  北侧前坡']], 228: ['S02 | 拍摄机位', ['S02  /  艾格峰 · 北壁', 'S02  /  北侧前坡']], 240: ['S02 | 拍摄机位', ['S02  /  艾格峰 · 北壁', 'S02  /  北侧前坡']], 241: ['S02B | 舱内参考 · 停渲', ['Snow range  /  42 km', 'Northern abutment']], 1723: ['V5L | 01 座舱', ['Snow range  /  42 km', 'Northern abutment']], 210: ['S02 | 拍摄机位', ['S02  /  艾格峰 · 北壁', 'S02  /  北侧前坡']]}
+REOPEN S02  /  艾格峰 · 北壁 2084732 2081805 True False S02  /  岩壁、雪槽与风蚀脊
+REOPEN S02  /  北侧前坡 187580 186714 True False S02  /  岩壁、雪槽与风蚀脊
+device OPTIX
+00:29.703  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+devices [('CPU', 'Intel Core i9-9900K CPU @ 3.60GHz'), ('OPTIX', 'NVIDIA GeForce RTX 2070 SUPER')]
+Render07 S02 | 拍摄机位 210 True 0.07999999821186066

@@ -1,0 +1,28 @@
+{
+ "name": "雪线巨拱_雪雾V6_可追加.blend",
+ "blender": "5.3.1",
+ "collection": "SL_AIR_06 | 横风 · 贴壁雪雾",
+ "controls": {
+  "Speed": 6.0,
+  "Density": 0.5,
+  "Eddy": 1.0,
+  "Gust": 1.0,
+  "WindMS": 31.0
+ },
+ "times": [
+  1.0,
+  25.0,
+  26.0,
+  27.0,
+  87.0,
+  752.0,
+  765.0,
+  2082.0
+ ],
+ "missing": [],
+ "packed_images": 2,
+ "packed_volumes": 0,
+ "independent": true,
+ "domains": 230,
+ "checksum": "a59486797c4c266eca0a376bbd04299057d1710a518986f2fa15edfca7f1b3db"
+}

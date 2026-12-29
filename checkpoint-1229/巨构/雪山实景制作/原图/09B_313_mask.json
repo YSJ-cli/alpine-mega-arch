@@ -1,0 +1,21 @@
+{
+ "source": "C:\\Users\\83871\\Documents\\ChatGPT\\巨构\\山体08\\雪线巨拱_联合09B_高低雪线.blend",
+ "version": "09B",
+ "layers": [
+  "near",
+  "low"
+ ],
+ "frame": 313,
+ "eye": [
+  -2132.873046875,
+  -1177.703857421875,
+  499.6969909667969
+ ],
+ "camera": "S02B | 舱内参考 · 停渲",
+ "width": 1280,
+ "height": 720,
+ "device": "CPU",
+ "samples": 2,
+ "shutter": 0,
+ "seconds": 1798551366.1566076
+}

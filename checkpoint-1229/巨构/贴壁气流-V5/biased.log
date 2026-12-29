@@ -1,0 +1,17 @@
+00:07.078  blend            | Read blend: "D:\巨构查阅\贴壁气流-V5-5857916\雪线巨拱_雪雾V5_可追加.blend"
+packed True 0.0
+time 752.0 frame 752
+00:09.406  render           | Saved: 'C:\Users\83871\Documents\ChatGPT\巨构\贴壁气流-V5\biased-flank-752.exr'
+ok flank
+time 87.0 frame 87
+00:11.453  render           | Saved: 'C:\Users\83871\Documents\ChatGPT\巨构\贴壁气流-V5\biased-explorer-87.exr'
+ok explorer
+time 760.0 frame 760
+00:12.219  render           | Saved: 'C:\Users\83871\Documents\ChatGPT\巨构\贴壁气流-V5\biased-water-760.exr'
+ok water
+time 765.0 frame 765
+00:13.266  render           | Saved: 'C:\Users\83871\Documents\ChatGPT\巨构\贴壁气流-V5\biased-flank-765.exr'
+ok flank
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

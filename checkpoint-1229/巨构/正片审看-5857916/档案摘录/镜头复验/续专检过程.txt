@@ -1,0 +1,99 @@
+00:00.672  blend            | Read blend: "D:\Codex\2026-12-28\omini-100\outputs\雪线巨拱_实装04.blend"
+TARGET steel · box × 112 4 112
+MATCH 6e-05
+POINT FLOAT_VECTOR 112 108
+POINT FLOAT_VECTOR 112 108
+POINT FLOAT_VECTOR 112 108
+schema_ok 112 108 4
+TARGET bright · box × 224 8 224
+MATCH 6e-05
+POINT FLOAT_VECTOR 224 216
+POINT FLOAT_VECTOR 224 216
+POINT FLOAT_VECTOR 224 216
+schema_ok 224 216 4
+TARGET iron · orb × 224 8 224
+MATCH 6e-05
+POINT FLOAT_VECTOR 224 216
+POINT FLOAT_VECTOR 224 216
+POINT FLOAT_VECTOR 224 216
+schema_ok 224 216 4
+TARGET steel · rod10 × 48 2 48
+MATCH 6e-05
+POINT FLOAT_VECTOR 48 46
+POINT FLOAT_VECTOR 48 46
+POINT FLOAT_VECTOR 48 46
+schema_ok 48 46 4
+TARGET pipe · rod10 × 112 4 112
+MATCH 5e-05
+POINT FLOAT_VECTOR 112 108
+POINT FLOAT_VECTOR 112 108
+POINT FLOAT_VECTOR 112 108
+schema_ok 112 108 4
+TARGET steel · box × 56.001 2 56
+MATCH 5e-05
+POINT FLOAT_VECTOR 56 54
+POINT FLOAT_VECTOR 56 54
+POINT FLOAT_VECTOR 56 54
+schema_ok 56 54 4
+TARGET rust · box × 56 2 56
+MATCH 5e-05
+POINT FLOAT_VECTOR 56 54
+POINT FLOAT_VECTOR 56 54
+POINT FLOAT_VECTOR 56 54
+schema_ok 56 54 4
+TARGET iron · box × 56.001 2 56
+MATCH 5e-05
+POINT FLOAT_VECTOR 56 54
+POINT FLOAT_VECTOR 56 54
+POINT FLOAT_VECTOR 56 54
+schema_ok 56 54 4
+TARGET ash · box × 112 4 112
+MATCH 5e-05
+POINT FLOAT_VECTOR 112 108
+POINT FLOAT_VECTOR 112 108
+POINT FLOAT_VECTOR 112 108
+schema_ok 112 108 4
+LIGHT CAMERA 仰拍慢环绕·机位 (0.06282889097929001, -237.99998474121094, 104.21499633789062)
+LIGHT BASE 354 Stormlight · 10° (0.6200000047683716, 0.7799999713897705, 1.0) Mix Shader [('SL 047 / 04_Tanker.Cab.Fill', False), ('SL 047 / 04_Tanker.Cab.Panel', False), ('SL 047 / 04_Tanker.Cab.Reader', False), ('SL 047 / 04_Tanker.Cab.Softbox', False)]
+temporary_light_actions 36
+DUSK 19:22:10 Backlight {'frame': 1498, 'direction': [0.983830451965332, 0.11429718881845474, 0.13789059221744537], 'center': (532.3733520507812, 353.33330726623535), 'control': 1.0, 'intensity': 1.0, 'delta_ev': 0.4005379378795624, 'total_ev': 0.48053793609142303, 'factor': 1.3200000075903084}
+DUSK 19:22:10 Width {'低日 · 云隙': {'exponent': 911.1482543945312, 'old_full_width_deg': 3.437853901414619, 'full_width_deg': 4.469210053861195, 'ratio': 1.2999999947706302}, '低日 · 冰雾': {'exponent': 109.37293243408203, 'old_full_width_deg': 9.913414384350459, 'full_width_deg': 12.887438643709318, 'ratio': 1.2999999943565077}}
+DUSK 19:22:10 Backlight {'frame': 1498, 'direction': [0.983830451965332, 0.11429718881845474, 0.13789059221744537], 'center': (532.3733520507812, 353.33330726623535), 'control': 1.0, 'intensity': 1.0, 'delta_ev': 0.4005379378795624, 'total_ev': 0.48053793609142303, 'factor': 1.3200000075903084}
+DUSK 19:22:10 Hidden sun {'arc': {'frame': 1498, 'direction': [0.983830451965332, 0.11429718881845474, 0.13789059221744537], 'center': (532.3733520507812, 353.33330726623535), 'control': 1.0, 'intensity': 1.0, 'delta_ev': 0.4005379378795624, 'total_ev': 0.48053793609142303, 'factor': 1.3200000075903084}, 'tangent': [0.11539953947067261, -0.9933191537857056, 0.0], 'horizontal_deg': 13.597262446330118, 'curve': 0.4475, 'vertical_deg': 4.469210053861195, 'haze_deg': 12.887438643709318}
+DUSK 19:22:12 Backlight {'frame': 1498, 'direction': [0.983830451965332, 0.11429718881845474, 0.13789059221744537], 'center': (532.3733520507812, 353.33330726623535), 'control': 1.0, 'intensity': 1.0, 'delta_ev': 0.4005379378795624, 'total_ev': 0.48053793609142303, 'factor': 1.3200000075903084}
+DUSK 19:22:12 Rear-door AOV {'rear_matte': {'Door': 1.0, 'Recess': 0.8, 'EPDM': 0.7, 'Lock': 0.58}, 'pass_name': 'T09_RearDoor', 'levels': {'车背 · 后门曝光 EV': -0.47999998927116394, '迎塔 · 暗部曝光 EV': -0.20000000298023224}, 'placement': {'arc': {'frame': 1498, 'direction': [0.983830451965332, 0.11429718881845474, 0.13789059221744537], 'center': (532.3733520507812, 353.33330726623535), 'control': 1.0, 'intensity': 1.0, 'delta_ev': 0.4005379378795624, 'total_ev': 0.48053793609142303, 'factor': 1.3200000075903084}, 'tangent': [0.11539953947067261, -0.9933191537857056, 0.0], 'horizontal_deg': 13.597262446330118, 'curve': 0.4475, 'vertical_deg': 4.469210053861195, 'haze_deg': 12.887438643709318}}
+DUSK 19:22:12 Backlight {'frame': 1498, 'direction': [0.983830451965332, 0.11429718881845474, 0.13789059221744537], 'center': (532.3733520507812, 353.33330726623535), 'control': 1.0, 'intensity': 1.0, 'delta_ev': 0.4005379378795624, 'total_ev': 0.48053793609142303, 'factor': 1.3200000075903084}
+LIGHT TOWER 1.0 532.3733447265626 353.33332443237305 -0.48 -0.2
+LIGHT AOV 588 62 ['01_Surv.Habitat.Rear', '01_Surv.Kit.Tail', '01_Surv.Ladder.Rear', '01_Surv.Tail.Crossmember', '02_Salvage.Bed', '02_Salvage.Bed.Cargo', '02_Salvage.Bed.Drums', '02_Salvage.Bed.Spare.L1', '02_Salvage.Bed.Spare.L2', '02_Salvage.Bed.Spare.R1', '02_Salvage.Bed.Spare.R2', '02_Salvage.Bed.Tiedown', '02_Salvage.Kit.Tail', '02_Salvage.Tail.Crossmember', '03_Arctic.Habitat.Rear', '03_Arctic.Kit.Tail', '03_Arctic.Ladder.Rear', '03_Arctic.Tail.Crossmember', '04_Tanker.Kit.Tail', '04_Tanker.Ladder.Rear', '04_Tanker.Tail.Crossmember', '04_Tanker.Tank.Shell'] ['01_Surv / SL_Markers Amber', '03_Arctic / SL_Tail Stop', '01_Surv / SL_Tail Stop', '04_Tanker / SL_Tail Stop', '01_Surv / SL_Tail Red', '02_Salvage / SL_Tail Red', '03_Arctic / SL_Tail Red', '02_Salvage / SL_Tail Stop', '04_Tanker / SL_Markers Amber', '04_Tanker / SL_Tail Red', '02_Salvage / SL_Markers Amber', '03_Arctic / SL_Markers Amber']
+DUSK 19:22:16 Backlight {'frame': 474, 'direction': [0.983830451965332, 0.11429718881845474, 0.13789059221744537], 'center': (3044.707275390625, -45.6470947265625), 'control': 0.0, 'intensity': 1.0, 'delta_ev': 0.0, 'total_ev': 0.07999999821186066, 'factor': 1.0}
+LIGHT F 474 0.0 10.0 4.800000190734863 301 [('Refuge lamp', 52.92), ('Refuge lamp.001', 52.92)] 0.0 0.0
+DUSK 19:22:17 Backlight {'frame': 640, 'direction': [0.983830451965332, 0.11429718881845474, 0.13789059221744537], 'center': (2727.927734375, 953.5032119750977), 'control': 0.0, 'intensity': 1.0, 'delta_ev': 0.0, 'total_ev': 0.07999999821186066, 'factor': 1.0}
+LIGHT F 640 0.0 10.0 4.800000190734863 301 [('Refuge lamp', 52.92), ('Refuge lamp.001', 52.92)] 0.0 1.0
+DUSK 19:22:17 Backlight {'frame': 752, 'direction': [0.983830451965332, 0.11429718881845474, 0.13789059221744537], 'center': (5664.76806640625, -345.5665054321289), 'control': 0.0, 'intensity': 1.0, 'delta_ev': 0.0, 'total_ev': 0.07999999821186066, 'factor': 1.0}
+LIGHT F 752 0.0 10.0 4.800000190734863 301 [('Refuge lamp', 52.92), ('Refuge lamp.001', 52.92)] 0.0 0.0
+DUSK 19:22:17 Backlight {'frame': 1179, 'direction': [0.983830451965332, 0.11429718881845474, 0.13789059221744537], 'center': (2057.407958984375, -1816.3050842285156), 'control': 0.0, 'intensity': 1.0, 'delta_ev': 0.0, 'total_ev': 0.07999999821186066, 'factor': 1.0}
+LIGHT F 1179 0.0 10.0 4.800000190734863 301 [('Refuge lamp', 52.92), ('Refuge lamp.001', 52.92)] 0.0 0.0
+DUSK 19:22:18 Backlight {'frame': 1180, 'direction': [0.983830451965332, 0.11429718881845474, 0.13789059221744537], 'center': (-631.7086791992188, 460.5266532897949), 'control': 0.0, 'intensity': 1.0, 'delta_ev': 0.0, 'total_ev': 0.07999999821186066, 'factor': 1.0}
+LIGHT F 1180 1.0 3.5 0.7200000286102295 2 [('Refuge lamp', 52.92), ('Refuge lamp.001', 52.92)] 0.0 0.0
+DUSK 19:22:18 Backlight {'frame': 1249, 'direction': [0.983830451965332, 0.11429718881845474, 0.13789059221744537], 'center': (-2398.427734375, 697.5823030471802), 'control': 0.0, 'intensity': 1.0, 'delta_ev': 0.0, 'total_ev': 0.07999999821186066, 'factor': 1.0}
+LIGHT F 1249 1.0 3.5 0.7200000286102295 2 [('Refuge lamp', 52.92), ('Refuge lamp.001', 52.92)] 0.0 0.0
+DUSK 19:22:18 Backlight {'frame': 1377, 'direction': [0.983830451965332, 0.11429718881845474, 0.13789059221744537], 'center': (1182.626953125, 173.19269943237305), 'control': 0.0, 'intensity': 1.0, 'delta_ev': 0.0, 'total_ev': 0.07999999821186066, 'factor': 1.0}
+LIGHT F 1377 1.0 3.5 0.7200000286102295 2 [('Refuge lamp', 52.92), ('Refuge lamp.001', 52.92)] 0.0 0.0
+DUSK 19:22:18 Backlight {'frame': 1392, 'direction': [0.983830451965332, 0.11429718881845474, 0.13789059221744537], 'center': (1117.64892578125, 180.28876876831055), 'control': 0.0, 'intensity': 1.0, 'delta_ev': 0.0, 'total_ev': 0.07999999821186066, 'factor': 1.0}
+LIGHT F 1392 1.0 3.5 0.7200000286102295 2 [('Refuge lamp', 52.92), ('Refuge lamp.001', 52.92)] 0.0 0.0
+DUSK 19:22:19 Backlight {'frame': 1393, 'direction': [0.983830451965332, 0.11429718881845474, 0.13789059221744537], 'center': (624.4095458984375, 208.22415161132812), 'control': 1.0, 'intensity': 1.0, 'delta_ev': 0.4005379378795624, 'total_ev': 0.48053793609142303, 'factor': 1.3200000075903084}
+LIGHT F 1393 1.0 3.5 0.7200000286102295 2 [('Refuge lamp', 52.92), ('Refuge lamp.001', 52.92)] 0.4005379378795624 0.0
+DUSK 19:22:19 Backlight {'frame': 1498, 'direction': [0.983830451965332, 0.11429718881845474, 0.13789059221744537], 'center': (532.3733520507812, 353.33330726623535), 'control': 1.0, 'intensity': 1.0, 'delta_ev': 0.4005379378795624, 'total_ev': 0.48053793609142303, 'factor': 1.3200000075903084}
+LIGHT F 1498 1.0 3.5 0.7200000286102295 2 [('Refuge lamp', 52.92), ('Refuge lamp.001', 52.92)] 0.4005379378795624 0.0
+LIGHT T09 VEHICLES [('Unit 313', (-384.79, -17.45, 102.57)), ('Unit 241', (-336.79, -17.45, 102.57)), ('Unit 632', (-437.79, -17.45, 102.57)), ('Unit 804', (-438.39, -12.85, 102.57)), ('Unit 357', (-391.56, -12.85, 102.57)), ('Unit 620', (-336.99, -12.85, 102.57))]
+DUSK 19:22:19 Backlight {'frame': 1498, 'direction': [0.983830451965332, 0.11429718881845474, 0.13789059221744537], 'center': (532.3733520507812, 353.33330726623535), 'control': 1.0, 'intensity': 1.0, 'delta_ev': 0.4005379378795624, 'total_ev': 0.48053793609142303, 'factor': 1.3200000075903084}
+DUSK 19:22:19 Backlight {'frame': 1578, 'direction': [0.983830451965332, 0.11429718881845474, 0.13789059221744537], 'center': (482.4656677246094, 441.1520662307739), 'control': 1.0, 'intensity': 1.0, 'delta_ev': 0.4005379378795624, 'total_ev': 0.48053793609142303, 'factor': 1.3200000075903084}
+LIGHT F 1578 1.0 3.5 0.7200000286102295 2 [('Refuge lamp', 52.92), ('Refuge lamp.001', 52.92)] 0.4005379378795624 0.0
+DUSK 19:22:19 Backlight {'frame': 1579, 'direction': [0.983830451965332, 0.11429718881845474, 0.13789059221744537], 'center': (571.4696044921875, 158.10593032836914), 'control': 0.0, 'intensity': 1.0, 'delta_ev': 0.0, 'total_ev': 0.07999999821186066, 'factor': 1.0}
+LIGHT F 1579 0.0 10.0 4.800000190734863 301 [('Refuge lamp', 52.92), ('Refuge lamp.001', 52.92)] 0.0 0.0
+DUSK 19:22:20 Backlight {'frame': 1868, 'direction': [0.983830451965332, 0.11429718881845474, 0.13789059221744537], 'center': (4227.234375, -9.293952941894531), 'control': 0.0, 'intensity': 1.0, 'delta_ev': 0.0, 'total_ev': 0.07999999821186066, 'factor': 1.0}
+LIGHT F 1868 0.0 10.0 4.800000190734863 301 [('Refuge lamp', 52.92), ('Refuge lamp.001', 52.92)] 0.0 0.0
+LIGHT PASSED
+Blender 5.2.4 LTS (hash cd5dc428cce1 built 2026-11-10 01:34:34)
+
+Blender quit

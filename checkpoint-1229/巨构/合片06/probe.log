@@ -1,0 +1,18 @@
+00:01.641  blend            | Read blend: "D:\巨构查阅\制作交接-5857916\outputs\雪线巨拱_四项实装\合并实装.blend"
+JOIN06 begin dusk
+Traceback (most recent call last):
+  File "C:\Users\83871\Documents\ChatGPT\巨构\合片06\build.py", line 27, in <module>
+    path=root/k/'patch.py';spec=importlib.util.spec_from_file_location('sl06_'+k,path);m=importlib.util.module_from_spec(spec);sys.modules[spec.name]=m;spec.loader.exec_module(m);log('begin',k);s.frame_set(474);v.update();report['patches'][k]={'sha256':digest(path),'info':m.apply(s)};log('end',k)
+                                                                                                                                                                                                                                                                                 ~~~~~~~^^^
+  File "C:\Users\83871\Documents\ChatGPT\巨构\合片06\dusk\patch.py", line 78, in apply
+    cut(sun.data,'color',(1.,.715,.512));sky(s)
+                                         ~~~^^^
+  File "C:\Users\83871\Documents\ChatGPT\巨构\合片06\dusk\patch.py", line 34, in sky
+    q=n['Mix (Legacy).%03d'%i].inputs[2];assert not q.is_linked;change(q,tuple(.36*x for x in q.default_value[:3])+(1.,))
+                                                ^^^^^^^^^^^^^^^
+AssertionError
+
+Error: script failed, file: 'C:\Users\83871\Documents\ChatGPT\巨构\合片06/build.py', exiting.
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

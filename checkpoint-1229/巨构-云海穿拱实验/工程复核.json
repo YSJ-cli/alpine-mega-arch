@@ -1,0 +1,48 @@
+{
+  "blender": "5.3.1",
+  "file": "C:\\Users\\83871\\Documents\\ChatGPT\\巨构-云海穿拱实验\\雪线巨拱_联合08_云海穿拱_07.blend",
+  "objects": 13737,
+  "meshes_unchanged": 11823,
+  "file_images": 226,
+  "packed_file_images": 226,
+  "unchanged_unpacked": [],
+  "preserved_packed_bytes": 324955556,
+  "clouds": 18,
+  "camera": "S06 | 拍摄机位",
+  "lens": 30.850000381469727,
+  "world": "Oxygen",
+  "sun": 4.800000190734863,
+  "view": [
+    "AgX",
+    "AgX - High Contrast",
+    0.07999999821186066,
+    1.0
+  ],
+  "tests": {
+    "930_True": [
+      0,
+      0.0
+    ],
+    "931_True": [
+      18,
+      1.0
+    ],
+    "1080_True": [
+      18,
+      1.0
+    ],
+    "1081_True": [
+      0,
+      0.0
+    ],
+    "1006_False": [
+      0,
+      0.0
+    ],
+    "1006_True": [
+      18,
+      1.0
+    ]
+  },
+  "yaw": -74.99997952559077
+}

@@ -1,0 +1,2320 @@
+{
+  "blender": "5.3.1",
+  "saved": [
+    5,
+    2,
+    45
+  ],
+  "scene": "雪线巨拱 | ONE",
+  "objects": 13694,
+  "lights": 307,
+  "scene_keys": [
+    "still_frame",
+    "structure",
+    "berth_parts",
+    "airside_opening_m",
+    "approach",
+    "west_station_m",
+    "west_skew",
+    "Lighting",
+    "Arrival camera",
+    "Inbound",
+    "Detail camera",
+    "Arriving aircraft",
+    "South berth",
+    "Edit",
+    "Active approach",
+    "materials_revision",
+    "project_source",
+    "contact_revision",
+    "asset_revision",
+    "asset_material_policy",
+    "asset_standard_revision",
+    "asset_standard_notes",
+    "atmosphere_revision",
+    "particle_policy",
+    "final_round",
+    "final_asset_policy",
+    "final_review_p0_fixed",
+    "texture_revision",
+    "r07_pbr_normal",
+    "atmosphere_round8",
+    "lighting_revision",
+    "lighting_policy",
+    "cable_revision",
+    "camera_revision",
+    "camera_dof_policy",
+    "frost_revision",
+    "atmosphere_policy",
+    "delivery_revision",
+    "gear_revision",
+    "aircraft_reflection_revision",
+    "s01_source_fps",
+    "s01_output_fps",
+    "s01_source_start",
+    "s01_source_end",
+    "s01_shutter",
+    "r22_source_fps",
+    "r22_output_fps",
+    "r22_output_frames",
+    "r22_edit",
+    "r22_join_original_deg",
+    "r22_source_snapshot",
+    "r22_footings",
+    "FRAME_S01",
+    "FRAME_S02",
+    "FRAME_S02B",
+    "FRAME_S03",
+    "FRAME_S04",
+    "FRAME_S05",
+    "FRAME_S06",
+    "FRAME_T05",
+    "FRAME_T06",
+    "FRAME_T08",
+    "FRAME_T09",
+    "FRAME_T12",
+    "one_scene_version",
+    "hero_vehicle",
+    "protected_shot",
+    "shared_project",
+    "source_scene",
+    "one_timeline",
+    "one_alternates",
+    "FRAME_S02B_V5_LONG",
+    "版本",
+    "室内灯光",
+    "风雪说明",
+    "远山",
+    "合并版说明",
+    "金属"
+  ],
+  "version": "雪线实装 04 / 按人物比例布置履带双车",
+  "note": "",
+  "color": [
+    "AgX",
+    "AgX - High Contrast",
+    0.07999999821186066,
+    1.0
+  ],
+  "cameras": [
+    [
+      1,
+      "S01 | 拍摄机位"
+    ],
+    [
+      181,
+      "S02 | 拍摄机位"
+    ],
+    [
+      241,
+      "S02B | 舱内参考 · 停渲"
+    ],
+    [
+      601,
+      "S03 | 拍摄机位"
+    ],
+    [
+      691,
+      "S04 | 拍摄机位"
+    ],
+    [
+      781,
+      "S05 | 拍摄机位"
+    ],
+    [
+      931,
+      "S06 | 拍摄机位"
+    ],
+    [
+      1081,
+      "T05 | 拍摄机位"
+    ],
+    [
+      1180,
+      "T06 | 拍摄机位"
+    ],
+    [
+      1319,
+      "T08 | 拍摄机位"
+    ],
+    [
+      1393,
+      "T09 | 拍摄机位"
+    ],
+    [
+      1579,
+      "T12 | 拍摄机位"
+    ],
+    [
+      1633,
+      "V5L | 01 座舱"
+    ]
+  ],
+  "world": [
+    [
+      "World Output",
+      "",
+      "OUTPUT_WORLD"
+    ],
+    [
+      "Sky Texture",
+      "Clear air · 4280 m",
+      "TEX_SKY"
+    ],
+    [
+      "Texture Coordinate",
+      "",
+      "TEX_COORD"
+    ],
+    [
+      "Separate XYZ",
+      "",
+      "SEPXYZ"
+    ],
+    [
+      "Vector Math",
+      "",
+      "VECT_MATH"
+    ],
+    [
+      "Math",
+      "",
+      "MATH"
+    ],
+    [
+      "Math.001",
+      "",
+      "MATH"
+    ],
+    [
+      "Math.002",
+      "",
+      "MATH"
+    ],
+    [
+      "Math.003",
+      "",
+      "MATH"
+    ],
+    [
+      "Math.004",
+      "",
+      "MATH"
+    ],
+    [
+      "Math.005",
+      "",
+      "MATH"
+    ],
+    [
+      "Mix (Legacy)",
+      "",
+      "MIX_RGB"
+    ],
+    [
+      "Vector Math.001",
+      "",
+      "VECT_MATH"
+    ],
+    [
+      "Noise Texture",
+      "Wind shear",
+      "TEX_NOISE"
+    ],
+    [
+      "Math.006",
+      "",
+      "MATH"
+    ],
+    [
+      "Math.007",
+      "",
+      "MATH"
+    ],
+    [
+      "Noise Texture.001",
+      "fBm",
+      "TEX_NOISE"
+    ],
+    [
+      "Math.008",
+      "",
+      "MATH"
+    ],
+    [
+      "Math.009",
+      "",
+      "MATH"
+    ],
+    [
+      "Math.010",
+      "",
+      "MATH"
+    ],
+    [
+      "Math.011",
+      "",
+      "MATH"
+    ],
+    [
+      "Math.012",
+      "",
+      "MATH"
+    ],
+    [
+      "Math.013",
+      "",
+      "MATH"
+    ],
+    [
+      "Math.014",
+      "",
+      "MATH"
+    ],
+    [
+      "Math.015",
+      "",
+      "MATH"
+    ],
+    [
+      "Math.016",
+      "",
+      "MATH"
+    ],
+    [
+      "Mix (Legacy).001",
+      "",
+      "MIX_RGB"
+    ],
+    [
+      "Mix (Legacy).002",
+      "",
+      "MIX_RGB"
+    ],
+    [
+      "Background",
+      "",
+      "BACKGROUND"
+    ],
+    [
+      "Background.001",
+      "",
+      "BACKGROUND"
+    ],
+    [
+      "Mix (Legacy).003",
+      "",
+      "MIX_RGB"
+    ],
+    [
+      "Mix (Legacy).004",
+      "",
+      "MIX_RGB"
+    ],
+    [
+      "Light Path",
+      "",
+      "LIGHT_PATH"
+    ],
+    [
+      "Mix Shader",
+      "",
+      "MIX_SHADER"
+    ],
+    [
+      "Vector Math.002",
+      "Warm eastern edge",
+      "VECT_MATH"
+    ],
+    [
+      "Math.017",
+      "",
+      "MATH"
+    ],
+    [
+      "Math.018",
+      "",
+      "MATH"
+    ],
+    [
+      "Math.019",
+      "",
+      "MATH"
+    ],
+    [
+      "Math.020",
+      "",
+      "MATH"
+    ],
+    [
+      "Mix (Legacy).005",
+      "",
+      "MIX_RGB"
+    ],
+    [
+      "Separate XYZ.001",
+      "",
+      "SEPXYZ"
+    ],
+    [
+      "Vector Math.003",
+      "Toward the western limb",
+      "VECT_MATH"
+    ],
+    [
+      "Math.021",
+      "",
+      "MATH"
+    ],
+    [
+      "Math.022",
+      "",
+      "MATH"
+    ],
+    [
+      "Math.023",
+      "",
+      "MATH"
+    ],
+    [
+      "Math.024",
+      "",
+      "MATH"
+    ],
+    [
+      "Math.025",
+      "",
+      "MATH"
+    ],
+    [
+      "Vector Math.004",
+      "",
+      "VECT_MATH"
+    ],
+    [
+      "Noise Texture.002",
+      "Alpenglow ribbons",
+      "TEX_NOISE"
+    ],
+    [
+      "Vector Math.005",
+      "",
+      "VECT_MATH"
+    ],
+    [
+      "Noise Texture.003",
+      "Feathery stratocumulus",
+      "TEX_NOISE"
+    ],
+    [
+      "Math.026",
+      "",
+      "MATH"
+    ],
+    [
+      "Math.027",
+      "",
+      "MATH"
+    ],
+    [
+      "Math.028",
+      "",
+      "MATH"
+    ],
+    [
+      "Math.029",
+      "",
+      "MATH"
+    ],
+    [
+      "Math.030",
+      "",
+      "MATH"
+    ],
+    [
+      "Math.031",
+      "",
+      "MATH"
+    ],
+    [
+      "Math.032",
+      "",
+      "MATH"
+    ],
+    [
+      "Math.033",
+      "",
+      "MATH"
+    ],
+    [
+      "Mix (Legacy).006",
+      "",
+      "MIX_RGB"
+    ],
+    [
+      "Mix (Legacy).007",
+      "",
+      "MIX_RGB"
+    ],
+    [
+      "Separate XYZ.002",
+      "",
+      "SEPXYZ"
+    ],
+    [
+      "Vector Math.006",
+      "",
+      "VECT_MATH"
+    ],
+    [
+      "Noise Texture.004",
+      "Cross-shear",
+      "TEX_NOISE"
+    ],
+    [
+      "Math.034",
+      "",
+      "MATH"
+    ],
+    [
+      "Math.035",
+      "",
+      "MATH"
+    ],
+    [
+      "Vector Math.007",
+      "",
+      "VECT_MATH"
+    ],
+    [
+      "Math.036",
+      "",
+      "MATH"
+    ],
+    [
+      "Math.037",
+      "",
+      "MATH"
+    ],
+    [
+      "Math.038",
+      "",
+      "MATH"
+    ],
+    [
+      "Combine XYZ",
+      "",
+      "COMBXYZ"
+    ],
+    [
+      "Vector Math.008",
+      "",
+      "VECT_MATH"
+    ],
+    [
+      "Math.039",
+      "",
+      "MATH"
+    ],
+    [
+      "Math.040",
+      "",
+      "MATH"
+    ],
+    [
+      "Math.041",
+      "",
+      "MATH"
+    ],
+    [
+      "Noise Texture.005",
+      "Upper ice streamers",
+      "TEX_NOISE"
+    ],
+    [
+      "Math.042",
+      "",
+      "MATH"
+    ],
+    [
+      "Math.043",
+      "",
+      "MATH"
+    ],
+    [
+      "Math.044",
+      "",
+      "MATH"
+    ],
+    [
+      "Vector Math.009",
+      "",
+      "VECT_MATH"
+    ],
+    [
+      "Math.045",
+      "",
+      "MATH"
+    ],
+    [
+      "Math.046",
+      "",
+      "MATH"
+    ],
+    [
+      "Math.047",
+      "",
+      "MATH"
+    ],
+    [
+      "Math.048",
+      "",
+      "MATH"
+    ],
+    [
+      "Math.049",
+      "",
+      "MATH"
+    ],
+    [
+      "Math.050",
+      "",
+      "MATH"
+    ],
+    [
+      "Math.051",
+      "",
+      "MATH"
+    ],
+    [
+      "Math.052",
+      "",
+      "MATH"
+    ],
+    [
+      "Math.053",
+      "",
+      "MATH"
+    ],
+    [
+      "Math.054",
+      "",
+      "MATH"
+    ],
+    [
+      "Math.055",
+      "",
+      "MATH"
+    ],
+    [
+      "Math.056",
+      "",
+      "MATH"
+    ],
+    [
+      "Math.057",
+      "",
+      "MATH"
+    ],
+    [
+      "Mix (Legacy).008",
+      "",
+      "MIX_RGB"
+    ],
+    [
+      "Math.058",
+      "",
+      "MATH"
+    ],
+    [
+      "Math.059",
+      "",
+      "MATH"
+    ],
+    [
+      "Mix (Legacy).009",
+      "",
+      "MIX_RGB"
+    ],
+    [
+      "Mix (Legacy).010",
+      "",
+      "MIX_RGB"
+    ],
+    [
+      "Math.060",
+      "",
+      "MATH"
+    ],
+    [
+      "Math.061",
+      "",
+      "MATH"
+    ],
+    [
+      "Math.062",
+      "",
+      "MATH"
+    ],
+    [
+      "Mix (Legacy).011",
+      "",
+      "MIX_RGB"
+    ],
+    [
+      "Math.063",
+      "",
+      "MATH"
+    ],
+    [
+      "Mix (Legacy).012",
+      "",
+      "MIX_RGB"
+    ],
+    [
+      "Math.064",
+      "",
+      "MATH"
+    ],
+    [
+      "Mix (Legacy).013",
+      "",
+      "MIX_RGB"
+    ],
+    [
+      "Light Path.001",
+      "",
+      "LIGHT_PATH"
+    ],
+    [
+      "Math.065",
+      "",
+      "MATH"
+    ],
+    [
+      "Math.066",
+      "",
+      "MATH"
+    ],
+    [
+      "Math.067",
+      "",
+      "MATH"
+    ],
+    [
+      "Math.068",
+      "",
+      "MATH"
+    ],
+    [
+      "Math.069",
+      "",
+      "MATH"
+    ],
+    [
+      "Vector Math.010",
+      "",
+      "VECT_MATH"
+    ],
+    [
+      "Math.070",
+      "",
+      "MATH"
+    ],
+    [
+      "Math.071",
+      "",
+      "MATH"
+    ],
+    [
+      "Math.072",
+      "",
+      "MATH"
+    ],
+    [
+      "Mix (Legacy).014",
+      "",
+      "MIX_RGB"
+    ],
+    [
+      "Math.073",
+      "",
+      "MATH"
+    ],
+    [
+      "Mix (Legacy).015",
+      "",
+      "MIX_RGB"
+    ],
+    [
+      "Math.074",
+      "",
+      "MATH"
+    ],
+    [
+      "Math.075",
+      "",
+      "MATH"
+    ],
+    [
+      "Mix (Legacy).016",
+      "",
+      "MIX_RGB"
+    ],
+    [
+      "Separate XYZ.003",
+      "",
+      "SEPXYZ"
+    ],
+    [
+      "Vector Math.011",
+      "",
+      "VECT_MATH"
+    ],
+    [
+      "Vector Math.012",
+      "",
+      "VECT_MATH"
+    ],
+    [
+      "Vector Math.013",
+      "",
+      "VECT_MATH"
+    ],
+    [
+      "Noise Texture.006",
+      "Upper cold front",
+      "TEX_NOISE"
+    ],
+    [
+      "Math.076",
+      "",
+      "MATH"
+    ],
+    [
+      "Math.077",
+      "",
+      "MATH"
+    ],
+    [
+      "Math.078",
+      "",
+      "MATH"
+    ],
+    [
+      "Math.079",
+      "",
+      "MATH"
+    ],
+    [
+      "Math.080",
+      "",
+      "MATH"
+    ],
+    [
+      "Combine XYZ.001",
+      "",
+      "COMBXYZ"
+    ],
+    [
+      "Math.081",
+      "",
+      "MATH"
+    ],
+    [
+      "Math.082",
+      "",
+      "MATH"
+    ],
+    [
+      "Math.083",
+      "",
+      "MATH"
+    ],
+    [
+      "Noise Texture.007",
+      "Scalloped lee edge",
+      "TEX_NOISE"
+    ],
+    [
+      "Math.084",
+      "",
+      "MATH"
+    ],
+    [
+      "Math.085",
+      "",
+      "MATH"
+    ],
+    [
+      "Math.086",
+      "",
+      "MATH"
+    ],
+    [
+      "Math.087",
+      "",
+      "MATH"
+    ],
+    [
+      "Math.088",
+      "",
+      "MATH"
+    ],
+    [
+      "Math.089",
+      "",
+      "MATH"
+    ],
+    [
+      "Math.090",
+      "",
+      "MATH"
+    ],
+    [
+      "Math.091",
+      "",
+      "MATH"
+    ],
+    [
+      "Math.092",
+      "",
+      "MATH"
+    ],
+    [
+      "Mix (Legacy).017",
+      "",
+      "MIX_RGB"
+    ],
+    [
+      "Math.093",
+      "",
+      "MATH"
+    ],
+    [
+      "Math.094",
+      "",
+      "MATH"
+    ],
+    [
+      "Mix (Legacy).018",
+      "",
+      "MIX_RGB"
+    ],
+    [
+      "Math.095",
+      "",
+      "MATH"
+    ],
+    [
+      "Mix (Legacy).019",
+      "",
+      "MIX_RGB"
+    ],
+    [
+      "Math.096",
+      "",
+      "MATH"
+    ],
+    [
+      "Math.097",
+      "",
+      "MATH"
+    ],
+    [
+      "Math.098",
+      "",
+      "MATH"
+    ],
+    [
+      "Math.099",
+      "",
+      "MATH"
+    ],
+    [
+      "Math.100",
+      "",
+      "MATH"
+    ],
+    [
+      "Math.101",
+      "",
+      "MATH"
+    ],
+    [
+      "Mix (Legacy).020",
+      "",
+      "MIX_RGB"
+    ],
+    [
+      "Math.102",
+      "",
+      "MATH"
+    ],
+    [
+      "Math.103",
+      "",
+      "MATH"
+    ],
+    [
+      "Math.104",
+      "",
+      "MATH"
+    ],
+    [
+      "Mix (Legacy).021",
+      "",
+      "MIX_RGB"
+    ],
+    [
+      "Mix (Legacy).022",
+      "",
+      "MIX_RGB"
+    ],
+    [
+      "R20_Overcast shoulder",
+      "R20_Overcast shoulder",
+      "VECT_MATH"
+    ],
+    [
+      "R20_Cloud white",
+      "R20_Cloud white",
+      "VECT_MATH"
+    ],
+    [
+      "R20_Storm sky",
+      "R20_Storm sky",
+      "VECT_MATH"
+    ],
+    [
+      "R20_Cold skylight",
+      "R20_Cold skylight",
+      "VECT_MATH"
+    ]
+  ],
+  "aov": [
+    [
+      "ViewLayer",
+      []
+    ]
+  ],
+  "rear_mats": 0,
+  "frames": {
+    "37": {
+      "cam": "S01 | 拍摄机位",
+      "sun": [
+        [
+          "Stormlight · 10°",
+          4.8,
+          10.0,
+          [
+            0.62,
+            0.78,
+            1.0
+          ]
+        ]
+      ],
+      "lamps": 306,
+      "camp": [
+        [
+          "Refuge lamp",
+          52.92
+        ],
+        [
+          "Refuge lamp.001",
+          52.92
+        ]
+      ],
+      "exp": 0.08,
+      "dusk": null
+    },
+    "90": {
+      "cam": "S01 | 拍摄机位",
+      "sun": [
+        [
+          "Stormlight · 10°",
+          4.8,
+          10.0,
+          [
+            0.62,
+            0.78,
+            1.0
+          ]
+        ]
+      ],
+      "lamps": 306,
+      "camp": [
+        [
+          "Refuge lamp",
+          52.92
+        ],
+        [
+          "Refuge lamp.001",
+          52.92
+        ]
+      ],
+      "exp": 0.08,
+      "dusk": null
+    },
+    "144": {
+      "cam": "S01 | 拍摄机位",
+      "sun": [
+        [
+          "Stormlight · 10°",
+          4.8,
+          10.0,
+          [
+            0.62,
+            0.78,
+            1.0
+          ]
+        ]
+      ],
+      "lamps": 306,
+      "camp": [
+        [
+          "Refuge lamp",
+          52.92
+        ],
+        [
+          "Refuge lamp.001",
+          52.92
+        ]
+      ],
+      "exp": 0.08,
+      "dusk": null
+    },
+    "193": {
+      "cam": "S02 | 拍摄机位",
+      "sun": [
+        [
+          "Stormlight · 10°",
+          4.8,
+          10.0,
+          [
+            0.62,
+            0.78,
+            1.0
+          ]
+        ]
+      ],
+      "lamps": 306,
+      "camp": [
+        [
+          "Refuge lamp",
+          52.92
+        ],
+        [
+          "Refuge lamp.001",
+          52.92
+        ]
+      ],
+      "exp": 0.08,
+      "dusk": null
+    },
+    "210": {
+      "cam": "S02 | 拍摄机位",
+      "sun": [
+        [
+          "Stormlight · 10°",
+          4.8,
+          10.0,
+          [
+            0.62,
+            0.78,
+            1.0
+          ]
+        ]
+      ],
+      "lamps": 306,
+      "camp": [
+        [
+          "Refuge lamp",
+          52.92
+        ],
+        [
+          "Refuge lamp.001",
+          52.92
+        ]
+      ],
+      "exp": 0.08,
+      "dusk": null
+    },
+    "228": {
+      "cam": "S02 | 拍摄机位",
+      "sun": [
+        [
+          "Stormlight · 10°",
+          4.8,
+          10.0,
+          [
+            0.62,
+            0.78,
+            1.0
+          ]
+        ]
+      ],
+      "lamps": 306,
+      "camp": [
+        [
+          "Refuge lamp",
+          52.92
+        ],
+        [
+          "Refuge lamp.001",
+          52.92
+        ]
+      ],
+      "exp": 0.08,
+      "dusk": null
+    },
+    "313": {
+      "cam": "S02B | 舱内参考 · 停渲",
+      "sun": [
+        [
+          "Stormlight · 10°",
+          4.8,
+          10.0,
+          [
+            0.62,
+            0.78,
+            1.0
+          ]
+        ]
+      ],
+      "lamps": 306,
+      "camp": [
+        [
+          "Refuge lamp",
+          52.92
+        ],
+        [
+          "Refuge lamp.001",
+          52.92
+        ]
+      ],
+      "exp": 0.08,
+      "dusk": null
+    },
+    "420": {
+      "cam": "S02B | 舱内参考 · 停渲",
+      "sun": [
+        [
+          "Stormlight · 10°",
+          4.8,
+          10.0,
+          [
+            0.62,
+            0.78,
+            1.0
+          ]
+        ]
+      ],
+      "lamps": 306,
+      "camp": [
+        [
+          "Refuge lamp",
+          52.92
+        ],
+        [
+          "Refuge lamp.001",
+          52.92
+        ]
+      ],
+      "exp": 0.08,
+      "dusk": null
+    },
+    "528": {
+      "cam": "S02B | 舱内参考 · 停渲",
+      "sun": [
+        [
+          "Stormlight · 10°",
+          4.8,
+          10.0,
+          [
+            0.62,
+            0.78,
+            1.0
+          ]
+        ]
+      ],
+      "lamps": 306,
+      "camp": [
+        [
+          "Refuge lamp",
+          52.92
+        ],
+        [
+          "Refuge lamp.001",
+          52.92
+        ]
+      ],
+      "exp": 0.08,
+      "dusk": null
+    },
+    "619": {
+      "cam": "S03 | 拍摄机位",
+      "sun": [
+        [
+          "Stormlight · 10°",
+          4.8,
+          10.0,
+          [
+            0.62,
+            0.78,
+            1.0
+          ]
+        ]
+      ],
+      "lamps": 306,
+      "camp": [
+        [
+          "Refuge lamp",
+          52.92
+        ],
+        [
+          "Refuge lamp.001",
+          52.92
+        ]
+      ],
+      "exp": 0.08,
+      "dusk": null
+    },
+    "640": {
+      "cam": "S03 | 拍摄机位",
+      "sun": [
+        [
+          "Stormlight · 10°",
+          4.8,
+          10.0,
+          [
+            0.62,
+            0.78,
+            1.0
+          ]
+        ]
+      ],
+      "lamps": 306,
+      "camp": [
+        [
+          "Refuge lamp",
+          52.92
+        ],
+        [
+          "Refuge lamp.001",
+          52.92
+        ]
+      ],
+      "exp": 0.08,
+      "dusk": null
+    },
+    "646": {
+      "cam": "S03 | 拍摄机位",
+      "sun": [
+        [
+          "Stormlight · 10°",
+          4.8,
+          10.0,
+          [
+            0.62,
+            0.78,
+            1.0
+          ]
+        ]
+      ],
+      "lamps": 306,
+      "camp": [
+        [
+          "Refuge lamp",
+          52.92
+        ],
+        [
+          "Refuge lamp.001",
+          52.92
+        ]
+      ],
+      "exp": 0.08,
+      "dusk": null
+    },
+    "672": {
+      "cam": "S03 | 拍摄机位",
+      "sun": [
+        [
+          "Stormlight · 10°",
+          4.8,
+          10.0,
+          [
+            0.62,
+            0.78,
+            1.0
+          ]
+        ]
+      ],
+      "lamps": 306,
+      "camp": [
+        [
+          "Refuge lamp",
+          52.92
+        ],
+        [
+          "Refuge lamp.001",
+          52.92
+        ]
+      ],
+      "exp": 0.08,
+      "dusk": null
+    },
+    "709": {
+      "cam": "S04 | 拍摄机位",
+      "sun": [
+        [
+          "Stormlight · 10°",
+          4.8,
+          10.0,
+          [
+            0.62,
+            0.78,
+            1.0
+          ]
+        ]
+      ],
+      "lamps": 306,
+      "camp": [
+        [
+          "Refuge lamp",
+          52.92
+        ],
+        [
+          "Refuge lamp.001",
+          52.92
+        ]
+      ],
+      "exp": 0.08,
+      "dusk": null
+    },
+    "736": {
+      "cam": "S04 | 拍摄机位",
+      "sun": [
+        [
+          "Stormlight · 10°",
+          4.8,
+          10.0,
+          [
+            0.62,
+            0.78,
+            1.0
+          ]
+        ]
+      ],
+      "lamps": 306,
+      "camp": [
+        [
+          "Refuge lamp",
+          52.92
+        ],
+        [
+          "Refuge lamp.001",
+          52.92
+        ]
+      ],
+      "exp": 0.08,
+      "dusk": null
+    },
+    "762": {
+      "cam": "S04 | 拍摄机位",
+      "sun": [
+        [
+          "Stormlight · 10°",
+          4.8,
+          10.0,
+          [
+            0.62,
+            0.78,
+            1.0
+          ]
+        ]
+      ],
+      "lamps": 306,
+      "camp": [
+        [
+          "Refuge lamp",
+          52.92
+        ],
+        [
+          "Refuge lamp.001",
+          52.92
+        ]
+      ],
+      "exp": 0.08,
+      "dusk": null
+    },
+    "811": {
+      "cam": "S05 | 拍摄机位",
+      "sun": [
+        [
+          "Stormlight · 10°",
+          4.8,
+          10.0,
+          [
+            0.62,
+            0.78,
+            1.0
+          ]
+        ]
+      ],
+      "lamps": 306,
+      "camp": [
+        [
+          "Refuge lamp",
+          52.92
+        ],
+        [
+          "Refuge lamp.001",
+          52.92
+        ]
+      ],
+      "exp": 0.08,
+      "dusk": null
+    },
+    "856": {
+      "cam": "S05 | 拍摄机位",
+      "sun": [
+        [
+          "Stormlight · 10°",
+          4.8,
+          10.0,
+          [
+            0.62,
+            0.78,
+            1.0
+          ]
+        ]
+      ],
+      "lamps": 306,
+      "camp": [
+        [
+          "Refuge lamp",
+          52.92
+        ],
+        [
+          "Refuge lamp.001",
+          52.92
+        ]
+      ],
+      "exp": 0.08,
+      "dusk": null
+    },
+    "900": {
+      "cam": "S05 | 拍摄机位",
+      "sun": [
+        [
+          "Stormlight · 10°",
+          4.8,
+          10.0,
+          [
+            0.62,
+            0.78,
+            1.0
+          ]
+        ]
+      ],
+      "lamps": 306,
+      "camp": [
+        [
+          "Refuge lamp",
+          52.92
+        ],
+        [
+          "Refuge lamp.001",
+          52.92
+        ]
+      ],
+      "exp": 0.08,
+      "dusk": null
+    },
+    "961": {
+      "cam": "S06 | 拍摄机位",
+      "sun": [
+        [
+          "Stormlight · 10°",
+          4.8,
+          10.0,
+          [
+            0.62,
+            0.78,
+            1.0
+          ]
+        ]
+      ],
+      "lamps": 306,
+      "camp": [
+        [
+          "Refuge lamp",
+          52.92
+        ],
+        [
+          "Refuge lamp.001",
+          52.92
+        ]
+      ],
+      "exp": 0.08,
+      "dusk": null
+    },
+    "1006": {
+      "cam": "S06 | 拍摄机位",
+      "sun": [
+        [
+          "Stormlight · 10°",
+          4.8,
+          10.0,
+          [
+            0.62,
+            0.78,
+            1.0
+          ]
+        ]
+      ],
+      "lamps": 306,
+      "camp": [
+        [
+          "Refuge lamp",
+          52.92
+        ],
+        [
+          "Refuge lamp.001",
+          52.92
+        ]
+      ],
+      "exp": 0.08,
+      "dusk": null
+    },
+    "1050": {
+      "cam": "S06 | 拍摄机位",
+      "sun": [
+        [
+          "Stormlight · 10°",
+          4.8,
+          10.0,
+          [
+            0.62,
+            0.78,
+            1.0
+          ]
+        ]
+      ],
+      "lamps": 306,
+      "camp": [
+        [
+          "Refuge lamp",
+          52.92
+        ],
+        [
+          "Refuge lamp.001",
+          52.92
+        ]
+      ],
+      "exp": 0.08,
+      "dusk": null
+    },
+    "1101": {
+      "cam": "T05 | 拍摄机位",
+      "sun": [
+        [
+          "Stormlight · 10°",
+          4.8,
+          10.0,
+          [
+            0.62,
+            0.78,
+            1.0
+          ]
+        ]
+      ],
+      "lamps": 306,
+      "camp": [
+        [
+          "Refuge lamp",
+          52.92
+        ],
+        [
+          "Refuge lamp.001",
+          52.92
+        ]
+      ],
+      "exp": 0.08,
+      "dusk": null
+    },
+    "1130": {
+      "cam": "T05 | 拍摄机位",
+      "sun": [
+        [
+          "Stormlight · 10°",
+          4.8,
+          10.0,
+          [
+            0.62,
+            0.78,
+            1.0
+          ]
+        ]
+      ],
+      "lamps": 306,
+      "camp": [
+        [
+          "Refuge lamp",
+          52.92
+        ],
+        [
+          "Refuge lamp.001",
+          52.92
+        ]
+      ],
+      "exp": 0.08,
+      "dusk": null
+    },
+    "1159": {
+      "cam": "T05 | 拍摄机位",
+      "sun": [
+        [
+          "Stormlight · 10°",
+          4.8,
+          10.0,
+          [
+            0.62,
+            0.78,
+            1.0
+          ]
+        ]
+      ],
+      "lamps": 306,
+      "camp": [
+        [
+          "Refuge lamp",
+          52.92
+        ],
+        [
+          "Refuge lamp.001",
+          52.92
+        ]
+      ],
+      "exp": 0.08,
+      "dusk": null
+    },
+    "1179": {
+      "cam": "T05 | 拍摄机位",
+      "sun": [
+        [
+          "Stormlight · 10°",
+          4.8,
+          10.0,
+          [
+            0.62,
+            0.78,
+            1.0
+          ]
+        ]
+      ],
+      "lamps": 306,
+      "camp": [
+        [
+          "Refuge lamp",
+          52.92
+        ],
+        [
+          "Refuge lamp.001",
+          52.92
+        ]
+      ],
+      "exp": 0.08,
+      "dusk": null
+    },
+    "1180": {
+      "cam": "T06 | 拍摄机位",
+      "sun": [
+        [
+          "Stormlight · 10°",
+          4.8,
+          10.0,
+          [
+            0.62,
+            0.78,
+            1.0
+          ]
+        ]
+      ],
+      "lamps": 306,
+      "camp": [
+        [
+          "Refuge lamp",
+          52.92
+        ],
+        [
+          "Refuge lamp.001",
+          52.92
+        ]
+      ],
+      "exp": 0.08,
+      "dusk": null
+    },
+    "1208": {
+      "cam": "T06 | 拍摄机位",
+      "sun": [
+        [
+          "Stormlight · 10°",
+          4.8,
+          10.0,
+          [
+            0.62,
+            0.78,
+            1.0
+          ]
+        ]
+      ],
+      "lamps": 306,
+      "camp": [
+        [
+          "Refuge lamp",
+          52.92
+        ],
+        [
+          "Refuge lamp.001",
+          52.92
+        ]
+      ],
+      "exp": 0.08,
+      "dusk": null
+    },
+    "1249": {
+      "cam": "T06 | 拍摄机位",
+      "sun": [
+        [
+          "Stormlight · 10°",
+          4.8,
+          10.0,
+          [
+            0.62,
+            0.78,
+            1.0
+          ]
+        ]
+      ],
+      "lamps": 306,
+      "camp": [
+        [
+          "Refuge lamp",
+          52.92
+        ],
+        [
+          "Refuge lamp.001",
+          52.92
+        ]
+      ],
+      "exp": 0.08,
+      "dusk": null
+    },
+    "1290": {
+      "cam": "T06 | 拍摄机位",
+      "sun": [
+        [
+          "Stormlight · 10°",
+          4.8,
+          10.0,
+          [
+            0.62,
+            0.78,
+            1.0
+          ]
+        ]
+      ],
+      "lamps": 306,
+      "camp": [
+        [
+          "Refuge lamp",
+          52.92
+        ],
+        [
+          "Refuge lamp.001",
+          52.92
+        ]
+      ],
+      "exp": 0.08,
+      "dusk": null
+    },
+    "1334": {
+      "cam": "T08 | 拍摄机位",
+      "sun": [
+        [
+          "Stormlight · 10°",
+          4.8,
+          10.0,
+          [
+            0.62,
+            0.78,
+            1.0
+          ]
+        ]
+      ],
+      "lamps": 306,
+      "camp": [
+        [
+          "Refuge lamp",
+          52.92
+        ],
+        [
+          "Refuge lamp.001",
+          52.92
+        ]
+      ],
+      "exp": 0.08,
+      "dusk": null
+    },
+    "1356": {
+      "cam": "T08 | 拍摄机位",
+      "sun": [
+        [
+          "Stormlight · 10°",
+          4.8,
+          10.0,
+          [
+            0.62,
+            0.78,
+            1.0
+          ]
+        ]
+      ],
+      "lamps": 306,
+      "camp": [
+        [
+          "Refuge lamp",
+          52.92
+        ],
+        [
+          "Refuge lamp.001",
+          52.92
+        ]
+      ],
+      "exp": 0.08,
+      "dusk": null
+    },
+    "1377": {
+      "cam": "T08 | 拍摄机位",
+      "sun": [
+        [
+          "Stormlight · 10°",
+          4.8,
+          10.0,
+          [
+            0.62,
+            0.78,
+            1.0
+          ]
+        ]
+      ],
+      "lamps": 306,
+      "camp": [
+        [
+          "Refuge lamp",
+          52.92
+        ],
+        [
+          "Refuge lamp.001",
+          52.92
+        ]
+      ],
+      "exp": 0.08,
+      "dusk": null
+    },
+    "1392": {
+      "cam": "T08 | 拍摄机位",
+      "sun": [
+        [
+          "Stormlight · 10°",
+          4.8,
+          10.0,
+          [
+            0.62,
+            0.78,
+            1.0
+          ]
+        ]
+      ],
+      "lamps": 306,
+      "camp": [
+        [
+          "Refuge lamp",
+          52.92
+        ],
+        [
+          "Refuge lamp.001",
+          52.92
+        ]
+      ],
+      "exp": 0.08,
+      "dusk": null
+    },
+    "1393": {
+      "cam": "T09 | 拍摄机位",
+      "sun": [
+        [
+          "Stormlight · 10°",
+          4.8,
+          10.0,
+          [
+            0.62,
+            0.78,
+            1.0
+          ]
+        ]
+      ],
+      "lamps": 306,
+      "camp": [
+        [
+          "Refuge lamp",
+          52.92
+        ],
+        [
+          "Refuge lamp.001",
+          52.92
+        ]
+      ],
+      "exp": 0.08,
+      "dusk": null
+    },
+    "1430": {
+      "cam": "T09 | 拍摄机位",
+      "sun": [
+        [
+          "Stormlight · 10°",
+          4.8,
+          10.0,
+          [
+            0.62,
+            0.78,
+            1.0
+          ]
+        ]
+      ],
+      "lamps": 306,
+      "camp": [
+        [
+          "Refuge lamp",
+          52.92
+        ],
+        [
+          "Refuge lamp.001",
+          52.92
+        ]
+      ],
+      "exp": 0.08,
+      "dusk": null
+    },
+    "1486": {
+      "cam": "T09 | 拍摄机位",
+      "sun": [
+        [
+          "Stormlight · 10°",
+          4.8,
+          10.0,
+          [
+            0.62,
+            0.78,
+            1.0
+          ]
+        ]
+      ],
+      "lamps": 306,
+      "camp": [
+        [
+          "Refuge lamp",
+          52.92
+        ],
+        [
+          "Refuge lamp.001",
+          52.92
+        ]
+      ],
+      "exp": 0.08,
+      "dusk": null
+    },
+    "1498": {
+      "cam": "T09 | 拍摄机位",
+      "sun": [
+        [
+          "Stormlight · 10°",
+          4.8,
+          10.0,
+          [
+            0.62,
+            0.78,
+            1.0
+          ]
+        ]
+      ],
+      "lamps": 306,
+      "camp": [
+        [
+          "Refuge lamp",
+          52.92
+        ],
+        [
+          "Refuge lamp.001",
+          52.92
+        ]
+      ],
+      "exp": 0.08,
+      "dusk": null
+    },
+    "1541": {
+      "cam": "T09 | 拍摄机位",
+      "sun": [
+        [
+          "Stormlight · 10°",
+          4.8,
+          10.0,
+          [
+            0.62,
+            0.78,
+            1.0
+          ]
+        ]
+      ],
+      "lamps": 306,
+      "camp": [
+        [
+          "Refuge lamp",
+          52.92
+        ],
+        [
+          "Refuge lamp.001",
+          52.92
+        ]
+      ],
+      "exp": 0.08,
+      "dusk": null
+    },
+    "1578": {
+      "cam": "T09 | 拍摄机位",
+      "sun": [
+        [
+          "Stormlight · 10°",
+          4.8,
+          10.0,
+          [
+            0.62,
+            0.78,
+            1.0
+          ]
+        ]
+      ],
+      "lamps": 306,
+      "camp": [
+        [
+          "Refuge lamp",
+          52.92
+        ],
+        [
+          "Refuge lamp.001",
+          52.92
+        ]
+      ],
+      "exp": 0.08,
+      "dusk": null
+    },
+    "1579": {
+      "cam": "T12 | 拍摄机位",
+      "sun": [
+        [
+          "Stormlight · 10°",
+          4.8,
+          10.0,
+          [
+            0.62,
+            0.78,
+            1.0
+          ]
+        ]
+      ],
+      "lamps": 270,
+      "camp": [
+        [
+          "Refuge lamp",
+          52.92
+        ],
+        [
+          "Refuge lamp.001",
+          52.92
+        ]
+      ],
+      "exp": 0.08,
+      "dusk": null
+    },
+    "1590": {
+      "cam": "T12 | 拍摄机位",
+      "sun": [
+        [
+          "Stormlight · 10°",
+          4.8,
+          10.0,
+          [
+            0.62,
+            0.78,
+            1.0
+          ]
+        ]
+      ],
+      "lamps": 270,
+      "camp": [
+        [
+          "Refuge lamp",
+          52.92
+        ],
+        [
+          "Refuge lamp.001",
+          52.92
+        ]
+      ],
+      "exp": 0.08,
+      "dusk": null
+    },
+    "1606": {
+      "cam": "T12 | 拍摄机位",
+      "sun": [
+        [
+          "Stormlight · 10°",
+          4.8,
+          10.0,
+          [
+            0.62,
+            0.78,
+            1.0
+          ]
+        ]
+      ],
+      "lamps": 270,
+      "camp": [
+        [
+          "Refuge lamp",
+          52.92
+        ],
+        [
+          "Refuge lamp.001",
+          52.92
+        ]
+      ],
+      "exp": 0.08,
+      "dusk": null
+    },
+    "1621": {
+      "cam": "T12 | 拍摄机位",
+      "sun": [
+        [
+          "Stormlight · 10°",
+          4.8,
+          10.0,
+          [
+            0.62,
+            0.78,
+            1.0
+          ]
+        ]
+      ],
+      "lamps": 270,
+      "camp": [
+        [
+          "Refuge lamp",
+          52.92
+        ],
+        [
+          "Refuge lamp.001",
+          52.92
+        ]
+      ],
+      "exp": 0.08,
+      "dusk": null
+    },
+    "1723": {
+      "cam": "V5L | 01 座舱",
+      "sun": [
+        [
+          "Stormlight · 10°",
+          4.8,
+          10.0,
+          [
+            0.62,
+            0.78,
+            1.0
+          ]
+        ]
+      ],
+      "lamps": 270,
+      "camp": [
+        [
+          "Refuge lamp",
+          52.92
+        ],
+        [
+          "Refuge lamp.001",
+          52.92
+        ]
+      ],
+      "exp": 0.08,
+      "dusk": null
+    },
+    "1858": {
+      "cam": "V5L | 01 座舱",
+      "sun": [
+        [
+          "Stormlight · 10°",
+          4.8,
+          10.0,
+          [
+            0.62,
+            0.78,
+            1.0
+          ]
+        ]
+      ],
+      "lamps": 270,
+      "camp": [
+        [
+          "Refuge lamp",
+          52.92
+        ],
+        [
+          "Refuge lamp.001",
+          52.92
+        ]
+      ],
+      "exp": 0.08,
+      "dusk": null
+    },
+    "1992": {
+      "cam": "V5L | 01 座舱",
+      "sun": [
+        [
+          "Stormlight · 10°",
+          4.8,
+          10.0,
+          [
+            0.62,
+            0.78,
+            1.0
+          ]
+        ]
+      ],
+      "lamps": 270,
+      "camp": [
+        [
+          "Refuge lamp",
+          52.92
+        ],
+        [
+          "Refuge lamp.001",
+          52.92
+        ]
+      ],
+      "exp": 0.08,
+      "dusk": null
+    }
+  }
+}

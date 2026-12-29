@@ -1,0 +1,22 @@
+00:02.844  blend            | Read blend: "D:\巨构查阅\制作交接-5857916\outputs\雪线巨拱_四项实装\合并实装.blend"
+JOIN06 begin dusk
+MASK 588 62 ['Image', 'Alpha', 'Noisy Image', 'T09_RearDoor']
+Traceback (most recent call last):
+  File "C:\Users\83871\Documents\ChatGPT\巨构\合片06\build.py", line 27, in <module>
+    path=root/k/'patch.py';spec=importlib.util.spec_from_file_location('sl06_'+k,path);m=importlib.util.module_from_spec(spec);sys.modules[spec.name]=m;spec.loader.exec_module(m);log('begin',k);s.frame_set(474);v.update();report['patches'][k]={'sha256':digest(path),'info':m.apply(s)};log('end',k)
+                                                                                                                                                                                                                                                                                 ~~~~~~~^^^
+  File "C:\Users\83871\Documents\ChatGPT\巨构\合片06\dusk\patch.py", line 98, in apply
+    m=rear(s);print('REAR',m,flush=True)
+  File "C:\Users\83871\Documents\ChatGPT\巨构\合片06\dusk\patch.py", line 65, in rear
+    luma=node(t,'ShaderNodeRGBToBW','车背 · 亮度',x+200,y);link(img,luma.inputs[0]);shade=op(t,'车背 · 暗部','MULTIPLY',luma.outputs[0],-4.,x+420,y);shade=op(t,'迎塔 · 暗部限幅','ADD',shade,1.,x+620,y);shade.node.use_clamp=True
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\83871\Documents\ChatGPT\巨构\合片06\dusk\patch.py", line 20, in node
+    n=t.nodes.new(typ);n.name=n.label=title;n.location=(x,y);return n
+RuntimeError: Error: Cannot add node of type ShaderNodeRGBToBW to node tree 'Optics  /  highlight scatter'
+  Not a shader node tree
+
+
+Error: script failed, file: 'C:\Users\83871\Documents\ChatGPT\巨构\合片06/build.py', exiting.
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

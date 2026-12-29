@@ -1,0 +1,18 @@
+00:06.328  blend            | Read blend: "D:\巨构查阅\贴壁气流-V6-5857916\二调-分散版\雪线巨拱_贴壁雪雾V6B.blend"
+V6.01 · 斜掠拱肋
+V6.02 · 双侧分流
+V6.03 · 侧看塔腰
+V6.04 · 塔冠与檐下
+V6.05 · 承台
+V6.06 · 横风俯看
+V6.07 · 全桥
+V6.08 · 掠水低雾
+V6.09 · 山谷与前山
+V6.10 · 桥面车队
+V6.11 · 营地两车
+V6.12 · 探险者
+convoy None <bpy_struct, Object("Unit 313") at 0x000002828BA94820> 0 <Vector (-332.5721, -17.4530, 102.5570)>
+verified {'name': '雪线巨拱_贴壁雪雾V6B.blend', 'blender': '5.3.1', 'collection': 'SL_AIR_06 | 横风 · 贴壁雪雾', 'controls': {'Speed': 6.0, 'Density': 0.5, 'Eddy': 1.0, 'Gust': 1.0, 'WindMS': 31.0}, 'times': [752.0], 'missing': [], 'packed_images': 220, 'packed_volumes': 17, 'independent': True, 'domains': 287, 'checksum': '4be26bbfb41fbb0572280dbeeab06f4b7b979007a17c5f60209961bb7bae2443', 'fps': 30, 'resolution': [1600, 900], 'regions': {'SL06 | 拱肋': 18, 'SL06 | 塔腰': 7, 'SL06 | 塔冠': 6, 'SL06 | 承台': 9, 'SL06 | 低空水雾': 36, 'SL06 | 山谷': 20, 'SL06 | 山脊': 27, 'SL06 | 桥面车队': 23, 'SL06 | 营地车辆': 8, 'SL06 | 探险者': 8, 'SL06 | 南北引桥': 13, 'SL06 | 桥间散雾': 47, 'SL06 | 外移雾带': 8, 'SL06 | 横风散片': 49, 'SL06 | 近景保留': 8}, 'gust': [0.85, 2.25, 3.75, 5.15], 'disabled_autoexec': True, 'camera': 'S04 | 拍摄机位', 'markers': 13}
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

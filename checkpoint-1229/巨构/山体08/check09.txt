@@ -1,0 +1,9 @@
+low=s.objects['09 / 西侧低脊 · 薄雪与裸岩']
+assert runpy.run_path(str(r/'art.py'))['verify'](low.active_material)==2
+assert len(low.data.vertices)==817848 and not bpy.data.libraries
+for ff in [210,240,241,313,474,600,601,1632,1633,1723,2082,2083]:
+ s.frame_set(ff);assert low.hide_render==low.hide_viewport==(not (241<=ff<=600 or 1633<=ff<=2082))
+import numpy as np
+at=s.objects['Traverse / wind cornice'].data.attributes['S02_snow'];ar=np.empty(len(at.data),'f');at.data.foreach_get('value',ar);assert np.array_equal(ar,np.load(r/'high09.npy').ravel())
+assert abs(s.render.motion_blur_shutter-.21)<.0001
+s.frame_set(210);print('VERIFIED09',len(low.data.vertices),flush=True)

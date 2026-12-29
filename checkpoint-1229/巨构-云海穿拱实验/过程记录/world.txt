@@ -1,0 +1,586 @@
+World Output  OUTPUT_WORLD []
+   0 Surface < Mix Shader Shader
+Sky Texture Clear air · 4280 m TEX_SKY []
+   0 Vector 0.00,0.00,0.00
+Texture Coordinate  TEX_COORD []
+Separate XYZ  SEPXYZ []
+   0 Vector < Texture Coordinate Generated
+Vector Math  VECT_MATH [('operation', 'DOT_PRODUCT')]
+   0 Vector < Texture Coordinate Generated
+   1 Vector 0.78,-0.47,0.41
+Math  MATH [('operation', 'SUBTRACT')]
+   0 Value < Vector Math Value
+   1 Value -0.800000011920929
+Math.001  MATH [('operation', 'MULTIPLY')]
+   0 Value < Math Value
+   1 Value 0.5555555820465088
+Math.002  MATH [('operation', 'POWER')]
+   0 Value < Math.001 Value
+   1 Value 3.130000114440918
+Math.003  MATH [('operation', 'SUBTRACT')]
+   0 Value < Separate XYZ Z
+   1 Value 0.9300000071525574
+Math.004  MATH [('operation', 'MULTIPLY')]
+   0 Value < Math.003 Value
+   1 Value -1.0537407398223877
+Math.005  MATH [('operation', 'POWER')]
+   0 Value < Math.004 Value
+   1 Value 11.680000305175781
+Mix (Legacy)  MIX_RGB [('blend_type', 'MIX')]
+   0 Factor < Math.005 Value
+   1 Color1 0.02,0.05,0.14,1.00
+   2 Color2 0.54,0.61,0.73,1.00
+Vector Math.001  VECT_MATH [('operation', 'MULTIPLY')]
+   0 Vector < Texture Coordinate Generated
+   1 Vector 1.47,0.43,13.10
+Noise Texture Wind shear TEX_NOISE []
+   0 Vector < Vector Math.001 Vector
+   2 Scale 3.0999999046325684
+   3 Detail 6.0
+   4 Roughness 0.6299999952316284
+   5 Lacunarity 2.0
+   8 Distortion 0.0
+Math.006  MATH [('operation', 'SUBTRACT')]
+   0 Value < Noise Texture Factor
+   1 Value 0.47999998927116394
+Math.007  MATH [('operation', 'MULTIPLY')]
+   0 Value < Math.006 Value
+   1 Value 3.7174720764160156
+Noise Texture.001 fBm TEX_NOISE []
+   0 Vector < Texture Coordinate Generated
+   2 Scale 2.890000104904175
+   3 Detail 3.0
+   4 Roughness 0.5600000023841858
+   5 Lacunarity 2.0
+   8 Distortion 0.0
+Math.008  MATH [('operation', 'SUBTRACT')]
+   0 Value < Noise Texture.001 Factor
+   1 Value 0.38600000739097595
+Math.009  MATH [('operation', 'MULTIPLY')]
+   0 Value < Math.008 Value
+   1 Value 3.9370079040527344
+Math.010  MATH [('operation', 'SUBTRACT')]
+   0 Value < Separate XYZ Z
+   1 Value 0.6800000071525574
+Math.011  MATH [('operation', 'MULTIPLY')]
+   0 Value < Math.010 Value
+   1 Value -2.0
+Math.012  MATH [('operation', 'MULTIPLY')]
+   0 Value < Math.007 Value
+   1 Value < Math.011 Value
+Math.013  MATH [('operation', 'MULTIPLY')]
+   0 Value < Math.009 Value
+   1 Value < Math.012 Value
+Math.014  MATH [('operation', 'MULTIPLY')]
+   0 Value 0.29499998688697815
+   1 Value < Math.013 Value
+Math.015  MATH [('operation', 'MULTIPLY')]
+   0 Value 0.3019999861717224
+   1 Value < Math.002 Value
+Math.016  MATH [('operation', 'ADD')]
+   0 Value < Math.015 Value
+   1 Value < Math.014 Value
+Mix (Legacy).001  MIX_RGB [('blend_type', 'MIX')]
+   0 Factor < Math.016 Value
+   1 Color1 < Mix (Legacy) Color
+   2 Color2 0.55,0.60,0.70,1.00
+Mix (Legacy).002  MIX_RGB [('blend_type', 'MULTIPLY')]
+   0 Factor 0.6100000143051147
+   1 Color1 < Sky Texture Color
+   2 Color2 0.65,0.99,1.16,1.00
+Background  BACKGROUND []
+   0 Color < Mix (Legacy).016 Color
+   1 Strength 0.125
+Background.001  BACKGROUND []
+   0 Color < 11 · 迎塔逆光 Color
+   1 Strength 0.7799999713897705
+Mix (Legacy).003  MIX_RGB [('blend_type', 'MULTIPLY')]
+   0 Factor 1.0
+   1 Color1 < Mix (Legacy).002 Color
+   2 Color2 0.11,0.11,0.09,1.00
+Mix (Legacy).004  MIX_RGB [('blend_type', 'MULTIPLY')]
+   0 Factor 0.15800000727176666
+   1 Color1 < Mix (Legacy).001 Color
+   2 Color2 < Mix (Legacy).003 Color
+Light Path  LIGHT_PATH []
+Mix Shader  MIX_SHADER []
+   0 Factor < Light Path Is Camera Ray
+   1 Shader < Background Background
+   2 Shader < Background.001 Background
+Vector Math.002 Warm eastern edge VECT_MATH [('operation', 'DOT_PRODUCT')]
+   0 Vector < Texture Coordinate Generated
+   1 Vector 0.98,0.17,0.11
+Math.017  MATH [('operation', 'SUBTRACT')]
+   0 Value < Vector Math.002 Value
+   1 Value 0.5799999833106995
+Math.018  MATH [('operation', 'MULTIPLY')]
+   0 Value < Math.017 Value
+   1 Value 2.3809523582458496
+Math.019  MATH [('operation', 'POWER')]
+   0 Value < Math.018 Value
+   1 Value 5.71999979019165
+Math.020  MATH [('operation', 'MULTIPLY')]
+   0 Value < Math.019 Value
+   1 Value 0.4320000112056732
+Mix (Legacy).005  MIX_RGB [('blend_type', 'ADD')]
+   0 Factor < Math.020 Value
+   1 Color1 < Mix (Legacy).004 Color
+   2 Color2 2.44,1.58,0.83,1.00
+Separate XYZ.001  SEPXYZ []
+   0 Vector < Texture Coordinate Generated
+Vector Math.003 Toward the western limb VECT_MATH [('operation', 'DOT_PRODUCT')]
+   0 Vector < Texture Coordinate Generated
+   1 Vector 0.98,0.06,0.20
+Math.021  MATH [('operation', 'SUBTRACT')]
+   0 Value < Vector Math.003 Value
+   1 Value 0.6710000038146973
+Math.022  MATH [('operation', 'MULTIPLY')]
+   0 Value < Math.021 Value
+   1 Value 3.03951358795166
+Math.023  MATH [('operation', 'POWER')]
+   0 Value < Math.022 Value
+   1 Value 5.300000190734863
+Math.024  MATH [('operation', 'SUBTRACT')]
+   0 Value < Separate XYZ.001 Z
+   1 Value 0.14300000667572021
+Math.025  MATH [('operation', 'MULTIPLY')]
+   0 Value < Math.024 Value
+   1 Value -5.747126579284668
+Vector Math.004  VECT_MATH [('operation', 'MULTIPLY')]
+   0 Vector < Texture Coordinate Generated
+   1 Vector 0.98,2.89,16.14
+Noise Texture.002 Alpenglow ribbons TEX_NOISE []
+   0 Vector < Vector Math.004 Vector
+   2 Scale 4.03000020980835
+   3 Detail 5.099999904632568
+   4 Roughness 0.6520000100135803
+   5 Lacunarity 2.0
+   8 Distortion 0.0
+Vector Math.005  VECT_MATH [('operation', 'MULTIPLY')]
+   0 Vector < Texture Coordinate Generated
+   1 Vector 1.44,1.69,6.20
+Noise Texture.003 Feathery stratocumulus TEX_NOISE []
+   0 Vector < Vector Math.005 Vector
+   2 Scale 6.730000019073486
+   3 Detail 6.0
+   4 Roughness 0.640999972820282
+   5 Lacunarity 2.0
+   8 Distortion 0.0
+Math.026  MATH [('operation', 'MULTIPLY')]
+   0 Value 0.41999998688697815
+   1 Value < Noise Texture.002 Factor
+Math.027  MATH [('operation', 'MULTIPLY')]
+   0 Value 0.5799999833106995
+   1 Value < Noise Texture.003 Factor
+Math.028  MATH [('operation', 'ADD')]
+   0 Value < Math.026 Value
+   1 Value < Math.027 Value
+Math.029  MATH [('operation', 'SUBTRACT')]
+   0 Value < Math.028 Value
+   1 Value 0.43799999356269836
+Math.030  MATH [('operation', 'MULTIPLY')]
+   0 Value < Math.029 Value
+   1 Value 4.273504257202148
+Math.031  MATH [('operation', 'MULTIPLY')]
+   0 Value 0.29100000858306885
+   1 Value < Math.025 Value
+Math.032  MATH [('operation', 'ADD')]
+   0 Value 0.0949999988079071
+   1 Value < Math.031 Value
+Math.033  MATH [('operation', 'MULTIPLY')]
+   0 Value < Math.032 Value
+   1 Value < Math.030 Value
+Mix (Legacy).006  MIX_RGB [('blend_type', 'MIX')]
+   0 Factor < Math.023 Value
+   1 Color1 0.71,0.78,0.91,1.00
+   2 Color2 2.06,1.48,0.85,1.00
+Mix (Legacy).007  MIX_RGB [('blend_type', 'MIX')]
+   0 Factor < Math.033 Value
+   1 Color1 < Mix (Legacy).005 Color
+   2 Color2 < Mix (Legacy).006 Color
+Separate XYZ.002  SEPXYZ []
+   0 Vector < Texture Coordinate Generated
+Vector Math.006  VECT_MATH [('operation', 'MULTIPLY')]
+   0 Vector < Texture Coordinate Generated
+   1 Vector 3.60,2.80,21.00
+Noise Texture.004 Cross-shear TEX_NOISE []
+   0 Vector < Vector Math.006 Vector
+   2 Scale 1.9500000476837158
+   3 Detail 5.0
+   4 Roughness 0.6299999952316284
+   5 Lacunarity 2.0
+   8 Distortion 0.0
+Math.034  MATH [('operation', 'SUBTRACT')]
+   0 Value < Noise Texture.004 Factor
+   1 Value 0.5
+Math.035  MATH [('operation', 'MULTIPLY')]
+   0 Value < Math.034 Value
+   1 Value 0.020999999716877937
+Vector Math.007  VECT_MATH [('operation', 'DOT_PRODUCT')]
+   0 Vector < Texture Coordinate Generated
+   1 Vector 0.00,1.00,0.00
+Math.036  MATH [('operation', 'MULTIPLY')]
+   0 Value < Vector Math.007 Value
+   1 Value 0.035999998450279236
+Math.037  MATH [('operation', 'ADD')]
+   0 Value < Math.035 Value
+   1 Value < Math.036 Value
+Math.038  MATH [('operation', 'ADD')]
+   0 Value < Separate XYZ.002 Z
+   1 Value < Math.037 Value
+Combine XYZ  COMBXYZ []
+   0 X < Math.039 Value
+   1 Y < Math.040 Value
+   2 Z < Math.041 Value
+Vector Math.008  VECT_MATH [('operation', 'DOT_PRODUCT')]
+   0 Vector < Texture Coordinate Generated
+   1 Vector 0.58,-0.81,0.00
+Math.039  MATH [('operation', 'MULTIPLY')]
+   0 Value < Vector Math.008 Value
+   1 Value 5.400000095367432
+Math.040  MATH [('operation', 'MULTIPLY')]
+   0 Value < Math.038 Value
+   1 Value 65.0
+Math.041  MATH [('operation', 'MULTIPLY')]
+   0 Value < Noise Texture.004 Factor
+   1 Value 0.9200000166893005
+Noise Texture.005 Upper ice streamers TEX_NOISE []
+   0 Vector < Combine XYZ Vector
+   2 Scale 1.8200000524520874
+   3 Detail 5.199999809265137
+   4 Roughness 0.6230000257492065
+   5 Lacunarity 2.0
+   8 Distortion 0.0
+Math.042  MATH [('operation', 'MULTIPLY')]
+   0 Value < Noise Texture.005 Factor
+   1 Value 0.7599999904632568
+Math.043  MATH [('operation', 'MULTIPLY')]
+   0 Value < Noise Texture.004 Factor
+   1 Value 0.23999999463558197
+Math.044  MATH [('operation', 'ADD')]
+   0 Value < Math.042 Value
+   1 Value < Math.043 Value
+Vector Math.009  VECT_MATH [('operation', 'DOT_PRODUCT')]
+   0 Vector < Texture Coordinate Generated
+   1 Vector 0.98,0.05,0.17
+Math.045  MATH [('operation', 'SUBTRACT')]
+   0 Value < Vector Math.009 Value
+   1 Value 0.6470000147819519
+Math.046  MATH [('operation', 'MULTIPLY')]
+   0 Value < Math.045 Value
+   1 Value 2.8328611850738525
+Math.047  MATH [('operation', 'POWER')]
+   0 Value < Math.046 Value
+   1 Value 3.3499999046325684
+Math.048  MATH [('operation', 'SUBTRACT')]
+   0 Value < Math.044 Value
+   1 Value 0.47699999809265137
+Math.049  MATH [('operation', 'MULTIPLY')]
+   0 Value < Math.048 Value
+   1 Value 5.649717330932617
+Math.050  MATH [('operation', 'SUBTRACT')]
+   0 Value < Separate XYZ.002 Z
+   1 Value -0.017999999225139618
+Math.051  MATH [('operation', 'MULTIPLY')]
+   0 Value < Math.050 Value
+   1 Value 15.151515007019043
+Math.052  MATH [('operation', 'MULTIPLY')]
+   0 Value < Math.049 Value
+   1 Value < Math.051 Value
+Math.053  MATH [('operation', 'MULTIPLY')]
+   0 Value 0.6200000047683716
+   1 Value < Math.047 Value
+Math.054  MATH [('operation', 'ADD')]
+   0 Value 0.3799999952316284
+   1 Value < Math.053 Value
+Math.055  MATH [('operation', 'MULTIPLY')]
+   0 Value < Math.052 Value
+   1 Value < Math.054 Value
+Math.056  MATH [('operation', 'SUBTRACT')]
+   0 Value < Math.044 Value
+   1 Value 0.5199999809265137
+Math.057  MATH [('operation', 'MULTIPLY')]
+   0 Value < Math.056 Value
+   1 Value 7.518796920776367
+Mix (Legacy).008  MIX_RGB [('blend_type', 'MIX')]
+   0 Factor < Math.057 Value
+   1 Color1 0.73,0.80,0.91,1.00
+   2 Color2 0.10,0.17,0.28,1.00
+Math.058  MATH [('operation', 'SUBTRACT')]
+   0 Value < Math.044 Value
+   1 Value 0.5289999842643738
+Math.059  MATH [('operation', 'MULTIPLY')]
+   0 Value < Math.058 Value
+   1 Value 7.7519378662109375
+Mix (Legacy).009  MIX_RGB [('blend_type', 'MIX')]
+   0 Factor < Math.059 Value
+   1 Color1 3.39,2.18,1.22,1.00
+   2 Color2 0.48,0.47,0.56,1.00
+Mix (Legacy).010  MIX_RGB [('blend_type', 'MIX')]
+   0 Factor < Math.047 Value
+   1 Color1 < Mix (Legacy).008 Color
+   2 Color2 < Mix (Legacy).009 Color
+Math.060  MATH [('operation', 'SUBTRACT')]
+   0 Value < Separate XYZ.002 Z
+   1 Value -0.017999999225139618
+Math.061  MATH [('operation', 'MULTIPLY')]
+   0 Value < Math.060 Value
+   1 Value 7.692307472229004
+Math.062  MATH [('operation', 'MULTIPLY')]
+   0 Value 0.5600000023841858
+   1 Value < Math.061 Value
+Mix (Legacy).011  MIX_RGB [('blend_type', 'MULTIPLY')]
+   0 Factor < Math.062 Value
+   1 Color1 < Mix (Legacy).007 Color
+   2 Color2 0.04,0.11,0.26,1.00
+Math.063  MATH [('operation', 'MULTIPLY')]
+   0 Value 0.3499999940395355
+   1 Value < Math.047 Value
+Mix (Legacy).012  MIX_RGB [('blend_type', 'ADD')]
+   0 Factor < Math.063 Value
+   1 Color1 < Mix (Legacy).011 Color
+   2 Color2 2.96,1.46,0.62,1.00
+Math.064  MATH [('operation', 'MULTIPLY')]
+   0 Value 0.8100000023841858
+   1 Value < Math.055 Value
+Mix (Legacy).013  MIX_RGB [('blend_type', 'MIX')]
+   0 Factor < Math.064 Value
+   1 Color1 < Mix (Legacy).012 Color
+   2 Color2 < Mix (Legacy).010 Color
+Light Path.001  LIGHT_PATH []
+Math.065  MATH [('operation', 'SUBTRACT')]
+   0 Value < Separate XYZ.002 Z
+   1 Value 0.017999999225139618
+Math.066  MATH [('operation', 'MULTIPLY')]
+   0 Value < Math.065 Value
+   1 Value 6.622516632080078
+Math.067  MATH [('operation', 'SUBTRACT')]
+   0 Value < Separate XYZ.002 Z
+   1 Value 0.4950000047683716
+Math.068  MATH [('operation', 'MULTIPLY')]
+   0 Value < Math.067 Value
+   1 Value -3.5842294692993164
+Math.069  MATH [('operation', 'MULTIPLY')]
+   0 Value < Math.066 Value
+   1 Value < Math.068 Value
+Vector Math.010  VECT_MATH [('operation', 'DOT_PRODUCT')]
+   0 Vector < Texture Coordinate Generated
+   1 Vector 0.95,0.25,0.17
+Math.070  MATH [('operation', 'SUBTRACT')]
+   0 Value < Vector Math.010 Value
+   1 Value 0.6370000243186951
+Math.071  MATH [('operation', 'MULTIPLY')]
+   0 Value < Math.070 Value
+   1 Value 2.7548208236694336
+Math.072  MATH [('operation', 'POWER')]
+   0 Value < Math.071 Value
+   1 Value 5.0
+Mix (Legacy).014  MIX_RGB [('blend_type', 'MIX')]
+   0 Factor < Math.072 Value
+   1 Color1 3.60,6.90,11.30,1.00
+   2 Color2 49.00,23.70,8.10,1.00
+Math.073  MATH [('operation', 'MULTIPLY')]
+   0 Value < Math.069 Value
+   1 Value < Light Path.001 Is Glossy Ray
+Mix (Legacy).015  MIX_RGB [('blend_type', 'ADD')]
+   0 Factor < Math.073 Value
+   1 Color1 < Mix (Legacy).002 Color
+   2 Color2 < Mix (Legacy).014 Color
+Math.074  MATH [('operation', 'MULTIPLY')]
+   0 Value 0.3799999952316284
+   1 Value < Math.069 Value
+Math.075  MATH [('operation', 'MULTIPLY')]
+   0 Value < Math.074 Value
+   1 Value < Light Path.001 Is Glossy Ray
+Mix (Legacy).016  MIX_RGB [('blend_type', 'ADD')]
+   0 Factor < Math.075 Value
+   1 Color1 < Mix (Legacy).015 Color
+   2 Color2 < Mix (Legacy).002 Color
+Separate XYZ.003  SEPXYZ []
+   0 Vector < Texture Coordinate Generated
+Vector Math.011  VECT_MATH [('operation', 'DOT_PRODUCT')]
+   0 Vector < Texture Coordinate Generated
+   1 Vector 0.58,-0.81,0.00
+Vector Math.012  VECT_MATH [('operation', 'DOT_PRODUCT')]
+   0 Vector < Texture Coordinate Generated
+   1 Vector 0.95,0.25,0.17
+Vector Math.013  VECT_MATH [('operation', 'MULTIPLY')]
+   0 Vector < Texture Coordinate Generated
+   1 Vector 5.80,7.20,22.00
+Noise Texture.006 Upper cold front TEX_NOISE []
+   0 Vector < Vector Math.013 Vector
+   2 Scale 1.4500000476837158
+   3 Detail 6.300000190734863
+   4 Roughness 0.6060000061988831
+   5 Lacunarity 2.0
+   8 Distortion 0.0
+Math.076  MATH [('operation', 'SUBTRACT')]
+   0 Value < Noise Texture.006 Factor
+   1 Value 0.5
+Math.077  MATH [('operation', 'MULTIPLY')]
+   0 Value < Math.076 Value
+   1 Value 0.11699999868869781
+Math.078  MATH [('operation', 'MULTIPLY')]
+   0 Value < Vector Math.011 Value
+   1 Value 0.05700000002980232
+Math.079  MATH [('operation', 'ADD')]
+   0 Value < Math.077 Value
+   1 Value < Math.078 Value
+Math.080  MATH [('operation', 'ADD')]
+   0 Value < Separate XYZ.003 Z
+   1 Value < Math.079 Value
+Combine XYZ.001  COMBXYZ []
+   0 X < Math.081 Value
+   1 Y < Math.082 Value
+   2 Z < Math.083 Value
+Math.081  MATH [('operation', 'MULTIPLY')]
+   0 Value < Vector Math.011 Value
+   1 Value 8.600000381469727
+Math.082  MATH [('operation', 'MULTIPLY')]
+   0 Value < Math.080 Value
+   1 Value 52.0
+Math.083  MATH [('operation', 'MULTIPLY')]
+   0 Value < Noise Texture.006 Factor
+   1 Value 1.1299999952316284
+Noise Texture.007 Scalloped lee edge TEX_NOISE []
+   0 Vector < Combine XYZ.001 Vector
+   2 Scale 1.1399999856948853
+   3 Detail 6.0
+   4 Roughness 0.625
+   5 Lacunarity 2.0
+   8 Distortion 0.0
+Math.084  MATH [('operation', 'MULTIPLY')]
+   0 Value 0.6399999856948853
+   1 Value < Noise Texture.006 Factor
+Math.085  MATH [('operation', 'MULTIPLY')]
+   0 Value 0.36000001430511475
+   1 Value < Noise Texture.007 Factor
+Math.086  MATH [('operation', 'ADD')]
+   0 Value < Math.084 Value
+   1 Value < Math.085 Value
+Math.087  MATH [('operation', 'MULTIPLY')]
+   0 Value < Separate XYZ.003 Z
+   1 Value 1.2200000286102295
+Math.088  MATH [('operation', 'ADD')]
+   0 Value < Math.086 Value
+   1 Value < Math.087 Value
+Math.089  MATH [('operation', 'SUBTRACT')]
+   0 Value < Math.088 Value
+   1 Value 0.42800000309944153
+Math.090  MATH [('operation', 'MULTIPLY')]
+   0 Value < Math.089 Value
+   1 Value 4.13223123550415
+Math.091  MATH [('operation', 'SUBTRACT')]
+   0 Value < Math.080 Value
+   1 Value -0.032999999821186066
+Math.092  MATH [('operation', 'MULTIPLY')]
+   0 Value < Math.091 Value
+   1 Value 6.711409568786621
+Mix (Legacy).017  MIX_RGB [('blend_type', 'MIX')]
+   0 Factor < Math.092 Value
+   1 Color1 0.30,0.42,0.60,1.00
+   2 Color2 0.05,0.09,0.19,1.00
+Math.093  MATH [('operation', 'SUBTRACT')]
+   0 Value < Math.086 Value
+   1 Value 0.41999998688697815
+Math.094  MATH [('operation', 'MULTIPLY')]
+   0 Value < Math.093 Value
+   1 Value 3.846153736114502
+Mix (Legacy).018  MIX_RGB [('blend_type', 'MIX')]
+   0 Factor < Math.094 Value
+   1 Color1 0.20,0.27,0.38,1.00
+   2 Color2 0.05,0.07,0.12,1.00
+Math.095  MATH [('operation', 'MULTIPLY')]
+   0 Value 0.8999999761581421
+   1 Value < Math.090 Value
+Mix (Legacy).019  MIX_RGB [('blend_type', 'MIX')]
+   0 Factor < Math.095 Value
+   1 Color1 < Mix (Legacy).017 Color
+   2 Color2 < Mix (Legacy).018 Color
+Math.096  MATH [('operation', 'SUBTRACT')]
+   0 Value < Vector Math.012 Value
+   1 Value 0.7419999837875366
+Math.097  MATH [('operation', 'MULTIPLY')]
+   0 Value < Math.096 Value
+   1 Value 3.8759689331054688
+Math.098  MATH [('operation', 'POWER')]
+   0 Value < Math.097 Value
+   1 Value 5.400000095367432
+Math.099  MATH [('operation', 'SUBTRACT')]
+   0 Value < Vector Math.012 Value
+   1 Value 0.9229999780654907
+Math.100  MATH [('operation', 'MULTIPLY')]
+   0 Value < Math.099 Value
+   1 Value 12.98701286315918
+Math.101  MATH [('operation', 'POWER')]
+   0 Value < Math.100 Value
+   1 Value 6.5
+Mix (Legacy).020  MIX_RGB [('blend_type', 'ADD')]
+   0 Factor < Math.098 Value
+   1 Color1 < Mix (Legacy).019 Color
+   2 Color2 1.25,0.72,0.34,1.00
+Math.102  MATH [('operation', 'MULTIPLY')]
+   0 Value 0.8999999761581421
+   1 Value < Math.090 Value
+Math.103  MATH [('operation', 'SUBTRACT')]
+   0 Value 1.0
+   1 Value < Math.102 Value
+Math.104  MATH [('operation', 'MULTIPLY')]
+   0 Value < Math.103 Value
+   1 Value < Math.101 Value
+Mix (Legacy).021  MIX_RGB [('blend_type', 'ADD')]
+   0 Factor < Math.104 Value
+   1 Color1 < Mix (Legacy).020 Color
+   2 Color2 7.10,3.46,1.14,1.00
+Mix (Legacy).022  MIX_RGB [('blend_type', 'MIX')]
+   0 Factor 0.05999999865889549
+   1 Color1 < Mix (Legacy).021 Color
+   2 Color2 < Mix (Legacy).013 Color
+R20_Overcast shoulder R20_Overcast shoulder VECT_MATH [('operation', 'MULTIPLY')]
+   0 Vector < Mix (Legacy).022 Color
+   1 Vector 0.72,0.63,0.57
+R20_Cloud white R20_Cloud white VECT_MATH [('operation', 'ADD')]
+   0 Vector < R20_Overcast shoulder Vector
+   1 Vector 1.00,1.00,1.00
+R20_Storm sky R20_Storm sky VECT_MATH [('operation', 'DIVIDE')]
+   0 Vector < Mix (Legacy).022 Color
+   1 Vector < R20_Cloud white Vector
+R20_Cold skylight R20_Cold skylight VECT_MATH [('operation', 'MULTIPLY')]
+   0 Vector < R20_Storm sky Vector
+   1 Vector 0.64,0.85,1.06
+迎塔 · 光心右移 12% 迎塔 · 光心右移 12% VECT_MATH [('operation', 'DOT_PRODUCT')]
+   0 Vector < Texture Coordinate Generated
+   1 Vector 0.98,0.11,0.14
+前半球 前半球 MATH [('operation', 'MAXIMUM')]
+   0 Value < 迎塔 · 光心右移 12% Value
+   1 Value 0.0
+低日 · 水平切线 低日 · 水平切线 VECT_MATH [('operation', 'DOT_PRODUCT')]
+   0 Vector < Texture Coordinate Generated
+   1 Vector 0.12,-0.99,0.00
+偏距平方 偏距平方 MATH [('operation', 'MULTIPLY')]
+   0 Value < 低日 · 水平切线 Value
+   1 Value < 低日 · 水平切线 Value
+云隙弧度 云隙弧度 MATH [('operation', 'MULTIPLY')]
+   0 Value < 偏距平方 Value
+   1 Value 0.44749999046325684
+云隙展宽 云隙展宽 MATH [('operation', 'ADD')]
+   0 Value < 前半球 Value
+   1 Value < 云隙弧度 Value
+低日 · 云隙 低日 · 云隙 MATH [('operation', 'POWER')]
+   0 Value < 云隙展宽 Value
+   1 Value 911.1482543945312
+低日 · 冰雾 低日 · 冰雾 MATH [('operation', 'POWER')]
+   0 Value < 前半球 Value
+   1 Value 109.37293243408203
+透云余晖 透云余晖 MIX_RGB [('blend_type', 'ADD')]
+   0 Factor < 低日 · 云隙 Value
+   1 Color1 < R20_Cold skylight Vector
+   2 Color2 5.20,2.74,1.29,1.00
+冰雾散射 冰雾散射 MIX_RGB [('blend_type', 'ADD')]
+   0 Factor < 低日 · 冰雾 Value
+   1 Color1 < 透云余晖 Color
+   2 Color2 1.14,0.68,0.36,1.00
+11 · 迎塔逆光 11 · 迎塔逆光 MIX_RGB [('blend_type', 'MIX')]
+   0 Factor 0.0
+   1 Color1 < R20_Cold skylight Vector
+   2 Color2 < 冰雾散射 Color

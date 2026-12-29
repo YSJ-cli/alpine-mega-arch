@@ -1,0 +1,7 @@
+C:\Users\83871\Documents\ChatGPT\巨构\贴壁气流-V6\二调\kit.py:121: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat=d.materials.new('SL06 · 雪雾 | 三维消光');mat.use_nodes=True
+Built 287 142 driver True time 752.0
+Info: Saved as "雪线巨拱_雪雾V6B_可追加.blend"
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

@@ -1,0 +1,26 @@
+[
+  {
+    "file": "01_鸟瞰修订.mp4",
+    "bytes": 6013269,
+    "sha256": "23149896b58ddd90d23b3bfc3a837ef20e6398c12e40cf5308add4343964443a",
+    "frames": 210,
+    "fps": 30.0,
+    "unique": 210
+  },
+  {
+    "file": "02_斜掠拱肋.mp4",
+    "bytes": 6629495,
+    "sha256": "72b1b1ca199926d199970333cc998fe5f4d5e2d205c5a9f068b1bd21c22056a1",
+    "frames": 210,
+    "fps": 30.0,
+    "unique": 210
+  },
+  {
+    "file": "雪线巨拱_贴壁流雾_双镜联看.mp4",
+    "bytes": 12642007,
+    "sha256": "8542bbbc77fd2d8f72d3d2dbabd7bdfe893e46190639fe167d56f9a42b22f149",
+    "frames": 420,
+    "fps": 30.0,
+    "unique": 420
+  }
+]

@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "C:\Users\83871\Documents\ChatGPT\巨构\贴壁气流-V5\verify.py", line 26, in <module>
+    o=d.objects['V5.%02d · '%i+name]
+      ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'bpy_prop_collection[key]: key "V5.04 · 塔冠上下" not found'
+
+Error: script failed, file: 'verify.py', exiting.

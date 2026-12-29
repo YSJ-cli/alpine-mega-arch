@@ -1,0 +1,51 @@
+{
+ "file": "贴壁气流_可追加.blend",
+ "blender": "5.3.1",
+ "sourceVersion": [
+  5,
+  2,
+  45
+ ],
+ "libraries": [],
+ "scenes": [
+  "Scene"
+ ],
+ "frames": [
+  1,
+  2082
+ ],
+ "current": 752,
+ "fps": 30,
+ "objects": 21,
+ "camera": null,
+ "cameras": [],
+ "imagesPacked": 0,
+ "volumesPacked": 0,
+ "assetsMissing": [],
+ "collections": [
+  [
+   "SL_AIR_01 | 贴壁流雾",
+   0,
+   false,
+   false
+  ],
+  [
+   "SL_AIR_01 · 承台",
+   4,
+   false,
+   false
+  ],
+  [
+   "SL_AIR_01 · 拱肋",
+   9,
+   false,
+   false
+  ],
+  [
+   "SL_AIR_01 · 桥塔",
+   8,
+   false,
+   false
+  ]
+ ]
+}

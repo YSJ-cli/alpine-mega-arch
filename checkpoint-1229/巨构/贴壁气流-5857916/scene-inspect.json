@@ -1,0 +1,1998 @@
+{
+ "file": "雪线巨拱_贴壁气流01.blend",
+ "blender": "5.3.1",
+ "sourceVersion": [
+  5,
+  2,
+  45
+ ],
+ "libraries": [],
+ "scenes": [
+  "雪线巨拱 | ONE"
+ ],
+ "frames": [
+  1,
+  2082
+ ],
+ "current": 752,
+ "fps": 30,
+ "objects": 18817,
+ "camera": "S04 | 拍摄机位",
+ "cameras": [
+  "C07 · South berth / Atlas",
+  "S04 / Deck Chase 30fps",
+  "C  /  Lift to crown",
+  "C01 · The watch",
+  "C02 · Atlantic berth",
+  "C03 · Tension",
+  "C04 · Confluence",
+  "C05 · Expansion",
+  "C06 · The traverse",
+  "M01  /  Cloudline",
+  "M02  /  High wire",
+  "M03  /  Overtake",
+  "M04  /  AX 218",
+  "M05  /  Apron 07",
+  "M06  /  The crossing",
+  "S01 / OTS Explorer",
+  "S03 / N02B Underarch",
+  "S05 / N04 Atlas Nacelle",
+  "S01 | 拍摄机位",
+  "S02 | 拍摄机位",
+  "S03 | 拍摄机位",
+  "S04 | 拍摄机位",
+  "S05 | 拍摄机位",
+  "S06 | 拍摄机位",
+  "T05 | 拍摄机位",
+  "T06 | 拍摄机位",
+  "T08 | 拍摄机位",
+  "T09 | 拍摄机位",
+  "T12 | 拍摄机位",
+  "S02B | 舱内参考 · 停渲",
+  "V5L | 01 座舱",
+  "V5L | 02 机外"
+ ],
+ "imagesPacked": 216,
+ "volumesPacked": 17,
+ "assetsMissing": [],
+ "collections": [
+  [
+   "00 | 分镜相机 · 12",
+   11,
+   false,
+   false
+  ],
+  [
+   "01   /   Bow · widened parallel arches",
+   57,
+   false,
+   false
+  ],
+  [
+   "01   /   Pressure cell and sill rails",
+   331,
+   false,
+   false
+  ],
+  [
+   "01   履带吊车   /   SALVAGE-04",
+   60,
+   false,
+   false
+  ],
+  [
+   "01  /  S01B   •   COCKPIT",
+   1,
+   false,
+   false
+  ],
+  [
+   "01  •  Chines and blended centrebody",
+   12,
+   false,
+   false
+  ],
+  [
+   "01  守望  /  SURV-08",
+   66,
+   false,
+   false
+  ],
+  [
+   "01 / Gaiters • trousers • crampon boots",
+   107,
+   false,
+   false
+  ],
+  [
+   "01 | V5 加长备选 · 1633–2082",
+   6,
+   false,
+   false
+  ],
+  [
+   "02    /    West carriageway  |  R4 surface",
+   12,
+   false,
+   false
+  ],
+  [
+   "02   /   Continuous pier · compression",
+   11,
+   false,
+   false
+  ],
+  [
+   "02   /   Instrument panel • six LCDs",
+   464,
+   false,
+   false
+  ],
+  [
+   "02   /   Tapered blade columns",
+   223,
+   false,
+   false
+  ],
+  [
+   "02   极地探测车   /   EXPLORER-07",
+   55,
+   false,
+   false
+  ],
+  [
+   "02  /  F-22 • airframe and canopy",
+   56,
+   false,
+   false
+  ],
+  [
+   "02  •  Caret lips and inlet trunks",
+   42,
+   false,
+   false
+  ],
+  [
+   "02  开路  /  SALVAGE-03",
+   69,
+   false,
+   false
+  ],
+  [
+   "02 / Shell • articulation • gloves",
+   119,
+   false,
+   false
+  ],
+  [
+   "03   /   Coaming • combiner optics",
+   80,
+   false,
+   false
+  ],
+  [
+   "03  •  Diamond wings and flaperons",
+   180,
+   false,
+   false
+  ],
+  [
+   "03  极昼  /  ARCTIC-08",
+   64,
+   false,
+   false
+  ],
+  [
+   "03 / Expedition pack • webbing",
+   123,
+   false,
+   false
+  ],
+  [
+   "04   /   Port • twin throttles",
+   147,
+   false,
+   false
+  ],
+  [
+   "04   /   Twin pin suspension",
+   60,
+   false,
+   false
+  ],
+  [
+   "04  •  Stabilators and pivot housings",
+   30,
+   false,
+   false
+  ],
+  [
+   "04  重载  /  TANKER-09",
+   65,
+   false,
+   false
+  ],
+  [
+   "04 / Climbing gear • radio",
+   55,
+   false,
+   false
+  ],
+  [
+   "05    /    Convoy   ·   animated",
+   0,
+   false,
+   false
+  ],
+  [
+   "05   /   Cantilever 0",
+   17,
+   false,
+   false
+  ],
+  [
+   "05   /   Cantilever 1",
+   17,
+   false,
+   false
+  ],
+  [
+   "05   /   Cantilever 2",
+   17,
+   false,
+   false
+  ],
+  [
+   "05   /   Cantilever 3",
+   17,
+   false,
+   false
+  ],
+  [
+   "05   /   Starboard • side stick",
+   139,
+   false,
+   false
+  ],
+  [
+   "05  •  Canted fins and rudders",
+   84,
+   false,
+   false
+  ],
+  [
+   "05 / Hood • storm flap • goggles",
+   26,
+   false,
+   false
+  ],
+  [
+   "06   /   Ejection seat and restraints",
+   180,
+   false,
+   false
+  ],
+  [
+   "06   /   Massif · granite & névé",
+   4,
+   false,
+   false
+  ],
+  [
+   "06  •  Exhaust transitions and booms",
+   171,
+   false,
+   false
+  ],
+  [
+   "06 / Scarf • B03 • wind animation",
+   7,
+   false,
+   false
+  ],
+  [
+   "07   /   Aurora · cloud sea",
+   1,
+   false,
+   false
+  ],
+  [
+   "07   /   Rear deck and service loops",
+   52,
+   false,
+   false
+  ],
+  [
+   "07  •  Recessed cockpit and gold bubble",
+   112,
+   false,
+   false
+  ],
+  [
+   "07 / Hood • two lengths of windblown fur",
+   3,
+   false,
+   false
+  ],
+  [
+   "08    /    S01 crosswind    •    24–46 m per second",
+   18,
+   true,
+   false
+  ],
+  [
+   "08   /   Display graphics • optional",
+   7,
+   false,
+   false
+  ],
+  [
+   "08   /   Summit survey · refuge",
+   80,
+   false,
+   false
+  ],
+  [
+   "08  •  Dorsal service hatches",
+   145,
+   false,
+   false
+  ],
+  [
+   "09    /    Contact    •    ice and road spray",
+   2,
+   false,
+   false
+  ],
+  [
+   "09   /   Instrument housings • panel fasteners",
+   264,
+   false,
+   false
+  ],
+  [
+   "09   /   Snow tractors",
+   2,
+   true,
+   true
+  ],
+  [
+   "09  •  Ventral doors and blade seals",
+   215,
+   false,
+   false
+  ],
+  [
+   "10   /   Coaming • hand sewn guards",
+   178,
+   false,
+   false
+  ],
+  [
+   "10   /   Watch",
+   3,
+   false,
+   false
+  ],
+  [
+   "10  /  机鼻双灯与翼尖灯座",
+   55,
+   false,
+   false
+  ],
+  [
+   "10  •  Ventral keel and engine access",
+   119,
+   false,
+   false
+  ],
+  [
+   "100 / Frost caps · windward upper edges",
+   42,
+   false,
+   false
+  ],
+  [
+   "11   /   Courier flight",
+   253,
+   false,
+   false
+  ],
+  [
+   "11   /   Upper rails • mechanical details",
+   181,
+   false,
+   false
+  ],
+  [
+   "11  /  探照灯  ·  双束",
+   18,
+   false,
+   false
+  ],
+  [
+   "11.1   /   Transfer table and viaducts",
+   4,
+   false,
+   false
+  ],
+  [
+   "11.2   /   Four-way freight routes",
+   5,
+   false,
+   false
+  ],
+  [
+   "12    /    T237 traffic",
+   0,
+   false,
+   false
+  ],
+  [
+   "12   /   Photography",
+   6,
+   false,
+   false
+  ],
+  [
+   "12   /   Seat • webbing and stitching",
+   344,
+   false,
+   false
+  ],
+  [
+   "12  /  示廓灯  ·  左红右绿尾白",
+   6,
+   false,
+   false
+  ],
+  [
+   "13   /   Daylight",
+   1,
+   false,
+   false
+  ],
+  [
+   "13  /  近灯薄雾  ·  体积散射",
+   2,
+   false,
+   false
+  ],
+  [
+   "13  /  飞行员 · 右手与侧杆",
+   193,
+   false,
+   false
+  ],
+  [
+   "14   /   Atlas",
+   139,
+   false,
+   false
+  ],
+  [
+   "14   /   Pika",
+   93,
+   false,
+   false
+  ],
+  [
+   "14   /   Tern",
+   24,
+   false,
+   false
+  ],
+  [
+   "17   /   Cumulus · cloud convection",
+   0,
+   false,
+   false
+  ],
+  [
+   "18   /   Practical illumination",
+   8,
+   false,
+   false
+  ],
+  [
+   "24  /  Orographic transport",
+   13,
+   false,
+   false
+  ],
+  [
+   "24  /  Orographic transport.001",
+   5,
+   false,
+   false
+  ],
+  [
+   "25  /  Streaked cornices",
+   1,
+   false,
+   false
+  ],
+  [
+   "26  /  Advected snow",
+   60,
+   false,
+   false
+  ],
+  [
+   "27  /  Glacier spur",
+   2,
+   false,
+   false
+  ],
+  [
+   "28  /  Signal lanterns",
+   64,
+   false,
+   false
+  ],
+  [
+   "29  /  Terminal quay",
+   10,
+   false,
+   false
+  ],
+  [
+   "30  /  Trussed double deck · 0",
+   127,
+   false,
+   false
+  ],
+  [
+   "30  /  Trussed double deck · 1",
+   128,
+   false,
+   false
+  ],
+  [
+   "30  /  Trussed double deck · 2",
+   127,
+   false,
+   false
+  ],
+  [
+   "30  /  Trussed double deck · 3",
+   128,
+   false,
+   false
+  ],
+  [
+   "31  /  Widened transfer table · four arms",
+   84,
+   false,
+   false
+  ],
+  [
+   "32  /  Octagon · outer service ledge",
+   38,
+   false,
+   false
+  ],
+  [
+   "33  /  Axial bearing housings",
+   63,
+   false,
+   false
+  ],
+  [
+   "34  /  Access to the inspection race",
+   46,
+   false,
+   false
+  ],
+  [
+   "35  /  Compression straps and lifelines",
+   11,
+   false,
+   false
+  ],
+  [
+   "36  /  Ice deposition",
+   6,
+   false,
+   false
+  ],
+  [
+   "38  /  East bore · rail alignment",
+   84,
+   false,
+   false
+  ],
+  [
+   "38  /  West bore · rail alignment",
+   84,
+   false,
+   false
+  ],
+  [
+   "39  /  East portal · hood & intake",
+   50,
+   false,
+   false
+  ],
+  [
+   "39  /  West portal · hood & intake",
+   55,
+   false,
+   false
+  ],
+  [
+   "40  /  East • buried crown",
+   1,
+   false,
+   false
+  ],
+  [
+   "40  /  West • buried crown",
+   1,
+   false,
+   false
+  ],
+  [
+   "41  /  Cornices · terminal shoulders",
+   32,
+   false,
+   false
+  ],
+  [
+   "42  /  Avalanche rock and snow lips",
+   8,
+   false,
+   false
+  ],
+  [
+   "43  /  South arm · twin approach fingers",
+   34,
+   false,
+   false
+  ],
+  [
+   "44  /  Rift · four layers of mountain air",
+   4,
+   false,
+   false
+  ],
+  [
+   "45  /  Scoured crags · leeward cornices",
+   3,
+   false,
+   false
+  ],
+  [
+   "46  /  Berth recess · 0 -1",
+   23,
+   false,
+   false
+  ],
+  [
+   "46  /  Berth recess · 1 -1",
+   23,
+   false,
+   false
+  ],
+  [
+   "46  /  Berth recess · 1 1",
+   23,
+   false,
+   false
+  ],
+  [
+   "46  /  Berth recess · 2 -1",
+   23,
+   false,
+   false
+  ],
+  [
+   "46  /  Berth recess · 2 1",
+   23,
+   false,
+   false
+  ],
+  [
+   "46  /  Berth recess · 3 -1",
+   18,
+   false,
+   false
+  ],
+  [
+   "46  /  Berth recess · 3 1",
+   23,
+   false,
+   false
+  ],
+  [
+   "51 / Shift change · surface traffic",
+   66,
+   true,
+   true
+  ],
+  [
+   "52 / Flight handling · dispatch gantries",
+   53,
+   false,
+   false
+  ],
+  [
+   "53 / Tower · traction lifts and cable galleries",
+   65,
+   false,
+   false
+  ],
+  [
+   "54 / Aircraft · departures and arrivals",
+   164,
+   false,
+   false
+  ],
+  [
+   "55 / Wind · slope lift, rotor and spindrift",
+   23,
+   false,
+   false
+  ],
+  [
+   "56  /  West · transverse saddles",
+   34,
+   false,
+   false
+  ],
+  [
+   "57  /  Stormlight · blowing snow and cloud breaks",
+   8,
+   false,
+   false
+  ],
+  [
+   "58  /  South · approach lights and wash",
+   27,
+   false,
+   false
+  ],
+  [
+   "59  /  Atlas · cargo hold",
+   7,
+   false,
+   false
+  ],
+  [
+   "60 / South · steelwork at the gate",
+   155,
+   false,
+   false
+  ],
+  [
+   "61 / South · dock shutter and service gantry",
+   125,
+   false,
+   false
+  ],
+  [
+   "62 / Slip 07 · knuckle boom, hoist and twist locks",
+   108,
+   false,
+   false
+  ],
+  [
+   "63 / Hauler · cab, winter chassis and cargo",
+   95,
+   false,
+   false
+  ],
+  [
+   "64 / Atlas AX 218 · nacelles, gear and pressure shell",
+   442,
+   false,
+   false
+  ],
+  [
+   "65 / South · floor guides, drainage and maintenance lighting",
+   149,
+   false,
+   false
+  ],
+  [
+   "66 / Transit · six cameras",
+   6,
+   false,
+   false
+  ],
+  [
+   "67 / Transit · windward spindrift",
+   2,
+   false,
+   false
+  ],
+  [
+   "90 / T237 · concrete infill and steel rails",
+   34,
+   false,
+   false
+  ],
+  [
+   "91 / Tower · casting joints and inspection shoes",
+   10,
+   false,
+   false
+  ],
+  [
+   "92 / Arch · external joint fishplates",
+   5,
+   false,
+   false
+  ],
+  [
+   "93 / Viaduct · concrete diaphragms and sliding bearings",
+   12,
+   false,
+   false
+  ],
+  [
+   "94 / Tower · compression contact interface",
+   197,
+   false,
+   false
+  ],
+  [
+   "95 / Asset refinement · aircraft and service vehicles",
+   119,
+   false,
+   false
+  ],
+  [
+   "96 / Atmospheric particles · snow",
+   4,
+   false,
+   false
+  ],
+  [
+   "96 / Atmospheric particles · wind grit",
+   2,
+   false,
+   false
+  ],
+  [
+   "97 / Asset standardization · LOD1",
+   6,
+   false,
+   false
+  ],
+  [
+   "98 / Bake high-low · Atlas",
+   2,
+   false,
+   false
+  ],
+  [
+   "99 / Cable contact detail · clamps and rime",
+   520,
+   false,
+   false
+  ],
+  [
+   "Atlas_Clay_B | 01  Pressure cell and crown",
+   0,
+   false,
+   false
+  ],
+  [
+   "Atlas_Clay_B | 01  Pressure cell and crown.001",
+   221,
+   false,
+   false
+  ],
+  [
+   "Atlas_Clay_B | 02  Pressure glazing",
+   0,
+   false,
+   false
+  ],
+  [
+   "Atlas_Clay_B | 02  Pressure glazing.001",
+   50,
+   false,
+   false
+  ],
+  [
+   "Atlas_Clay_B | 03  Flank intakes",
+   0,
+   false,
+   false
+  ],
+  [
+   "Atlas_Clay_B | 03  Flank intakes.001",
+   20,
+   false,
+   false
+  ],
+  [
+   "Atlas_Clay_B | 04  Shoulders and tip fences",
+   0,
+   false,
+   false
+  ],
+  [
+   "Atlas_Clay_B | 04  Shoulders and tip fences.001",
+   58,
+   false,
+   false
+  ],
+  [
+   "Atlas_Clay_B | 05  Canted empennage",
+   0,
+   false,
+   false
+  ],
+  [
+   "Atlas_Clay_B | 05  Canted empennage.001",
+   54,
+   false,
+   false
+  ],
+  [
+   "Atlas_Clay_B | 06  Aft ramp and nozzles",
+   0,
+   false,
+   false
+  ],
+  [
+   "Atlas_Clay_B | 06  Aft ramp and nozzles.001",
+   26,
+   false,
+   false
+  ],
+  [
+   "Atlas_Clay_B | 07  Port nacelle",
+   1,
+   false,
+   false
+  ],
+  [
+   "Atlas_Clay_B | 07  Port nacelle.001",
+   150,
+   false,
+   false
+  ],
+  [
+   "Atlas_Clay_B | 08  Starboard nacelle",
+   1,
+   false,
+   false
+  ],
+  [
+   "Atlas_Clay_B | 08  Starboard nacelle.001",
+   150,
+   false,
+   false
+  ],
+  [
+   "Atlas_Clay_B | 09  Polar undercarriage",
+   0,
+   false,
+   false
+  ],
+  [
+   "Atlas_Clay_B | 09  Polar undercarriage.001",
+   76,
+   false,
+   false
+  ],
+  [
+   "AV  /  新增 · 包边与主索支承",
+   0,
+   false,
+   false
+  ],
+  [
+   "AV  A  纵肋折边与搭接",
+   12,
+   false,
+   false
+  ],
+  [
+   "AV  B  销座与锁固",
+   12,
+   false,
+   false
+  ],
+  [
+   "AV  C  鞍座护板与雪缘",
+   8,
+   false,
+   false
+  ],
+  [
+   "AX218 / 初版机身",
+   809,
+   true,
+   true
+  ],
+  [
+   "BR B  护栏与雪脊",
+   6,
+   false,
+   false
+  ],
+  [
+   "D / 仪表罩 · 防眩面与收边",
+   3,
+   false,
+   false
+  ],
+  [
+   "F22 / Edit prototype here",
+   0,
+   true,
+   true
+  ],
+  [
+   "F22 / Flight controls",
+   4,
+   false,
+   false
+  ],
+  [
+   "F22 / Raptor PBR",
+   1,
+   false,
+   false
+  ],
+  [
+   "F22_Afterburner_FX",
+   28,
+   false,
+   false
+  ],
+  [
+   "F22_Nav_Emissive",
+   7,
+   false,
+   false
+  ],
+  [
+   "F22_Vortex_FX",
+   6,
+   false,
+   false
+  ],
+  [
+   "MX / 01  •  Chines and blended centrebody",
+   1,
+   false,
+   false
+  ],
+  [
+   "MX / 02  •  Caret lips and inlet trunks",
+   40,
+   false,
+   false
+  ],
+  [
+   "MX / 03  •  Diamond wings and flaperons",
+   168,
+   false,
+   false
+  ],
+  [
+   "MX / 04  •  Stabilators and pivot housings",
+   30,
+   false,
+   false
+  ],
+  [
+   "MX / 05  •  Canted fins and rudders",
+   80,
+   false,
+   false
+  ],
+  [
+   "MX / 06  •  Exhaust transitions and booms",
+   167,
+   false,
+   false
+  ],
+  [
+   "MX / 07  •  Recessed cockpit and gold bubble",
+   55,
+   false,
+   false
+  ],
+  [
+   "MX / 08  •  Dorsal service hatches",
+   138,
+   false,
+   false
+  ],
+  [
+   "MX / 09  •  Ventral doors and blade seals",
+   215,
+   false,
+   false
+  ],
+  [
+   "MX / 10  •  Ventral keel and engine access",
+   111,
+   false,
+   false
+  ],
+  [
+   "R18 / Aircraft Turbulence",
+   17,
+   false,
+   false
+  ],
+  [
+   "R18 / Atmosphere",
+   7,
+   false,
+   false
+  ],
+  [
+   "R20 / Blizzard Atmosphere",
+   1,
+   false,
+   false
+  ],
+  [
+   "R20 / Blizzard Pelting",
+   12,
+   false,
+   false
+  ],
+  [
+   "R21 / Hero Explorer",
+   9,
+   false,
+   false
+  ],
+  [
+   "R21 / OTS Foreground Ridge",
+   2,
+   false,
+   false
+  ],
+  [
+   "R21 / Storyboard Cameras",
+   3,
+   false,
+   false
+  ],
+  [
+   "R21 / Storyboard Pelting",
+   6,
+   false,
+   false
+  ],
+  [
+   "R21.2 / Atlas Variant B",
+   1,
+   false,
+   false
+  ],
+  [
+   "R21.2 / Atlas Variant B.001",
+   7,
+   false,
+   false
+  ],
+  [
+   "R22 / Kestrel Upgrade",
+   120,
+   false,
+   false
+  ],
+  [
+   "R22 / Pelting S04",
+   2,
+   false,
+   false
+  ],
+  [
+   "R22 / S04 Deck Dressing",
+   45,
+   false,
+   false
+  ],
+  [
+   "R22.3 / RedBox Edge Rail",
+   12,
+   false,
+   false
+  ],
+  [
+   "R4  /  oncoming tankers",
+   0,
+   false,
+   false
+  ],
+  [
+   "R4  /  Unit 313  /  service kit",
+   0,
+   false,
+   false
+  ],
+  [
+   "S01 / 原人物",
+   344,
+   true,
+   true
+  ],
+  [
+   "S01_EXPLORER_STORM_V06",
+   1,
+   false,
+   false
+  ],
+  [
+   "S02 | clearance only · original surfaces",
+   79,
+   false,
+   false
+  ],
+  [
+   "S02B | cockpit and flight only",
+   5,
+   false,
+   false
+  ],
+  [
+   "S04 · Outlying ridges",
+   4,
+   false,
+   false
+  ],
+  [
+   "S04 · Suspended ice",
+   4,
+   false,
+   false
+  ],
+  [
+   "SL 047 / 04  重载",
+   65,
+   false,
+   false
+  ],
+  [
+   "SL 128 / 03  极昼",
+   52,
+   false,
+   false
+  ],
+  [
+   "SL 192 / 02  开路",
+   57,
+   false,
+   false
+  ],
+  [
+   "SL 208 / 03  极昼",
+   52,
+   false,
+   false
+  ],
+  [
+   "SL 241 / 03  极昼",
+   64,
+   false,
+   false
+  ],
+  [
+   "SL 286 / 04  重载",
+   65,
+   false,
+   false
+  ],
+  [
+   "SL 313 / 02  开路",
+   69,
+   false,
+   false
+  ],
+  [
+   "SL 357 / 04  重载",
+   53,
+   false,
+   false
+  ],
+  [
+   "SL 401 / 04  重载",
+   53,
+   false,
+   false
+  ],
+  [
+   "SL 402 / 01  守望",
+   54,
+   false,
+   false
+  ],
+  [
+   "SL 403 / 02  开路",
+   57,
+   false,
+   false
+  ],
+  [
+   "SL 404 / 03  极昼",
+   52,
+   false,
+   false
+  ],
+  [
+   "SL 456 / 03  极昼",
+   52,
+   false,
+   false
+  ],
+  [
+   "SL 510 / 04  重载",
+   53,
+   false,
+   false
+  ],
+  [
+   "SL 511 / 01  守望",
+   54,
+   false,
+   false
+  ],
+  [
+   "SL 512 / 02  开路",
+   57,
+   false,
+   false
+  ],
+  [
+   "SL 513 / 03  极昼",
+   52,
+   false,
+   false
+  ],
+  [
+   "SL 516 / 04  重载",
+   65,
+   false,
+   false
+  ],
+  [
+   "SL 610 / 04  重载",
+   53,
+   false,
+   false
+  ],
+  [
+   "SL 611 / 01  守望",
+   54,
+   false,
+   false
+  ],
+  [
+   "SL 612 / 02  开路",
+   57,
+   false,
+   false
+  ],
+  [
+   "SL 613 / 03  极昼",
+   52,
+   false,
+   false
+  ],
+  [
+   "SL 620 / 01  守望",
+   54,
+   false,
+   false
+  ],
+  [
+   "SL 632 / 01  守望",
+   66,
+   false,
+   false
+  ],
+  [
+   "SL 705 / 01  守望",
+   54,
+   false,
+   false
+  ],
+  [
+   "SL 751 / 04  重载",
+   53,
+   false,
+   false
+  ],
+  [
+   "SL 752 / 01  守望",
+   54,
+   false,
+   false
+  ],
+  [
+   "SL 804 / 03  极昼",
+   52,
+   false,
+   false
+  ],
+  [
+   "SL 810 / 02  开路",
+   57,
+   false,
+   false
+  ],
+  [
+   "SL 811 / 03  极昼",
+   52,
+   false,
+   false
+  ],
+  [
+   "SL 812 / 04  重载",
+   53,
+   false,
+   false
+  ],
+  [
+   "SL 830 / 01  守望",
+   54,
+   false,
+   false
+  ],
+  [
+   "SL 831 / 02  开路",
+   57,
+   false,
+   false
+  ],
+  [
+   "SL 832 / 03  极昼",
+   52,
+   false,
+   false
+  ],
+  [
+   "SL 961 / 02  开路",
+   57,
+   false,
+   false
+  ],
+  [
+   "SL01  /  已替换原件 · 禁用",
+   0,
+   true,
+   true
+  ],
+  [
+   "SL01  /  雪线实装",
+   0,
+   false,
+   false
+  ],
+  [
+   "SL01 / 桥梁细化",
+   20,
+   false,
+   false
+  ],
+  [
+   "SL01 / 雪线车队",
+   0,
+   false,
+   false
+  ],
+  [
+   "SL_AIR_01 | 贴壁流雾",
+   0,
+   false,
+   false
+  ],
+  [
+   "SL_AIR_01 · 承台",
+   4,
+   false,
+   false
+  ],
+  [
+   "SL_AIR_01 · 拱肋",
+   9,
+   false,
+   false
+  ],
+  [
+   "SL_AIR_01 · 桥塔",
+   8,
+   false,
+   false
+  ],
+  [
+   "T237  /  401",
+   5,
+   false,
+   false
+  ],
+  [
+   "T237  /  402",
+   5,
+   false,
+   false
+  ],
+  [
+   "T237  /  403",
+   5,
+   false,
+   false
+  ],
+  [
+   "T237  /  404",
+   5,
+   false,
+   false
+  ],
+  [
+   "T237  /  510",
+   5,
+   false,
+   false
+  ],
+  [
+   "T237  /  511",
+   5,
+   false,
+   false
+  ],
+  [
+   "T237  /  512",
+   5,
+   false,
+   false
+  ],
+  [
+   "T237  /  513",
+   5,
+   false,
+   false
+  ],
+  [
+   "T237  /  610",
+   5,
+   false,
+   false
+  ],
+  [
+   "T237  /  611",
+   5,
+   false,
+   false
+  ],
+  [
+   "T237  /  612",
+   5,
+   false,
+   false
+  ],
+  [
+   "T237  /  613",
+   5,
+   false,
+   false
+  ],
+  [
+   "T237  /  751",
+   5,
+   false,
+   false
+  ],
+  [
+   "T237  /  752",
+   5,
+   false,
+   false
+  ],
+  [
+   "T237  /  810",
+   5,
+   false,
+   false
+  ],
+  [
+   "T237  /  811",
+   5,
+   false,
+   false
+  ],
+  [
+   "T237  /  812",
+   5,
+   false,
+   false
+  ],
+  [
+   "T237  /  830",
+   5,
+   false,
+   false
+  ],
+  [
+   "T237  /  831",
+   5,
+   false,
+   false
+  ],
+  [
+   "T237  /  832",
+   5,
+   false,
+   false
+  ],
+  [
+   "TW  /  十字口 · 四向洞壁",
+   0,
+   false,
+   false
+  ],
+  [
+   "TW  A  /  原位替换 · 内外壁与结构",
+   67,
+   false,
+   false
+  ],
+  [
+   "TW  B  /  新增 · 四向构造",
+   0,
+   false,
+   false
+  ],
+  [
+   "TW  B1  /  东口",
+   19,
+   false,
+   false
+  ],
+  [
+   "TW  B2  /  北口",
+   19,
+   false,
+   false
+  ],
+  [
+   "TW  B3  /  西口",
+   19,
+   false,
+   false
+  ],
+  [
+   "TW  B4  /  南口",
+   19,
+   false,
+   false
+  ],
+  [
+   "Unit 047  /  pressure tank",
+   5,
+   false,
+   false
+  ],
+  [
+   "Unit 128  /  cargo",
+   5,
+   false,
+   false
+  ],
+  [
+   "Unit 192  /  pressure tank",
+   5,
+   false,
+   false
+  ],
+  [
+   "Unit 208  /  cargo",
+   5,
+   false,
+   false
+  ],
+  [
+   "Unit 241  /  pressure tank",
+   5,
+   false,
+   false
+  ],
+  [
+   "Unit 286  /  cargo",
+   5,
+   false,
+   false
+  ],
+  [
+   "Unit 313  /  cargo",
+   7,
+   false,
+   false
+  ],
+  [
+   "Unit 357  /  pressure tank",
+   5,
+   false,
+   false
+  ],
+  [
+   "Unit 456  /  cargo",
+   5,
+   false,
+   false
+  ],
+  [
+   "Unit 516  /  pressure tank",
+   5,
+   false,
+   false
+  ],
+  [
+   "Unit 620  /  cargo",
+   5,
+   false,
+   false
+  ],
+  [
+   "Unit 632  /  cargo",
+   5,
+   false,
+   false
+  ],
+  [
+   "Unit 705  /  pressure tank",
+   5,
+   false,
+   false
+  ],
+  [
+   "Unit 804  /  cargo",
+   5,
+   false,
+   false
+  ],
+  [
+   "Unit 961  /  pressure tank",
+   5,
+   false,
+   false
+  ],
+  [
+   "V5L | 原机共享集合",
+   0,
+   false,
+   false
+  ],
+  [
+   "十字口 / 旧壁",
+   67,
+   true,
+   true
+  ],
+  [
+   "原车 047",
+   56,
+   true,
+   true
+  ],
+  [
+   "原车 128",
+   66,
+   true,
+   true
+  ],
+  [
+   "原车 192",
+   56,
+   true,
+   true
+  ],
+  [
+   "原车 208",
+   66,
+   true,
+   true
+  ],
+  [
+   "原车 241",
+   56,
+   true,
+   true
+  ],
+  [
+   "原车 286",
+   66,
+   true,
+   true
+  ],
+  [
+   "原车 313",
+   96,
+   true,
+   true
+  ],
+  [
+   "原车 357",
+   56,
+   true,
+   true
+  ],
+  [
+   "原车 401",
+   54,
+   true,
+   true
+  ],
+  [
+   "原车 402",
+   64,
+   true,
+   true
+  ],
+  [
+   "原车 403",
+   54,
+   true,
+   true
+  ],
+  [
+   "原车 404",
+   64,
+   true,
+   true
+  ],
+  [
+   "原车 456",
+   64,
+   true,
+   true
+  ],
+  [
+   "原车 510",
+   64,
+   true,
+   true
+  ],
+  [
+   "原车 511",
+   54,
+   true,
+   true
+  ],
+  [
+   "原车 512",
+   64,
+   true,
+   true
+  ],
+  [
+   "原车 513",
+   54,
+   true,
+   true
+  ],
+  [
+   "原车 516",
+   57,
+   true,
+   true
+  ],
+  [
+   "原车 610",
+   54,
+   true,
+   true
+  ],
+  [
+   "原车 611",
+   64,
+   true,
+   true
+  ],
+  [
+   "原车 612",
+   54,
+   true,
+   true
+  ],
+  [
+   "原车 613",
+   64,
+   true,
+   true
+  ],
+  [
+   "原车 620",
+   66,
+   true,
+   true
+  ],
+  [
+   "原车 632",
+   66,
+   true,
+   true
+  ],
+  [
+   "原车 705",
+   57,
+   true,
+   true
+  ],
+  [
+   "原车 751",
+   54,
+   true,
+   true
+  ],
+  [
+   "原车 752",
+   64,
+   true,
+   true
+  ],
+  [
+   "原车 804",
+   66,
+   true,
+   true
+  ],
+  [
+   "原车 810",
+   54,
+   true,
+   true
+  ],
+  [
+   "原车 811",
+   64,
+   true,
+   true
+  ],
+  [
+   "原车 812",
+   54,
+   true,
+   true
+  ],
+  [
+   "原车 830",
+   54,
+   true,
+   true
+  ],
+  [
+   "原车 831",
+   64,
+   true,
+   true
+  ],
+  [
+   "原车 832",
+   54,
+   true,
+   true
+  ],
+  [
+   "原车 961",
+   56,
+   true,
+   true
+  ],
+  [
+   "旧雪地车 / Crawler 0",
+   33,
+   true,
+   true
+  ],
+  [
+   "旧雪地车 / Crawler 1",
+   33,
+   true,
+   true
+  ]
+ ]
+}

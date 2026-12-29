@@ -1,0 +1,196 @@
+{
+ "S02": "仰拍慢环绕·机位",
+ "rig": {
+  "controls": {
+   "01 太阳高度 (°)": 3.5,
+   "02 直射光保留 (%)": 15.0,
+   "03 风雪云层亮度 (%)": 34.0,
+   "04 高空散射亮度 (%)": 77.0,
+   "05 暖色余晖保留 (%)": 36.0
+  },
+  "direction": [
+   0.9641241799135144,
+   0.2583362954111446,
+   0.06104853953485687
+  ],
+  "angle_deg": 0.8099999777171871,
+  "energy": 0.7200000286102295,
+  "color": [
+   1.0,
+   0.7149999737739563,
+   0.5120000243186951
+  ],
+  "drivers": 29,
+  "aligned": 6,
+  "environment": 0.09624999761581421,
+  "sky": 0.2651999890804291,
+  "active_lights": [
+   "SUN"
+  ],
+  "sky_outputs": 1,
+  "glossy_override": false
+ },
+ "tower": 1.0,
+ "lamps_cut": 299,
+ "rear_aov": {
+  "mats": 62,
+  "slots": 588,
+  "objects": {
+   "02_Salvage.Bed": 0.72,
+   "02_Salvage.Bed.Cargo": 0.72,
+   "02_Salvage.Bed.Drums": 0.72,
+   "02_Salvage.Bed.Spare.L1": 0.72,
+   "02_Salvage.Bed.Spare.L2": 0.72,
+   "02_Salvage.Bed.Spare.R1": 0.72,
+   "02_Salvage.Bed.Spare.R2": 0.72,
+   "02_Salvage.Bed.Tiedown": 0.72,
+   "02_Salvage.Tail.Crossmember": 0.8,
+   "02_Salvage.Kit.Tail": 0.58,
+   "04_Tanker.Tank.Shell": 0.7,
+   "04_Tanker.Tail.Crossmember": 0.8,
+   "04_Tanker.Kit.Tail": 0.58,
+   "04_Tanker.Ladder.Rear": 0.58,
+   "03_Arctic.Habitat.Rear": 1.0,
+   "03_Arctic.Tail.Crossmember": 0.8,
+   "03_Arctic.Kit.Tail": 0.58,
+   "03_Arctic.Ladder.Rear": 0.58,
+   "01_Surv.Habitat.Rear": 1.0,
+   "01_Surv.Tail.Crossmember": 0.8,
+   "01_Surv.Kit.Tail": 0.58,
+   "01_Surv.Ladder.Rear": 0.58
+  },
+  "excluded": [
+   "01_Surv / SL_Markers Amber",
+   "01_Surv / SL_Tail Red",
+   "01_Surv / SL_Tail Stop",
+   "02_Salvage / SL_Markers Amber",
+   "02_Salvage / SL_Tail Red",
+   "02_Salvage / SL_Tail Stop",
+   "03_Arctic / SL_Markers Amber",
+   "03_Arctic / SL_Tail Red",
+   "03_Arctic / SL_Tail Stop",
+   "04_Tanker / SL_Markers Amber",
+   "04_Tanker / SL_Tail Red",
+   "04_Tanker / SL_Tail Stop"
+  ]
+ },
+ "test": {
+  "474": [
+   "S02B | 舱内参考 · 停渲",
+   10.0,
+   4.8,
+   301,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "640": [
+   "S03 | 拍摄机位",
+   10.0,
+   4.8,
+   301,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "752": [
+   "S04 | 拍摄机位",
+   10.0,
+   4.8,
+   301,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "1179": [
+   "T05 | 拍摄机位",
+   10.0,
+   4.8,
+   301,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "1180": [
+   "T06 | 拍摄机位",
+   3.5,
+   0.72,
+   2,
+   0.0,
+   1.0,
+   0.0
+  ],
+  "1249": [
+   "T06 | 拍摄机位",
+   3.5,
+   0.72,
+   2,
+   0.0,
+   1.0,
+   0.0
+  ],
+  "1377": [
+   "T08 | 拍摄机位",
+   3.5,
+   0.72,
+   2,
+   0.0,
+   1.0,
+   0.0
+  ],
+  "1392": [
+   "T08 | 拍摄机位",
+   3.5,
+   0.72,
+   2,
+   0.0,
+   1.0,
+   0.0
+  ],
+  "1393": [
+   "T09 | 拍摄机位",
+   3.5,
+   0.72,
+   2,
+   0.4005379378795624,
+   1.0,
+   0.0
+  ],
+  "1498": [
+   "T09 | 拍摄机位",
+   3.5,
+   0.72,
+   2,
+   0.4005379378795624,
+   1.0,
+   0.0
+  ],
+  "1578": [
+   "T09 | 拍摄机位",
+   3.5,
+   0.72,
+   2,
+   0.4005379378795624,
+   1.0,
+   0.0
+  ],
+  "1579": [
+   "T12 | 拍摄机位",
+   10.0,
+   4.8,
+   301,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "1868": [
+   "V5L | 01 座舱",
+   10.0,
+   4.8,
+   301,
+   0.0,
+   0.0,
+   0.0
+  ]
+ }
+}

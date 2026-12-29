@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>雪线巨拱 · 贴壁气流 V3</title>
+<link rel="stylesheet" href="air.css">
+</head>
+<body>
+<header><div class="word"><svg width="44" height="32" viewBox="0 0 44 32" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M1 22Q22-10 43 22M1 28Q22-4 43 28M18 9v20m8-20v20M1 24h42"/></svg><div><h1>雪线巨拱 <span>/</span> 贴壁气流</h1><small>SNOWLINE &nbsp;·&nbsp; SL_AIR_01</small></div></div>
+<nav><button class="tab active" id="spatial">工程布置</button><button class="tab" id="film">双镜联看</button></nav>
+<div class="version"><i></i> V3 <em>5857916</em></div></header>
+<main>
+<section id="spatialPage">
+<div class="layout">
+<div id="stage">
+<canvas id="bridge" aria-hidden="true"></canvas>
+<canvas id="overlay" aria-label="桥体与气流体积域，拖动旋转，滚轮缩放，选择发光点查看参数" tabindex="0"></canvas>
+<div class="tools"><div class="switch"><button data-g="全部" class="active">全部 <b>21</b></button><button data-g="拱肋"><i></i>拱肋 <b>9</b></button><button data-g="桥塔"><i></i>桥塔 <b>8</b></button><button data-g="承台"><i></i>承台 <b>4</b></button></div></div>
+<div class="view"><button id="home" title="回到初始视角">复位</button><button id="front">正视</button><button id="top">俯视</button><button id="isolate" aria-pressed="false">单独看</button></div>
+<div class="z"><button id="plus" aria-label="放大">＋</button><button id="minus" aria-label="缩小">−</button></div>
+<div id="tip">拖动旋转 &nbsp;·&nbsp; 滚轮缩放 &nbsp;·&nbsp; 点选气流源</div>
+<div class="scale"><span id="scale"></span><div id="meter"></div></div>
+</div>
+<aside>
+<div class="sideHead"><span class="mini">体积域</span><div class="arrows"><button id="prev" aria-label="上一个气流域">‹</button><button id="next" aria-label="下一个气流域">›</button></div></div>
+<label class="sel"><select aria-label="选择气流域" id="pick"></select></label>
+<div class="speed"><div><span id="mps">18</span> m/s</div><div class="fine">局部流速<br><span id="subset"></span></div></div>
+<div id="params"></div>
+<div id="sources"></div>
+</aside>
+</div>
+<div class="note"><span>位置来自工程第 752 帧。彩色线框表示体积域边界，圆点标出物体原点，灰蓝桥体为简化定位模型。</span><button id="watch">查看真实雾效 <span>↗</span></button></div>
+</section>
+<section id="moviePage" hidden>
+<div class="layout">
+<div id="player"><video id="movie" preload="metadata" playsinline controls muted poster="shot-1.jpg" src="air.mp4"></video></div>
+<aside id="shots"><div class="mini">V3　/　14 秒　·　420 帧</div>
+<button data-time="0" class="shot active"><img src="shot-1.jpg" alt=""><strong>01　鸟瞰修订</strong><span>00–07 秒</span></button>
+<button data-time="7" class="shot"><img src="shot-2.jpg" alt=""><strong>02　斜掠拱肋</strong><span>07–14 秒</span></button>
+<div class="transport"><button id="back">上一帧</button><span id="frame">001 / 420</span><button id="forth">下一帧</button></div>
+<div class="transport"><button id="slow" aria-pressed="false">半速播放</button><button id="loop" aria-pressed="false">单镜循环</button></div>
+</aside></div>
+<div class="note"><span>交接原片　1920 × 1080　/　30 fps　/　无声　·　画面待审</span><button id="see">返回工程布置 <span>↗</span></button></div>
+</section>
+<details id="how"><summary>在 Blender 中查看和追加</summary>
+<div class="guide">
+<section><h3>完整场景</h3><p>打开「雪线巨拱_贴壁气流01.blend」，在大纲视图搜索 <code>SL_AIR_01</code>。拱肋、桥塔、承台三个子集合可独立开关。</p></section>
+<section><h3>单独追加</h3><p>在目标工程选择「文件 → 追加」，进入「贴壁气流_可追加.blend」的 Collection 目录，选择 <code>SL_AIR_01 | 贴壁流雾</code>。</p></section>
+<section><h3>材质与时间</h3><p>体积材质共用「沿壁输运」节点组。<code>Speed</code> 和 <code>Density</code> 均为 1.0。时间驱动为 <code>(frame−691)/30</code>。各域输入见参数栏。</p></section>
+</div></details>
+</main>
+<script src="model.js"></script><script src="air.js"></script>
+</body></html>

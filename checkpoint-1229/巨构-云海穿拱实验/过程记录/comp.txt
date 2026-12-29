@@ -1,0 +1,177 @@
+Render Layers  R_LAYERS []
+Glare  GLARE []
+   0 Image < R19_S5_HighlightSoftRoll Result
+   1 Type Fog Glow
+   2 Quality High
+   3 Threshold 3.8499999046325684
+   4 Smoothness 0.28999999165534973
+   5 Clamp True
+   6 Maximum 12.0
+   7 Strength 0.6000000238418579
+   8 Saturation 1.0
+   9 Tint 1.00,1.00,1.00,1.00
+   10 Size 0.2460000067949295
+   11 Streaks 4
+   12 Streaks Angle 0.0
+   13 Iterations 3
+   14 Fade 0.8999999761581421
+   15 Color Modulation 0.25
+   16 Diagonal True
+   17 Sun Position 0.50,0.50
+   18 Jitter 0.0
+   19 Kernel Data Type Float
+   20 Kernel 0.0
+   21 Kernel 0.80,0.80,0.80,1.00
+Group Output  GROUP_OUTPUT []
+   0 Image < R19_S5_FilmGrain Result
+R19_S3_Meter luminance R19_S3_Meter luminance RGBTOBW []
+   0 Image < R19_S5_Halation add Result
+R19_S3_MULTIPLY R19_S3_MULTIPLY MATH [('operation', 'MULTIPLY')]
+   0 Value < R19_S3_Meter luminance Val
+   1 Value 0.20000000298023224
+R19_S3_MAXIMUM R19_S3_MAXIMUM MATH [('operation', 'MAXIMUM')]
+   0 Value < R19_S3_MULTIPLY Value
+   1 Value 0.0
+R19_S3_Linear light domain R19_S3_Linear light domain MATH [('operation', 'SQRT')]
+   0 Value < R19_S3_MAXIMUM Value
+R19_S3_Shoulder and toe R19_S3_Shoulder and toe VALTORGB []
+   0 Factor < R19_S3_Linear light domain Value
+R19_S3_Neutral gain R19_S3_Neutral gain MATH [('operation', 'MULTIPLY')]
+   0 Value 2.0
+   1 Value < R19_S3_Shoulder and toe Color
+R19_S3_Luminance only R19_S3_Luminance only VECT_MATH [('operation', 'MULTIPLY')]
+   0 Vector < R19_S5_Halation add Result
+   1 Vector < R19_S3_Neutral gain Value
+R19_S5_Linear luminance Linear luminance RGBTOBW []
+   0 Image < 迎塔 · 分区曝光 Image
+R19_S5_White point White point MATH [('operation', 'DIVIDE')]
+   0 Value < R19_S5_Linear luminance Val
+   1 Value 12.0
+R19_S5_One plus square One plus square MATH [('operation', 'MULTIPLY_ADD')]
+   0 Value < R19_S5_White point Value
+   1 Value < R19_S5_White point Value
+   2 Value 1.0
+R19_S5_Roll gain Roll gain MATH [('operation', 'INVERSE_SQRT')]
+   0 Value < R19_S5_One plus square Value
+R19_S5_HighlightSoftRoll HighlightSoftRoll MIX [('blend_type', 'MULTIPLY')]
+   0 Factor 1.0
+   6 A < 迎塔 · 分区曝光 Image
+   7 B < R19_S5_Roll gain Value
+R19_S5_Halation Halation GLARE []
+   0 Image < R19_S5_HighlightSoftRoll Result
+   1 Type Fog Glow
+   2 Quality High
+   3 Threshold 1.600000023841858
+   4 Smoothness 0.10000000149011612
+   5 Clamp True
+   6 Maximum 8.0
+   7 Strength 1.0
+   8 Saturation 1.0
+   9 Tint 1.00,0.38,0.16,1.00
+   10 Size 0.2199999988079071
+   11 Streaks 4
+   12 Streaks Angle 0.0
+   13 Iterations 3
+   14 Fade 0.8999999761581421
+   15 Color Modulation 0.25
+   16 Diagonal True
+   17 Sun Position 0.50,0.50
+   18 Jitter 0.0
+   19 Kernel Data Type Float
+   20 Kernel 0.0
+   21 Kernel 0.80,0.80,0.80,1.00
+R19_S5_Halation add Halation add MIX [('blend_type', 'ADD')]
+   0 Factor 0.07000000029802322
+   6 A < Glare Image
+   7 B < R19_S5_Halation Glare
+R19_S5_ChromaticAberration ChromaticAberration LENSDIST []
+   0 Image < R19_S3_Luminance only Vector
+   1 Type Radial
+   2 Distortion 0.0
+   3 Dispersion 0.0024999999441206455
+   4 Jitter False
+   5 Fit True
+R19_S5_Image circle Image circle ELLIPSEMASK []
+   0 Operation Add
+   1 Mask 0.0
+   2 Value 1.0
+   3 Position 0.50,0.50
+   4 Size 1.16,0.65
+   5 Rotation 0.0
+R19_S5_Vignette Gaussian Vignette Gaussian BLUR []
+   0 Image < R19_S5_Image circle Mask
+   1 Size 135.00,76.00
+   2 Type Gaussian
+   3 Extend Bounds False
+   4 Separable True
+R19_S5_Corner transmission Corner transmission MATH [('operation', 'MULTIPLY_ADD')]
+   0 Value < R19_S5_Vignette Gaussian Image
+   1 Value 0.07199999690055847
+   2 Value 0.9279999732971191
+R19_S5_Vignette Vignette MIX [('blend_type', 'MULTIPLY')]
+   0 Factor 1.0
+   6 A < R19_S5_ChromaticAberration Image
+   7 B < R19_S5_Corner transmission Value
+R19_S5_Pixel coordinates Pixel coordinates CompositorNodeImageCoordinates []
+   0 Image < R19_S5_Vignette Result
+R19_S5_Film emulsion Film emulsion TEX_NOISE []
+   0 Vector < R19_S5_Pixel coordinates Pixel
+   1 W 1378.219970703125
+   2 Scale 0.8730000257492065
+   3 Detail 1.350000023841858
+   4 Roughness 0.4699999988079071
+   5 Lacunarity 2.0
+   8 Distortion 0.0
+R19_S5_Signed noise Signed noise MATH [('operation', 'SUBTRACT')]
+   0 Value < R19_S5_Film emulsion Factor
+   1 Value 0.5
+R19_S5_Grain meter Grain meter RGBTOBW []
+   0 Image < R19_S5_Vignette Result
+R19_S5_Grain toe Grain toe MAP_RANGE []
+   0 Value < R19_S5_Grain meter Val
+   1 From Min 0.019999999552965164
+   2 From Max 0.18000000715255737
+   3 To Min 0.0
+   4 To Max 1.0
+R19_S5_Grain shoulder Grain shoulder MAP_RANGE []
+   0 Value < R19_S5_Grain meter Val
+   1 From Min 1.2000000476837158
+   2 From Max 4.0
+   3 To Min 1.0
+   4 To Max 0.0
+R19_S5_Midtone mask Midtone mask MATH [('operation', 'MULTIPLY')]
+   0 Value < R19_S5_Grain toe Result
+   1 Value < R19_S5_Grain shoulder Result
+R19_S5_Grain density Grain density MATH [('operation', 'MULTIPLY')]
+   0 Value < R19_S5_Signed noise Value
+   1 Value < R19_S5_Midtone mask Value
+R19_S5_FilmGrain FilmGrain MIX [('blend_type', 'ADD')]
+   0 Factor 0.019999999552965164
+   6 A < R19_S5_Vignette Result
+   7 B < R19_S5_Grain density Value
+车背 · 亮度 车背 · 亮度 RGBTOBW []
+   0 Image < Render Layers Image
+车背 · 暗部 车背 · 暗部 MATH [('operation', 'MULTIPLY')]
+   0 Value < 车背 · 亮度 Val
+   1 Value -4.0
+迎塔 · 暗部限幅 迎塔 · 暗部限幅 MATH [('operation', 'ADD')]
+   0 Value < 车背 · 暗部 Value
+   1 Value 1.0
+迎塔 · 暗部曝光 EV 迎塔 · 暗部曝光 EV MATH [('operation', 'MULTIPLY')]
+   0 Value < 迎塔 · 暗部限幅 Value
+   1 Value -0.20000000298023224
+车背 · 后门曝光 EV 车背 · 后门曝光 EV MATH [('operation', 'ADD')]
+   0 Value < 迎塔 · 暗部曝光 EV Value
+   1 Value -0.47999998927116394
+车背 · 加权遮罩 车背 · 加权遮罩 MATH [('operation', 'MULTIPLY')]
+   0 Value < 车背 · 后门曝光 EV Value
+   1 Value < Render Layers T09_RearDoor
+11 · 逆光 EV 11 · 逆光 EV MATH [('operation', 'ADD')]
+   0 Value < 车背 · 加权遮罩 Value
+   1 Value 0.4005379378795624
+11 · 迎塔开关 11 · 迎塔开关 MATH [('operation', 'MULTIPLY')]
+   0 Value < 11 · 逆光 EV Value
+   1 Value 0.0
+迎塔 · 分区曝光 迎塔 · 分区曝光 EXPOSURE []
+   0 Image < Render Layers Image
+   1 Exposure < 11 · 迎塔开关 Value

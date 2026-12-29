@@ -1,0 +1,162 @@
+[
+ {
+  "path": "分镜/01_斜掠拱肋.mp4",
+  "bytes": 4287336,
+  "width": 1600,
+  "height": 900,
+  "r_frame_rate": "30/1",
+  "duration": "5.000000",
+  "nb_frames": "150"
+ },
+ {
+  "path": "分镜/02_双侧分流.mp4",
+  "bytes": 3317806,
+  "width": 1600,
+  "height": 900,
+  "r_frame_rate": "30/1",
+  "duration": "5.500000",
+  "nb_frames": "165"
+ },
+ {
+  "path": "分镜/03_侧看塔腰.mp4",
+  "bytes": 2731755,
+  "width": 1600,
+  "height": 900,
+  "r_frame_rate": "30/1",
+  "duration": "5.000000",
+  "nb_frames": "150"
+ },
+ {
+  "path": "分镜/04_塔冠上下.mp4",
+  "bytes": 4378965,
+  "width": 1600,
+  "height": 900,
+  "r_frame_rate": "30/1",
+  "duration": "5.000000",
+  "nb_frames": "150"
+ },
+ {
+  "path": "分镜/05_承台.mp4",
+  "bytes": 3236601,
+  "width": 1600,
+  "height": 900,
+  "r_frame_rate": "30/1",
+  "duration": "4.000000",
+  "nb_frames": "120"
+ },
+ {
+  "path": "分镜/06_横风俯视.mp4",
+  "bytes": 3219524,
+  "width": 1600,
+  "height": 900,
+  "r_frame_rate": "30/1",
+  "duration": "5.000000",
+  "nb_frames": "150"
+ },
+ {
+  "path": "分镜/07_全桥.mp4",
+  "bytes": 3579392,
+  "width": 1600,
+  "height": 900,
+  "r_frame_rate": "30/1",
+  "duration": "5.000000",
+  "nb_frames": "150"
+ },
+ {
+  "path": "分镜/08_掠水低雾.mp4",
+  "bytes": 2470438,
+  "width": 1600,
+  "height": 900,
+  "r_frame_rate": "30/1",
+  "duration": "4.500000",
+  "nb_frames": "135"
+ },
+ {
+  "path": "分镜/09_山谷与前山.mp4",
+  "bytes": 2375365,
+  "width": 1600,
+  "height": 900,
+  "r_frame_rate": "30/1",
+  "duration": "4.000000",
+  "nb_frames": "120"
+ },
+ {
+  "path": "分镜/10_桥面车队.mp4",
+  "bytes": 1991828,
+  "width": 1600,
+  "height": 900,
+  "r_frame_rate": "30/1",
+  "duration": "4.000000",
+  "nb_frames": "120"
+ },
+ {
+  "path": "分镜/11_营地两车.mp4",
+  "bytes": 1782412,
+  "width": 1600,
+  "height": 900,
+  "r_frame_rate": "30/1",
+  "duration": "4.500000",
+  "nb_frames": "135"
+ },
+ {
+  "path": "分镜/12_探险者.mp4",
+  "bytes": 3051419,
+  "width": 1600,
+  "height": 900,
+  "r_frame_rate": "30/1",
+  "duration": "4.500000",
+  "nb_frames": "135"
+ },
+ {
+  "path": "雪线巨拱_全景雪雾V5_十二镜.mp4",
+  "bytes": 36413937,
+  "width": 1600,
+  "height": 900,
+  "r_frame_rate": "30/1",
+  "duration": "56.000000",
+  "nb_frames": "1680"
+ },
+ {
+  "path": "雪线巨拱_贴壁雪雾V5.blend",
+  "bytes": 1516488130
+ },
+ {
+  "path": "雪线巨拱_雪雾V5_可追加.blend",
+  "bytes": 5040425
+ },
+ {
+  "path": "雪雾V5_原七镜.mp4",
+  "bytes": 24746510,
+  "width": 1600,
+  "height": 900,
+  "r_frame_rate": "30/1",
+  "duration": "34.500000",
+  "nb_frames": "1035"
+ },
+ {
+  "path": "雪雾V5_同帧动态对比.mp4",
+  "bytes": 21245440,
+  "width": 1920,
+  "height": 650,
+  "r_frame_rate": "30/1",
+  "duration": "15.000000",
+  "nb_frames": "450"
+ },
+ {
+  "path": "雪雾V5_同帧对比.jpg",
+  "bytes": 1729239
+ },
+ {
+  "path": "雪雾V5_新增五镜.mp4",
+  "bytes": 11668291,
+  "width": 1600,
+  "height": 900,
+  "r_frame_rate": "30/1",
+  "duration": "21.500000",
+  "nb_frames": "645"
+ },
+ {
+  "path": "雪雾V5_近景与环境.jpg",
+  "bytes": 1058921
+ }
+]

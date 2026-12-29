@@ -1,0 +1,3665 @@
+{
+ "objects": [
+  {
+   "name": "Snow rotor · clearjet",
+   "collections": [
+    "24  /  Orographic transport"
+   ],
+   "hidden": false,
+   "vcam": true,
+   "parent": null,
+   "mode": "XYZ",
+   "loc": [
+    -1550.81445,
+    -24.62878,
+    -264.0
+   ],
+   "angles": [
+    0.0,
+    -0.0,
+    -41.99999
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "bb": [
+    [
+     414.0,
+     286.0,
+     -2.0
+    ],
+    [
+     2078.0,
+     1918.0,
+     766.0
+    ]
+   ],
+   "asset": "clearjet",
+   "filename": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\volumes\\clearjet.vdb",
+   "mats": [
+    "Blowing snow / clearjet"
+   ],
+   "anim": null,
+   "constraints": [],
+   "modifiers": []
+  },
+  {
+   "name": "Snow rotor · summit",
+   "collections": [
+    "24  /  Orographic transport"
+   ],
+   "hidden": false,
+   "vcam": true,
+   "parent": null,
+   "mode": "XYZ",
+   "loc": [
+    766.3963,
+    2989.71094,
+    344.60583
+   ],
+   "angles": [
+    0.0,
+    -0.0,
+    -41.99999
+   ],
+   "scale": [
+    1.41,
+    1.41,
+    1.41
+   ],
+   "bb": [
+    [
+     38.75,
+     -1.25,
+     -1.25
+    ],
+    [
+     598.75,
+     338.75,
+     258.75
+    ]
+   ],
+   "asset": "summit",
+   "filename": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\volumes\\summit.vdb",
+   "mats": [
+    "Blowing snow / summit"
+   ],
+   "anim": {
+    "location0": [
+     2,
+     679.696,
+     736.5743,
+     766.3963,
+     766.3963
+    ],
+    "location1": [
+     2,
+     3055.603,
+     3012.3755,
+     2989.7109,
+     2989.7109
+    ],
+    "location2": [
+     2,
+     343.2186,
+     344.1287,
+     344.6058,
+     344.6058
+    ]
+   },
+   "constraints": [],
+   "modifiers": []
+  },
+  {
+   "name": "Snow rotor · summit.001",
+   "collections": [
+    "24  /  Orographic transport"
+   ],
+   "hidden": false,
+   "vcam": true,
+   "parent": null,
+   "mode": "XYZ",
+   "loc": [
+    1913.91638,
+    -70.1918,
+    207.09451
+   ],
+   "angles": [
+    0.0,
+    -0.0,
+    -34.89532
+   ],
+   "scale": [
+    1.12,
+    1.12,
+    1.12
+   ],
+   "bb": [
+    [
+     38.75,
+     -1.25,
+     -1.25
+    ],
+    [
+     598.75,
+     338.75,
+     258.75
+    ]
+   ],
+   "asset": "summit",
+   "filename": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\volumes\\summit.vdb",
+   "mats": [
+    "Blowing snow / summit"
+   ],
+   "anim": {
+    "location0": [
+     2,
+     1836.499,
+     1887.2874,
+     1913.9164,
+     1913.9164
+    ],
+    "location1": [
+     2,
+     -11.3546,
+     -49.9538,
+     -70.1918,
+     -70.1918
+    ],
+    "location2": [
+     2,
+     205.8559,
+     206.6685,
+     207.0945,
+     207.0945
+    ]
+   },
+   "constraints": [],
+   "modifiers": []
+  },
+  {
+   "name": "Snow rotor · summit.002",
+   "collections": [
+    "24  /  Orographic transport"
+   ],
+   "hidden": false,
+   "vcam": true,
+   "parent": null,
+   "mode": "XYZ",
+   "loc": [
+    370.50333,
+    2224.63818,
+    222.0945
+   ],
+   "angles": [
+    0.0,
+    -0.0,
+    -39.1352
+   ],
+   "scale": [
+    1.38,
+    1.38,
+    1.38
+   ],
+   "bb": [
+    [
+     38.75,
+     -1.25,
+     -1.25
+    ],
+    [
+     598.75,
+     338.75,
+     258.75
+    ]
+   ],
+   "asset": "summit",
+   "filename": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\volumes\\summit.vdb",
+   "mats": [
+    "Blowing snow / summit"
+   ],
+   "anim": {
+    "location0": [
+     2,
+     293.0859,
+     343.8743,
+     370.5033,
+     370.5033
+    ],
+    "location1": [
+     2,
+     2283.4753,
+     2244.8762,
+     2224.6382,
+     2224.6382
+    ],
+    "location2": [
+     2,
+     220.8558,
+     221.6684,
+     222.0945,
+     222.0945
+    ]
+   },
+   "constraints": [],
+   "modifiers": []
+  },
+  {
+   "name": "Snow rotor · summit.003",
+   "collections": [
+    "24  /  Orographic transport"
+   ],
+   "hidden": false,
+   "vcam": true,
+   "parent": null,
+   "mode": "XYZ",
+   "loc": [
+    2982.73242,
+    511.89362,
+    152.59448
+   ],
+   "angles": [
+    0.0,
+    -0.0,
+    -45.43774
+   ],
+   "scale": [
+    1.51,
+    1.51,
+    1.51
+   ],
+   "bb": [
+    [
+     38.75,
+     -1.25,
+     -1.25
+    ],
+    [
+     598.75,
+     338.75,
+     258.75
+    ]
+   ],
+   "asset": "summit",
+   "filename": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\volumes\\summit.vdb",
+   "mats": [
+    "Blowing snow / summit"
+   ],
+   "anim": {
+    "location0": [
+     2,
+     2905.3152,
+     2956.1035,
+     2982.7324,
+     2982.7324
+    ],
+    "location1": [
+     2,
+     570.7308,
+     532.1317,
+     511.8936,
+     511.8936
+    ],
+    "location2": [
+     2,
+     151.3558,
+     152.1684,
+     152.5945,
+     152.5945
+    ]
+   },
+   "constraints": [],
+   "modifiers": []
+  },
+  {
+   "name": "Snow rotor · summit.004",
+   "collections": [
+    "24  /  Orographic transport"
+   ],
+   "hidden": false,
+   "vcam": true,
+   "parent": null,
+   "mode": "XYZ",
+   "loc": [
+    -245.1424,
+    1954.44739,
+    244.09448
+   ],
+   "angles": [
+    0.0,
+    -0.0,
+    -34.20777
+   ],
+   "scale": [
+    0.94,
+    0.94,
+    0.94
+   ],
+   "bb": [
+    [
+     38.75,
+     -1.25,
+     -1.25
+    ],
+    [
+     598.75,
+     338.75,
+     258.75
+    ]
+   ],
+   "asset": "summit",
+   "filename": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\volumes\\summit.vdb",
+   "mats": [
+    "Blowing snow / summit"
+   ],
+   "anim": {
+    "location0": [
+     2,
+     -322.5598,
+     -271.7714,
+     -245.1424,
+     -245.1424
+    ],
+    "location1": [
+     2,
+     2013.2845,
+     1974.6854,
+     1954.4474,
+     1954.4474
+    ],
+    "location2": [
+     2,
+     242.8558,
+     243.6684,
+     244.0945,
+     244.0945
+    ]
+   },
+   "constraints": [],
+   "modifiers": []
+  },
+  {
+   "name": "Snow rotor · summit.005",
+   "collections": [
+    "24  /  Orographic transport"
+   ],
+   "hidden": false,
+   "vcam": true,
+   "parent": null,
+   "mode": "XYZ",
+   "loc": [
+    1602.18848,
+    2319.20264,
+    216.0945
+   ],
+   "angles": [
+    0.0,
+    -0.0,
+    -37.30174
+   ],
+   "scale": [
+    1.28,
+    1.28,
+    1.28
+   ],
+   "bb": [
+    [
+     38.75,
+     -1.25,
+     -1.25
+    ],
+    [
+     598.75,
+     338.75,
+     258.75
+    ]
+   ],
+   "asset": "summit",
+   "filename": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\volumes\\summit.vdb",
+   "mats": [
+    "Blowing snow / summit"
+   ],
+   "anim": {
+    "location0": [
+     2,
+     1524.7711,
+     1575.5594,
+     1602.1885,
+     1602.1885
+    ],
+    "location1": [
+     2,
+     2378.0398,
+     2339.4407,
+     2319.2026,
+     2319.2026
+    ],
+    "location2": [
+     2,
+     214.8558,
+     215.6684,
+     216.0945,
+     216.0945
+    ]
+   },
+   "constraints": [],
+   "modifiers": []
+  },
+  {
+   "name": "Snow rotor · summit.006",
+   "collections": [
+    "24  /  Orographic transport"
+   ],
+   "hidden": false,
+   "vcam": true,
+   "parent": null,
+   "mode": "XYZ",
+   "loc": [
+    -836.86957,
+    146.8667,
+    -57.50552
+   ],
+   "angles": [
+    0.0,
+    -0.0,
+    -47.4431
+   ],
+   "scale": [
+    0.424,
+    0.424,
+    0.424
+   ],
+   "bb": [
+    [
+     38.75,
+     -1.25,
+     -1.25
+    ],
+    [
+     598.75,
+     338.75,
+     258.75
+    ]
+   ],
+   "asset": "summit",
+   "filename": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\volumes\\summit.vdb",
+   "mats": [
+    "Blowing snow / summit"
+   ],
+   "anim": {
+    "location0": [
+     2,
+     -914.287,
+     -863.4986,
+     -836.8696,
+     -836.8696
+    ],
+    "location1": [
+     2,
+     205.7039,
+     167.1047,
+     146.8667,
+     146.8667
+    ],
+    "location2": [
+     2,
+     -58.7442,
+     -57.9316,
+     -57.5055,
+     -57.5055
+    ]
+   },
+   "constraints": [],
+   "modifiers": []
+  },
+  {
+   "name": "Snow rotor · summit.007",
+   "collections": [
+    "24  /  Orographic transport"
+   ],
+   "hidden": false,
+   "vcam": true,
+   "parent": null,
+   "mode": "XYZ",
+   "loc": [
+    737.4928,
+    185.07175,
+    16.9445
+   ],
+   "angles": [
+    0.0,
+    -0.0,
+    -46.23989
+   ],
+   "scale": [
+    0.581,
+    0.581,
+    0.581
+   ],
+   "bb": [
+    [
+     38.75,
+     -1.25,
+     -1.25
+    ],
+    [
+     598.75,
+     338.75,
+     258.75
+    ]
+   ],
+   "asset": "summit",
+   "filename": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\volumes\\summit.vdb",
+   "mats": [
+    "Blowing snow / summit"
+   ],
+   "anim": {
+    "location0": [
+     2,
+     660.0754,
+     710.8638,
+     737.4928,
+     737.4928
+    ],
+    "location1": [
+     2,
+     243.909,
+     205.3098,
+     185.0717,
+     185.0717
+    ],
+    "location2": [
+     2,
+     15.7058,
+     16.5184,
+     16.9445,
+     16.9445
+    ]
+   },
+   "constraints": [],
+   "modifiers": []
+  },
+  {
+   "name": "Snow rotor · summit.008",
+   "collections": [
+    "24  /  Orographic transport"
+   ],
+   "hidden": false,
+   "vcam": true,
+   "parent": null,
+   "mode": "XYZ",
+   "loc": [
+    -241.01361,
+    -136.93266,
+    -234.55551
+   ],
+   "angles": [
+    0.0,
+    -0.0,
+    -37.93199
+   ],
+   "scale": [
+    0.731,
+    0.731,
+    0.731
+   ],
+   "bb": [
+    [
+     38.75,
+     -1.25,
+     -1.25
+    ],
+    [
+     598.75,
+     338.75,
+     258.75
+    ]
+   ],
+   "asset": "summit",
+   "filename": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\volumes\\summit.vdb",
+   "mats": [
+    "Blowing snow / summit"
+   ],
+   "anim": {
+    "location0": [
+     2,
+     -318.431,
+     -267.6426,
+     -241.0136,
+     -241.0136
+    ],
+    "location1": [
+     2,
+     -78.0954,
+     -116.6946,
+     -136.9327,
+     -136.9327
+    ],
+    "location2": [
+     2,
+     -235.7942,
+     -234.9816,
+     -234.5555,
+     -234.5555
+    ]
+   },
+   "constraints": [],
+   "modifiers": []
+  },
+  {
+   "name": "Snow rotor · cornice",
+   "collections": [
+    "24  /  Orographic transport"
+   ],
+   "hidden": false,
+   "vcam": true,
+   "parent": null,
+   "mode": "XYZ",
+   "loc": [
+    -1288.90051,
+    -651.47333,
+    390.95001
+   ],
+   "angles": [
+    0.0,
+    -0.0,
+    -41.99999
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "bb": [
+    [
+     6.7725,
+     -0.1075,
+     5.0525
+    ],
+    [
+     104.8125,
+     54.9325,
+     25.6925
+    ]
+   ],
+   "asset": "cornice",
+   "filename": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\volumes\\cornice.vdb",
+   "mats": [
+    "Blowing snow / cornice"
+   ],
+   "anim": null,
+   "constraints": [],
+   "modifiers": []
+  },
+  {
+   "name": "Snow rotor · ashdust",
+   "collections": [
+    "24  /  Orographic transport"
+   ],
+   "hidden": false,
+   "vcam": true,
+   "parent": null,
+   "mode": "XYZ",
+   "loc": [
+    -674.96692,
+    -5.56495,
+    299.73438
+   ],
+   "angles": [
+    0.0,
+    -0.0,
+    -41.99999
+   ],
+   "scale": [
+    1.24,
+    1.24,
+    1.24
+   ],
+   "bb": [
+    [
+     111.75,
+     51.75,
+     19.75
+    ],
+    [
+     315.75,
+     175.75,
+     91.75
+    ]
+   ],
+   "asset": "ashdust.001",
+   "filename": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\volumes\\ashdust.vdb",
+   "mats": [
+    "Blowing snow / ashdust"
+   ],
+   "anim": null,
+   "constraints": [],
+   "modifiers": []
+  },
+  {
+   "name": "Snow rotor · plumes",
+   "collections": [
+    "24  /  Orographic transport"
+   ],
+   "hidden": false,
+   "vcam": true,
+   "parent": null,
+   "mode": "XYZ",
+   "loc": [
+    -659.53308,
+    -5.29569,
+    303.85254
+   ],
+   "angles": [
+    0.0,
+    -0.0,
+    -41.99999
+   ],
+   "scale": [
+    1.18,
+    1.18,
+    1.18
+   ],
+   "bb": [
+    [
+     -0.25,
+     7.75,
+     -0.25
+    ],
+    [
+     323.75,
+     219.75,
+     107.75
+    ]
+   ],
+   "asset": "plumes.001",
+   "filename": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\volumes\\plumes.vdb",
+   "mats": [
+    "Blowing snow / plumes"
+   ],
+   "anim": null,
+   "constraints": [],
+   "modifiers": []
+  },
+  {
+   "name": "Snow rotor · summit.009",
+   "collections": [
+    "24  /  Orographic transport.001"
+   ],
+   "hidden": false,
+   "vcam": true,
+   "parent": null,
+   "mode": "XYZ",
+   "loc": [
+    -1101.71545,
+    -50.03779,
+    79.24448
+   ],
+   "angles": [
+    0.0,
+    -0.0,
+    -59.76169
+   ],
+   "scale": [
+    0.539,
+    0.539,
+    0.49642
+   ],
+   "bb": [
+    [
+     38.75,
+     -1.25,
+     -1.25
+    ],
+    [
+     598.75,
+     338.75,
+     258.75
+    ]
+   ],
+   "asset": "summit.001",
+   "filename": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\volumes\\summit.vdb",
+   "mats": [
+    "Blowing snow / summit.001"
+   ],
+   "anim": {
+    "location0": [
+     2,
+     -1179.1328,
+     -1128.3445,
+     -1101.7155,
+     -1101.7155
+    ],
+    "location1": [
+     2,
+     8.7994,
+     -29.7998,
+     -50.0378,
+     -50.0378
+    ],
+    "location2": [
+     2,
+     78.0058,
+     78.8184,
+     79.2445,
+     79.2445
+    ]
+   },
+   "constraints": [],
+   "modifiers": []
+  },
+  {
+   "name": "Snow rotor · summit.010",
+   "collections": [
+    "24  /  Orographic transport.001"
+   ],
+   "hidden": false,
+   "vcam": true,
+   "parent": null,
+   "mode": "XYZ",
+   "loc": [
+    846.46094,
+    -144.43712,
+    -14.60551
+   ],
+   "angles": [
+    0.0,
+    -0.0,
+    -56.61042
+   ],
+   "scale": [
+    0.518,
+    0.518,
+    0.518
+   ],
+   "bb": [
+    [
+     38.75,
+     -1.25,
+     -1.25
+    ],
+    [
+     598.75,
+     338.75,
+     258.75
+    ]
+   ],
+   "asset": "summit.001",
+   "filename": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\volumes\\summit.vdb",
+   "mats": [
+    "Blowing snow / summit.001"
+   ],
+   "anim": {
+    "location0": [
+     2,
+     769.0435,
+     819.8319,
+     846.4609,
+     846.4609
+    ],
+    "location1": [
+     2,
+     -85.5999,
+     -124.1991,
+     -144.4371,
+     -144.4371
+    ],
+    "location2": [
+     2,
+     -15.8442,
+     -15.0316,
+     -14.6055,
+     -14.6055
+    ]
+   },
+   "constraints": [],
+   "modifiers": []
+  },
+  {
+   "name": "Snow rotor · summit.011",
+   "collections": [
+    "24  /  Orographic transport.001"
+   ],
+   "hidden": false,
+   "vcam": true,
+   "parent": null,
+   "mode": "XYZ",
+   "loc": [
+    -220.28397,
+    86.80394,
+    35.64449
+   ],
+   "angles": [
+    0.0,
+    -0.0,
+    -71.56463
+   ],
+   "scale": [
+    0.403,
+    0.403,
+    0.403
+   ],
+   "bb": [
+    [
+     38.75,
+     -1.25,
+     -1.25
+    ],
+    [
+     598.75,
+     338.75,
+     258.75
+    ]
+   ],
+   "asset": "summit.001",
+   "filename": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\volumes\\summit.vdb",
+   "mats": [
+    "Blowing snow / summit.001"
+   ],
+   "anim": {
+    "location0": [
+     2,
+     -297.7014,
+     -246.913,
+     -220.284,
+     -220.284
+    ],
+    "location1": [
+     2,
+     145.6411,
+     107.042,
+     86.8039,
+     86.8039
+    ],
+    "location2": [
+     2,
+     34.4058,
+     35.2184,
+     35.6445,
+     35.6445
+    ]
+   },
+   "constraints": [],
+   "modifiers": []
+  },
+  {
+   "name": "Snow rotor · summit.012",
+   "collections": [
+    "24  /  Orographic transport.001"
+   ],
+   "hidden": false,
+   "vcam": true,
+   "parent": null,
+   "mode": "XYZ",
+   "loc": [
+    -662.55328,
+    251.53128,
+    -9.95551
+   ],
+   "angles": [
+    0.0,
+    -0.0,
+    -55.75098
+   ],
+   "scale": [
+    0.487,
+    0.487,
+    0.487
+   ],
+   "bb": [
+    [
+     38.75,
+     -1.25,
+     -1.25
+    ],
+    [
+     598.75,
+     338.75,
+     258.75
+    ]
+   ],
+   "asset": "summit.001",
+   "filename": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\volumes\\summit.vdb",
+   "mats": [
+    "Blowing snow / summit.001"
+   ],
+   "anim": {
+    "location0": [
+     2,
+     -739.9707,
+     -689.1823,
+     -662.5533,
+     -662.5533
+    ],
+    "location1": [
+     2,
+     310.3685,
+     271.7693,
+     251.5313,
+     251.5313
+    ],
+    "location2": [
+     2,
+     -11.1942,
+     -10.3816,
+     -9.9555,
+     -9.9555
+    ]
+   },
+   "constraints": [],
+   "modifiers": []
+  },
+  {
+   "name": "Snow rotor · summit.013",
+   "collections": [
+    "24  /  Orographic transport.001"
+   ],
+   "hidden": false,
+   "vcam": true,
+   "parent": null,
+   "mode": "XYZ",
+   "loc": [
+    -513.27246,
+    -438.62546,
+    -235.40552
+   ],
+   "angles": [
+    0.0,
+    -0.0,
+    -56.95419
+   ],
+   "scale": [
+    0.69,
+    0.69,
+    0.69
+   ],
+   "bb": [
+    [
+     38.75,
+     -1.25,
+     -1.25
+    ],
+    [
+     598.75,
+     338.75,
+     258.75
+    ]
+   ],
+   "asset": "summit.001",
+   "filename": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\volumes\\summit.vdb",
+   "mats": [
+    "Blowing snow / summit.001"
+   ],
+   "anim": {
+    "location0": [
+     2,
+     -590.6899,
+     -539.9015,
+     -513.2725,
+     -513.2725
+    ],
+    "location1": [
+     2,
+     -379.7882,
+     -418.3874,
+     -438.6255,
+     -438.6255
+    ],
+    "location2": [
+     2,
+     -236.6442,
+     -235.8316,
+     -235.4055,
+     -235.4055
+    ]
+   },
+   "constraints": [],
+   "modifiers": []
+  },
+  {
+   "name": "Cloud field / Inversion",
+   "collections": [
+    "44  /  Rift · four layers of mountain air"
+   ],
+   "hidden": false,
+   "vcam": true,
+   "parent": null,
+   "mode": "XYZ",
+   "loc": [
+    -1530.09436,
+    -1540.48828,
+    -469.90552
+   ],
+   "angles": [
+    0.0,
+    -0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "bb": [
+    [
+     -3.0,
+     -3.0,
+     -3.0
+    ],
+    [
+     3069.0,
+     3069.0,
+     285.0
+    ]
+   ],
+   "asset": "Rift · Inversion",
+   "filename": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\volumes\\Inversion.vdb",
+   "mats": [
+    "Droplets · Inversion"
+   ],
+   "anim": {
+    "location0": [
+     2,
+     -1607.5117,
+     -1556.7234,
+     -1530.0944,
+     -1530.0944
+    ],
+    "location1": [
+     2,
+     -1481.6511,
+     -1520.2502,
+     -1540.4883,
+     -1540.4883
+    ],
+    "location2": [
+     2,
+     -471.1442,
+     -470.3316,
+     -469.9055,
+     -469.9055
+    ]
+   },
+   "constraints": [],
+   "modifiers": []
+  },
+  {
+   "name": "Cloud field / Updraft",
+   "collections": [
+    "44  /  Rift · four layers of mountain air"
+   ],
+   "hidden": false,
+   "vcam": true,
+   "parent": null,
+   "mode": "XYZ",
+   "loc": [
+    -1087.51062,
+    -793.41193,
+    -344.92816
+   ],
+   "angles": [
+    0.0,
+    -0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "bb": [
+    [
+     -1.5,
+     -1.5,
+     -1.5
+    ],
+    [
+     2230.5,
+     1870.5,
+     550.5
+    ]
+   ],
+   "asset": "Rift · Updraft",
+   "filename": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\volumes\\Updraft.vdb",
+   "mats": [
+    "Droplets · Updraft"
+   ],
+   "anim": {
+    "location0": [
+     2,
+     -1146.3622,
+     -1107.7537,
+     -1087.5106,
+     -1087.5106
+    ],
+    "location1": [
+     2,
+     -748.6847,
+     -778.0273,
+     -793.4119,
+     -793.4119
+    ],
+    "location2": [
+     2,
+     -345.8698,
+     -345.252,
+     -344.9282,
+     -344.9282
+    ]
+   },
+   "constraints": [],
+   "modifiers": []
+  },
+  {
+   "name": "Cloud field / Spindles",
+   "collections": [
+    "44  /  Rift · four layers of mountain air"
+   ],
+   "hidden": false,
+   "vcam": true,
+   "parent": null,
+   "mode": "XYZ",
+   "loc": [
+    -651.80249,
+    -598.95007,
+    -189.91684
+   ],
+   "angles": [
+    0.0,
+    -0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "bb": [
+    [
+     118.75,
+     78.75,
+     -1.25
+    ],
+    [
+     978.75,
+     1118.75,
+     378.75
+    ]
+   ],
+   "asset": "Rift · Spindles",
+   "filename": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\volumes\\Spindles.vdb",
+   "mats": [
+    "Droplets · Spindles"
+   ],
+   "anim": {
+    "location0": [
+     2,
+     -719.937,
+     -675.2385,
+     -651.8025,
+     -651.8025
+    ],
+    "location1": [
+     2,
+     -547.1679,
+     -581.1387,
+     -598.9501,
+     -598.9501
+    ],
+    "location2": [
+     2,
+     -191.007,
+     -190.2918,
+     -189.9168,
+     -189.9168
+    ]
+   },
+   "constraints": [],
+   "modifiers": []
+  },
+  {
+   "name": "Cloud field / Altocumulus",
+   "collections": [
+    "44  /  Rift · four layers of mountain air"
+   ],
+   "hidden": false,
+   "vcam": true,
+   "parent": null,
+   "mode": "XYZ",
+   "loc": [
+    383.78125,
+    -2502.87378,
+    685.06049
+   ],
+   "angles": [
+    0.0,
+    -0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "bb": [
+    [
+     -8.0,
+     -8.0,
+     -8.0
+    ],
+    [
+     5112.0,
+     4600.0,
+     376.0
+    ]
+   ],
+   "asset": "Rift · Altocumulus",
+   "filename": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\volumes\\Altocumulus.vdb",
+   "mats": [
+    "Droplets · Altocumulus"
+   ],
+   "anim": {
+    "location0": [
+     2,
+     334.2125,
+     366.7313,
+     383.7812,
+     383.7812
+    ],
+    "location1": [
+     2,
+     -2465.2014,
+     -2489.9158,
+     -2502.8738,
+     -2502.8738
+    ],
+    "location2": [
+     2,
+     684.2674,
+     684.7877,
+     685.0605,
+     685.0605
+    ]
+   },
+   "constraints": [],
+   "modifiers": []
+  },
+  {
+   "name": "Crosswind / Flue",
+   "collections": [
+    "55 / Wind · slope lift, rotor and spindrift"
+   ],
+   "hidden": false,
+   "vcam": true,
+   "parent": null,
+   "mode": "XYZ",
+   "loc": [
+    -133.98102,
+    -80.96108,
+    111.48
+   ],
+   "angles": [
+    0.0,
+    -0.0,
+    -42.08094
+   ],
+   "scale": [
+    0.35266,
+    0.33898,
+    0.50704
+   ],
+   "bb": [
+    [
+     -0.5,
+     7.5,
+     7.5
+    ],
+    [
+     207.5,
+     55.5,
+     71.5
+    ]
+   ],
+   "asset": "Flue",
+   "filename": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\volumes\\Flue.vdb",
+   "mats": [
+    "Ice / Flue"
+   ],
+   "anim": null,
+   "constraints": [],
+   "modifiers": []
+  },
+  {
+   "name": "Crosswind / Flue.001",
+   "collections": [
+    "55 / Wind · slope lift, rotor and spindrift"
+   ],
+   "hidden": false,
+   "vcam": true,
+   "parent": null,
+   "mode": "XYZ",
+   "loc": [
+    -83.25671,
+    -138.04109,
+    107.95999
+   ],
+   "angles": [
+    0.0,
+    -0.0,
+    -42.08094
+   ],
+   "scale": [
+    0.62802,
+    0.49153,
+    0.73239
+   ],
+   "bb": [
+    [
+     -0.5,
+     7.5,
+     7.5
+    ],
+    [
+     207.5,
+     55.5,
+     71.5
+    ]
+   ],
+   "asset": "Flue",
+   "filename": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\volumes\\Flue.vdb",
+   "mats": [
+    "Ice / Flue"
+   ],
+   "anim": null,
+   "constraints": [],
+   "modifiers": []
+  },
+  {
+   "name": "Crosswind / SnowBanner",
+   "collections": [
+    "55 / Wind · slope lift, rotor and spindrift"
+   ],
+   "hidden": false,
+   "vcam": true,
+   "parent": null,
+   "mode": "XYZ",
+   "loc": [
+    844.3382,
+    2941.60449,
+    512.56
+   ],
+   "angles": [
+    0.0,
+    -0.0,
+    -42.08094
+   ],
+   "scale": [
+    2.57551,
+    2.39744,
+    2.27957
+   ],
+   "bb": [
+    [
+     -0.5,
+     -0.5,
+     7.5
+    ],
+    [
+     247.5,
+     79.5,
+     95.5
+    ]
+   ],
+   "asset": "SnowBanner",
+   "filename": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\volumes\\SnowBanner.vdb",
+   "mats": [
+    "Ice / SnowBanner"
+   ],
+   "anim": null,
+   "constraints": [],
+   "modifiers": []
+  },
+  {
+   "name": "Crosswind / SnowBanner.001",
+   "collections": [
+    "55 / Wind · slope lift, rotor and spindrift"
+   ],
+   "hidden": false,
+   "vcam": true,
+   "parent": null,
+   "mode": "XYZ",
+   "loc": [
+    979.0769,
+    2953.81958,
+    574.34003
+   ],
+   "angles": [
+    0.0,
+    -0.0,
+    -42.08094
+   ],
+   "scale": [
+    2.01224,
+    1.87179,
+    1.26882
+   ],
+   "bb": [
+    [
+     -0.5,
+     -0.5,
+     7.5
+    ],
+    [
+     247.5,
+     79.5,
+     95.5
+    ]
+   ],
+   "asset": "SnowBanner",
+   "filename": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\volumes\\SnowBanner.vdb",
+   "mats": [
+    "Ice / SnowBanner"
+   ],
+   "anim": null,
+   "constraints": [],
+   "modifiers": []
+  },
+  {
+   "name": "Crosswind / SnowBanner.002",
+   "collections": [
+    "55 / Wind · slope lift, rotor and spindrift"
+   ],
+   "hidden": false,
+   "vcam": true,
+   "parent": null,
+   "mode": "XYZ",
+   "loc": [
+    1086.17175,
+    -211.14114,
+    268.66998
+   ],
+   "angles": [
+    0.0,
+    -0.0,
+    -42.08094
+   ],
+   "scale": [
+    1.22041,
+    1.17949,
+    1.17204
+   ],
+   "bb": [
+    [
+     -0.5,
+     -0.5,
+     7.5
+    ],
+    [
+     247.5,
+     79.5,
+     95.5
+    ]
+   ],
+   "asset": "SnowBanner",
+   "filename": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\volumes\\SnowBanner.vdb",
+   "mats": [
+    "Ice / SnowBanner"
+   ],
+   "anim": null,
+   "constraints": [],
+   "modifiers": []
+  },
+  {
+   "name": "Crosswind / SnowBanner.003",
+   "collections": [
+    "55 / Wind · slope lift, rotor and spindrift"
+   ],
+   "hidden": false,
+   "vcam": true,
+   "parent": null,
+   "mode": "XYZ",
+   "loc": [
+    -736.06323,
+    -32.35958,
+    97.23
+   ],
+   "angles": [
+    0.0,
+    -0.0,
+    -42.08094
+   ],
+   "scale": [
+    0.52653,
+    0.46154,
+    0.22581
+   ],
+   "bb": [
+    [
+     -0.5,
+     -0.5,
+     7.5
+    ],
+    [
+     247.5,
+     79.5,
+     95.5
+    ]
+   ],
+   "asset": "SnowBanner",
+   "filename": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\volumes\\SnowBanner.vdb",
+   "mats": [
+    "Ice / SnowBanner"
+   ],
+   "anim": null,
+   "constraints": [],
+   "modifiers": []
+  },
+  {
+   "name": "Crosswind / SnowBanner.004",
+   "collections": [
+    "55 / Wind · slope lift, rotor and spindrift"
+   ],
+   "hidden": false,
+   "vcam": true,
+   "parent": null,
+   "mode": "XYZ",
+   "loc": [
+    -628.39307,
+    -0.61738,
+    96.12
+   ],
+   "angles": [
+    0.0,
+    -0.0,
+    -42.08094
+   ],
+   "scale": [
+    0.72653,
+    0.4359,
+    0.25806
+   ],
+   "bb": [
+    [
+     -0.5,
+     -0.5,
+     7.5
+    ],
+    [
+     247.5,
+     79.5,
+     95.5
+    ]
+   ],
+   "asset": "SnowBanner",
+   "filename": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\volumes\\SnowBanner.vdb",
+   "mats": [
+    "Ice / SnowBanner"
+   ],
+   "anim": null,
+   "constraints": [],
+   "modifiers": []
+  },
+  {
+   "name": "Crosswind / SnowBanner.005",
+   "collections": [
+    "55 / Wind · slope lift, rotor and spindrift"
+   ],
+   "hidden": false,
+   "vcam": true,
+   "parent": null,
+   "mode": "XYZ",
+   "loc": [
+    -435.06323,
+    11.64042,
+    97.97
+   ],
+   "angles": [
+    0.0,
+    -0.0,
+    -42.08094
+   ],
+   "scale": [
+    0.45714,
+    0.46154,
+    0.2043
+   ],
+   "bb": [
+    [
+     -0.5,
+     -0.5,
+     7.5
+    ],
+    [
+     247.5,
+     79.5,
+     95.5
+    ]
+   ],
+   "asset": "SnowBanner",
+   "filename": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\volumes\\SnowBanner.vdb",
+   "mats": [
+    "Ice / SnowBanner"
+   ],
+   "anim": null,
+   "constraints": [],
+   "modifiers": []
+  },
+  {
+   "name": "Crosswind / SnowBanner.006",
+   "collections": [
+    "55 / Wind · slope lift, rotor and spindrift"
+   ],
+   "hidden": false,
+   "vcam": true,
+   "parent": null,
+   "mode": "XYZ",
+   "loc": [
+    -16.73868,
+    -583.21509,
+    95.27
+   ],
+   "angles": [
+    0.0,
+    -0.0,
+    -42.08094
+   ],
+   "scale": [
+    0.63673,
+    0.52564,
+    0.31183
+   ],
+   "bb": [
+    [
+     -0.5,
+     -0.5,
+     7.5
+    ],
+    [
+     247.5,
+     79.5,
+     95.5
+    ]
+   ],
+   "asset": "SnowBanner",
+   "filename": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\volumes\\SnowBanner.vdb",
+   "mats": [
+    "Ice / SnowBanner"
+   ],
+   "anim": null,
+   "constraints": [],
+   "modifiers": []
+  },
+  {
+   "name": "Crosswind / SnowBanner.007",
+   "collections": [
+    "55 / Wind · slope lift, rotor and spindrift"
+   ],
+   "hidden": false,
+   "vcam": true,
+   "parent": null,
+   "mode": "XYZ",
+   "loc": [
+    94.25605,
+    -53.32838,
+    95.16
+   ],
+   "angles": [
+    0.0,
+    -0.0,
+    -42.08094
+   ],
+   "scale": [
+    0.68571,
+    0.5641,
+    0.34409
+   ],
+   "bb": [
+    [
+     -0.5,
+     -0.5,
+     7.5
+    ],
+    [
+     247.5,
+     79.5,
+     95.5
+    ]
+   ],
+   "asset": "SnowBanner",
+   "filename": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\volumes\\SnowBanner.vdb",
+   "mats": [
+    "Ice / SnowBanner"
+   ],
+   "anim": null,
+   "constraints": [],
+   "modifiers": []
+  },
+  {
+   "name": "Crosswind / SnowBanner.008",
+   "collections": [
+    "55 / Wind · slope lift, rotor and spindrift"
+   ],
+   "hidden": false,
+   "vcam": true,
+   "parent": null,
+   "mode": "XYZ",
+   "loc": [
+    -26.45102,
+    57.13634,
+    155.36
+   ],
+   "angles": [
+    0.0,
+    -0.0,
+    -42.08094
+   ],
+   "scale": [
+    0.70204,
+    0.85897,
+    0.77419
+   ],
+   "bb": [
+    [
+     -0.5,
+     -0.5,
+     7.5
+    ],
+    [
+     247.5,
+     79.5,
+     95.5
+    ]
+   ],
+   "asset": "SnowBanner",
+   "filename": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\volumes\\SnowBanner.vdb",
+   "mats": [
+    "Ice / SnowBanner"
+   ],
+   "anim": null,
+   "constraints": [],
+   "modifiers": []
+  },
+  {
+   "name": "Crosswind / SnowBanner.009",
+   "collections": [
+    "55 / Wind · slope lift, rotor and spindrift"
+   ],
+   "hidden": false,
+   "vcam": true,
+   "parent": null,
+   "mode": "XYZ",
+   "loc": [
+    -80.0843,
+    23.18723,
+    18.87
+   ],
+   "angles": [
+    0.0,
+    -0.0,
+    -42.08094
+   ],
+   "scale": [
+    0.57959,
+    0.61538,
+    0.52688
+   ],
+   "bb": [
+    [
+     -0.5,
+     -0.5,
+     7.5
+    ],
+    [
+     247.5,
+     79.5,
+     95.5
+    ]
+   ],
+   "asset": "SnowBanner",
+   "filename": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\volumes\\SnowBanner.vdb",
+   "mats": [
+    "Ice / SnowBanner"
+   ],
+   "anim": null,
+   "constraints": [],
+   "modifiers": []
+  },
+  {
+   "name": "Crosswind / SnowBanner.010",
+   "collections": [
+    "55 / Wind · slope lift, rotor and spindrift"
+   ],
+   "hidden": false,
+   "vcam": true,
+   "parent": null,
+   "mode": "XYZ",
+   "loc": [
+    -33.78611,
+    30.76524,
+    -87.34
+   ],
+   "angles": [
+    0.0,
+    -0.0,
+    -42.08094
+   ],
+   "scale": [
+    0.93469,
+    0.87179,
+    0.88172
+   ],
+   "bb": [
+    [
+     -0.5,
+     -0.5,
+     7.5
+    ],
+    [
+     247.5,
+     79.5,
+     95.5
+    ]
+   ],
+   "asset": "SnowBanner",
+   "filename": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\volumes\\SnowBanner.vdb",
+   "mats": [
+    "Ice / SnowBanner"
+   ],
+   "anim": null,
+   "constraints": [],
+   "modifiers": []
+  },
+  {
+   "name": "Crosswind / SnowBanner.011",
+   "collections": [
+    "55 / Wind · slope lift, rotor and spindrift"
+   ],
+   "hidden": false,
+   "vcam": true,
+   "parent": null,
+   "mode": "XYZ",
+   "loc": [
+    -428.45102,
+    -629.86365,
+    87.43
+   ],
+   "angles": [
+    0.0,
+    -0.0,
+    -42.08094
+   ],
+   "scale": [
+    0.70204,
+    0.85897,
+    0.65591
+   ],
+   "bb": [
+    [
+     -0.5,
+     -0.5,
+     7.5
+    ],
+    [
+     247.5,
+     79.5,
+     95.5
+    ]
+   ],
+   "asset": "SnowBanner",
+   "filename": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\volumes\\SnowBanner.vdb",
+   "mats": [
+    "Ice / SnowBanner"
+   ],
+   "anim": null,
+   "constraints": [],
+   "modifiers": []
+  },
+  {
+   "name": "Crosswind / SnowBanner.012",
+   "collections": [
+    "55 / Wind · slope lift, rotor and spindrift"
+   ],
+   "hidden": false,
+   "vcam": true,
+   "parent": null,
+   "mode": "XYZ",
+   "loc": [
+    -1241.70898,
+    -667.89258,
+    404.81601
+   ],
+   "angles": [
+    0.0,
+    -0.0,
+    -42.08094
+   ],
+   "scale": [
+    0.08163,
+    0.06538,
+    0.03441
+   ],
+   "bb": [
+    [
+     -0.5,
+     -0.5,
+     7.5
+    ],
+    [
+     247.5,
+     79.5,
+     95.5
+    ]
+   ],
+   "asset": "SnowBanner",
+   "filename": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\volumes\\SnowBanner.vdb",
+   "mats": [
+    "Ice / SnowBanner"
+   ],
+   "anim": null,
+   "constraints": [],
+   "modifiers": []
+  },
+  {
+   "name": "Crosswind / Entrained ice",
+   "collections": [
+    "55 / Wind · slope lift, rotor and spindrift"
+   ],
+   "hidden": true,
+   "vcam": true,
+   "parent": "Kestrel.2",
+   "mode": "XYZ",
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "angles": [
+    0.0,
+    -0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "bb": [
+    [
+     -0.5,
+     -0.5,
+     -0.5
+    ],
+    [
+     191.5,
+     47.5,
+     47.5
+    ]
+   ],
+   "asset": "Entrained ice",
+   "filename": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\volumes\\Entrained ice.vdb",
+   "mats": [
+    "Ice / Entrained ice"
+   ],
+   "anim": null,
+   "constraints": [],
+   "modifiers": []
+  },
+  {
+   "name": "Crosswind / Entrained ice.001",
+   "collections": [
+    "55 / Wind · slope lift, rotor and spindrift"
+   ],
+   "hidden": true,
+   "vcam": true,
+   "parent": "Kestrel.2",
+   "mode": "XYZ",
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "angles": [
+    0.0,
+    -0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "bb": [
+    [
+     -0.5,
+     -0.5,
+     -0.5
+    ],
+    [
+     191.5,
+     47.5,
+     47.5
+    ]
+   ],
+   "asset": "Entrained ice",
+   "filename": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\volumes\\Entrained ice.vdb",
+   "mats": [
+    "Ice / Entrained ice"
+   ],
+   "anim": null,
+   "constraints": [],
+   "modifiers": []
+  },
+  {
+   "name": "Crosswind / Entrained ice.002",
+   "collections": [
+    "55 / Wind · slope lift, rotor and spindrift"
+   ],
+   "hidden": true,
+   "vcam": true,
+   "parent": "Kestrel.1",
+   "mode": "XYZ",
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "angles": [
+    0.0,
+    -0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "bb": [
+    [
+     -0.5,
+     -0.5,
+     -0.5
+    ],
+    [
+     191.5,
+     47.5,
+     47.5
+    ]
+   ],
+   "asset": "Entrained ice",
+   "filename": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\volumes\\Entrained ice.vdb",
+   "mats": [
+    "Ice / Entrained ice"
+   ],
+   "anim": null,
+   "constraints": [],
+   "modifiers": []
+  },
+  {
+   "name": "Crosswind / Entrained ice.003",
+   "collections": [
+    "55 / Wind · slope lift, rotor and spindrift"
+   ],
+   "hidden": true,
+   "vcam": true,
+   "parent": "Kestrel.1",
+   "mode": "XYZ",
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "angles": [
+    0.0,
+    -0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "bb": [
+    [
+     -0.5,
+     -0.5,
+     -0.5
+    ],
+    [
+     191.5,
+     47.5,
+     47.5
+    ]
+   ],
+   "asset": "Entrained ice",
+   "filename": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\volumes\\Entrained ice.vdb",
+   "mats": [
+    "Ice / Entrained ice"
+   ],
+   "anim": null,
+   "constraints": [],
+   "modifiers": []
+  },
+  {
+   "name": "Crosswind / Entrained ice.004",
+   "collections": [
+    "55 / Wind · slope lift, rotor and spindrift"
+   ],
+   "hidden": true,
+   "vcam": true,
+   "parent": "Kestrel.0",
+   "mode": "XYZ",
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "angles": [
+    0.0,
+    -0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "bb": [
+    [
+     -0.5,
+     -0.5,
+     -0.5
+    ],
+    [
+     191.5,
+     47.5,
+     47.5
+    ]
+   ],
+   "asset": "Entrained ice",
+   "filename": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\volumes\\Entrained ice.vdb",
+   "mats": [
+    "Ice / Entrained ice"
+   ],
+   "anim": null,
+   "constraints": [],
+   "modifiers": []
+  },
+  {
+   "name": "Crosswind / Entrained ice.005",
+   "collections": [
+    "55 / Wind · slope lift, rotor and spindrift"
+   ],
+   "hidden": true,
+   "vcam": true,
+   "parent": "Kestrel.0",
+   "mode": "XYZ",
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "angles": [
+    0.0,
+    -0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "bb": [
+    [
+     -0.5,
+     -0.5,
+     -0.5
+    ],
+    [
+     191.5,
+     47.5,
+     47.5
+    ]
+   ],
+   "asset": "Entrained ice",
+   "filename": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\volumes\\Entrained ice.vdb",
+   "mats": [
+    "Ice / Entrained ice"
+   ],
+   "anim": null,
+   "constraints": [],
+   "modifiers": []
+  },
+  {
+   "name": "Crosswind / Entrained ice.006",
+   "collections": [
+    "55 / Wind · slope lift, rotor and spindrift"
+   ],
+   "hidden": true,
+   "vcam": true,
+   "parent": "Tern",
+   "mode": "XYZ",
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "angles": [
+    0.0,
+    -0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "bb": [
+    [
+     -0.5,
+     -0.5,
+     -0.5
+    ],
+    [
+     191.5,
+     47.5,
+     47.5
+    ]
+   ],
+   "asset": "Entrained ice",
+   "filename": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\volumes\\Entrained ice.vdb",
+   "mats": [
+    "Ice / Entrained ice"
+   ],
+   "anim": null,
+   "constraints": [],
+   "modifiers": []
+  },
+  {
+   "name": "Crosswind / Entrained ice.007",
+   "collections": [
+    "55 / Wind · slope lift, rotor and spindrift"
+   ],
+   "hidden": true,
+   "vcam": true,
+   "parent": "Tern",
+   "mode": "XYZ",
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "angles": [
+    0.0,
+    -0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "bb": [
+    [
+     -0.5,
+     -0.5,
+     -0.5
+    ],
+    [
+     191.5,
+     47.5,
+     47.5
+    ]
+   ],
+   "asset": "Entrained ice",
+   "filename": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\volumes\\Entrained ice.vdb",
+   "mats": [
+    "Ice / Entrained ice"
+   ],
+   "anim": null,
+   "constraints": [],
+   "modifiers": []
+  },
+  {
+   "name": "Stormlight / Foehn",
+   "collections": [
+    "57  /  Stormlight · blowing snow and cloud breaks"
+   ],
+   "hidden": false,
+   "vcam": true,
+   "parent": null,
+   "mode": "XYZ",
+   "loc": [
+    -1074.09436,
+    -864.48828,
+    -192.90552
+   ],
+   "angles": [
+    0.0,
+    -0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "bb": [
+    [
+     28.125,
+     -1.875,
+     28.125
+    ],
+    [
+     2038.125,
+     1558.125,
+     538.125
+    ]
+   ],
+   "asset": "Stormlight · Foehn",
+   "filename": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\volumes\\Foehn.vdb",
+   "mats": [
+    "R8 / Stormlight / Foehn"
+   ],
+   "anim": {
+    "location0": [
+     2,
+     -1151.5117,
+     -1100.7234,
+     -1074.0944,
+     -1074.0944
+    ],
+    "location1": [
+     2,
+     -805.6511,
+     -844.2502,
+     -864.4883,
+     -864.4883
+    ],
+    "location2": [
+     2,
+     -194.1442,
+     -193.3316,
+     -192.9055,
+     -192.9055
+    ]
+   },
+   "constraints": [],
+   "modifiers": []
+  },
+  {
+   "name": "Stormlight / Front",
+   "collections": [
+    "57  /  Stormlight · blowing snow and cloud breaks"
+   ],
+   "hidden": false,
+   "vcam": true,
+   "parent": null,
+   "mode": "XYZ",
+   "loc": [
+    -1254.09436,
+    -234.48828,
+    -158.90552
+   ],
+   "angles": [
+    0.0,
+    -0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "bb": [
+    [
+     -5.0,
+     235.0,
+     -5.0
+    ],
+    [
+     2795.0,
+     3275.0,
+     875.0
+    ]
+   ],
+   "asset": "Stormlight · Front",
+   "filename": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\volumes\\Front.vdb",
+   "mats": [
+    "R8 / Stormlight / Front"
+   ],
+   "anim": {
+    "location0": [
+     2,
+     -1331.5117,
+     -1280.7234,
+     -1254.0944,
+     -1254.0944
+    ],
+    "location1": [
+     2,
+     -175.6511,
+     -214.2502,
+     -234.4883,
+     -234.4883
+    ],
+    "location2": [
+     2,
+     -160.1442,
+     -159.3316,
+     -158.9055,
+     -158.9055
+    ]
+   },
+   "constraints": [],
+   "modifiers": []
+  },
+  {
+   "name": "Stormlight / Cloudbreak",
+   "collections": [
+    "57  /  Stormlight · blowing snow and cloud breaks"
+   ],
+   "hidden": false,
+   "vcam": false,
+   "parent": null,
+   "mode": "XYZ",
+   "loc": [
+    455.90564,
+    -1484.48828,
+    495.09448
+   ],
+   "angles": [
+    0.0,
+    -0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "bb": [
+    [
+     -7.0,
+     -7.0,
+     -7.0
+    ],
+    [
+     4921.0,
+     3353.0,
+     329.0
+    ]
+   ],
+   "asset": "Stormlight · Cloudbreak",
+   "filename": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\volumes\\Cloudbreak.vdb",
+   "mats": [
+    "R8 / Stormlight / Cloudbreak"
+   ],
+   "anim": {
+    "location0": [
+     2,
+     378.4882,
+     429.2766,
+     455.9056,
+     455.9056
+    ],
+    "location1": [
+     2,
+     -1425.6511,
+     -1464.2502,
+     -1484.4883,
+     -1484.4883
+    ],
+    "location2": [
+     2,
+     493.8558,
+     494.6684,
+     495.0945,
+     495.0945
+    ]
+   },
+   "constraints": [],
+   "modifiers": []
+  },
+  {
+   "name": "Arrival / East ridge veil",
+   "collections": [
+    "57  /  Stormlight · blowing snow and cloud breaks"
+   ],
+   "hidden": false,
+   "vcam": true,
+   "parent": null,
+   "mode": "XYZ",
+   "loc": [
+    860.0,
+    -1595.0,
+    -251.0
+   ],
+   "angles": [
+    0.0,
+    -0.0,
+    10.94349
+   ],
+   "scale": [
+    1.34,
+    1.13,
+    1.1
+   ],
+   "bb": [
+    [
+     -5.0,
+     235.0,
+     -5.0
+    ],
+    [
+     2795.0,
+     3275.0,
+     875.0
+    ]
+   ],
+   "asset": "Stormlight · Front.001",
+   "filename": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\volumes\\Front.vdb",
+   "mats": [
+    "Snow · East ridgeline"
+   ],
+   "anim": null,
+   "constraints": [],
+   "modifiers": []
+  },
+  {
+   "name": "Arrival / snow wash",
+   "collections": [
+    "58  /  South · approach lights and wash"
+   ],
+   "hidden": false,
+   "vcam": true,
+   "parent": "Atlas",
+   "mode": "XYZ",
+   "loc": [
+    -64.24846,
+    -365.81445,
+    78.88374
+   ],
+   "angles": [
+    0.0,
+    -0.45821,
+    -50.96449
+   ],
+   "scale": [
+    0.08453,
+    0.15884,
+    0.05424
+   ],
+   "bb": [
+    [
+     -0.5,
+     -0.5,
+     7.5
+    ],
+    [
+     247.5,
+     79.5,
+     95.5
+    ]
+   ],
+   "asset": "SnowBanner",
+   "filename": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\volumes\\SnowBanner.vdb",
+   "mats": [
+    "Ice / SnowBanner"
+   ],
+   "anim": {
+    "location0": [
+     122,
+     -42.2274,
+     -41.8976,
+     -41.7835,
+     -41.7835
+    ],
+    "location1": [
+     122,
+     25.7675,
+     25.9249,
+     25.9794,
+     25.9794
+    ],
+    "location2": [
+     122,
+     -2.5854,
+     -2.6453,
+     -2.6661,
+     -2.6661
+    ],
+    "scale0": [
+     122,
+     0.199,
+     0.1932,
+     0.1208,
+     0.1208
+    ],
+    "scale1": [
+     122,
+     0.1714,
+     0.1735,
+     0.2269,
+     0.2269
+    ],
+    "scale2": [
+     122,
+     0.0686,
+     0.0712,
+     0.0775,
+     0.0775
+    ]
+   },
+   "constraints": [],
+   "modifiers": []
+  },
+  {
+   "name": "Arrival / snow wash.001",
+   "collections": [
+    "58  /  South · approach lights and wash"
+   ],
+   "hidden": false,
+   "vcam": true,
+   "parent": "Atlas",
+   "mode": "XYZ",
+   "loc": [
+    -65.09449,
+    -380.3085,
+    77.66321
+   ],
+   "angles": [
+    0.0,
+    1.7709,
+    -40.71286
+   ],
+   "scale": [
+    0.08093,
+    0.12481,
+    0.04811
+   ],
+   "bb": [
+    [
+     -0.5,
+     -0.5,
+     7.5
+    ],
+    [
+     247.5,
+     79.5,
+     95.5
+    ]
+   ],
+   "asset": "SnowBanner",
+   "filename": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\volumes\\SnowBanner.vdb",
+   "mats": [
+    "Ice / SnowBanner"
+   ],
+   "anim": {
+    "location0": [
+     122,
+     -43.4361,
+     -43.1062,
+     -42.9921,
+     -42.9921
+    ],
+    "location1": [
+     122,
+     5.0617,
+     5.2191,
+     5.2736,
+     5.2736
+    ],
+    "location2": [
+     122,
+     -4.329,
+     -4.389,
+     -4.4097,
+     -4.4097
+    ],
+    "scale0": [
+     122,
+     0.1906,
+     0.185,
+     0.1156,
+     0.1156
+    ],
+    "scale1": [
+     122,
+     0.1346,
+     0.1363,
+     0.1783,
+     0.1783
+    ],
+    "scale2": [
+     122,
+     0.0609,
+     0.0631,
+     0.0687,
+     0.0687
+    ]
+   },
+   "constraints": [],
+   "modifiers": []
+  },
+  {
+   "name": "Arrival / snow wash.002",
+   "collections": [
+    "58  /  South · approach lights and wash"
+   ],
+   "hidden": false,
+   "vcam": true,
+   "parent": "Atlas",
+   "mode": "XYZ",
+   "loc": [
+    -49.82629,
+    -374.18048,
+    76.99587
+   ],
+   "angles": [
+    0.0,
+    0.74504,
+    -57.91564
+   ],
+   "scale": [
+    0.06834,
+    0.10211,
+    0.03499
+   ],
+   "bb": [
+    [
+     -0.5,
+     -0.5,
+     7.5
+    ],
+    [
+     247.5,
+     79.5,
+     95.5
+    ]
+   ],
+   "asset": "SnowBanner",
+   "filename": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\volumes\\SnowBanner.vdb",
+   "mats": [
+    "Ice / SnowBanner"
+   ],
+   "anim": {
+    "location0": [
+     122,
+     -21.6243,
+     -21.2945,
+     -21.1804,
+     -21.1804
+    ],
+    "location1": [
+     122,
+     13.816,
+     13.9734,
+     14.0279,
+     14.0279
+    ],
+    "location2": [
+     122,
+     -5.2823,
+     -5.3423,
+     -5.363,
+     -5.363
+    ],
+    "scale0": [
+     122,
+     0.1609,
+     0.1562,
+     0.0976,
+     0.0976
+    ],
+    "scale1": [
+     122,
+     0.1102,
+     0.1115,
+     0.1459,
+     0.1459
+    ],
+    "scale2": [
+     122,
+     0.0443,
+     0.0459,
+     0.05,
+     0.05
+    ]
+   },
+   "constraints": [],
+   "modifiers": []
+  },
+  {
+   "name": "Arrival / downwash",
+   "collections": [
+    "58  /  South · approach lights and wash"
+   ],
+   "hidden": false,
+   "vcam": true,
+   "parent": "Atlas",
+   "mode": "XYZ",
+   "loc": [
+    -38.26843,
+    -388.6163,
+    77.74588
+   ],
+   "angles": [
+    -0.0,
+    2.9752,
+    -164.25425
+   ],
+   "scale": [
+    0.15978,
+    0.1686,
+    0.09856
+   ],
+   "bb": [
+    [
+     -0.5,
+     -0.5,
+     -0.5
+    ],
+    [
+     191.5,
+     47.5,
+     47.5
+    ]
+   ],
+   "asset": "Entrained ice",
+   "filename": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\volumes\\Entrained ice.vdb",
+   "mats": [
+    "Ice / Entrained ice"
+   ],
+   "anim": {
+    "location0": [
+     122,
+     -5.7777,
+     -4.5332,
+     -4.6692,
+     -4.6692
+    ],
+    "location1": [
+     122,
+     -7.1238,
+     -6.5298,
+     -6.5947,
+     -6.5947
+    ],
+    "location2": [
+     122,
+     -4.09,
+     -4.3163,
+     -4.2916,
+     -4.2916
+    ],
+    "scale0": [
+     122,
+     0.3567,
+     0.3774,
+     0.2283,
+     0.2283
+    ],
+    "scale1": [
+     122,
+     0.1969,
+     0.1796,
+     0.2409,
+     0.2409
+    ],
+    "scale2": [
+     122,
+     0.1185,
+     0.1315,
+     0.1408,
+     0.1408
+    ],
+    "rotation_euler0": [
+     122,
+     0.0,
+     0.0,
+     -0.0,
+     -0.0
+    ],
+    "rotation_euler1": [
+     122,
+     0.1355,
+     0.1277,
+     0.0519,
+     0.0519
+    ],
+    "rotation_euler2": [
+     122,
+     -3.0457,
+     -2.9811,
+     -2.8668,
+     -2.8668
+    ]
+   },
+   "constraints": [],
+   "modifiers": []
+  },
+  {
+   "name": "Arrival / downwash.001",
+   "collections": [
+    "58  /  South · approach lights and wash"
+   ],
+   "hidden": false,
+   "vcam": true,
+   "parent": "Atlas",
+   "mode": "XYZ",
+   "loc": [
+    -37.34982,
+    -372.45892,
+    77.72568
+   ],
+   "angles": [
+    1e-05,
+    3.01375,
+    167.15336
+   ],
+   "scale": [
+    0.16379,
+    0.16616,
+    0.09959
+   ],
+   "bb": [
+    [
+     -0.5,
+     -0.5,
+     -0.5
+    ],
+    [
+     191.5,
+     47.5,
+     47.5
+    ]
+   ],
+   "asset": "Entrained ice",
+   "filename": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\volumes\\Entrained ice.vdb",
+   "mats": [
+    "Ice / Entrained ice"
+   ],
+   "anim": {
+    "location0": [
+     122,
+     -3.8008,
+     -3.4709,
+     -3.3569,
+     -3.3569
+    ],
+    "location1": [
+     122,
+     16.2754,
+     16.4328,
+     16.4872,
+     16.4872
+    ],
+    "location2": [
+     122,
+     -4.2397,
+     -4.2997,
+     -4.3205,
+     -4.3205
+    ],
+    "scale0": [
+     122,
+     0.3857,
+     0.3744,
+     0.234,
+     0.234
+    ],
+    "scale1": [
+     122,
+     0.1793,
+     0.1815,
+     0.2374,
+     0.2374
+    ],
+    "scale2": [
+     122,
+     0.126,
+     0.1307,
+     0.1423,
+     0.1423
+    ],
+    "rotation_euler0": [
+     122,
+     -0.0,
+     -0.0,
+     0.0,
+     0.0
+    ],
+    "rotation_euler1": [
+     122,
+     0.1346,
+     0.1285,
+     0.0526,
+     0.0526
+    ],
+    "rotation_euler2": [
+     122,
+     2.989,
+     3.0321,
+     2.9174,
+     2.9174
+    ]
+   },
+   "constraints": [],
+   "modifiers": []
+  },
+  {
+   "name": "Snow curtain / 00",
+   "collections": [
+    "67 / Transit · windward spindrift"
+   ],
+   "hidden": false,
+   "vcam": true,
+   "parent": null,
+   "mode": "XYZ",
+   "loc": [
+    -699.77417,
+    -1109.396,
+    423.39999
+   ],
+   "angles": [
+    0.0,
+    -0.0,
+    -29.7938
+   ],
+   "scale": [
+    2.0,
+    2.85,
+    1.56
+   ],
+   "bb": [
+    [
+     -0.5,
+     -0.5,
+     7.5
+    ],
+    [
+     247.5,
+     79.5,
+     95.5
+    ]
+   ],
+   "asset": "SnowBanner",
+   "filename": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\volumes\\SnowBanner.vdb",
+   "mats": [
+    "Ice / SnowBanner"
+   ],
+   "anim": {
+    "location0": [
+     2,
+     -1039.5842,
+     -817.2742,
+     -699.7742,
+     -699.7742
+    ],
+    "location1": [
+     2,
+     -914.909,
+     -1042.146,
+     -1109.396,
+     -1109.396
+    ],
+    "location2": [
+     2,
+     416.17,
+     420.9,
+     423.4,
+     423.4
+    ]
+   },
+   "constraints": [],
+   "modifiers": []
+  },
+  {
+   "name": "Snow curtain / 01",
+   "collections": [
+    "67 / Transit · windward spindrift"
+   ],
+   "hidden": false,
+   "vcam": true,
+   "parent": null,
+   "mode": "XYZ",
+   "loc": [
+    -401.32498,
+    -865.49677,
+    419.60999
+   ],
+   "angles": [
+    0.0,
+    -0.0,
+    -50.99324
+   ],
+   "scale": [
+    1.6,
+    1.35,
+    1.17
+   ],
+   "bb": [
+    [
+     -0.5,
+     -0.5,
+     7.5
+    ],
+    [
+     247.5,
+     79.5,
+     95.5
+    ]
+   ],
+   "asset": "SnowBanner",
+   "filename": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\volumes\\SnowBanner.vdb",
+   "mats": [
+    "Ice / SnowBanner"
+   ],
+   "anim": {
+    "location0": [
+     2,
+     -741.135,
+     -518.825,
+     -401.325,
+     -401.325
+    ],
+    "location1": [
+     2,
+     -671.0098,
+     -798.2468,
+     -865.4968,
+     -865.4968
+    ],
+    "location2": [
+     2,
+     412.38,
+     417.11,
+     419.61,
+     419.61
+    ]
+   },
+   "constraints": [],
+   "modifiers": []
+  },
+  {
+   "name": "R18 / B07 lip contact mist",
+   "collections": [
+    "R18 / Atmosphere"
+   ],
+   "hidden": false,
+   "vcam": true,
+   "parent": null,
+   "mode": "XYZ",
+   "loc": [
+    -75.0,
+    -384.0,
+    71.5
+   ],
+   "angles": [
+    0.0,
+    -0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "bb": [
+    [
+     -22.0,
+     -28.0,
+     -5.5
+    ],
+    [
+     22.0,
+     28.0,
+     5.5
+    ]
+   ],
+   "asset": "R18 / B07 lip contact mist",
+   "filename": "",
+   "mats": [
+    "MX / R18 B07 Contact Mist"
+   ],
+   "anim": null,
+   "constraints": [],
+   "modifiers": []
+  },
+  {
+   "name": "R18 / Tower base mist",
+   "collections": [
+    "R18 / Atmosphere"
+   ],
+   "hidden": false,
+   "vcam": true,
+   "parent": null,
+   "mode": "XYZ",
+   "loc": [
+    0.0,
+    0.0,
+    96.0
+   ],
+   "angles": [
+    0.0,
+    -0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "bb": [
+    [
+     -80.0,
+     -80.0,
+     -19.0
+    ],
+    [
+     80.0,
+     80.0,
+     19.0
+    ]
+   ],
+   "asset": "R18 / Tower base mist",
+   "filename": "",
+   "mats": [
+    "MX / R18 Tower Base Mist"
+   ],
+   "anim": null,
+   "constraints": [],
+   "modifiers": []
+  },
+  {
+   "name": "R18.2 / Valley bank",
+   "collections": [
+    "R18 / Atmosphere"
+   ],
+   "hidden": false,
+   "vcam": true,
+   "parent": null,
+   "mode": "XYZ",
+   "loc": [
+    559.61383,
+    -274.95941,
+    -189.3625
+   ],
+   "angles": [
+    0.0,
+    -0.0,
+    115.5
+   ],
+   "scale": [
+    0.11663,
+    0.22959,
+    0.425
+   ],
+   "bb": [
+    [
+     -1.5,
+     -1.5,
+     -1.5
+    ],
+    [
+     2230.5,
+     1870.5,
+     550.5
+    ]
+   ],
+   "asset": "Rift · Updraft",
+   "filename": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\volumes\\Updraft.vdb",
+   "mats": [
+    "Droplets · Updraft"
+   ],
+   "anim": null,
+   "constraints": [],
+   "modifiers": []
+  },
+  {
+   "name": "R18.2 / Valley filaments",
+   "collections": [
+    "R18 / Atmosphere"
+   ],
+   "hidden": false,
+   "vcam": true,
+   "parent": null,
+   "mode": "XYZ",
+   "loc": [
+    320.47113,
+    -566.67078,
+    -129.45789
+   ],
+   "angles": [
+    0.0,
+    -0.0,
+    70.0
+   ],
+   "scale": [
+    0.35513,
+    0.26149,
+    0.43368
+   ],
+   "bb": [
+    [
+     118.75,
+     78.75,
+     -1.25
+    ],
+    [
+     978.75,
+     1118.75,
+     378.75
+    ]
+   ],
+   "asset": "Rift · Spindles",
+   "filename": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\volumes\\Spindles.vdb",
+   "mats": [
+    "Droplets · Spindles"
+   ],
+   "anim": null,
+   "constraints": [],
+   "modifiers": []
+  },
+  {
+   "name": "R18.3 / Pillar wrap",
+   "collections": [
+    "R18 / Atmosphere"
+   ],
+   "hidden": false,
+   "vcam": true,
+   "parent": null,
+   "mode": "XYZ",
+   "loc": [
+    219.60837,
+    -297.63049,
+    -323.35059
+   ],
+   "angles": [
+    0.0,
+    -0.0,
+    118.0
+   ],
+   "scale": [
+    0.27344,
+    0.15032,
+    0.43295
+   ],
+   "bb": [
+    [
+     -1.5,
+     -1.5,
+     -1.5
+    ],
+    [
+     2230.5,
+     1870.5,
+     550.5
+    ]
+   ],
+   "asset": "Rift · Updraft",
+   "filename": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\volumes\\Updraft.vdb",
+   "mats": [
+    "Droplets · Updraft"
+   ],
+   "anim": null,
+   "constraints": [],
+   "modifiers": []
+  },
+  {
+   "name": "R18.3 / East gorge pocket",
+   "collections": [
+    "R18 / Atmosphere"
+   ],
+   "hidden": false,
+   "vcam": true,
+   "parent": null,
+   "mode": "XYZ",
+   "loc": [
+    458.71014,
+    -426.27167,
+    -333.17389
+   ],
+   "angles": [
+    0.0,
+    -0.0,
+    112.0
+   ],
+   "scale": [
+    0.23897,
+    0.11188,
+    0.55072
+   ],
+   "bb": [
+    [
+     -1.5,
+     -1.5,
+     -1.5
+    ],
+    [
+     2230.5,
+     1870.5,
+     550.5
+    ]
+   ],
+   "asset": "Rift · Updraft",
+   "filename": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\volumes\\Updraft.vdb",
+   "mats": [
+    "Droplets · Updraft"
+   ],
+   "anim": null,
+   "constraints": [],
+   "modifiers": []
+  },
+  {
+   "name": "R18.3 / East arch ribbon",
+   "collections": [
+    "R18 / Atmosphere"
+   ],
+   "hidden": false,
+   "vcam": true,
+   "parent": null,
+   "mode": "XYZ",
+   "loc": [
+    883.81708,
+    -256.68411,
+    7.21468
+   ],
+   "angles": [
+    0.0,
+    -0.0,
+    111.0
+   ],
+   "scale": [
+    0.13765,
+    0.07776,
+    0.14312
+   ],
+   "bb": [
+    [
+     -1.5,
+     -1.5,
+     -1.5
+    ],
+    [
+     2230.5,
+     1870.5,
+     550.5
+    ]
+   ],
+   "asset": "Rift · Updraft",
+   "filename": "D:\\alpine-mega-arch\\outputs\\Alpine_Transit_30s\\volumes\\Updraft.vdb",
+   "mats": [
+    "Droplets · Updraft"
+   ],
+   "anim": null,
+   "constraints": [],
+   "modifiers": []
+  }
+ ],
+ "excluded": [
+  "原车 404",
+  "01  •  Chines and blended centrebody",
+  "原车 832",
+  "51 / Shift change · surface traffic",
+  "旧雪地车 / Crawler 0",
+  "原车 192",
+  "原车 620",
+  "原车 516",
+  "SL01  /  已替换原件 · 禁用",
+  "原车 810",
+  "原车 632",
+  "10  •  Ventral keel and engine access",
+  "原车 804",
+  "03  •  Diamond wings and flaperons",
+  "AX218 / 初版机身",
+  "原车 961",
+  "原车 313",
+  "原车 241",
+  "原车 401",
+  "原车 512",
+  "原车 610",
+  "原车 403",
+  "原车 612",
+  "09   /   Snow tractors",
+  "原车 510",
+  "05  •  Canted fins and rudders",
+  "旧雪地车 / Crawler 1",
+  "原车 128",
+  "06  •  Exhaust transitions and booms",
+  "S01 / 原人物",
+  "十字口 / 旧壁",
+  "原车 286",
+  "原车 511",
+  "原车 705",
+  "08  •  Dorsal service hatches",
+  "原车 812",
+  "F22_Vortex_FX",
+  "原车 513",
+  "原车 208",
+  "原车 047",
+  "原车 751",
+  "F22 / Raptor PBR",
+  "原车 831",
+  "原车 830",
+  "原车 456",
+  "07  •  Recessed cockpit and gold bubble",
+  "09  •  Ventral doors and blade seals",
+  "原车 613",
+  "原车 611",
+  "原车 752",
+  "F22_Nav_Emissive",
+  "原车 357",
+  "原车 811",
+  "原车 402",
+  "02  •  Caret lips and inlet trunks",
+  "F22_Afterburner_FX",
+  "F22 / Edit prototype here",
+  "04  •  Stabilators and pivot housings",
+  "08    /    S01 crosswind    •    24–46 m per second"
+ ],
+ "sources": "5.3.1",
+ "view": "ViewLayer"
+}

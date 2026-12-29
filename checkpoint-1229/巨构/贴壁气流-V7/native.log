@@ -1,0 +1,5 @@
+00:03.578  blend            | Read blend: "D:\巨构查阅\贴壁气流-V7-5857916\雪线巨拱_雪雾V7_可追加.blend"
+mat [('VOLUME_COEFFICIENTS', '雪雾消光与天空补光', [('Weight', False), ('Absorption Coefficients', True), ('Scatter Coefficients', False), ('Anisotropy', False), ('IOR', False), ('Backscatter', False), ('Alpha', False), ('Diameter', False), ('Emission Coefficients', True)]), ('OUTPUT_MATERIAL', 'Material Output', [('Surface', False), ('Volume', True), ('Displacement', False), ('Thickness', False)])]
+settings 128 6
+packed True 0.0
+time 752.0 frame 752

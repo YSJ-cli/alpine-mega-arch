@@ -1,0 +1,5 @@
+00:04.000  blend            | Read blend: "D:\巨构查阅\贴壁气流-V7-5857916\雪线巨拱_雪雾V7_可追加.blend"
+verified {'name': '雪线巨拱_雪雾V7_可追加.blend', 'blender': '5.3.1', 'collection': 'SL_AIR_07 | 横风 · 贴壁雪雾', 'controls': {'Speed': 6.0, 'Density': 0.5, 'Eddy': 1.0, 'Gust': 1.0, 'WindMS': 31.0}, 'times': [1.0, 25.0, 26.0, 27.0, 87.0, 752.0, 765.0, 2082.0], 'missing': [], 'packed_images': 2, 'packed_volumes': 0, 'independent': True, 'domains': 287, 'checksum': '19f352ee551f5a03a1315705f620c76e97bf05780d45968ca6b675621b849893', 'fps': 30, 'resolution': [1600, 900], 'regions': {'SL07 | 拱肋': 18, 'SL07 | 塔腰': 7, 'SL07 | 塔冠': 6, 'SL07 | 承台': 9, 'SL07 | 低空水雾': 36, 'SL07 | 山谷': 20, 'SL07 | 山脊': 27, 'SL07 | 桥面车队': 23, 'SL07 | 营地车辆': 8, 'SL07 | 探险者': 8, 'SL07 | 南北引桥': 13, 'SL07 | 桥间散雾': 47, 'SL07 | 外移雾带': 8, 'SL07 | 横风散片': 49, 'SL07 | 近景保留': 8}, 'gust': [0.85, 2.25, 3.75, 5.15], 'disabled_autoexec': True}
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

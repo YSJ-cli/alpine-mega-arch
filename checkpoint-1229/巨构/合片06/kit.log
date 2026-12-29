@@ -1,0 +1,9 @@
+00:02.625  blend            | Read blend: "D:\巨构查阅\制作交接-5857916\outputs\雪线巨拱_贴壁气流\贴壁气流_可追加.blend"
+D:\巨构查阅\制作交接-5857916\outputs\雪线巨拱_贴壁气流\贴壁气流_可追加.blend 21 21 ['SL_AIR_01 | 贴壁流雾', 'SL_AIR_01 · 承台', 'SL_AIR_01 · 拱肋', 'SL_AIR_01 · 桥塔']
+AIR {'status': 'verified_inputs', 'changed': [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21], 'axis': [0.25881904510252074, -0.9659258262890683, 0]}
+00:02.844  blend            | Read blend: "C:\Users\83871\Documents\ChatGPT\巨构\合片06\贴壁气流_75度_可追加.blend"
+Info: Saved copy as "贴壁气流_75度_可追加.blend"
+OK AIR
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

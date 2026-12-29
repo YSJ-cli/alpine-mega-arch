@@ -1,0 +1,18 @@
+00:02.250  blend            | Read blend: "D:\巨构查阅\贴壁气流-V5-5857916\雪线巨拱_贴壁雪雾V5.blend"
+V5.01 · 斜掠拱肋
+V5.02 · 双侧分流
+V5.03 · 侧看塔腰
+V5.04 · 塔冠与檐下
+V5.05 · 承台
+V5.06 · 横风俯看
+V5.07 · 全桥
+V5.08 · 掠水低雾
+V5.09 · 山谷与前山
+V5.10 · 桥面车队
+V5.11 · 营地两车
+V5.12 · 探险者
+convoy None <bpy_struct, Object("Unit 313") at 0x000001BCDC7FF220> 0 <Vector (-332.5721, -17.4530, 102.5570)>
+verified {'name': '雪线巨拱_贴壁雪雾V5.blend', 'blender': '5.3.1', 'collection': 'SL_AIR_05 | 横风 · 贴壁雪雾', 'controls': {'Speed': 6.0, 'Density': 0.5, 'Eddy': 1.0, 'Gust': 1.0, 'WindMS': 31.0}, 'times': [752.0], 'missing': [], 'packed_images': 218, 'packed_volumes': 17, 'independent': True, 'domains': 183, 'checksum': '646bd777e48e584936f62a2c30fbe7aa792026e17a9b332c51c4be9cc3b4dd9d', 'camera': 'S04 | 拍摄机位', 'markers': 13}
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

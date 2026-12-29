@@ -1,0 +1,29 @@
+00:02.063  blend            | Read blend: "D:\巨构查阅\制作交接-5857916\outputs\雪线巨拱_四项实装\合并实装.blend"
+JOIN06 begin dusk
+MASK 588 62 ['Image', 'Alpha', 'Noisy Image', 'T09_RearDoor']
+REAR {'slots': 588, 'mats': 62, 'excluded': ['01_Surv / SL_Markers Amber', '01_Surv / SL_Tail Red', '01_Surv / SL_Tail Stop', '02_Salvage / SL_Markers Amber', '02_Salvage / SL_Tail Red', '02_Salvage / SL_Tail Stop', '03_Arctic / SL_Markers Amber', '03_Arctic / SL_Tail Red', '03_Arctic / SL_Tail Stop', '04_Tanker / SL_Markers Amber', '04_Tanker / SL_Tail Red', '04_Tanker / SL_Tail Stop']}
+JOIN06 end dusk
+C:\Users\83871\Documents\ChatGPT\巨构\合片06\build.py:17: DeprecationWarning: 'Scene.compositing_node_group' is expected to be removed in Blender 6.0
+  info=dict(cam=s.camera.name,energy=round(sun.data.energy,5),alt=round(math.degrees(math.asin(sun.matrix_world.col[2].xyz.z)),3),practicals=sum(x.data.energy>0 and not x.hide_render for x in ls),lamp=[round(o.data.energy,3) for o in ls if o.name.startswith('Refuge lamp')],arc=s.world.node_tree.nodes['11 · 迎塔逆光'].inputs[0].default_value,ev=s.compositing_node_group.nodes['11 · 迎塔开关'].inputs[1].default_value,exp=round(s.view_settings.exposure,4));log(f,info);table[f]=info
+JOIN06 90 {'cam': 'S01 | 拍摄机位', 'energy': 4.8, 'alt': 10.0, 'practicals': 290, 'lamp': [52.92, 52.92], 'arc': 0.0, 'ev': 0.0, 'exp': 0.08}
+JOIN06 193 {'cam': 'S02 | 拍摄机位', 'energy': 4.8, 'alt': 10.0, 'practicals': 290, 'lamp': [52.92, 52.92], 'arc': 0.0, 'ev': 0.0, 'exp': 0.08}
+JOIN06 210 {'cam': 'S02 | 拍摄机位', 'energy': 4.8, 'alt': 10.0, 'practicals': 290, 'lamp': [52.92, 52.92], 'arc': 0.0, 'ev': 0.0, 'exp': 0.08}
+JOIN06 228 {'cam': 'S02 | 拍摄机位', 'energy': 4.8, 'alt': 10.0, 'practicals': 290, 'lamp': [52.92, 52.92], 'arc': 0.0, 'ev': 0.0, 'exp': 0.08}
+JOIN06 420 {'cam': 'S02B | 舱内参考 · 停渲', 'energy': 4.8, 'alt': 10.0, 'practicals': 290, 'lamp': [52.92, 52.92], 'arc': 0.0, 'ev': 0.0, 'exp': 0.08}
+JOIN06 528 {'cam': 'S02B | 舱内参考 · 停渲', 'energy': 4.8, 'alt': 10.0, 'practicals': 290, 'lamp': [52.92, 52.92], 'arc': 0.0, 'ev': 0.0, 'exp': 0.08}
+JOIN06 646 {'cam': 'S03 | 拍摄机位', 'energy': 4.8, 'alt': 10.0, 'practicals': 290, 'lamp': [52.92, 52.92], 'arc': 0.0, 'ev': 0.0, 'exp': 0.08}
+JOIN06 1179 {'cam': 'T05 | 拍摄机位', 'energy': 4.8, 'alt': 10.0, 'practicals': 290, 'lamp': [52.92, 52.92], 'arc': 0.0, 'ev': 0.0, 'exp': 0.08}
+JOIN06 1180 {'cam': 'T06 | 拍摄机位', 'energy': 0.936, 'alt': 3.5, 'practicals': 23, 'lamp': [52.92, 52.92], 'arc': 0.0, 'ev': 0.0, 'exp': 0.08}
+Traceback (most recent call last):
+  File "C:\Users\83871\Documents\ChatGPT\巨构\合片06\build.py", line 28, in <module>
+    report['measured']=check();(root/(args[0]+'.json')).write_text(json.dumps(report,ensure_ascii=False,indent=1,default=str),'utf8')
+                       ~~~~~^^
+  File "C:\Users\83871\Documents\ChatGPT\巨构\合片06\build.py", line 19, in check
+    if active:assert info['practicals']==2
+                     ^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+
+Error: script failed, file: 'C:\Users\83871\Documents\ChatGPT\巨构\合片06/build.py', exiting.
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

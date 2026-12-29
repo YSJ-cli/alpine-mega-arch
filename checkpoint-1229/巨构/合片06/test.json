@@ -1,0 +1,289 @@
+{
+ "source": "8b9bc03393867c90b5e912762c2a7d1907485d7c99bdee244cff7f7605c88d4c",
+ "patches": {
+  "dusk": {
+   "sha256": "32b4f60b51e67dfb980e8535e4bb557d937e23ac0a49251ab4087a91a85c4cc2",
+   "info": {
+    "reconstruction": true,
+    "control": "暮光 · 太阳直射倍率",
+    "sun": "Stormlight · 10°",
+    "lighting_groups": 304,
+    "rear": {
+     "slots": 588,
+     "mats": 62,
+     "excluded": [
+      "01_Surv / SL_Markers Amber",
+      "01_Surv / SL_Tail Red",
+      "01_Surv / SL_Tail Stop",
+      "02_Salvage / SL_Markers Amber",
+      "02_Salvage / SL_Tail Red",
+      "02_Salvage / SL_Tail Stop",
+      "03_Arctic / SL_Markers Amber",
+      "03_Arctic / SL_Tail Red",
+      "03_Arctic / SL_Tail Stop",
+      "04_Tanker / SL_Markers Amber",
+      "04_Tanker / SL_Tail Red",
+      "04_Tanker / SL_Tail Stop"
+     ]
+    }
+   }
+  }
+ },
+ "measured": {
+  "90": {
+   "cam": "S01 | 拍摄机位",
+   "energy": 4.8,
+   "alt": 10.0,
+   "practicals": 290,
+   "lamp": [
+    52.92,
+    52.92
+   ],
+   "arc": 0.0,
+   "ev": 0.0,
+   "exp": 0.08
+  },
+  "193": {
+   "cam": "S02 | 拍摄机位",
+   "energy": 4.8,
+   "alt": 10.0,
+   "practicals": 290,
+   "lamp": [
+    52.92,
+    52.92
+   ],
+   "arc": 0.0,
+   "ev": 0.0,
+   "exp": 0.08
+  },
+  "210": {
+   "cam": "S02 | 拍摄机位",
+   "energy": 4.8,
+   "alt": 10.0,
+   "practicals": 290,
+   "lamp": [
+    52.92,
+    52.92
+   ],
+   "arc": 0.0,
+   "ev": 0.0,
+   "exp": 0.08
+  },
+  "228": {
+   "cam": "S02 | 拍摄机位",
+   "energy": 4.8,
+   "alt": 10.0,
+   "practicals": 290,
+   "lamp": [
+    52.92,
+    52.92
+   ],
+   "arc": 0.0,
+   "ev": 0.0,
+   "exp": 0.08
+  },
+  "420": {
+   "cam": "S02B | 舱内参考 · 停渲",
+   "energy": 4.8,
+   "alt": 10.0,
+   "practicals": 290,
+   "lamp": [
+    52.92,
+    52.92
+   ],
+   "arc": 0.0,
+   "ev": 0.0,
+   "exp": 0.08
+  },
+  "528": {
+   "cam": "S02B | 舱内参考 · 停渲",
+   "energy": 4.8,
+   "alt": 10.0,
+   "practicals": 290,
+   "lamp": [
+    52.92,
+    52.92
+   ],
+   "arc": 0.0,
+   "ev": 0.0,
+   "exp": 0.08
+  },
+  "646": {
+   "cam": "S03 | 拍摄机位",
+   "energy": 4.8,
+   "alt": 10.0,
+   "practicals": 290,
+   "lamp": [
+    52.92,
+    52.92
+   ],
+   "arc": 0.0,
+   "ev": 0.0,
+   "exp": 0.08
+  },
+  "1179": {
+   "cam": "T05 | 拍摄机位",
+   "energy": 4.8,
+   "alt": 10.0,
+   "practicals": 290,
+   "lamp": [
+    52.92,
+    52.92
+   ],
+   "arc": 0.0,
+   "ev": 0.0,
+   "exp": 0.08
+  },
+  "1180": {
+   "cam": "T06 | 拍摄机位",
+   "energy": 0.936,
+   "alt": 3.5,
+   "practicals": 23,
+   "lamp": [
+    52.92,
+    52.92
+   ],
+   "arc": 0.0,
+   "ev": 0.0,
+   "exp": 0.08,
+   "unhidden_without_animation": []
+  },
+  "1249": {
+   "cam": "T06 | 拍摄机位",
+   "energy": 0.936,
+   "alt": 3.5,
+   "practicals": 23,
+   "lamp": [
+    52.92,
+    52.92
+   ],
+   "arc": 0.0,
+   "ev": 0.0,
+   "exp": 0.08,
+   "unhidden_without_animation": []
+  },
+  "1377": {
+   "cam": "T08 | 拍摄机位",
+   "energy": 0.936,
+   "alt": 3.5,
+   "practicals": 23,
+   "lamp": [
+    52.92,
+    52.92
+   ],
+   "arc": 0.0,
+   "ev": 0.0,
+   "exp": 0.08,
+   "unhidden_without_animation": []
+  },
+  "1392": {
+   "cam": "T08 | 拍摄机位",
+   "energy": 0.936,
+   "alt": 3.5,
+   "practicals": 23,
+   "lamp": [
+    52.92,
+    52.92
+   ],
+   "arc": 0.0,
+   "ev": 0.0,
+   "exp": 0.08,
+   "unhidden_without_animation": []
+  },
+  "1393": {
+   "cam": "T09 | 拍摄机位",
+   "energy": 0.936,
+   "alt": 3.5,
+   "practicals": 23,
+   "lamp": [
+    52.92,
+    52.92
+   ],
+   "arc": 1.0,
+   "ev": 1.0,
+   "exp": 0.08,
+   "unhidden_without_animation": []
+  },
+  "1486": {
+   "cam": "T09 | 拍摄机位",
+   "energy": 0.936,
+   "alt": 3.5,
+   "practicals": 23,
+   "lamp": [
+    52.92,
+    52.92
+   ],
+   "arc": 1.0,
+   "ev": 1.0,
+   "exp": 0.08,
+   "unhidden_without_animation": []
+  },
+  "1498": {
+   "cam": "T09 | 拍摄机位",
+   "energy": 0.936,
+   "alt": 3.5,
+   "practicals": 23,
+   "lamp": [
+    52.92,
+    52.92
+   ],
+   "arc": 1.0,
+   "ev": 1.0,
+   "exp": 0.08,
+   "unhidden_without_animation": []
+  },
+  "1578": {
+   "cam": "T09 | 拍摄机位",
+   "energy": 0.936,
+   "alt": 3.5,
+   "practicals": 23,
+   "lamp": [
+    52.92,
+    52.92
+   ],
+   "arc": 1.0,
+   "ev": 1.0,
+   "exp": 0.08,
+   "unhidden_without_animation": []
+  },
+  "1579": {
+   "cam": "T12 | 拍摄机位",
+   "energy": 4.8,
+   "alt": 10.0,
+   "practicals": 260,
+   "lamp": [
+    52.92,
+    52.92
+   ],
+   "arc": 0.0,
+   "ev": 0.0,
+   "exp": 0.08
+  },
+  "1858": {
+   "cam": "V5L | 01 座舱",
+   "energy": 4.8,
+   "alt": 10.0,
+   "practicals": 260,
+   "lamp": [
+    52.92,
+    52.92
+   ],
+   "arc": 0.0,
+   "ev": 0.0,
+   "exp": 0.08
+  },
+  "1992": {
+   "cam": "V5L | 01 座舱",
+   "energy": 4.8,
+   "alt": 10.0,
+   "practicals": 260,
+   "lamp": [
+    52.92,
+    52.92
+   ],
+   "arc": 0.0,
+   "ev": 0.0,
+   "exp": 0.08
+  }
+ }
+}

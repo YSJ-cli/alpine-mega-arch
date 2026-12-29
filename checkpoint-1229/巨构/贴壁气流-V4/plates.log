@@ -1,0 +1,24 @@
+00:02.125  blend            | Read blend: "D:\巨构查阅\制作交接-5857916\outputs\雪线巨拱_贴壁气流\雪线巨拱_贴壁气流01.blend"
+00:16.875  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+device NVIDIA GeForce RTX 2070 SUPER CUDA False
+device Intel Core i9-9900K CPU @ 3.60GHz CPU False
+device NVIDIA GeForce RTX 2070 SUPER OPTIX True
+World [('World Output', 'OUTPUT_WORLD'), ('Sky Texture', 'TEX_SKY'), ('Texture Coordinate', 'TEX_COORD'), ('Separate XYZ', 'SEPXYZ'), ('Vector Math', 'VECT_MATH'), ('Math', 'MATH'), ('Math.001', 'MATH'), ('Math.002', 'MATH'), ('Math.003', 'MATH'), ('Math.004', 'MATH'), ('Math.005', 'MATH'), ('Mix (Legacy)', 'MIX_RGB'), ('Vector Math.001', 'VECT_MATH'), ('Noise Texture', 'TEX_NOISE'), ('Math.006', 'MATH'), ('Math.007', 'MATH'), ('Noise Texture.001', 'TEX_NOISE'), ('Math.008', 'MATH'), ('Math.009', 'MATH'), ('Math.010', 'MATH'), ('Math.011', 'MATH'), ('Math.012', 'MATH'), ('Math.013', 'MATH'), ('Math.014', 'MATH')]
+START arch V4 · review
+01:07.375  render           | Saved: 'C:\Users\83871\Documents\ChatGPT\巨构\贴壁气流-V4\arch.exr'
+OK arch
+START waist V4 · review
+01:38.234  render           | Saved: 'C:\Users\83871\Documents\ChatGPT\巨构\贴壁气流-V4\waist.exr'
+OK waist
+START crown V4 · review
+02:05.609  render           | Saved: 'C:\Users\83871\Documents\ChatGPT\巨构\贴壁气流-V4\crown.exr'
+OK crown
+START wide V4 · review
+02:47.422  render           | Saved: 'C:\Users\83871\Documents\ChatGPT\巨构\贴壁气流-V4\wide.exr'
+OK wide
+START table V4 · review
+03:34.094  render           | Saved: 'C:\Users\83871\Documents\ChatGPT\巨构\贴壁气流-V4\table.exr'
+OK table
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

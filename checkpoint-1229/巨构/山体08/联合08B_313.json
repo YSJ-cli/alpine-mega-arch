@@ -1,0 +1,15 @@
+{
+  "file": "联合08B_313.jpg",
+  "frame": 313,
+  "seconds": 265.65,
+  "source": "C:\\Users\\83871\\Documents\\ChatGPT\\巨构\\山体08\\雪线巨拱_联合08B_雪山.blend",
+  "threads": 16,
+  "device": "OPTIX",
+  "shutter": 0.20999999344348907,
+  "samples": 8,
+  "width": 2560,
+  "height": 1440,
+  "camera": "S02B | 舱内参考 · 停渲",
+  "bytes": 532259,
+  "sha256": "790b5f75e35b9b2c57dd620ddf453123c66fb47af54cd70a32274b81e40c6032"
+}

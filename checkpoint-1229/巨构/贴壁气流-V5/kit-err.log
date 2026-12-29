@@ -1,0 +1,2 @@
+C:\Users\83871\Documents\ChatGPT\巨构\贴壁气流-V5\kit.py:110: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat=d.materials.new('SL05 · 雪雾 | 三维消光');mat.use_nodes=True

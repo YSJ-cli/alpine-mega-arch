@@ -1,0 +1,84 @@
+LIGHT VERIFIED SOURCE
+00:24.422  blend            | Read blend: "C:\Users\83871\Documents\ChatGPT\巨构\outputs\雪线巨拱_四项实装\合并实装.blend"
+LIGHT ORIGINAL {'cameras': 13, 'frames': 2082, 'cockpit': 2564, 'objects': 13694, 'materials': 1004, 'maps': 216, 'external': 0}
+TARGET steel · box × 112 4 112
+MATCH 6e-05
+POINT FLOAT_VECTOR 112 108
+POINT FLOAT_VECTOR 112 108
+POINT FLOAT_VECTOR 112 108
+schema_ok 112 108 4
+TARGET bright · box × 224 8 224
+MATCH 6e-05
+POINT FLOAT_VECTOR 224 216
+POINT FLOAT_VECTOR 224 216
+POINT FLOAT_VECTOR 224 216
+schema_ok 224 216 4
+TARGET iron · orb × 224 8 224
+MATCH 6e-05
+POINT FLOAT_VECTOR 224 216
+POINT FLOAT_VECTOR 224 216
+POINT FLOAT_VECTOR 224 216
+schema_ok 224 216 4
+TARGET steel · rod10 × 48 2 48
+MATCH 6e-05
+POINT FLOAT_VECTOR 48 46
+POINT FLOAT_VECTOR 48 46
+POINT FLOAT_VECTOR 48 46
+schema_ok 48 46 4
+TARGET pipe · rod10 × 112 4 112
+MATCH 5e-05
+POINT FLOAT_VECTOR 112 108
+POINT FLOAT_VECTOR 112 108
+POINT FLOAT_VECTOR 112 108
+schema_ok 112 108 4
+TARGET steel · box × 56.001 2 56
+MATCH 5e-05
+POINT FLOAT_VECTOR 56 54
+POINT FLOAT_VECTOR 56 54
+POINT FLOAT_VECTOR 56 54
+schema_ok 56 54 4
+TARGET rust · box × 56 2 56
+MATCH 5e-05
+POINT FLOAT_VECTOR 56 54
+POINT FLOAT_VECTOR 56 54
+POINT FLOAT_VECTOR 56 54
+schema_ok 56 54 4
+TARGET iron · box × 56.001 2 56
+MATCH 5e-05
+POINT FLOAT_VECTOR 56 54
+POINT FLOAT_VECTOR 56 54
+POINT FLOAT_VECTOR 56 54
+schema_ok 56 54 4
+TARGET ash · box × 112 4 112
+MATCH 5e-05
+POINT FLOAT_VECTOR 112 108
+POINT FLOAT_VECTOR 112 108
+POINT FLOAT_VECTOR 112 108
+schema_ok 112 108 4
+LIGHT CAMERA 仰拍慢环绕·机位 (0.06282889097929001, -237.99998474121094, 104.21499633789062)
+LIGHT BASE 354 Stormlight · 10° (0.6200000047683716, 0.7799999713897705, 1.0) Mix Shader [('SL 047 / 04_Tanker.Cab.Fill', False), ('SL 047 / 04_Tanker.Cab.Panel', False), ('SL 047 / 04_Tanker.Cab.Reader', False), ('SL 047 / 04_Tanker.Cab.Softbox', False)]
+temporary_light_actions 36
+DUSK 19:16:59 Backlight {'frame': 1498, 'direction': [0.983830451965332, 0.11429718881845474, 0.13789059221744537], 'center': (532.3733520507812, 353.33330726623535), 'control': 1.0, 'intensity': 1.0, 'delta_ev': 0.4005379378795624, 'total_ev': 0.48053793609142303, 'factor': 1.3200000075903084}
+DUSK 19:16:59 Width {'低日 · 云隙': {'exponent': 911.1482543945312, 'old_full_width_deg': 3.437853901414619, 'full_width_deg': 4.469210053861195, 'ratio': 1.2999999947706302}, '低日 · 冰雾': {'exponent': 109.37293243408203, 'old_full_width_deg': 9.913414384350459, 'full_width_deg': 12.887438643709318, 'ratio': 1.2999999943565077}}
+DUSK 19:16:59 Backlight {'frame': 1498, 'direction': [0.983830451965332, 0.11429718881845474, 0.13789059221744537], 'center': (532.3733520507812, 353.33330726623535), 'control': 1.0, 'intensity': 1.0, 'delta_ev': 0.4005379378795624, 'total_ev': 0.48053793609142303, 'factor': 1.3200000075903084}
+DUSK 19:16:59 Hidden sun {'arc': {'frame': 1498, 'direction': [0.983830451965332, 0.11429718881845474, 0.13789059221744537], 'center': (532.3733520507812, 353.33330726623535), 'control': 1.0, 'intensity': 1.0, 'delta_ev': 0.4005379378795624, 'total_ev': 0.48053793609142303, 'factor': 1.3200000075903084}, 'tangent': [0.11539953947067261, -0.9933191537857056, 0.0], 'horizontal_deg': 13.597262446330118, 'curve': 0.4475, 'vertical_deg': 4.469210053861195, 'haze_deg': 12.887438643709318}
+DUSK 19:17:00 Backlight {'frame': 1498, 'direction': [0.983830451965332, 0.11429718881845474, 0.13789059221744537], 'center': (532.3733520507812, 353.33330726623535), 'control': 1.0, 'intensity': 1.0, 'delta_ev': 0.4005379378795624, 'total_ev': 0.48053793609142303, 'factor': 1.3200000075903084}
+DUSK 19:17:00 Rear-door AOV {'rear_matte': {'Door': 1.0, 'Recess': 0.8, 'EPDM': 0.7, 'Lock': 0.58}, 'pass_name': 'T09_RearDoor', 'levels': {'车背 · 后门曝光 EV': -0.47999998927116394, '迎塔 · 暗部曝光 EV': -0.20000000298023224}, 'placement': {'arc': {'frame': 1498, 'direction': [0.983830451965332, 0.11429718881845474, 0.13789059221744537], 'center': (532.3733520507812, 353.33330726623535), 'control': 1.0, 'intensity': 1.0, 'delta_ev': 0.4005379378795624, 'total_ev': 0.48053793609142303, 'factor': 1.3200000075903084}, 'tangent': [0.11539953947067261, -0.9933191537857056, 0.0], 'horizontal_deg': 13.597262446330118, 'curve': 0.4475, 'vertical_deg': 4.469210053861195, 'haze_deg': 12.887438643709318}}
+DUSK 19:17:00 Backlight {'frame': 1498, 'direction': [0.983830451965332, 0.11429718881845474, 0.13789059221744537], 'center': (532.3733520507812, 353.33330726623535), 'control': 1.0, 'intensity': 1.0, 'delta_ev': 0.4005379378795624, 'total_ev': 0.48053793609142303, 'factor': 1.3200000075903084}
+LIGHT TOWER 1.0 532.3733447265626 353.33332443237305 -0.48 -0.2
+LIGHT AOV 588 62 ['01_Surv.Habitat.Rear', '01_Surv.Kit.Tail', '01_Surv.Ladder.Rear', '01_Surv.Tail.Crossmember', '02_Salvage.Bed', '02_Salvage.Bed.Cargo', '02_Salvage.Bed.Drums', '02_Salvage.Bed.Spare.L1', '02_Salvage.Bed.Spare.L2', '02_Salvage.Bed.Spare.R1', '02_Salvage.Bed.Spare.R2', '02_Salvage.Bed.Tiedown', '02_Salvage.Kit.Tail', '02_Salvage.Tail.Crossmember', '03_Arctic.Habitat.Rear', '03_Arctic.Kit.Tail', '03_Arctic.Ladder.Rear', '03_Arctic.Tail.Crossmember', '04_Tanker.Kit.Tail', '04_Tanker.Ladder.Rear', '04_Tanker.Tail.Crossmember', '04_Tanker.Tank.Shell'] ['02_Salvage / SL_Markers Amber', '01_Surv / SL_Markers Amber', '03_Arctic / SL_Tail Stop', '03_Arctic / SL_Markers Amber', '04_Tanker / SL_Markers Amber', '02_Salvage / SL_Tail Red', '04_Tanker / SL_Tail Stop', '01_Surv / SL_Tail Stop', '04_Tanker / SL_Tail Red', '03_Arctic / SL_Tail Red', '02_Salvage / SL_Tail Stop', '01_Surv / SL_Tail Red']
+Traceback (most recent call last):
+  File "C:\Users\83871\Documents\ChatGPT\巨构\work\Omini接班\stage05.py", line 50, in <module>
+    dump(D/'stage05-start.json',report);report['checks']=review(s);dump(D/'stage05-in.json',report);seek(s,752);guard();bpy.context.preferences.filepaths.save_version=0
+                                                         ~~~~~~^^^
+  File "C:\Users\83871\Documents\ChatGPT\巨构\work\Omini接班\stage05.py", line 12, in review
+    info=runtime.audit(s);assert info['cockpit']==2564 and crossing.check(s)
+  File "C:\Users\83871\Documents\ChatGPT\巨构\work\总控接续\实装接续\四项装配\runtime.py", line 8, in audit
+    assert len(D.scenes)==1 and not D.libraries
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+
+Error: script failed, file: 'C:\Users\83871\Documents\ChatGPT\巨构\work\Omini接班\stage05.py', exiting.
+Blender 5.2.4 LTS (hash cd5dc428cce1 built 2026-11-10 01:34:34)
+
+Blender quit

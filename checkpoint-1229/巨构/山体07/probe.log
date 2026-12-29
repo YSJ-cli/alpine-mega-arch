@@ -1,0 +1,57 @@
+00:02.094  blend            | Read blend: "C:\Users\83871\Documents\ChatGPT\巨构\合片06\雪线巨拱_联合06_全风场.blend"
+{'f': 90, 'n': 'S01 | 拍摄机位', 'p': [-1234.51379, -654.84412, 407.71329], 'd': [0.81404, 0.57752, -0.06167], 'lens': 44.956947326660156, 'frame': [[0.97111, 0.10129, 0.21606], [0.94329, 0.08312, -0.32141], [0.38947, 0.86398, -0.31914], [0.41729, 0.88216, 0.21833]], 'focus': 4.237975120544434, 'dof': True, 'far': 68000.0} {'f': 210, 'n': 'S02 | 拍摄机位', 'p': [-35.7105, -377.71613, 299.39569], 'd': [-0.03847, 0.99867, 0.03434], 'lens': 48.0, 'frame': [[0.30904, 0.92396, 0.22536], [0.30872, 0.93727, -0.16193], [-0.37971, 0.91076, -0.16227], [-0.37939, 0.89746, 0.22502]], 'focus': 10.0, 'dof': False, 'far': 68000.0}
+Snow range  /  42 km [0.0, 0.0, 0.0] [42000.0, 42000.0, 1943.07251]
+Traverse / wind cornice [0.0, 0.0, 95.0] [1323.33691, 1413.02466, 1052.4043]
+East cut [0.0, 0.0, 0.0] [1475.0, 1628.0, 1449.55273]
+Northern abutment [0.0, 0.0, 0.0] [1628.0, 1475.0, 1451.82495]
+Gneiss · west avalanche roof [0.0, 0.0, 0.0] [962.22693, 1228.0, 1326.26404]
+Gneiss · east avalanche roof [0.0, 0.0, 0.0] [962.22693, 1228.0, 1286.9978]
+Shelf · protected approach [0.0, 0.0, 0.0] [599.0, 843.0, 1087.62378]
+Foreground nunatak · cornice [0.0, 0.0, 0.0] [1395.0, 1265.0, 1359.80701]
+[-21000.      -21000.          37.31217] [-20838.46    -21000.          75.98249] [-21000.       -20838.46         65.296875] [21000.      21000.        230.27145]
+mat ready
+hits ready
+TIME: 1798544695.63566
+Snow range  /  42 km anim None mods [] visibility False False (bpy.data.collections['06   /   Massif · granite & névé'],) ['.select_vert', 'position', '.corner_vert', '.corner_edge', '.select_poly', 'sharp_face', '.edge_verts', '.select_edge', 'SL06_snow_retention'] []
+Northern abutment anim None mods [] visibility False False (bpy.data.collections['27  /  Glacier spur'],) ['.select_vert', 'position', '.corner_vert', '.corner_edge', '.select_poly', 'sharp_face', '.edge_verts', '.select_edge', 'SL06_snow_retention'] []
+[ -844.       460.     -1218.8613] [ 784.      1935.       232.96358]
+scene 210 S02 | 拍摄机位 12 True 512 False AgX AgX - High Contrast 0.07999999821186066
+light [('Stormlight · 10°', 4.800000190734863)]
+DONE task
+TIME: 1798544752.8341074
+Traceback (most recent call last):
+  File "C:\Users\83871\Documents\ChatGPT\巨构\山体07\probe.py", line 39, in <module>
+    try:exec(compile(task,'cmd.py','exec'),globals())
+        ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "cmd.py", line 2, in <module>
+DONE task
+AttributeError: 'Collection' object has no attribute 'animation_data'. Did you mean: 'animation_data_clear'?
+<bpy_struct, Object("Snow range  /  42 km") at 0x000001DD9A722420> False 1 True False False True False
+<bpy_struct, Object("Northern abutment") at 0x000001DD99B9AB20> False 1 True False False True False
+map res AUTOMATIC 1024
+preview CYCLES False True 0.20999999344348907 100
+counts 13716 13
+DONE task
+DONE task
+Traceback (most recent call last):
+  File "C:\Users\83871\Documents\ChatGPT\巨构\山体07\probe.py", line 39, in <module>
+    try:exec(compile(task,'cmd.py','exec'),globals())
+        ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "cmd.py", line 2, in <module>
+  File "<frozen runpy>", line 286, in run_path
+  File "<frozen runpy>", line 259, in _get_code_from_file
+  File "C:\Users\83871\Documents\ChatGPT\巨构\山体07\apply.py", line 63
+    credit=bpy.data.texts.new('S02 · 地形来源与适用镜头');credit.write(srckey+'
+                                                                     ^
+SyntaxError: unterminated string literal (detected at line 63)
+C:\Users\83871\Documents\ChatGPT\巨构\山体07\apply.py:25: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m=bpy.data.materials.new(matname);m.use_nodes=True;nt=m.node_tree;nt.nodes.clear();m['来源']=srckey
+built S02  /  艾格峰 · 北壁 2084732 2081805
+built S02  /  北侧前坡 187580 186714
+CHECK07 {1: ['S01 | 拍摄机位', ['Snow range  /  42 km', 'Northern abutment']], 180: ['S01 | 拍摄机位', ['Snow range  /  42 km', 'Northern abutment']], 181: ['S02 | 拍摄机位', ['S02  /  艾格峰 · 北壁', 'S02  /  北侧前坡']], 193: ['S02 | 拍摄机位', ['S02  /  艾格峰 · 北壁', 'S02  /  北侧前坡']], 228: ['S02 | 拍摄机位', ['S02  /  艾格峰 · 北壁', 'S02  /  北侧前坡']], 240: ['S02 | 拍摄机位', ['S02  /  艾格峰 · 北壁', 'S02  /  北侧前坡']], 241: ['S02B | 舱内参考 · 停渲', ['Snow range  /  42 km', 'Northern abutment']], 1723: ['V5L | 01 座舱', ['Snow range  /  42 km', 'Northern abutment']], 210: ['S02 | 拍摄机位', ['S02  /  艾格峰 · 北壁', 'S02  /  北侧前坡']]}
+信息: 已保存副本为 "雪线巨拱_联合07_02北壁.blend"
+SAVED07
+DONE task
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

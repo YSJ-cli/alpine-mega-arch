@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="data:,">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>雪线巨拱 · 第 11 镜塔后暮光</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--gold:#f3d3a4;--faint:#9ea8b3;--line:#323940}
+body{margin:0;background:#0e1013;color:#f2f3f5;font:14px/1.45 system-ui,"Microsoft YaHei",sans-serif}
+button,select{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+main{width:min(1280px,94vw,max(690px,calc((100dvh - 244px)*16/9)));margin:0 auto;padding:18px 0 16px}
+header,.tools,.brand,.selector,footer,.title{display:flex;align-items:center}
+header,footer{justify-content:space-between;gap:12px}
+header{margin:0 0 14px;flex-wrap:wrap}
+.brand{gap:12px}
+.title{gap:8px;color:var(--faint);font-size:12px;letter-spacing:1px}
+.title i{border-left:1px solid #515961;height:10px}
+h1{font-size:21px;letter-spacing:.07em;margin:1px 0 0;font-weight:600}
+.mark{color:var(--gold)}
+.tools,.selector{gap:8px}
+.tools button,.selector{background:#1a1e23;border:1px solid var(--line);border-radius:6px;min-height:36px;padding:0 12px}
+.tools button{display:flex;align-items:center;justify-content:center;gap:7px}
+.tools button[aria-pressed=true]{border-color:#c9ac83;color:var(--gold);background:#2a241e}
+.selector{color:var(--faint);padding:0 6px 0 10px;gap:4px;font-size:13px}
+select{border:0;background:#1a1e23;color:#f3f5f7;height:32px;font-weight:600}
+.screen{position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;background:#07080a;--pos:50%;user-select:none;isolation:isolate}
+.layer{position:absolute;inset:0;overflow:hidden}
+.layer img{position:absolute;width:100%;height:100%;display:block}
+.detail .layer img{width:200%;height:200%;left:-40.625%;top:-56.667%}
+#refLayer{clip-path:inset(0 calc(100% - var(--pos)) 0 0)}
+.screen:not(.split) .compareOnly{display:none}
+#rail{position:absolute;top:0;bottom:0;left:var(--pos);width:1px;background:#f5f5f5;box-shadow:0 0 3px #000;pointer-events:none}
+#rail svg{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%)}
+#wipe{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0;touch-action:pan-y}
+.screen:has(input:focus-visible){outline:2px solid var(--gold);outline-offset:2px}
+.flag{position:absolute;top:12px;background:#0b0d10d9;color:white;padding:4px 10px;border-radius:4px;font-size:13px;font-variant-numeric:tabular-nums}
+#leftTag{left:12px}#rightTag{right:12px}
+#strip{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:15px}
+.take{position:relative;display:block;padding:0;border:0;background:transparent;min-width:0;text-align:left}
+.take img{width:100%;aspect-ratio:2.96;object-fit:cover;object-position:50% 65%;display:block}
+.take::after{content:"";position:absolute;inset:0 0 30px;border:2px solid transparent}
+.take[aria-pressed=true]::after{border-color:var(--gold)}
+.take span{height:30px;display:flex;align-items:center;gap:8px;font-size:16px;font-weight:600;font-variant-numeric:tabular-nums}
+.take small{font-size:12px;color:var(--faint);font-weight:400}
+.take[aria-pressed=true] span,.take[aria-pressed=true] small{color:var(--gold)}
+.take[aria-pressed=true] span::before{content:"";background:currentColor;width:6px;height:6px;border-radius:50%}
+footer{border-top:1px solid var(--line);padding-top:11px;margin-top:9px;color:var(--faint);font-size:12px;flex-wrap:wrap}
+footer span{display:flex;align-items:center;gap:8px}
+kbd{background:#1c2025;border:1px solid #333941;border-radius:4px;padding:0 5px;color:#e8e9ea}
+#readout{font-variant-numeric:tabular-nums}
+@media(hover:hover){.tools button:hover,.take:hover::after{border-color:#d6c1a5}}
+@media(max-width:720px){
+ main{width:100%;padding:16px 0 10px}
+ header,footer,#strip{margin-left:12px;margin-right:12px}
+ .tools{width:100%;display:grid;grid-template-columns:auto auto auto;gap:6px}
+ .selector,.tools button{font-size:13px;padding:0 5px;gap:4px;min-height:39px;justify-content:center}
+ #strip{gap:7px;margin-top:12px}
+ .take img{aspect-ratio:1.25}
+ .take span{justify-content:center;font-size:15px;gap:5px}
+ .take small,.keyboard{display:none}
+ footer{font-size:12px;gap:6px}
+ .flag{top:6px;font-size:11px;padding:3px 6px}
+ #leftTag{left:6px}#rightTag{right:6px}
+}
+@media(max-width:375px){.tools svg{display:none}}
+</style>
+</head>
+<body>
+<main>
+<header>
+ <div class="brand">
+  <svg class="mark" width="41" height="41" viewBox="0 0 42 42" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 34h38M5 29h32M9 29l7-22h10l7 22M14 29l5-17h4l5 17"/><path d="M2 25A8 8 0 0 1 12 15" stroke-linecap="round"/></svg>
+  <div><div class="title">雪线巨拱 <i></i> 第 11 镜 <i></i> 第 1486 帧</div><h1>塔后暮光</h1></div>
+ </div>
+ <div class="tools">
+  <button id="detail" type="button" aria-pressed="false"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="8" cy="8" r="5.8"/><path d="M12 12l6 6M5 8h6M8 5v6"/></svg>塔边局部</button>
+  <button id="compare" type="button" aria-pressed="false"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M10 0v20M7 3H2v14h5M13 3h5v14h-5"/></svg>滑动对比</button>
+  <label class="selector">左侧参考<select id="ref" aria-label="左侧参考倍率"></select></label>
+ </div>
+</header>
+<div id="screen" class="screen">
+ <div class="layer"><img id="active" src="1280-4/T09-1486-5x.png" alt="塔后暮光 5 倍"></div>
+ <div class="layer compareOnly" id="refLayer"><img id="reference" src="1280-4/T09-1486-1x.png" alt="原始暮光"></div>
+ <span class="flag compareOnly" id="leftTag"></span><span class="flag compareOnly" id="rightTag"></span>
+ <div id="rail" class="compareOnly"><svg width="34" height="34" viewBox="0 0 34 34" fill="none" stroke="white" stroke-width="1.5" aria-hidden="true"><circle cx="17" cy="17" r="15" fill="#11151ace"/><path d="M14 12l-5 5 5 5m6-10 5 5-5 5"/></svg></div>
+ <input class="compareOnly" id="wipe" type="range" min="0" max="100" step=".1" value="50" aria-label="左右对比的分界位置">
+</div>
+<nav id="strip" aria-label="塔后暮光倍率"></nav>
+<footer><span id="readout" aria-live="polite"></span><span id="hint" class="keyboard"><kbd>←</kbd><kbd>→</kbd> 切换倍率</span><span>T09　1280 × 720　曝光 +0.08</span></footer>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+const gains=[1,3,5,8,10],src=k=>'1280-4/T09-1486-'+k+'x.png';
+let gain=5,compare=false,detail=false;
+for(const k of gains){
+ const button=document.createElement('button');
+ button.className='take';button.type='button';button.dataset.gain=k;
+ const thumb=new Image();thumb.alt='';thumb.src=src(k);
+ const text=document.createElement('span');text.textContent=k+'×';
+ if(k===1){const small=document.createElement('small');small.textContent='原强度';text.append(small)}
+ button.append(thumb,text);
+ button.addEventListener('click',()=>choose(k));$('strip').append(button);
+ $('ref').add(new Option(k+'×',String(k)));
+}
+function choose(k){
+ if(compare && +$('ref').value===k && k!==gain)$('ref').value=String(gain);
+ gain=k;render();
+}
+function render(){
+ const ref=+$('ref').value;
+ $('screen').classList.toggle('detail',detail);
+ $('screen').classList.toggle('split',compare);
+ $('detail').setAttribute('aria-pressed',detail);
+ $('compare').setAttribute('aria-pressed',compare);
+ for(const b of $('strip').children)b.setAttribute('aria-pressed',+b.dataset.gain===gain);
+ $('active').src=src(gain);$('reference').src=src(ref);
+ $('active').alt='塔后暮光 '+gain+' 倍';$('reference').alt='参考暮光 '+ref+' 倍';
+ $('leftTag').textContent='左　'+ref+'×';$('rightTag').textContent='右　'+gain+'×';
+ $('readout').textContent=compare?'左 '+ref+'×　/　右 '+gain+'×　·　拖动分界线':gain+'×　太阳直射强度 '+(.936*gain).toFixed(3);
+}
+$('detail').onclick=()=>{detail=!detail;render()};
+$('compare').onclick=()=>{
+ compare=!compare;
+ if(compare && +$('ref').value===gain)$('ref').value=gain===1?'5':'1';
+ render();
+};
+$('ref').onchange=()=>{
+ const previous=Number($('reference').getAttribute('src').match(/-(\d+)x\.png$/)[1]);
+ if(+$('ref').value===gain)gain=previous;
+ compare=true;render()
+};
+$('wipe').oninput=()=>{$('screen').style.setProperty('--pos',$('wipe').value+'%')};
+document.addEventListener('keydown',e=>{
+ if(e.altKey||e.ctrlKey||e.metaKey||e.target.matches('input,select'))return;
+ if(e.key==='ArrowLeft'||e.key==='ArrowRight'){
+  e.preventDefault();choose(gains[(gains.indexOf(gain)+(e.key==='ArrowLeft'?-1:1)+gains.length)%gains.length]);
+  if(e.target.matches('.take'))$('strip').children[gains.indexOf(gain)].focus();
+ }
+});
+render();
+</script>
+</body>
+</html>

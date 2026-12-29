@@ -1,0 +1,4 @@
+2026-12-29 05:38:53   Queue 28908
+2026-12-29 05:38:53   LOCKED Blender=[], RAM=48527 MiB, commit available=76816 MiB, GPU free=6072 MiB busy=9%
+2026-12-29 05:38:53   START 10312 BelowNormal threads=4 过程记录\1006-20261229-053853.log
+2026-12-29 05:39:18   STOPPED by request. Queue and Blender terminated. No retries or rendered output.

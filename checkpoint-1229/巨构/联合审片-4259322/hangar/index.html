@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0a1016">
+<title>雪线巨拱 · 交互机库</title>
+<link rel="icon" href="viewer/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="viewer/hangar.css">
+<script defer src="assets.js"></script>
+<script defer src="viewer/stage.js"></script>
+<script defer src="viewer/gallery.js"></script>
+</head>
+<body>
+<svg class="icons" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="cube" viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7zM3 7l9 5 9-5M12 12v10M7.5 4.5l9 5"/></symbol>
+  <symbol id="frame" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><circle cx="8" cy="10" r="1.5"/><path d="m3 18 5-4 3 2 5-6 6 7"/></symbol>
+  <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+  <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+  <symbol id="book" viewBox="0 0 24 24"><path d="M4 19V5a2 2 0 0 1 2-2h13v14H6a2 2 0 0 0 0 4h13M9 7h6M9 11h4"/></symbol>
+  <symbol id="reset" viewBox="0 0 24 24"><path d="M4 11a8 8 0 1 1 1.8 6.2M4 5v6h6"/></symbol>
+  <symbol id="spin" viewBox="0 0 24 24"><path d="M15 7c4 .6 7 2.5 7 5 0 3-4.5 5-10 5S2 15 2 12c0-2 2-3.5 5-4.5M6 4l3 3-2 4M12 10v4"/></symbol>
+  <symbol id="light" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2.4 2.4m11.2 11.2L20 20M20 4l-2.4 2.4M6.4 17.6 4 20"/></symbol>
+  <symbol id="iconWire" viewBox="0 0 24 24"><path d="m12 2 10 8-4 10H6L2 10zM2 10h20L12 2 6 20l16-10m-20 0 16 10-6-18"/></symbol>
+  <symbol id="expand" viewBox="0 0 24 24"><path d="M3 9V3h6M3 15v6h6M15 3h6v6m0 6v6h-6"/></symbol>
+  <symbol id="right" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+  <symbol id="mouse" viewBox="0 0 24 24"><rect x="5.5" y="2" width="13" height="20" rx="6.5"/><path d="M12 6v4"/></symbol>
+  <symbol id="search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6.6"/><path d="m15 15 6 6"/></symbol>
+  <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" d="m7 4 12 8-12 8z"/></symbol>
+</svg>
+<header>
+ <div class="identity">
+  <svg class="mark" aria-hidden="true" viewBox="0 0 64 40"><path fill="currentColor" d="M1 36 24 5h10L12 36zm16 0L39 5h5l19 31H52L40 16 27 36zM34 36l6-9 6 9z"/></svg>
+  <div><div class="brand">雪线巨拱</div><div class="brand-en">SNOWLINE ARCH</div></div>
+ </div>
+ <div class="switch" aria-label="浏览模式">
+  <button id="mode3"><svg><use href="#cube"/></svg>立体展台</button>
+  <button id="mode2"><svg><use href="#frame"/></svg>影像审片</button>
+ </div>
+ <div class="utilities">
+  <button id="find" aria-label="搜索资产" title="搜索资产（/）"><svg><use href="#search"/></svg></button>
+  
+  
+ </div>
+</header>
+<main>
+ <section class="theater" aria-label="资产展示">
+  <div id="world" hidden></div>
+  <div id="still" hidden>
+   <img id="photo" alt="">
+   <video id="motion" controls playsinline muted loop preload="metadata" hidden></video>
+   <div id="empty" hidden>画面待更新</div>
+  </div>
+  <div class="veil"></div>
+  <div class="info">
+   <div class="kicker"><i></i><span id="code"></span></div>
+   <h1></h1><h2></h2>
+   <div class="variants" hidden></div>
+   <p id="summary"></p>
+  </div>
+  <div class="links"></div>
+  <div class="tools">
+   <div class="only3">
+    <button id="auto" aria-label="自动环绕" aria-pressed="false"><svg><use href="#spin"/></svg></button>
+    <button id="night" aria-label="切换夜灯" aria-pressed="false"><svg><use href="#light"/></svg></button>
+    <button id="wire" aria-label="线框模式" aria-pressed="false"><svg><use href="#iconWire"/></svg></button>
+    <button id="home" aria-label="恢复全景"><svg><use href="#reset"/></svg></button>
+   </div>
+   <button id="expandView" aria-label="沉浸查看" aria-pressed="false"><svg><use href="#expand"/></svg></button>
+  </div>
+  <div class="gesture only3"><svg><use href="#mouse"/></svg><span class="desktop">拖动旋转　·　滚轮缩放</span><span class="touch">单指旋转　·　双指缩放</span><span id="hint"></span></div>
+  <div id="focusPanel" hidden><button id="return"><svg class="back"><use href="#right"/></svg>全景</button><span></span><button id="detailLink">看特写<svg><use href="#out"/></svg></button></div>
+  <div id="busy" role="status" hidden>载入模型</div>
+  <div id="notice" role="status" hidden></div>
+ </section>
+ <div class="review" hidden>
+  <div class="bar">
+   <button id="prev" aria-label="上一张"><svg class="back"><use href="#right"/></svg></button>
+   <output></output><button id="next" aria-label="下一张"><svg><use href="#right"/></svg></button>
+   <strong aria-live="polite"></strong>
+   <a id="full" target="_blank" rel="noopener">原图<svg><use href="#out"/></svg></a>
+  </div>
+  <div class="grid" aria-label="预览列表"></div>
+ </div>
+</main>
+<footer>
+ <div class="rail">
+  <div class="railLabel"><span>资产目录</span><span id="total"></span></div>
+  <div class="rule"></div>
+  <div class="railKeys"><kbd>←</kbd><kbd>→</kbd><span id="keys">切换资产</span></div>
+  <button class="pageArrow" id="back" aria-label="上一组"><svg class="back"><use href="#right"/></svg></button>
+  <button class="pageArrow" id="forward" aria-label="下一组"><svg><use href="#right"/></svg></button>
+ </div>
+ <nav aria-label="资产组"></nav>
+</footer>
+<dialog id="searchBox">
+ <form method="dialog"><svg><use href="#search"/></svg><input type="search" placeholder="搜索资产、型号或机位" aria-label="搜索资产、型号或机位" autocomplete="off"><button value="close" aria-label="关闭"><svg><use href="#close"/></svg></button></form>
+ <div class="results"></div>
+</dialog>
+<noscript>请启用 JavaScript 以查看模型和影像。</noscript>
+</body></html>

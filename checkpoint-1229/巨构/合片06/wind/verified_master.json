@@ -1,0 +1,209 @@
+{
+  "axis": [
+    0.25881904510252074,
+    -0.9659258262890683,
+    0
+  ],
+  "yaw_deg": -75.0,
+  "bridge_angle_deg": 75.0,
+  "volumes": [
+    {
+      "name": "Crosswind / Flue",
+      "inlet_xy": [
+        -127.27922092648986,
+        -73.53909351591608
+      ],
+      "initial_deg": -42.08093549532654,
+      "yaw_deg": -73.50000033777654,
+      "inlet_error_m": 6.063548235364981e-07
+    },
+    {
+      "name": "Crosswind / Flue.001",
+      "inlet_xy": [
+        -73.53910848566944,
+        -127.27920847421859
+      ],
+      "initial_deg": -42.08093549532654,
+      "yaw_deg": -76.49999700616456,
+      "inlet_error_m": 4.482330910980439e-06
+    },
+    {
+      "name": "Crosswind / SnowBanner",
+      "inlet_xy": [
+        906.9999977248091,
+        3011.0000873230574
+      ],
+      "initial_deg": -42.08093549532654,
+      "yaw_deg": -74.50000150396895,
+      "inlet_error_m": 8.735269228776134e-05
+    },
+    {
+      "name": "Crosswind / SnowBanner.001",
+      "inlet_xy": [
+        1028.0000208936888,
+        3008.000096563086
+      ],
+      "initial_deg": -42.08093549532654,
+      "yaw_deg": -75.50000267016134,
+      "inlet_error_m": 0.0001490492409007069
+    },
+    {
+      "name": "Crosswind / SnowBanner.002",
+      "inlet_xy": [
+        1117.0000203165662,
+        -176.99999406131644
+      ],
+      "initial_deg": -42.08093549532654,
+      "yaw_deg": -74.99999867197056,
+      "inlet_error_m": 2.1166738617212433e-05
+    },
+    {
+      "name": "Crosswind / SnowBanner.003",
+      "inlet_xy": [
+        -723.9999977977167,
+        -19.00000114916776
+      ],
+      "initial_deg": -42.08093549532654,
+      "yaw_deg": -73.99999750577815,
+      "inlet_error_m": 2.4840769686718135e-06
+    },
+    {
+      "name": "Crosswind / SnowBanner.004",
+      "inlet_xy": [
+        -617.0000114401591,
+        11.999999916274252
+      ],
+      "initial_deg": -42.08093549532654,
+      "yaw_deg": -74.99999867197056,
+      "inlet_error_m": 4.9595067780625095e-05
+    },
+    {
+      "name": "Crosswind / SnowBanner.005",
+      "inlet_xy": [
+        -422.9999977977167,
+        24.999999804506558
+      ],
+      "initial_deg": -42.08093549532654,
+      "yaw_deg": -75.99999983816295,
+      "inlet_error_m": 2.2109431325615194e-06
+    },
+    {
+      "name": "Crosswind / SnowBanner.006",
+      "inlet_xy": [
+        -2.999998023885853,
+        -568.0000109653301
+      ],
+      "initial_deg": -42.08093549532654,
+      "yaw_deg": -74.50000150396895,
+      "inlet_error_m": 1.1141969860575892e-05
+    },
+    {
+      "name": "Crosswind / SnowBanner.007",
+      "inlet_xy": [
+        109.0000041452351,
+        -37.00000073358778
+      ],
+      "initial_deg": -42.08093549532654,
+      "yaw_deg": -75.50000267016134,
+      "inlet_error_m": 5.164901707181373e-06
+    },
+    {
+      "name": "Crosswind / SnowBanner.008",
+      "inlet_xy": [
+        -3.9999961482077353,
+        81.99999902578159
+      ],
+      "initial_deg": -42.08093549532654,
+      "yaw_deg": -73.50000033777654,
+      "inlet_error_m": 9.7492438040029e-07
+    },
+    {
+      "name": "Crosswind / SnowBanner.009",
+      "inlet_xy": [
+        -63.99999145806352,
+        41.000000950225456
+      ],
+      "initial_deg": -42.08093549532654,
+      "yaw_deg": -76.49999700616456,
+      "inlet_error_m": 3.006315279512054e-06
+    },
+    {
+      "name": "Crosswind / SnowBanner.010",
+      "inlet_xy": [
+        -10.999996177437477,
+        55.999999832548504
+      ],
+      "initial_deg": -42.08093549532654,
+      "yaw_deg": -74.99999867197056,
+      "inlet_error_m": 3.8262284618310305e-06
+    },
+    {
+      "name": "Crosswind / SnowBanner.011",
+      "inlet_xy": [
+        -405.999999962905,
+        -604.9999857154294
+      ],
+      "initial_deg": -42.08093549532654,
+      "yaw_deg": -74.99999867197056,
+      "inlet_error_m": 1.428461879014249e-05
+    },
+    {
+      "name": "Crosswind / SnowBanner.012",
+      "inlet_xy": [
+        -1240.000026052192,
+        -665.9999708869109
+      ],
+      "initial_deg": -42.08093549532654,
+      "yaw_deg": -74.99999867197056,
+      "inlet_error_m": 3.906774454877367e-05
+    }
+  ],
+  "static_mist": [
+    "R18 / B07 lip contact mist",
+    "R18 / Tower base mist"
+  ],
+  "changed": [
+    "Crosswind / Flue",
+    "Crosswind / Flue.001",
+    "Crosswind / SnowBanner",
+    "Crosswind / SnowBanner.001",
+    "Crosswind / SnowBanner.002",
+    "Crosswind / SnowBanner.003",
+    "Crosswind / SnowBanner.004",
+    "Crosswind / SnowBanner.005",
+    "Crosswind / SnowBanner.006",
+    "Crosswind / SnowBanner.007",
+    "Crosswind / SnowBanner.008",
+    "Crosswind / SnowBanner.009",
+    "Crosswind / SnowBanner.010",
+    "Crosswind / SnowBanner.011",
+    "Crosswind / SnowBanner.012",
+    "R18 / B07 lip contact mist",
+    "R18 / Tower base mist"
+  ],
+  "skipped": [],
+  "air_collection_present": false,
+  "air_count": 0,
+  "air_reference": "wind/air21.json",
+  "air_action": "separate air21.py only",
+  "snow_objects_changed": 0,
+  "checks": {
+    "blender": "5.3.1",
+    "scene_objects": 13694,
+    "unchanged_object_transforms": 13679,
+    "unchanged_camera_light_data": 339,
+    "frames": [
+      1,
+      752,
+      2082,
+      0.0
+    ],
+    "timeline_markers": 13,
+    "second_apply_changes": 0,
+    "material_deltas": [
+      "MX / R18 B07 Contact Mist",
+      "MX / R18 Tower Base Mist"
+    ],
+    "max_inlet_error_m": 0.0001490492409007069
+  }
+}

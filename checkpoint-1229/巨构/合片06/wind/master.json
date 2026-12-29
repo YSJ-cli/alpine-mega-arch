@@ -1,0 +1,7125 @@
+{
+ "version": "5.3.1",
+ "file": "D:\\巨构查阅\\制作交接-5857916\\outputs\\雪线巨拱_四项实装\\合并实装.blend",
+ "scene": "雪线巨拱 | ONE",
+ "objects": 13694,
+ "scenes": [
+  "雪线巨拱 | ONE"
+ ],
+ "frames": [
+  1,
+  752,
+  2082
+ ],
+ "collections": [
+  [
+   "00 | 分镜相机 · 12",
+   11,
+   false,
+   false
+  ],
+  [
+   "01   /   Bow · widened parallel arches",
+   57,
+   false,
+   false
+  ],
+  [
+   "01   /   Pressure cell and sill rails",
+   331,
+   false,
+   false
+  ],
+  [
+   "01   履带吊车   /   SALVAGE-04",
+   60,
+   false,
+   false
+  ],
+  [
+   "01  /  S01B   •   COCKPIT",
+   1,
+   false,
+   false
+  ],
+  [
+   "01  •  Chines and blended centrebody",
+   12,
+   false,
+   false
+  ],
+  [
+   "01  守望  /  SURV-08",
+   66,
+   false,
+   false
+  ],
+  [
+   "01 / Gaiters • trousers • crampon boots",
+   107,
+   false,
+   false
+  ],
+  [
+   "01 | V5 加长备选 · 1633–2082",
+   6,
+   false,
+   false
+  ],
+  [
+   "02    /    West carriageway  |  R4 surface",
+   12,
+   false,
+   false
+  ],
+  [
+   "02   /   Continuous pier · compression",
+   11,
+   false,
+   false
+  ],
+  [
+   "02   /   Instrument panel • six LCDs",
+   464,
+   false,
+   false
+  ],
+  [
+   "02   /   Tapered blade columns",
+   223,
+   false,
+   false
+  ],
+  [
+   "02   极地探测车   /   EXPLORER-07",
+   55,
+   false,
+   false
+  ],
+  [
+   "02  /  F-22 • airframe and canopy",
+   56,
+   false,
+   false
+  ],
+  [
+   "02  •  Caret lips and inlet trunks",
+   42,
+   false,
+   false
+  ],
+  [
+   "02  开路  /  SALVAGE-03",
+   69,
+   false,
+   false
+  ],
+  [
+   "02 / Shell • articulation • gloves",
+   119,
+   false,
+   false
+  ],
+  [
+   "03   /   Coaming • combiner optics",
+   80,
+   false,
+   false
+  ],
+  [
+   "03  •  Diamond wings and flaperons",
+   180,
+   false,
+   false
+  ],
+  [
+   "03  极昼  /  ARCTIC-08",
+   64,
+   false,
+   false
+  ],
+  [
+   "03 / Expedition pack • webbing",
+   123,
+   false,
+   false
+  ],
+  [
+   "04   /   Port • twin throttles",
+   147,
+   false,
+   false
+  ],
+  [
+   "04   /   Twin pin suspension",
+   60,
+   false,
+   false
+  ],
+  [
+   "04  •  Stabilators and pivot housings",
+   30,
+   false,
+   false
+  ],
+  [
+   "04  重载  /  TANKER-09",
+   65,
+   false,
+   false
+  ],
+  [
+   "04 / Climbing gear • radio",
+   55,
+   false,
+   false
+  ],
+  [
+   "05    /    Convoy   ·   animated",
+   0,
+   false,
+   false
+  ],
+  [
+   "05   /   Cantilever 0",
+   17,
+   false,
+   false
+  ],
+  [
+   "05   /   Cantilever 1",
+   17,
+   false,
+   false
+  ],
+  [
+   "05   /   Cantilever 2",
+   17,
+   false,
+   false
+  ],
+  [
+   "05   /   Cantilever 3",
+   17,
+   false,
+   false
+  ],
+  [
+   "05   /   Starboard • side stick",
+   139,
+   false,
+   false
+  ],
+  [
+   "05  •  Canted fins and rudders",
+   84,
+   false,
+   false
+  ],
+  [
+   "05 / Hood • storm flap • goggles",
+   26,
+   false,
+   false
+  ],
+  [
+   "06   /   Ejection seat and restraints",
+   180,
+   false,
+   false
+  ],
+  [
+   "06   /   Massif · granite & névé",
+   4,
+   false,
+   false
+  ],
+  [
+   "06  •  Exhaust transitions and booms",
+   171,
+   false,
+   false
+  ],
+  [
+   "06 / Scarf • B03 • wind animation",
+   7,
+   false,
+   false
+  ],
+  [
+   "07   /   Aurora · cloud sea",
+   1,
+   false,
+   false
+  ],
+  [
+   "07   /   Rear deck and service loops",
+   52,
+   false,
+   false
+  ],
+  [
+   "07  •  Recessed cockpit and gold bubble",
+   112,
+   false,
+   false
+  ],
+  [
+   "07 / Hood • two lengths of windblown fur",
+   3,
+   false,
+   false
+  ],
+  [
+   "08    /    S01 crosswind    •    24–46 m per second",
+   18,
+   true,
+   false
+  ],
+  [
+   "08   /   Display graphics • optional",
+   7,
+   false,
+   false
+  ],
+  [
+   "08   /   Summit survey · refuge",
+   80,
+   false,
+   false
+  ],
+  [
+   "08  •  Dorsal service hatches",
+   145,
+   false,
+   false
+  ],
+  [
+   "09    /    Contact    •    ice and road spray",
+   2,
+   false,
+   false
+  ],
+  [
+   "09   /   Instrument housings • panel fasteners",
+   264,
+   false,
+   false
+  ],
+  [
+   "09   /   Snow tractors",
+   2,
+   true,
+   true
+  ],
+  [
+   "09  •  Ventral doors and blade seals",
+   215,
+   false,
+   false
+  ],
+  [
+   "10   /   Coaming • hand sewn guards",
+   178,
+   false,
+   false
+  ],
+  [
+   "10   /   Watch",
+   3,
+   false,
+   false
+  ],
+  [
+   "10  /  机鼻双灯与翼尖灯座",
+   55,
+   false,
+   false
+  ],
+  [
+   "10  •  Ventral keel and engine access",
+   119,
+   false,
+   false
+  ],
+  [
+   "100 / Frost caps · windward upper edges",
+   42,
+   false,
+   false
+  ],
+  [
+   "11   /   Courier flight",
+   253,
+   false,
+   false
+  ],
+  [
+   "11   /   Upper rails • mechanical details",
+   181,
+   false,
+   false
+  ],
+  [
+   "11  /  探照灯  ·  双束",
+   18,
+   false,
+   false
+  ],
+  [
+   "11.1   /   Transfer table and viaducts",
+   4,
+   false,
+   false
+  ],
+  [
+   "11.2   /   Four-way freight routes",
+   5,
+   false,
+   false
+  ],
+  [
+   "12    /    T237 traffic",
+   0,
+   false,
+   false
+  ],
+  [
+   "12   /   Photography",
+   6,
+   false,
+   false
+  ],
+  [
+   "12   /   Seat • webbing and stitching",
+   344,
+   false,
+   false
+  ],
+  [
+   "12  /  示廓灯  ·  左红右绿尾白",
+   6,
+   false,
+   false
+  ],
+  [
+   "13   /   Daylight",
+   1,
+   false,
+   false
+  ],
+  [
+   "13  /  近灯薄雾  ·  体积散射",
+   2,
+   false,
+   false
+  ],
+  [
+   "13  /  飞行员 · 右手与侧杆",
+   193,
+   false,
+   false
+  ],
+  [
+   "14   /   Atlas",
+   139,
+   false,
+   false
+  ],
+  [
+   "14   /   Pika",
+   93,
+   false,
+   false
+  ],
+  [
+   "14   /   Tern",
+   24,
+   false,
+   false
+  ],
+  [
+   "17   /   Cumulus · cloud convection",
+   0,
+   false,
+   false
+  ],
+  [
+   "18   /   Practical illumination",
+   8,
+   false,
+   false
+  ],
+  [
+   "24  /  Orographic transport",
+   13,
+   false,
+   false
+  ],
+  [
+   "24  /  Orographic transport.001",
+   5,
+   false,
+   false
+  ],
+  [
+   "25  /  Streaked cornices",
+   1,
+   false,
+   false
+  ],
+  [
+   "26  /  Advected snow",
+   60,
+   false,
+   false
+  ],
+  [
+   "27  /  Glacier spur",
+   2,
+   false,
+   false
+  ],
+  [
+   "28  /  Signal lanterns",
+   64,
+   false,
+   false
+  ],
+  [
+   "29  /  Terminal quay",
+   10,
+   false,
+   false
+  ],
+  [
+   "30  /  Trussed double deck · 0",
+   127,
+   false,
+   false
+  ],
+  [
+   "30  /  Trussed double deck · 1",
+   128,
+   false,
+   false
+  ],
+  [
+   "30  /  Trussed double deck · 2",
+   127,
+   false,
+   false
+  ],
+  [
+   "30  /  Trussed double deck · 3",
+   128,
+   false,
+   false
+  ],
+  [
+   "31  /  Widened transfer table · four arms",
+   84,
+   false,
+   false
+  ],
+  [
+   "32  /  Octagon · outer service ledge",
+   38,
+   false,
+   false
+  ],
+  [
+   "33  /  Axial bearing housings",
+   63,
+   false,
+   false
+  ],
+  [
+   "34  /  Access to the inspection race",
+   46,
+   false,
+   false
+  ],
+  [
+   "35  /  Compression straps and lifelines",
+   11,
+   false,
+   false
+  ],
+  [
+   "36  /  Ice deposition",
+   6,
+   false,
+   false
+  ],
+  [
+   "38  /  East bore · rail alignment",
+   84,
+   false,
+   false
+  ],
+  [
+   "38  /  West bore · rail alignment",
+   84,
+   false,
+   false
+  ],
+  [
+   "39  /  East portal · hood & intake",
+   50,
+   false,
+   false
+  ],
+  [
+   "39  /  West portal · hood & intake",
+   55,
+   false,
+   false
+  ],
+  [
+   "40  /  East • buried crown",
+   1,
+   false,
+   false
+  ],
+  [
+   "40  /  West • buried crown",
+   1,
+   false,
+   false
+  ],
+  [
+   "41  /  Cornices · terminal shoulders",
+   32,
+   false,
+   false
+  ],
+  [
+   "42  /  Avalanche rock and snow lips",
+   8,
+   false,
+   false
+  ],
+  [
+   "43  /  South arm · twin approach fingers",
+   34,
+   false,
+   false
+  ],
+  [
+   "44  /  Rift · four layers of mountain air",
+   4,
+   false,
+   false
+  ],
+  [
+   "45  /  Scoured crags · leeward cornices",
+   3,
+   false,
+   false
+  ],
+  [
+   "46  /  Berth recess · 0 -1",
+   23,
+   false,
+   false
+  ],
+  [
+   "46  /  Berth recess · 1 -1",
+   23,
+   false,
+   false
+  ],
+  [
+   "46  /  Berth recess · 1 1",
+   23,
+   false,
+   false
+  ],
+  [
+   "46  /  Berth recess · 2 -1",
+   23,
+   false,
+   false
+  ],
+  [
+   "46  /  Berth recess · 2 1",
+   23,
+   false,
+   false
+  ],
+  [
+   "46  /  Berth recess · 3 -1",
+   18,
+   false,
+   false
+  ],
+  [
+   "46  /  Berth recess · 3 1",
+   23,
+   false,
+   false
+  ],
+  [
+   "51 / Shift change · surface traffic",
+   66,
+   true,
+   true
+  ],
+  [
+   "52 / Flight handling · dispatch gantries",
+   53,
+   false,
+   false
+  ],
+  [
+   "53 / Tower · traction lifts and cable galleries",
+   65,
+   false,
+   false
+  ],
+  [
+   "54 / Aircraft · departures and arrivals",
+   164,
+   false,
+   false
+  ],
+  [
+   "55 / Wind · slope lift, rotor and spindrift",
+   23,
+   false,
+   false
+  ],
+  [
+   "56  /  West · transverse saddles",
+   34,
+   false,
+   false
+  ],
+  [
+   "57  /  Stormlight · blowing snow and cloud breaks",
+   8,
+   false,
+   false
+  ],
+  [
+   "58  /  South · approach lights and wash",
+   27,
+   false,
+   false
+  ],
+  [
+   "59  /  Atlas · cargo hold",
+   7,
+   false,
+   false
+  ],
+  [
+   "60 / South · steelwork at the gate",
+   155,
+   false,
+   false
+  ],
+  [
+   "61 / South · dock shutter and service gantry",
+   125,
+   false,
+   false
+  ],
+  [
+   "62 / Slip 07 · knuckle boom, hoist and twist locks",
+   108,
+   false,
+   false
+  ],
+  [
+   "63 / Hauler · cab, winter chassis and cargo",
+   95,
+   false,
+   false
+  ],
+  [
+   "64 / Atlas AX 218 · nacelles, gear and pressure shell",
+   442,
+   false,
+   false
+  ],
+  [
+   "65 / South · floor guides, drainage and maintenance lighting",
+   149,
+   false,
+   false
+  ],
+  [
+   "66 / Transit · six cameras",
+   6,
+   false,
+   false
+  ],
+  [
+   "67 / Transit · windward spindrift",
+   2,
+   false,
+   false
+  ],
+  [
+   "90 / T237 · concrete infill and steel rails",
+   34,
+   false,
+   false
+  ],
+  [
+   "91 / Tower · casting joints and inspection shoes",
+   10,
+   false,
+   false
+  ],
+  [
+   "92 / Arch · external joint fishplates",
+   5,
+   false,
+   false
+  ],
+  [
+   "93 / Viaduct · concrete diaphragms and sliding bearings",
+   12,
+   false,
+   false
+  ],
+  [
+   "94 / Tower · compression contact interface",
+   197,
+   false,
+   false
+  ],
+  [
+   "95 / Asset refinement · aircraft and service vehicles",
+   119,
+   false,
+   false
+  ],
+  [
+   "96 / Atmospheric particles · snow",
+   4,
+   false,
+   false
+  ],
+  [
+   "96 / Atmospheric particles · wind grit",
+   2,
+   false,
+   false
+  ],
+  [
+   "97 / Asset standardization · LOD1",
+   6,
+   false,
+   false
+  ],
+  [
+   "98 / Bake high-low · Atlas",
+   2,
+   false,
+   false
+  ],
+  [
+   "99 / Cable contact detail · clamps and rime",
+   520,
+   false,
+   false
+  ],
+  [
+   "Atlas_Clay_B | 01  Pressure cell and crown",
+   0,
+   false,
+   false
+  ],
+  [
+   "Atlas_Clay_B | 01  Pressure cell and crown.001",
+   221,
+   false,
+   false
+  ],
+  [
+   "Atlas_Clay_B | 02  Pressure glazing",
+   0,
+   false,
+   false
+  ],
+  [
+   "Atlas_Clay_B | 02  Pressure glazing.001",
+   50,
+   false,
+   false
+  ],
+  [
+   "Atlas_Clay_B | 03  Flank intakes",
+   0,
+   false,
+   false
+  ],
+  [
+   "Atlas_Clay_B | 03  Flank intakes.001",
+   20,
+   false,
+   false
+  ],
+  [
+   "Atlas_Clay_B | 04  Shoulders and tip fences",
+   0,
+   false,
+   false
+  ],
+  [
+   "Atlas_Clay_B | 04  Shoulders and tip fences.001",
+   58,
+   false,
+   false
+  ],
+  [
+   "Atlas_Clay_B | 05  Canted empennage",
+   0,
+   false,
+   false
+  ],
+  [
+   "Atlas_Clay_B | 05  Canted empennage.001",
+   54,
+   false,
+   false
+  ],
+  [
+   "Atlas_Clay_B | 06  Aft ramp and nozzles",
+   0,
+   false,
+   false
+  ],
+  [
+   "Atlas_Clay_B | 06  Aft ramp and nozzles.001",
+   26,
+   false,
+   false
+  ],
+  [
+   "Atlas_Clay_B | 07  Port nacelle",
+   1,
+   false,
+   false
+  ],
+  [
+   "Atlas_Clay_B | 07  Port nacelle.001",
+   150,
+   false,
+   false
+  ],
+  [
+   "Atlas_Clay_B | 08  Starboard nacelle",
+   1,
+   false,
+   false
+  ],
+  [
+   "Atlas_Clay_B | 08  Starboard nacelle.001",
+   150,
+   false,
+   false
+  ],
+  [
+   "Atlas_Clay_B | 09  Polar undercarriage",
+   0,
+   false,
+   false
+  ],
+  [
+   "Atlas_Clay_B | 09  Polar undercarriage.001",
+   76,
+   false,
+   false
+  ],
+  [
+   "AV  /  新增 · 包边与主索支承",
+   0,
+   false,
+   false
+  ],
+  [
+   "AV  A  纵肋折边与搭接",
+   12,
+   false,
+   false
+  ],
+  [
+   "AV  B  销座与锁固",
+   12,
+   false,
+   false
+  ],
+  [
+   "AV  C  鞍座护板与雪缘",
+   8,
+   false,
+   false
+  ],
+  [
+   "AX218 / 初版机身",
+   809,
+   true,
+   true
+  ],
+  [
+   "BR B  护栏与雪脊",
+   6,
+   false,
+   false
+  ],
+  [
+   "D / 仪表罩 · 防眩面与收边",
+   3,
+   false,
+   false
+  ],
+  [
+   "F22 / Edit prototype here",
+   0,
+   true,
+   true
+  ],
+  [
+   "F22 / Flight controls",
+   4,
+   false,
+   false
+  ],
+  [
+   "F22 / Raptor PBR",
+   1,
+   false,
+   false
+  ],
+  [
+   "F22_Afterburner_FX",
+   28,
+   false,
+   false
+  ],
+  [
+   "F22_Nav_Emissive",
+   7,
+   false,
+   false
+  ],
+  [
+   "F22_Vortex_FX",
+   6,
+   false,
+   false
+  ],
+  [
+   "MX / 01  •  Chines and blended centrebody",
+   1,
+   false,
+   false
+  ],
+  [
+   "MX / 02  •  Caret lips and inlet trunks",
+   40,
+   false,
+   false
+  ],
+  [
+   "MX / 03  •  Diamond wings and flaperons",
+   168,
+   false,
+   false
+  ],
+  [
+   "MX / 04  •  Stabilators and pivot housings",
+   30,
+   false,
+   false
+  ],
+  [
+   "MX / 05  •  Canted fins and rudders",
+   80,
+   false,
+   false
+  ],
+  [
+   "MX / 06  •  Exhaust transitions and booms",
+   167,
+   false,
+   false
+  ],
+  [
+   "MX / 07  •  Recessed cockpit and gold bubble",
+   55,
+   false,
+   false
+  ],
+  [
+   "MX / 08  •  Dorsal service hatches",
+   138,
+   false,
+   false
+  ],
+  [
+   "MX / 09  •  Ventral doors and blade seals",
+   215,
+   false,
+   false
+  ],
+  [
+   "MX / 10  •  Ventral keel and engine access",
+   111,
+   false,
+   false
+  ],
+  [
+   "R18 / Aircraft Turbulence",
+   17,
+   false,
+   false
+  ],
+  [
+   "R18 / Atmosphere",
+   7,
+   false,
+   false
+  ],
+  [
+   "R20 / Blizzard Atmosphere",
+   1,
+   false,
+   false
+  ],
+  [
+   "R20 / Blizzard Pelting",
+   12,
+   false,
+   false
+  ],
+  [
+   "R21 / Hero Explorer",
+   9,
+   false,
+   false
+  ],
+  [
+   "R21 / OTS Foreground Ridge",
+   2,
+   false,
+   false
+  ],
+  [
+   "R21 / Storyboard Cameras",
+   3,
+   false,
+   false
+  ],
+  [
+   "R21 / Storyboard Pelting",
+   6,
+   false,
+   false
+  ],
+  [
+   "R21.2 / Atlas Variant B",
+   1,
+   false,
+   false
+  ],
+  [
+   "R21.2 / Atlas Variant B.001",
+   7,
+   false,
+   false
+  ],
+  [
+   "R22 / Kestrel Upgrade",
+   120,
+   false,
+   false
+  ],
+  [
+   "R22 / Pelting S04",
+   2,
+   false,
+   false
+  ],
+  [
+   "R22 / S04 Deck Dressing",
+   45,
+   false,
+   false
+  ],
+  [
+   "R22.3 / RedBox Edge Rail",
+   12,
+   false,
+   false
+  ],
+  [
+   "R4  /  oncoming tankers",
+   0,
+   false,
+   false
+  ],
+  [
+   "R4  /  Unit 313  /  service kit",
+   0,
+   false,
+   false
+  ],
+  [
+   "S01 / 原人物",
+   344,
+   true,
+   true
+  ],
+  [
+   "S01_EXPLORER_STORM_V06",
+   1,
+   false,
+   false
+  ],
+  [
+   "S02 | clearance only · original surfaces",
+   79,
+   false,
+   false
+  ],
+  [
+   "S02B | cockpit and flight only",
+   5,
+   false,
+   false
+  ],
+  [
+   "S04 · Outlying ridges",
+   4,
+   false,
+   false
+  ],
+  [
+   "S04 · Suspended ice",
+   4,
+   false,
+   false
+  ],
+  [
+   "SL 047 / 04  重载",
+   65,
+   false,
+   false
+  ],
+  [
+   "SL 128 / 03  极昼",
+   52,
+   false,
+   false
+  ],
+  [
+   "SL 192 / 02  开路",
+   57,
+   false,
+   false
+  ],
+  [
+   "SL 208 / 03  极昼",
+   52,
+   false,
+   false
+  ],
+  [
+   "SL 241 / 03  极昼",
+   64,
+   false,
+   false
+  ],
+  [
+   "SL 286 / 04  重载",
+   65,
+   false,
+   false
+  ],
+  [
+   "SL 313 / 02  开路",
+   69,
+   false,
+   false
+  ],
+  [
+   "SL 357 / 04  重载",
+   53,
+   false,
+   false
+  ],
+  [
+   "SL 401 / 04  重载",
+   53,
+   false,
+   false
+  ],
+  [
+   "SL 402 / 01  守望",
+   54,
+   false,
+   false
+  ],
+  [
+   "SL 403 / 02  开路",
+   57,
+   false,
+   false
+  ],
+  [
+   "SL 404 / 03  极昼",
+   52,
+   false,
+   false
+  ],
+  [
+   "SL 456 / 03  极昼",
+   52,
+   false,
+   false
+  ],
+  [
+   "SL 510 / 04  重载",
+   53,
+   false,
+   false
+  ],
+  [
+   "SL 511 / 01  守望",
+   54,
+   false,
+   false
+  ],
+  [
+   "SL 512 / 02  开路",
+   57,
+   false,
+   false
+  ],
+  [
+   "SL 513 / 03  极昼",
+   52,
+   false,
+   false
+  ],
+  [
+   "SL 516 / 04  重载",
+   65,
+   false,
+   false
+  ],
+  [
+   "SL 610 / 04  重载",
+   53,
+   false,
+   false
+  ],
+  [
+   "SL 611 / 01  守望",
+   54,
+   false,
+   false
+  ],
+  [
+   "SL 612 / 02  开路",
+   57,
+   false,
+   false
+  ],
+  [
+   "SL 613 / 03  极昼",
+   52,
+   false,
+   false
+  ],
+  [
+   "SL 620 / 01  守望",
+   54,
+   false,
+   false
+  ],
+  [
+   "SL 632 / 01  守望",
+   66,
+   false,
+   false
+  ],
+  [
+   "SL 705 / 01  守望",
+   54,
+   false,
+   false
+  ],
+  [
+   "SL 751 / 04  重载",
+   53,
+   false,
+   false
+  ],
+  [
+   "SL 752 / 01  守望",
+   54,
+   false,
+   false
+  ],
+  [
+   "SL 804 / 03  极昼",
+   52,
+   false,
+   false
+  ],
+  [
+   "SL 810 / 02  开路",
+   57,
+   false,
+   false
+  ],
+  [
+   "SL 811 / 03  极昼",
+   52,
+   false,
+   false
+  ],
+  [
+   "SL 812 / 04  重载",
+   53,
+   false,
+   false
+  ],
+  [
+   "SL 830 / 01  守望",
+   54,
+   false,
+   false
+  ],
+  [
+   "SL 831 / 02  开路",
+   57,
+   false,
+   false
+  ],
+  [
+   "SL 832 / 03  极昼",
+   52,
+   false,
+   false
+  ],
+  [
+   "SL 961 / 02  开路",
+   57,
+   false,
+   false
+  ],
+  [
+   "SL01  /  已替换原件 · 禁用",
+   0,
+   true,
+   true
+  ],
+  [
+   "SL01  /  雪线实装",
+   0,
+   false,
+   false
+  ],
+  [
+   "SL01 / 桥梁细化",
+   20,
+   false,
+   false
+  ],
+  [
+   "SL01 / 雪线车队",
+   0,
+   false,
+   false
+  ],
+  [
+   "T237  /  401",
+   5,
+   false,
+   false
+  ],
+  [
+   "T237  /  402",
+   5,
+   false,
+   false
+  ],
+  [
+   "T237  /  403",
+   5,
+   false,
+   false
+  ],
+  [
+   "T237  /  404",
+   5,
+   false,
+   false
+  ],
+  [
+   "T237  /  510",
+   5,
+   false,
+   false
+  ],
+  [
+   "T237  /  511",
+   5,
+   false,
+   false
+  ],
+  [
+   "T237  /  512",
+   5,
+   false,
+   false
+  ],
+  [
+   "T237  /  513",
+   5,
+   false,
+   false
+  ],
+  [
+   "T237  /  610",
+   5,
+   false,
+   false
+  ],
+  [
+   "T237  /  611",
+   5,
+   false,
+   false
+  ],
+  [
+   "T237  /  612",
+   5,
+   false,
+   false
+  ],
+  [
+   "T237  /  613",
+   5,
+   false,
+   false
+  ],
+  [
+   "T237  /  751",
+   5,
+   false,
+   false
+  ],
+  [
+   "T237  /  752",
+   5,
+   false,
+   false
+  ],
+  [
+   "T237  /  810",
+   5,
+   false,
+   false
+  ],
+  [
+   "T237  /  811",
+   5,
+   false,
+   false
+  ],
+  [
+   "T237  /  812",
+   5,
+   false,
+   false
+  ],
+  [
+   "T237  /  830",
+   5,
+   false,
+   false
+  ],
+  [
+   "T237  /  831",
+   5,
+   false,
+   false
+  ],
+  [
+   "T237  /  832",
+   5,
+   false,
+   false
+  ],
+  [
+   "TW  /  十字口 · 四向洞壁",
+   0,
+   false,
+   false
+  ],
+  [
+   "TW  A  /  原位替换 · 内外壁与结构",
+   67,
+   false,
+   false
+  ],
+  [
+   "TW  B  /  新增 · 四向构造",
+   0,
+   false,
+   false
+  ],
+  [
+   "TW  B1  /  东口",
+   19,
+   false,
+   false
+  ],
+  [
+   "TW  B2  /  北口",
+   19,
+   false,
+   false
+  ],
+  [
+   "TW  B3  /  西口",
+   19,
+   false,
+   false
+  ],
+  [
+   "TW  B4  /  南口",
+   19,
+   false,
+   false
+  ],
+  [
+   "Unit 047  /  pressure tank",
+   5,
+   false,
+   false
+  ],
+  [
+   "Unit 128  /  cargo",
+   5,
+   false,
+   false
+  ],
+  [
+   "Unit 192  /  pressure tank",
+   5,
+   false,
+   false
+  ],
+  [
+   "Unit 208  /  cargo",
+   5,
+   false,
+   false
+  ],
+  [
+   "Unit 241  /  pressure tank",
+   5,
+   false,
+   false
+  ],
+  [
+   "Unit 286  /  cargo",
+   5,
+   false,
+   false
+  ],
+  [
+   "Unit 313  /  cargo",
+   7,
+   false,
+   false
+  ],
+  [
+   "Unit 357  /  pressure tank",
+   5,
+   false,
+   false
+  ],
+  [
+   "Unit 456  /  cargo",
+   5,
+   false,
+   false
+  ],
+  [
+   "Unit 516  /  pressure tank",
+   5,
+   false,
+   false
+  ],
+  [
+   "Unit 620  /  cargo",
+   5,
+   false,
+   false
+  ],
+  [
+   "Unit 632  /  cargo",
+   5,
+   false,
+   false
+  ],
+  [
+   "Unit 705  /  pressure tank",
+   5,
+   false,
+   false
+  ],
+  [
+   "Unit 804  /  cargo",
+   5,
+   false,
+   false
+  ],
+  [
+   "Unit 961  /  pressure tank",
+   5,
+   false,
+   false
+  ],
+  [
+   "V5L | 原机共享集合",
+   0,
+   false,
+   false
+  ],
+  [
+   "十字口 / 旧壁",
+   67,
+   true,
+   true
+  ],
+  [
+   "原车 047",
+   56,
+   true,
+   true
+  ],
+  [
+   "原车 128",
+   66,
+   true,
+   true
+  ],
+  [
+   "原车 192",
+   56,
+   true,
+   true
+  ],
+  [
+   "原车 208",
+   66,
+   true,
+   true
+  ],
+  [
+   "原车 241",
+   56,
+   true,
+   true
+  ],
+  [
+   "原车 286",
+   66,
+   true,
+   true
+  ],
+  [
+   "原车 313",
+   96,
+   true,
+   true
+  ],
+  [
+   "原车 357",
+   56,
+   true,
+   true
+  ],
+  [
+   "原车 401",
+   54,
+   true,
+   true
+  ],
+  [
+   "原车 402",
+   64,
+   true,
+   true
+  ],
+  [
+   "原车 403",
+   54,
+   true,
+   true
+  ],
+  [
+   "原车 404",
+   64,
+   true,
+   true
+  ],
+  [
+   "原车 456",
+   64,
+   true,
+   true
+  ],
+  [
+   "原车 510",
+   64,
+   true,
+   true
+  ],
+  [
+   "原车 511",
+   54,
+   true,
+   true
+  ],
+  [
+   "原车 512",
+   64,
+   true,
+   true
+  ],
+  [
+   "原车 513",
+   54,
+   true,
+   true
+  ],
+  [
+   "原车 516",
+   57,
+   true,
+   true
+  ],
+  [
+   "原车 610",
+   54,
+   true,
+   true
+  ],
+  [
+   "原车 611",
+   64,
+   true,
+   true
+  ],
+  [
+   "原车 612",
+   54,
+   true,
+   true
+  ],
+  [
+   "原车 613",
+   64,
+   true,
+   true
+  ],
+  [
+   "原车 620",
+   66,
+   true,
+   true
+  ],
+  [
+   "原车 632",
+   66,
+   true,
+   true
+  ],
+  [
+   "原车 705",
+   57,
+   true,
+   true
+  ],
+  [
+   "原车 751",
+   54,
+   true,
+   true
+  ],
+  [
+   "原车 752",
+   64,
+   true,
+   true
+  ],
+  [
+   "原车 804",
+   66,
+   true,
+   true
+  ],
+  [
+   "原车 810",
+   54,
+   true,
+   true
+  ],
+  [
+   "原车 811",
+   64,
+   true,
+   true
+  ],
+  [
+   "原车 812",
+   54,
+   true,
+   true
+  ],
+  [
+   "原车 830",
+   54,
+   true,
+   true
+  ],
+  [
+   "原车 831",
+   64,
+   true,
+   true
+  ],
+  [
+   "原车 832",
+   54,
+   true,
+   true
+  ],
+  [
+   "原车 961",
+   56,
+   true,
+   true
+  ],
+  [
+   "旧雪地车 / Crawler 0",
+   33,
+   true,
+   true
+  ],
+  [
+   "旧雪地车 / Crawler 1",
+   33,
+   true,
+   true
+  ]
+ ],
+ "air": [
+  [
+   "Wind / snow exposure S01",
+   "MESH",
+   [
+    "Scene Collection"
+   ],
+   true,
+   true,
+   [
+    "Wind / frost scatter 0.001",
+    "Wind / frost scatter 1.001",
+    "Wind / frost scatter 2.001",
+    "Wind / frost scatter 3.001",
+    "Wind / frost scatter 4.001",
+    "Wind / frost scatter 5.001",
+    "Wind / frost scatter 6.001",
+    "Wind / frost scatter 7.001",
+    "Wind / frost scatter 8.001"
+   ],
+   [],
+   null
+  ],
+  [
+   "Wind / snow exposure S02",
+   "MESH",
+   [
+    "Scene Collection"
+   ],
+   true,
+   true,
+   [
+    "Wind / frost scatter 0.002",
+    "Wind / frost scatter 1.002",
+    "Wind / frost scatter 2.002",
+    "Wind / frost scatter 3.002",
+    "Wind / frost scatter 4.002",
+    "Wind / frost scatter 5.002",
+    "Wind / frost scatter 6.002",
+    "Wind / frost scatter 7.002",
+    "Wind / frost scatter 8.002"
+   ],
+   [],
+   null
+  ],
+  [
+   "PV / Spindrift / S03",
+   "MESH",
+   [
+    "Scene Collection"
+   ],
+   true,
+   true,
+   [
+    "PV / Spindrift / S03"
+   ],
+   [],
+   null
+  ],
+  [
+   "PV / Spindrift / S04",
+   "MESH",
+   [
+    "Scene Collection"
+   ],
+   true,
+   true,
+   [
+    "PV / Spindrift / S04"
+   ],
+   [],
+   null
+  ],
+  [
+   "Wind / snow exposure S05",
+   "MESH",
+   [
+    "Scene Collection"
+   ],
+   true,
+   true,
+   [
+    "Wind / frost scatter 0.003",
+    "Wind / frost scatter 1.003",
+    "Wind / frost scatter 2.003",
+    "Wind / frost scatter 3.003",
+    "Wind / frost scatter 4.003",
+    "Wind / frost scatter 5.003",
+    "Wind / frost scatter 6.003",
+    "Wind / frost scatter 7.003",
+    "Wind / frost scatter 8.003"
+   ],
+   [],
+   null
+  ],
+  [
+   "Wind / snow exposure S06",
+   "MESH",
+   [
+    "Scene Collection"
+   ],
+   true,
+   true,
+   [
+    "Wind / frost scatter 0.004",
+    "Wind / frost scatter 1.004",
+    "Wind / frost scatter 2.004",
+    "Wind / frost scatter 3.004",
+    "Wind / frost scatter 4.004",
+    "Wind / frost scatter 5.004",
+    "Wind / frost scatter 6.004",
+    "Wind / frost scatter 7.004",
+    "Wind / frost scatter 8.004"
+   ],
+   [],
+   null
+  ],
+  [
+   "Wind / snow exposure T05",
+   "MESH",
+   [
+    "Scene Collection"
+   ],
+   true,
+   true,
+   [
+    "Wind / frost scatter 0.005",
+    "Wind / frost scatter 1.005",
+    "Wind / frost scatter 2.005",
+    "Wind / frost scatter 3.005",
+    "Wind / frost scatter 4.005",
+    "Wind / frost scatter 5.005",
+    "Wind / frost scatter 6.005",
+    "Wind / frost scatter 7.005",
+    "Wind / frost scatter 8.005"
+   ],
+   [],
+   null
+  ],
+  [
+   "Wind / snow exposure T06",
+   "MESH",
+   [
+    "Scene Collection"
+   ],
+   true,
+   true,
+   [
+    "Wind / frost scatter 0.006",
+    "Wind / frost scatter 1.006",
+    "Wind / frost scatter 2.006",
+    "Wind / frost scatter 3.006",
+    "Wind / frost scatter 4.006",
+    "Wind / frost scatter 5.006",
+    "Wind / frost scatter 6.006",
+    "Wind / frost scatter 7.006",
+    "Wind / frost scatter 8.006"
+   ],
+   [],
+   null
+  ],
+  [
+   "Wind / snow exposure T08",
+   "MESH",
+   [
+    "Scene Collection"
+   ],
+   true,
+   true,
+   [
+    "Wind / frost scatter 0.007",
+    "Wind / frost scatter 1.007",
+    "Wind / frost scatter 2.007",
+    "Wind / frost scatter 3.007",
+    "Wind / frost scatter 4.007",
+    "Wind / frost scatter 5.007",
+    "Wind / frost scatter 6.007",
+    "Wind / frost scatter 7.007",
+    "Wind / frost scatter 8.007"
+   ],
+   [],
+   null
+  ],
+  [
+   "Wind / snow exposure T09",
+   "MESH",
+   [
+    "Scene Collection"
+   ],
+   true,
+   true,
+   [
+    "Wind / frost scatter 0.008",
+    "Wind / frost scatter 1.008",
+    "Wind / frost scatter 2.008",
+    "Wind / frost scatter 3.008",
+    "Wind / frost scatter 4.008",
+    "Wind / frost scatter 5.008",
+    "Wind / frost scatter 6.008",
+    "Wind / frost scatter 7.008",
+    "Wind / frost scatter 8.008"
+   ],
+   [],
+   null
+  ],
+  [
+   "Wind / snow exposure T12",
+   "MESH",
+   [
+    "Scene Collection"
+   ],
+   true,
+   true,
+   [
+    "Wind / frost scatter 0.009",
+    "Wind / frost scatter 1.009",
+    "Wind / frost scatter 2.009",
+    "Wind / frost scatter 3.009",
+    "Wind / frost scatter 4.009",
+    "Wind / frost scatter 5.009",
+    "Wind / frost scatter 6.009",
+    "Wind / frost scatter 7.009",
+    "Wind / frost scatter 8.009"
+   ],
+   [],
+   null
+  ],
+  [
+   "Traverse / wind cornice",
+   "MESH",
+   [
+    "06   /   Massif · granite & névé"
+   ],
+   false,
+   false,
+   [
+    "rock"
+   ],
+   [],
+   null
+  ],
+  [
+   "Crystalline wake",
+   "CURVE",
+   [
+    "11   /   Courier flight"
+   ],
+   true,
+   false,
+   [
+    "trail0"
+   ],
+   [],
+   null
+  ],
+  [
+   "Crystalline wake.001",
+   "CURVE",
+   [
+    "11   /   Courier flight"
+   ],
+   true,
+   false,
+   [
+    "trail1"
+   ],
+   [],
+   null
+  ],
+  [
+   "Crystalline wake.002",
+   "CURVE",
+   [
+    "11   /   Courier flight"
+   ],
+   true,
+   false,
+   [
+    "trail2"
+   ],
+   [],
+   null
+  ],
+  [
+   "Crystalline wake.003",
+   "CURVE",
+   [
+    "11   /   Courier flight"
+   ],
+   true,
+   false,
+   [
+    "trail3"
+   ],
+   [],
+   null
+  ],
+  [
+   "Crystalline wake.004",
+   "CURVE",
+   [
+    "11   /   Courier flight"
+   ],
+   true,
+   false,
+   [
+    "trail4"
+   ],
+   [],
+   null
+  ],
+  [
+   "Crystalline wake.005",
+   "CURVE",
+   [
+    "11   /   Courier flight"
+   ],
+   true,
+   false,
+   [
+    "trail5"
+   ],
+   [],
+   null
+  ],
+  [
+   "Crystalline wake.006",
+   "CURVE",
+   [
+    "11   /   Courier flight"
+   ],
+   true,
+   false,
+   [
+    "trail6"
+   ],
+   [],
+   null
+  ],
+  [
+   "Crystalline wake.007",
+   "CURVE",
+   [
+    "11   /   Courier flight"
+   ],
+   true,
+   false,
+   [
+    "trail0"
+   ],
+   [],
+   null
+  ],
+  [
+   "Crystalline wake.008",
+   "CURVE",
+   [
+    "11   /   Courier flight"
+   ],
+   true,
+   false,
+   [
+    "trail1"
+   ],
+   [],
+   null
+  ],
+  [
+   "Crystalline wake.009",
+   "CURVE",
+   [
+    "11   /   Courier flight"
+   ],
+   true,
+   false,
+   [
+    "trail2"
+   ],
+   [],
+   null
+  ],
+  [
+   "Crystalline wake.010",
+   "CURVE",
+   [
+    "11   /   Courier flight"
+   ],
+   true,
+   false,
+   [
+    "trail3"
+   ],
+   [],
+   null
+  ],
+  [
+   "Crystalline wake.011",
+   "CURVE",
+   [
+    "11   /   Courier flight"
+   ],
+   true,
+   false,
+   [
+    "trail4"
+   ],
+   [],
+   null
+  ],
+  [
+   "Crystalline wake.012",
+   "CURVE",
+   [
+    "11   /   Courier flight"
+   ],
+   true,
+   false,
+   [
+    "trail5"
+   ],
+   [],
+   null
+  ],
+  [
+   "Crystalline wake.013",
+   "CURVE",
+   [
+    "11   /   Courier flight"
+   ],
+   true,
+   false,
+   [
+    "trail6"
+   ],
+   [],
+   null
+  ],
+  [
+   "Drift caps",
+   "MESH",
+   [
+    "25  /  Streaked cornices"
+   ],
+   false,
+   false,
+   [
+    "frost"
+   ],
+   [],
+   null
+  ],
+  [
+   "Snow rotor · clearjet",
+   "VOLUME",
+   [
+    "24  /  Orographic transport"
+   ],
+   false,
+   false,
+   [
+    "Blowing snow / clearjet"
+   ],
+   [],
+   null
+  ],
+  [
+   "Snow rotor · summit",
+   "VOLUME",
+   [
+    "24  /  Orographic transport"
+   ],
+   false,
+   false,
+   [
+    "Blowing snow / summit"
+   ],
+   [],
+   null
+  ],
+  [
+   "Snow rotor · summit.001",
+   "VOLUME",
+   [
+    "24  /  Orographic transport"
+   ],
+   false,
+   false,
+   [
+    "Blowing snow / summit"
+   ],
+   [],
+   null
+  ],
+  [
+   "Snow rotor · summit.002",
+   "VOLUME",
+   [
+    "24  /  Orographic transport"
+   ],
+   false,
+   false,
+   [
+    "Blowing snow / summit"
+   ],
+   [],
+   null
+  ],
+  [
+   "Snow rotor · summit.003",
+   "VOLUME",
+   [
+    "24  /  Orographic transport"
+   ],
+   false,
+   false,
+   [
+    "Blowing snow / summit"
+   ],
+   [],
+   null
+  ],
+  [
+   "Snow rotor · summit.004",
+   "VOLUME",
+   [
+    "24  /  Orographic transport"
+   ],
+   false,
+   false,
+   [
+    "Blowing snow / summit"
+   ],
+   [],
+   null
+  ],
+  [
+   "Snow rotor · summit.005",
+   "VOLUME",
+   [
+    "24  /  Orographic transport"
+   ],
+   false,
+   false,
+   [
+    "Blowing snow / summit"
+   ],
+   [],
+   null
+  ],
+  [
+   "Snow rotor · summit.006",
+   "VOLUME",
+   [
+    "24  /  Orographic transport"
+   ],
+   false,
+   false,
+   [
+    "Blowing snow / summit"
+   ],
+   [],
+   null
+  ],
+  [
+   "Snow rotor · summit.007",
+   "VOLUME",
+   [
+    "24  /  Orographic transport"
+   ],
+   false,
+   false,
+   [
+    "Blowing snow / summit"
+   ],
+   [],
+   null
+  ],
+  [
+   "Snow rotor · summit.008",
+   "VOLUME",
+   [
+    "24  /  Orographic transport"
+   ],
+   false,
+   false,
+   [
+    "Blowing snow / summit"
+   ],
+   [],
+   null
+  ],
+  [
+   "Snow rotor · cornice",
+   "VOLUME",
+   [
+    "24  /  Orographic transport"
+   ],
+   false,
+   false,
+   [
+    "Blowing snow / cornice"
+   ],
+   [],
+   null
+  ],
+  [
+   "Snow rotor · ashdust",
+   "VOLUME",
+   [
+    "24  /  Orographic transport"
+   ],
+   false,
+   false,
+   [
+    "Blowing snow / ashdust"
+   ],
+   [],
+   null
+  ],
+  [
+   "Snow rotor · plumes",
+   "VOLUME",
+   [
+    "24  /  Orographic transport"
+   ],
+   false,
+   false,
+   [
+    "Blowing snow / plumes"
+   ],
+   [],
+   null
+  ],
+  [
+   "Crosswind 00",
+   "EMPTY",
+   [
+    "26  /  Advected snow"
+   ],
+   false,
+   false,
+   [],
+   [],
+   null
+  ],
+  [
+   "Crosswind 01",
+   "EMPTY",
+   [
+    "26  /  Advected snow"
+   ],
+   false,
+   false,
+   [],
+   [],
+   null
+  ],
+  [
+   "Crosswind 02",
+   "EMPTY",
+   [
+    "26  /  Advected snow"
+   ],
+   false,
+   false,
+   [],
+   [],
+   null
+  ],
+  [
+   "Crosswind 03",
+   "EMPTY",
+   [
+    "26  /  Advected snow"
+   ],
+   false,
+   false,
+   [],
+   [],
+   null
+  ],
+  [
+   "Crosswind 04",
+   "EMPTY",
+   [
+    "26  /  Advected snow"
+   ],
+   false,
+   false,
+   [],
+   [],
+   null
+  ],
+  [
+   "Crosswind 05",
+   "EMPTY",
+   [
+    "26  /  Advected snow"
+   ],
+   false,
+   false,
+   [],
+   [],
+   null
+  ],
+  [
+   "Crosswind 06",
+   "EMPTY",
+   [
+    "26  /  Advected snow"
+   ],
+   false,
+   false,
+   [],
+   [],
+   null
+  ],
+  [
+   "Crosswind 07",
+   "EMPTY",
+   [
+    "26  /  Advected snow"
+   ],
+   false,
+   false,
+   [],
+   [],
+   null
+  ],
+  [
+   "Crosswind 08",
+   "EMPTY",
+   [
+    "26  /  Advected snow"
+   ],
+   false,
+   false,
+   [],
+   [],
+   null
+  ],
+  [
+   "Crosswind 09",
+   "EMPTY",
+   [
+    "26  /  Advected snow"
+   ],
+   false,
+   false,
+   [],
+   [],
+   null
+  ],
+  [
+   "Crosswind 10",
+   "EMPTY",
+   [
+    "26  /  Advected snow"
+   ],
+   false,
+   false,
+   [],
+   [],
+   null
+  ],
+  [
+   "Crosswind 11",
+   "EMPTY",
+   [
+    "26  /  Advected snow"
+   ],
+   false,
+   false,
+   [],
+   [],
+   null
+  ],
+  [
+   "Crosswind 12",
+   "EMPTY",
+   [
+    "26  /  Advected snow"
+   ],
+   false,
+   false,
+   [],
+   [],
+   null
+  ],
+  [
+   "Crosswind 13",
+   "EMPTY",
+   [
+    "26  /  Advected snow"
+   ],
+   false,
+   false,
+   [],
+   [],
+   null
+  ],
+  [
+   "Crosswind 14",
+   "EMPTY",
+   [
+    "26  /  Advected snow"
+   ],
+   false,
+   false,
+   [],
+   [],
+   null
+  ],
+  [
+   "Crosswind 15",
+   "EMPTY",
+   [
+    "26  /  Advected snow"
+   ],
+   false,
+   false,
+   [],
+   [],
+   null
+  ],
+  [
+   "Crosswind 16",
+   "EMPTY",
+   [
+    "26  /  Advected snow"
+   ],
+   false,
+   false,
+   [],
+   [],
+   null
+  ],
+  [
+   "Crosswind 17",
+   "EMPTY",
+   [
+    "26  /  Advected snow"
+   ],
+   false,
+   false,
+   [],
+   [],
+   null
+  ],
+  [
+   "Crosswind 18",
+   "EMPTY",
+   [
+    "26  /  Advected snow"
+   ],
+   false,
+   false,
+   [],
+   [],
+   null
+  ],
+  [
+   "Crosswind 19",
+   "EMPTY",
+   [
+    "26  /  Advected snow"
+   ],
+   false,
+   false,
+   [],
+   [],
+   null
+  ],
+  [
+   "Crosswind 20",
+   "EMPTY",
+   [
+    "26  /  Advected snow"
+   ],
+   false,
+   false,
+   [],
+   [],
+   null
+  ],
+  [
+   "Crosswind 21",
+   "EMPTY",
+   [
+    "26  /  Advected snow"
+   ],
+   false,
+   false,
+   [],
+   [],
+   null
+  ],
+  [
+   "Crosswind 22",
+   "EMPTY",
+   [
+    "26  /  Advected snow"
+   ],
+   false,
+   false,
+   [],
+   [],
+   null
+  ],
+  [
+   "Crosswind 23",
+   "EMPTY",
+   [
+    "26  /  Advected snow"
+   ],
+   false,
+   false,
+   [],
+   [],
+   null
+  ],
+  [
+   "Crosswind 24",
+   "EMPTY",
+   [
+    "26  /  Advected snow"
+   ],
+   false,
+   false,
+   [],
+   [],
+   null
+  ],
+  [
+   "Crosswind 25",
+   "EMPTY",
+   [
+    "26  /  Advected snow"
+   ],
+   false,
+   false,
+   [],
+   [],
+   null
+  ],
+  [
+   "Crosswind 26",
+   "EMPTY",
+   [
+    "26  /  Advected snow"
+   ],
+   false,
+   false,
+   [],
+   [],
+   null
+  ],
+  [
+   "Crosswind 27",
+   "EMPTY",
+   [
+    "26  /  Advected snow"
+   ],
+   false,
+   false,
+   [],
+   [],
+   null
+  ],
+  [
+   "Crosswind 28",
+   "EMPTY",
+   [
+    "26  /  Advected snow"
+   ],
+   false,
+   false,
+   [],
+   [],
+   null
+  ],
+  [
+   "Crosswind 29",
+   "EMPTY",
+   [
+    "26  /  Advected snow"
+   ],
+   false,
+   false,
+   [],
+   [],
+   null
+  ],
+  [
+   "Wind-pressed snow over the sill",
+   "MESH",
+   [
+    "41  /  Cornices · terminal shoulders"
+   ],
+   false,
+   false,
+   [
+    "frost"
+   ],
+   [],
+   null
+  ],
+  [
+   "Snow rotor · summit.009",
+   "VOLUME",
+   [
+    "24  /  Orographic transport.001"
+   ],
+   false,
+   false,
+   [
+    "Blowing snow / summit.001"
+   ],
+   [],
+   null
+  ],
+  [
+   "Snow rotor · summit.010",
+   "VOLUME",
+   [
+    "24  /  Orographic transport.001"
+   ],
+   false,
+   false,
+   [
+    "Blowing snow / summit.001"
+   ],
+   [],
+   null
+  ],
+  [
+   "Snow rotor · summit.011",
+   "VOLUME",
+   [
+    "24  /  Orographic transport.001"
+   ],
+   false,
+   false,
+   [
+    "Blowing snow / summit.001"
+   ],
+   [],
+   null
+  ],
+  [
+   "Snow rotor · summit.012",
+   "VOLUME",
+   [
+    "24  /  Orographic transport.001"
+   ],
+   false,
+   false,
+   [
+    "Blowing snow / summit.001"
+   ],
+   [],
+   null
+  ],
+  [
+   "Snow rotor · summit.013",
+   "VOLUME",
+   [
+    "24  /  Orographic transport.001"
+   ],
+   false,
+   false,
+   [
+    "Blowing snow / summit.001"
+   ],
+   [],
+   null
+  ],
+  [
+   "Cloud field / Inversion",
+   "VOLUME",
+   [
+    "44  /  Rift · four layers of mountain air"
+   ],
+   false,
+   false,
+   [
+    "Droplets · Inversion"
+   ],
+   [],
+   null
+  ],
+  [
+   "Cloud field / Updraft",
+   "VOLUME",
+   [
+    "44  /  Rift · four layers of mountain air"
+   ],
+   false,
+   false,
+   [
+    "Droplets · Updraft"
+   ],
+   [],
+   null
+  ],
+  [
+   "Cloud field / Spindles",
+   "VOLUME",
+   [
+    "44  /  Rift · four layers of mountain air"
+   ],
+   false,
+   false,
+   [
+    "Droplets · Spindles"
+   ],
+   [],
+   null
+  ],
+  [
+   "Cloud field / Altocumulus",
+   "VOLUME",
+   [
+    "44  /  Rift · four layers of mountain air"
+   ],
+   false,
+   false,
+   [
+    "Droplets · Altocumulus"
+   ],
+   [],
+   null
+  ],
+  [
+   "Crosswind / Flue",
+   "VOLUME",
+   [
+    "55 / Wind · slope lift, rotor and spindrift"
+   ],
+   false,
+   false,
+   [
+    "Ice / Flue"
+   ],
+   [],
+   null
+  ],
+  [
+   "Crosswind / Flue.001",
+   "VOLUME",
+   [
+    "55 / Wind · slope lift, rotor and spindrift"
+   ],
+   false,
+   false,
+   [
+    "Ice / Flue"
+   ],
+   [],
+   null
+  ],
+  [
+   "Crosswind / SnowBanner",
+   "VOLUME",
+   [
+    "55 / Wind · slope lift, rotor and spindrift"
+   ],
+   false,
+   false,
+   [
+    "Ice / SnowBanner"
+   ],
+   [],
+   null
+  ],
+  [
+   "Crosswind / SnowBanner.001",
+   "VOLUME",
+   [
+    "55 / Wind · slope lift, rotor and spindrift"
+   ],
+   false,
+   false,
+   [
+    "Ice / SnowBanner"
+   ],
+   [],
+   null
+  ],
+  [
+   "Crosswind / SnowBanner.002",
+   "VOLUME",
+   [
+    "55 / Wind · slope lift, rotor and spindrift"
+   ],
+   false,
+   false,
+   [
+    "Ice / SnowBanner"
+   ],
+   [],
+   null
+  ],
+  [
+   "Crosswind / SnowBanner.003",
+   "VOLUME",
+   [
+    "55 / Wind · slope lift, rotor and spindrift"
+   ],
+   false,
+   false,
+   [
+    "Ice / SnowBanner"
+   ],
+   [],
+   null
+  ],
+  [
+   "Crosswind / SnowBanner.004",
+   "VOLUME",
+   [
+    "55 / Wind · slope lift, rotor and spindrift"
+   ],
+   false,
+   false,
+   [
+    "Ice / SnowBanner"
+   ],
+   [],
+   null
+  ],
+  [
+   "Crosswind / SnowBanner.005",
+   "VOLUME",
+   [
+    "55 / Wind · slope lift, rotor and spindrift"
+   ],
+   false,
+   false,
+   [
+    "Ice / SnowBanner"
+   ],
+   [],
+   null
+  ],
+  [
+   "Crosswind / SnowBanner.006",
+   "VOLUME",
+   [
+    "55 / Wind · slope lift, rotor and spindrift"
+   ],
+   false,
+   false,
+   [
+    "Ice / SnowBanner"
+   ],
+   [],
+   null
+  ],
+  [
+   "Crosswind / SnowBanner.007",
+   "VOLUME",
+   [
+    "55 / Wind · slope lift, rotor and spindrift"
+   ],
+   false,
+   false,
+   [
+    "Ice / SnowBanner"
+   ],
+   [],
+   null
+  ],
+  [
+   "Crosswind / SnowBanner.008",
+   "VOLUME",
+   [
+    "55 / Wind · slope lift, rotor and spindrift"
+   ],
+   false,
+   false,
+   [
+    "Ice / SnowBanner"
+   ],
+   [],
+   null
+  ],
+  [
+   "Crosswind / SnowBanner.009",
+   "VOLUME",
+   [
+    "55 / Wind · slope lift, rotor and spindrift"
+   ],
+   false,
+   false,
+   [
+    "Ice / SnowBanner"
+   ],
+   [],
+   null
+  ],
+  [
+   "Crosswind / SnowBanner.010",
+   "VOLUME",
+   [
+    "55 / Wind · slope lift, rotor and spindrift"
+   ],
+   false,
+   false,
+   [
+    "Ice / SnowBanner"
+   ],
+   [],
+   null
+  ],
+  [
+   "Crosswind / SnowBanner.011",
+   "VOLUME",
+   [
+    "55 / Wind · slope lift, rotor and spindrift"
+   ],
+   false,
+   false,
+   [
+    "Ice / SnowBanner"
+   ],
+   [],
+   null
+  ],
+  [
+   "Crosswind / SnowBanner.012",
+   "VOLUME",
+   [
+    "55 / Wind · slope lift, rotor and spindrift"
+   ],
+   false,
+   false,
+   [
+    "Ice / SnowBanner"
+   ],
+   [],
+   null
+  ],
+  [
+   "Crosswind / Entrained ice",
+   "VOLUME",
+   [
+    "55 / Wind · slope lift, rotor and spindrift"
+   ],
+   true,
+   true,
+   [
+    "Ice / Entrained ice"
+   ],
+   [],
+   null
+  ],
+  [
+   "Crosswind / Entrained ice.001",
+   "VOLUME",
+   [
+    "55 / Wind · slope lift, rotor and spindrift"
+   ],
+   true,
+   true,
+   [
+    "Ice / Entrained ice"
+   ],
+   [],
+   null
+  ],
+  [
+   "Crosswind / Entrained ice.002",
+   "VOLUME",
+   [
+    "55 / Wind · slope lift, rotor and spindrift"
+   ],
+   true,
+   true,
+   [
+    "Ice / Entrained ice"
+   ],
+   [],
+   null
+  ],
+  [
+   "Crosswind / Entrained ice.003",
+   "VOLUME",
+   [
+    "55 / Wind · slope lift, rotor and spindrift"
+   ],
+   true,
+   true,
+   [
+    "Ice / Entrained ice"
+   ],
+   [],
+   null
+  ],
+  [
+   "Crosswind / Entrained ice.004",
+   "VOLUME",
+   [
+    "55 / Wind · slope lift, rotor and spindrift"
+   ],
+   true,
+   true,
+   [
+    "Ice / Entrained ice"
+   ],
+   [],
+   null
+  ],
+  [
+   "Crosswind / Entrained ice.005",
+   "VOLUME",
+   [
+    "55 / Wind · slope lift, rotor and spindrift"
+   ],
+   true,
+   true,
+   [
+    "Ice / Entrained ice"
+   ],
+   [],
+   null
+  ],
+  [
+   "Crosswind / Entrained ice.006",
+   "VOLUME",
+   [
+    "55 / Wind · slope lift, rotor and spindrift"
+   ],
+   true,
+   true,
+   [
+    "Ice / Entrained ice"
+   ],
+   [],
+   null
+  ],
+  [
+   "Crosswind / Entrained ice.007",
+   "VOLUME",
+   [
+    "55 / Wind · slope lift, rotor and spindrift"
+   ],
+   true,
+   true,
+   [
+    "Ice / Entrained ice"
+   ],
+   [],
+   null
+  ],
+  [
+   "Stormlight / Foehn",
+   "VOLUME",
+   [
+    "57  /  Stormlight · blowing snow and cloud breaks"
+   ],
+   false,
+   false,
+   [
+    "R8 / Stormlight / Foehn"
+   ],
+   [],
+   null
+  ],
+  [
+   "Stormlight / Front",
+   "VOLUME",
+   [
+    "57  /  Stormlight · blowing snow and cloud breaks"
+   ],
+   false,
+   false,
+   [
+    "R8 / Stormlight / Front"
+   ],
+   [],
+   null
+  ],
+  [
+   "Stormlight / Cloudbreak",
+   "VOLUME",
+   [
+    "57  /  Stormlight · blowing snow and cloud breaks"
+   ],
+   false,
+   false,
+   [
+    "R8 / Stormlight / Cloudbreak"
+   ],
+   [],
+   null
+  ],
+  [
+   "Arrival / East ridge veil",
+   "VOLUME",
+   [
+    "57  /  Stormlight · blowing snow and cloud breaks"
+   ],
+   false,
+   false,
+   [
+    "Snow · East ridgeline"
+   ],
+   [],
+   null
+  ],
+  [
+   "Arrival / snow wash",
+   "VOLUME",
+   [
+    "58  /  South · approach lights and wash"
+   ],
+   false,
+   false,
+   [
+    "Ice / SnowBanner"
+   ],
+   [],
+   null
+  ],
+  [
+   "Arrival / snow wash.001",
+   "VOLUME",
+   [
+    "58  /  South · approach lights and wash"
+   ],
+   false,
+   false,
+   [
+    "Ice / SnowBanner"
+   ],
+   [],
+   null
+  ],
+  [
+   "Arrival / snow wash.002",
+   "VOLUME",
+   [
+    "58  /  South · approach lights and wash"
+   ],
+   false,
+   false,
+   [
+    "Ice / SnowBanner"
+   ],
+   [],
+   null
+  ],
+  [
+   "Arrival / downwash",
+   "VOLUME",
+   [
+    "58  /  South · approach lights and wash"
+   ],
+   false,
+   false,
+   [
+    "Ice / Entrained ice"
+   ],
+   [],
+   null
+  ],
+  [
+   "Arrival / downwash.001",
+   "VOLUME",
+   [
+    "58  /  South · approach lights and wash"
+   ],
+   false,
+   false,
+   [
+    "Ice / Entrained ice"
+   ],
+   [],
+   null
+  ],
+  [
+   "Wind-packed lip",
+   "MESH",
+   [
+    "60 / South · steelwork at the gate"
+   ],
+   false,
+   false,
+   [
+    "F440 / powder"
+   ],
+   [],
+   null
+  ],
+  [
+   "Wind-packed lip.001",
+   "MESH",
+   [
+    "60 / South · steelwork at the gate"
+   ],
+   false,
+   false,
+   [
+    "F440 / powder"
+   ],
+   [],
+   null
+  ],
+  [
+   "Wind-packed lip.002",
+   "MESH",
+   [
+    "60 / South · steelwork at the gate"
+   ],
+   false,
+   false,
+   [
+    "F440 / powder"
+   ],
+   [],
+   null
+  ],
+  [
+   "Wind-packed lip.003",
+   "MESH",
+   [
+    "60 / South · steelwork at the gate"
+   ],
+   false,
+   false,
+   [
+    "F440 / powder"
+   ],
+   [],
+   null
+  ],
+  [
+   "Wind-packed lip.004",
+   "MESH",
+   [
+    "60 / South · steelwork at the gate"
+   ],
+   false,
+   false,
+   [
+    "F440 / powder"
+   ],
+   [],
+   null
+  ],
+  [
+   "Wind-packed lip.005",
+   "MESH",
+   [
+    "60 / South · steelwork at the gate"
+   ],
+   false,
+   false,
+   [
+    "F440 / powder"
+   ],
+   [],
+   null
+  ],
+  [
+   "Wind-packed lip.006",
+   "MESH",
+   [
+    "60 / South · steelwork at the gate"
+   ],
+   false,
+   false,
+   [
+    "F440 / powder"
+   ],
+   [],
+   null
+  ],
+  [
+   "Wind-packed lip.007",
+   "MESH",
+   [
+    "60 / South · steelwork at the gate"
+   ],
+   false,
+   false,
+   [
+    "F440 / powder"
+   ],
+   [],
+   null
+  ],
+  [
+   "Wind-packed lip.008",
+   "MESH",
+   [
+    "60 / South · steelwork at the gate"
+   ],
+   false,
+   false,
+   [
+    "F440 / powder"
+   ],
+   [],
+   null
+  ],
+  [
+   "Wind-packed lip.009",
+   "MESH",
+   [
+    "60 / South · steelwork at the gate"
+   ],
+   false,
+   false,
+   [
+    "F440 / powder"
+   ],
+   [],
+   null
+  ],
+  [
+   "Wind-packed lip.010",
+   "MESH",
+   [
+    "61 / South · dock shutter and service gantry"
+   ],
+   false,
+   false,
+   [
+    "F440 / powder"
+   ],
+   [],
+   null
+  ],
+  [
+   "Wind-packed lip.011",
+   "MESH",
+   [
+    "61 / South · dock shutter and service gantry"
+   ],
+   false,
+   false,
+   [
+    "F440 / powder"
+   ],
+   [],
+   null
+  ],
+  [
+   "Wind-packed lip.012",
+   "MESH",
+   [
+    "61 / South · dock shutter and service gantry"
+   ],
+   false,
+   false,
+   [
+    "F440 / powder"
+   ],
+   [],
+   null
+  ],
+  [
+   "Wind-packed lip.013",
+   "MESH",
+   [
+    "62 / Slip 07 · knuckle boom, hoist and twist locks"
+   ],
+   false,
+   false,
+   [
+    "F440 / powder"
+   ],
+   [],
+   null
+  ],
+  [
+   "Wind-packed lip.014",
+   "MESH",
+   [
+    "62 / Slip 07 · knuckle boom, hoist and twist locks"
+   ],
+   false,
+   false,
+   [
+    "F440 / powder"
+   ],
+   [],
+   null
+  ],
+  [
+   "Wind-packed lip.015",
+   "MESH",
+   [
+    "63 / Hauler · cab, winter chassis and cargo"
+   ],
+   false,
+   false,
+   [
+    "F440 / powder"
+   ],
+   [],
+   null
+  ],
+  [
+   "Wind-packed lip.016",
+   "MESH",
+   [
+    "63 / Hauler · cab, winter chassis and cargo"
+   ],
+   false,
+   false,
+   [
+    "F440 / powder"
+   ],
+   [],
+   null
+  ],
+  [
+   "Wind-packed lip.017",
+   "MESH",
+   [
+    "63 / Hauler · cab, winter chassis and cargo"
+   ],
+   false,
+   false,
+   [
+    "F440 / powder"
+   ],
+   [],
+   null
+  ],
+  [
+   "Wind-packed lip.018",
+   "MESH",
+   [
+    "65 / South · floor guides, drainage and maintenance lighting"
+   ],
+   false,
+   false,
+   [
+    "F440 / powder"
+   ],
+   [],
+   null
+  ],
+  [
+   "Wind-packed lip.019",
+   "MESH",
+   [
+    "65 / South · floor guides, drainage and maintenance lighting"
+   ],
+   false,
+   false,
+   [
+    "F440 / powder"
+   ],
+   [],
+   null
+  ],
+  [
+   "Wind-packed lip.020",
+   "MESH",
+   [
+    "65 / South · floor guides, drainage and maintenance lighting"
+   ],
+   false,
+   false,
+   [
+    "F440 / powder"
+   ],
+   [],
+   null
+  ],
+  [
+   "Wind-packed lip.021",
+   "MESH",
+   [
+    "65 / South · floor guides, drainage and maintenance lighting"
+   ],
+   false,
+   false,
+   [
+    "F440 / powder"
+   ],
+   [],
+   null
+  ],
+  [
+   "Wind-packed lip.022",
+   "MESH",
+   [
+    "65 / South · floor guides, drainage and maintenance lighting"
+   ],
+   false,
+   false,
+   [
+    "F440 / powder"
+   ],
+   [],
+   null
+  ],
+  [
+   "Wind-packed lip.023",
+   "MESH",
+   [
+    "65 / South · floor guides, drainage and maintenance lighting"
+   ],
+   false,
+   false,
+   [
+    "F440 / powder"
+   ],
+   [],
+   null
+  ],
+  [
+   "Wind-packed lip.024",
+   "MESH",
+   [
+    "65 / South · floor guides, drainage and maintenance lighting"
+   ],
+   false,
+   false,
+   [
+    "F440 / powder"
+   ],
+   [],
+   null
+  ],
+  [
+   "Wind-packed lip.025",
+   "MESH",
+   [
+    "65 / South · floor guides, drainage and maintenance lighting"
+   ],
+   false,
+   false,
+   [
+    "F440 / powder"
+   ],
+   [],
+   null
+  ],
+  [
+   "Wind-packed lip.026",
+   "MESH",
+   [
+    "65 / South · floor guides, drainage and maintenance lighting"
+   ],
+   false,
+   false,
+   [
+    "F440 / powder"
+   ],
+   [],
+   null
+  ],
+  [
+   "Snow curtain / 00",
+   "VOLUME",
+   [
+    "67 / Transit · windward spindrift"
+   ],
+   false,
+   false,
+   [
+    "Ice / SnowBanner"
+   ],
+   [],
+   null
+  ],
+  [
+   "Snow curtain / 01",
+   "VOLUME",
+   [
+    "67 / Transit · windward spindrift"
+   ],
+   false,
+   false,
+   [
+    "Ice / SnowBanner"
+   ],
+   [],
+   null
+  ],
+  [
+   "Concrete shear key 00 -1",
+   "MESH",
+   [
+    "94 / Tower · compression contact interface"
+   ],
+   true,
+   true,
+   [
+    "MX / PBR Concrete049 / RC / glacial pier lifts"
+   ],
+   [],
+   null
+  ],
+  [
+   "Shear key face plate 00 -1",
+   "MESH",
+   [
+    "94 / Tower · compression contact interface"
+   ],
+   true,
+   true,
+   [
+    "Steel / Weathering plate"
+   ],
+   [],
+   null
+  ],
+  [
+   "Concrete shear key 00 1",
+   "MESH",
+   [
+    "94 / Tower · compression contact interface"
+   ],
+   true,
+   true,
+   [
+    "MX / PBR Concrete049 / RC / glacial pier lifts"
+   ],
+   [],
+   null
+  ],
+  [
+   "Shear key face plate 00 1",
+   "MESH",
+   [
+    "94 / Tower · compression contact interface"
+   ],
+   true,
+   true,
+   [
+    "Steel / Weathering plate"
+   ],
+   [],
+   null
+  ],
+  [
+   "Concrete shear key 01 -1",
+   "MESH",
+   [
+    "94 / Tower · compression contact interface"
+   ],
+   true,
+   true,
+   [
+    "MX / PBR Concrete049 / RC / glacial pier lifts"
+   ],
+   [],
+   null
+  ],
+  [
+   "Shear key face plate 01 -1",
+   "MESH",
+   [
+    "94 / Tower · compression contact interface"
+   ],
+   true,
+   true,
+   [
+    "Steel / Weathering plate"
+   ],
+   [],
+   null
+  ],
+  [
+   "Concrete shear key 01 1",
+   "MESH",
+   [
+    "94 / Tower · compression contact interface"
+   ],
+   true,
+   true,
+   [
+    "MX / PBR Concrete049 / RC / glacial pier lifts"
+   ],
+   [],
+   null
+  ],
+  [
+   "Shear key face plate 01 1",
+   "MESH",
+   [
+    "94 / Tower · compression contact interface"
+   ],
+   true,
+   true,
+   [
+    "Steel / Weathering plate"
+   ],
+   [],
+   null
+  ],
+  [
+   "Concrete shear key 02 -1",
+   "MESH",
+   [
+    "94 / Tower · compression contact interface"
+   ],
+   true,
+   true,
+   [
+    "MX / PBR Concrete049 / RC / glacial pier lifts"
+   ],
+   [],
+   null
+  ],
+  [
+   "Shear key face plate 02 -1",
+   "MESH",
+   [
+    "94 / Tower · compression contact interface"
+   ],
+   true,
+   true,
+   [
+    "Steel / Weathering plate"
+   ],
+   [],
+   null
+  ],
+  [
+   "Concrete shear key 02 1",
+   "MESH",
+   [
+    "94 / Tower · compression contact interface"
+   ],
+   true,
+   true,
+   [
+    "MX / PBR Concrete049 / RC / glacial pier lifts"
+   ],
+   [],
+   null
+  ],
+  [
+   "Shear key face plate 02 1",
+   "MESH",
+   [
+    "94 / Tower · compression contact interface"
+   ],
+   true,
+   true,
+   [
+    "Steel / Weathering plate"
+   ],
+   [],
+   null
+  ],
+  [
+   "Concrete shear key 03 -1",
+   "MESH",
+   [
+    "94 / Tower · compression contact interface"
+   ],
+   true,
+   true,
+   [
+    "MX / PBR Concrete049 / RC / glacial pier lifts"
+   ],
+   [],
+   null
+  ],
+  [
+   "Shear key face plate 03 -1",
+   "MESH",
+   [
+    "94 / Tower · compression contact interface"
+   ],
+   true,
+   true,
+   [
+    "Steel / Weathering plate"
+   ],
+   [],
+   null
+  ],
+  [
+   "Concrete shear key 03 1",
+   "MESH",
+   [
+    "94 / Tower · compression contact interface"
+   ],
+   true,
+   true,
+   [
+    "MX / PBR Concrete049 / RC / glacial pier lifts"
+   ],
+   [],
+   null
+  ],
+  [
+   "Shear key face plate 03 1",
+   "MESH",
+   [
+    "94 / Tower · compression contact interface"
+   ],
+   true,
+   true,
+   [
+    "Steel / Weathering plate"
+   ],
+   [],
+   null
+  ],
+  [
+   "R8 / near snow grain · crosswind",
+   "MESH",
+   [
+    "96 / Atmospheric particles · snow"
+   ],
+   false,
+   false,
+   [
+    "MX / wind snow particles"
+   ],
+   [],
+   null
+  ],
+  [
+   "Arch windward frost cap 000",
+   "MESH",
+   [
+    "100 / Frost caps · windward upper edges"
+   ],
+   false,
+   false,
+   [
+    "MX / edge frost"
+   ],
+   [],
+   null
+  ],
+  [
+   "Arch windward frost cap 001",
+   "MESH",
+   [
+    "100 / Frost caps · windward upper edges"
+   ],
+   false,
+   false,
+   [
+    "MX / edge frost"
+   ],
+   [],
+   null
+  ],
+  [
+   "Arch windward frost cap 002",
+   "MESH",
+   [
+    "100 / Frost caps · windward upper edges"
+   ],
+   false,
+   false,
+   [
+    "MX / edge frost"
+   ],
+   [],
+   null
+  ],
+  [
+   "Arch windward frost cap 003",
+   "MESH",
+   [
+    "100 / Frost caps · windward upper edges"
+   ],
+   false,
+   false,
+   [
+    "MX / edge frost"
+   ],
+   [],
+   null
+  ],
+  [
+   "Arch windward frost cap 004",
+   "MESH",
+   [
+    "100 / Frost caps · windward upper edges"
+   ],
+   false,
+   false,
+   [
+    "MX / edge frost"
+   ],
+   [],
+   null
+  ],
+  [
+   "Arch windward frost cap 005",
+   "MESH",
+   [
+    "100 / Frost caps · windward upper edges"
+   ],
+   false,
+   false,
+   [
+    "MX / edge frost"
+   ],
+   [],
+   null
+  ],
+  [
+   "Arch windward frost cap 006",
+   "MESH",
+   [
+    "100 / Frost caps · windward upper edges"
+   ],
+   false,
+   false,
+   [
+    "MX / edge frost"
+   ],
+   [],
+   null
+  ],
+  [
+   "Arch windward frost cap 007",
+   "MESH",
+   [
+    "100 / Frost caps · windward upper edges"
+   ],
+   false,
+   false,
+   [
+    "MX / edge frost"
+   ],
+   [],
+   null
+  ],
+  [
+   "Arch windward frost cap 008",
+   "MESH",
+   [
+    "100 / Frost caps · windward upper edges"
+   ],
+   false,
+   false,
+   [
+    "MX / edge frost"
+   ],
+   [],
+   null
+  ],
+  [
+   "Arch windward frost cap 009",
+   "MESH",
+   [
+    "100 / Frost caps · windward upper edges"
+   ],
+   false,
+   false,
+   [
+    "MX / edge frost"
+   ],
+   [],
+   null
+  ],
+  [
+   "Arch windward frost cap 010",
+   "MESH",
+   [
+    "100 / Frost caps · windward upper edges"
+   ],
+   false,
+   false,
+   [
+    "MX / edge frost"
+   ],
+   [],
+   null
+  ],
+  [
+   "Arch windward frost cap 011",
+   "MESH",
+   [
+    "100 / Frost caps · windward upper edges"
+   ],
+   false,
+   false,
+   [
+    "MX / edge frost"
+   ],
+   [],
+   null
+  ],
+  [
+   "Arch windward frost cap 012",
+   "MESH",
+   [
+    "100 / Frost caps · windward upper edges"
+   ],
+   false,
+   false,
+   [
+    "MX / edge frost"
+   ],
+   [],
+   null
+  ],
+  [
+   "Arch windward frost cap 013",
+   "MESH",
+   [
+    "100 / Frost caps · windward upper edges"
+   ],
+   false,
+   false,
+   [
+    "MX / edge frost"
+   ],
+   [],
+   null
+  ],
+  [
+   "Arch windward frost cap 014",
+   "MESH",
+   [
+    "100 / Frost caps · windward upper edges"
+   ],
+   false,
+   false,
+   [
+    "MX / edge frost"
+   ],
+   [],
+   null
+  ],
+  [
+   "Arch windward frost cap 015",
+   "MESH",
+   [
+    "100 / Frost caps · windward upper edges"
+   ],
+   false,
+   false,
+   [
+    "MX / edge frost"
+   ],
+   [],
+   null
+  ],
+  [
+   "Arch windward frost cap 016",
+   "MESH",
+   [
+    "100 / Frost caps · windward upper edges"
+   ],
+   false,
+   false,
+   [
+    "MX / edge frost"
+   ],
+   [],
+   null
+  ],
+  [
+   "Arch windward frost cap 017",
+   "MESH",
+   [
+    "100 / Frost caps · windward upper edges"
+   ],
+   false,
+   false,
+   [
+    "MX / edge frost"
+   ],
+   [],
+   null
+  ],
+  [
+   "Arch windward frost cap 018",
+   "MESH",
+   [
+    "100 / Frost caps · windward upper edges"
+   ],
+   false,
+   false,
+   [
+    "MX / edge frost"
+   ],
+   [],
+   null
+  ],
+  [
+   "Arch windward frost cap 019",
+   "MESH",
+   [
+    "100 / Frost caps · windward upper edges"
+   ],
+   false,
+   false,
+   [
+    "MX / edge frost"
+   ],
+   [],
+   null
+  ],
+  [
+   "Arch windward frost cap 020",
+   "MESH",
+   [
+    "100 / Frost caps · windward upper edges"
+   ],
+   false,
+   false,
+   [
+    "MX / edge frost"
+   ],
+   [],
+   null
+  ],
+  [
+   "Arch windward frost cap 021",
+   "MESH",
+   [
+    "100 / Frost caps · windward upper edges"
+   ],
+   false,
+   false,
+   [
+    "MX / edge frost"
+   ],
+   [],
+   null
+  ],
+  [
+   "Arch windward frost cap 022",
+   "MESH",
+   [
+    "100 / Frost caps · windward upper edges"
+   ],
+   false,
+   false,
+   [
+    "MX / edge frost"
+   ],
+   [],
+   null
+  ],
+  [
+   "Arch windward frost cap 023",
+   "MESH",
+   [
+    "100 / Frost caps · windward upper edges"
+   ],
+   false,
+   false,
+   [
+    "MX / edge frost"
+   ],
+   [],
+   null
+  ],
+  [
+   "Arch windward frost cap 024",
+   "MESH",
+   [
+    "100 / Frost caps · windward upper edges"
+   ],
+   false,
+   false,
+   [
+    "MX / edge frost"
+   ],
+   [],
+   null
+  ],
+  [
+   "Arch windward frost cap 025",
+   "MESH",
+   [
+    "100 / Frost caps · windward upper edges"
+   ],
+   false,
+   false,
+   [
+    "MX / edge frost"
+   ],
+   [],
+   null
+  ],
+  [
+   "Arch windward frost cap 026",
+   "MESH",
+   [
+    "100 / Frost caps · windward upper edges"
+   ],
+   false,
+   false,
+   [
+    "MX / edge frost"
+   ],
+   [],
+   null
+  ],
+  [
+   "Arch windward frost cap 027",
+   "MESH",
+   [
+    "100 / Frost caps · windward upper edges"
+   ],
+   false,
+   false,
+   [
+    "MX / edge frost"
+   ],
+   [],
+   null
+  ],
+  [
+   "Arch windward frost cap 028",
+   "MESH",
+   [
+    "100 / Frost caps · windward upper edges"
+   ],
+   false,
+   false,
+   [
+    "MX / edge frost"
+   ],
+   [],
+   null
+  ],
+  [
+   "Arch windward frost cap 029",
+   "MESH",
+   [
+    "100 / Frost caps · windward upper edges"
+   ],
+   false,
+   false,
+   [
+    "MX / edge frost"
+   ],
+   [],
+   null
+  ],
+  [
+   "Arch windward frost cap 030",
+   "MESH",
+   [
+    "100 / Frost caps · windward upper edges"
+   ],
+   false,
+   false,
+   [
+    "MX / edge frost"
+   ],
+   [],
+   null
+  ],
+  [
+   "Arch windward frost cap 031",
+   "MESH",
+   [
+    "100 / Frost caps · windward upper edges"
+   ],
+   false,
+   false,
+   [
+    "MX / edge frost"
+   ],
+   [],
+   null
+  ],
+  [
+   "Arch windward frost cap 032",
+   "MESH",
+   [
+    "100 / Frost caps · windward upper edges"
+   ],
+   false,
+   false,
+   [
+    "MX / edge frost"
+   ],
+   [],
+   null
+  ],
+  [
+   "Arch windward frost cap 033",
+   "MESH",
+   [
+    "100 / Frost caps · windward upper edges"
+   ],
+   false,
+   false,
+   [
+    "MX / edge frost"
+   ],
+   [],
+   null
+  ],
+  [
+   "Arch windward frost cap 034",
+   "MESH",
+   [
+    "100 / Frost caps · windward upper edges"
+   ],
+   false,
+   false,
+   [
+    "MX / edge frost"
+   ],
+   [],
+   null
+  ],
+  [
+   "Arch windward frost cap 035",
+   "MESH",
+   [
+    "100 / Frost caps · windward upper edges"
+   ],
+   false,
+   false,
+   [
+    "MX / edge frost"
+   ],
+   [],
+   null
+  ],
+  [
+   "R18 / B07 lip contact mist",
+   "MESH",
+   [
+    "R18 / Atmosphere"
+   ],
+   false,
+   false,
+   [
+    "MX / R18 B07 Contact Mist"
+   ],
+   [],
+   null
+  ],
+  [
+   "R18 / Tower base mist",
+   "MESH",
+   [
+    "R18 / Atmosphere"
+   ],
+   false,
+   false,
+   [
+    "MX / R18 Tower Base Mist"
+   ],
+   [],
+   null
+  ],
+  [
+   "R18.2 / Valley bank",
+   "VOLUME",
+   [
+    "R18 / Atmosphere"
+   ],
+   false,
+   false,
+   [
+    "Droplets · Updraft"
+   ],
+   [],
+   null
+  ],
+  [
+   "R18.2 / Valley filaments",
+   "VOLUME",
+   [
+    "R18 / Atmosphere"
+   ],
+   false,
+   false,
+   [
+    "Droplets · Spindles"
+   ],
+   [],
+   null
+  ],
+  [
+   "R18.3 / Pillar wrap",
+   "VOLUME",
+   [
+    "R18 / Atmosphere"
+   ],
+   false,
+   false,
+   [
+    "Droplets · Updraft"
+   ],
+   [],
+   null
+  ],
+  [
+   "R18.3 / East gorge pocket",
+   "VOLUME",
+   [
+    "R18 / Atmosphere"
+   ],
+   false,
+   false,
+   [
+    "Droplets · Updraft"
+   ],
+   [],
+   null
+  ],
+  [
+   "R18.3 / East arch ribbon",
+   "VOLUME",
+   [
+    "R18 / Atmosphere"
+   ],
+   false,
+   false,
+   [
+    "Droplets · Updraft"
+   ],
+   [],
+   null
+  ],
+  [
+   "Kestrel_R18_JetPlume_0_-1",
+   "MESH",
+   [
+    "R18 / Aircraft Turbulence"
+   ],
+   true,
+   true,
+   [
+    "MX / R18 Jet Turbulent Wake"
+   ],
+   [],
+   null
+  ],
+  [
+   "Kestrel_R18_ShearEddy_0_-1",
+   "MESH",
+   [
+    "R18 / Aircraft Turbulence"
+   ],
+   true,
+   true,
+   [
+    "MX / R18 Jet Shear Eddy"
+   ],
+   [],
+   null
+  ],
+  [
+   "Kestrel_R18_JetPlume_0_1",
+   "MESH",
+   [
+    "R18 / Aircraft Turbulence"
+   ],
+   true,
+   true,
+   [
+    "MX / R18 Jet Turbulent Wake"
+   ],
+   [],
+   null
+  ],
+  [
+   "Kestrel_R18_ShearEddy_0_1",
+   "MESH",
+   [
+    "R18 / Aircraft Turbulence"
+   ],
+   true,
+   true,
+   [
+    "MX / R18 Jet Shear Eddy"
+   ],
+   [],
+   null
+  ],
+  [
+   "Kestrel_R18_JetPlume_1_-1",
+   "MESH",
+   [
+    "R18 / Aircraft Turbulence"
+   ],
+   true,
+   true,
+   [
+    "MX / R18 Jet Turbulent Wake"
+   ],
+   [],
+   null
+  ],
+  [
+   "Kestrel_R18_ShearEddy_1_-1",
+   "MESH",
+   [
+    "R18 / Aircraft Turbulence"
+   ],
+   true,
+   true,
+   [
+    "MX / R18 Jet Shear Eddy"
+   ],
+   [],
+   null
+  ],
+  [
+   "Kestrel_R18_JetPlume_1_1",
+   "MESH",
+   [
+    "R18 / Aircraft Turbulence"
+   ],
+   true,
+   true,
+   [
+    "MX / R18 Jet Turbulent Wake"
+   ],
+   [],
+   null
+  ],
+  [
+   "Kestrel_R18_ShearEddy_1_1",
+   "MESH",
+   [
+    "R18 / Aircraft Turbulence"
+   ],
+   true,
+   true,
+   [
+    "MX / R18 Jet Shear Eddy"
+   ],
+   [],
+   null
+  ],
+  [
+   "Kestrel_R18_JetPlume_2_-1",
+   "MESH",
+   [
+    "R18 / Aircraft Turbulence"
+   ],
+   true,
+   true,
+   [
+    "MX / R18 Jet Turbulent Wake"
+   ],
+   [],
+   null
+  ],
+  [
+   "Kestrel_R18_ShearEddy_2_-1",
+   "MESH",
+   [
+    "R18 / Aircraft Turbulence"
+   ],
+   true,
+   true,
+   [
+    "MX / R18 Jet Shear Eddy"
+   ],
+   [],
+   null
+  ],
+  [
+   "Kestrel_R18_JetPlume_2_1",
+   "MESH",
+   [
+    "R18 / Aircraft Turbulence"
+   ],
+   true,
+   true,
+   [
+    "MX / R18 Jet Turbulent Wake"
+   ],
+   [],
+   null
+  ],
+  [
+   "Kestrel_R18_ShearEddy_2_1",
+   "MESH",
+   [
+    "R18 / Aircraft Turbulence"
+   ],
+   true,
+   true,
+   [
+    "MX / R18 Jet Shear Eddy"
+   ],
+   [],
+   null
+  ],
+  [
+   "Tern_R18_JetPlume",
+   "MESH",
+   [
+    "R18 / Aircraft Turbulence"
+   ],
+   true,
+   true,
+   [
+    "MX / R18 Tern Jet Wake"
+   ],
+   [],
+   null
+  ],
+  [
+   "Tern_R18_ShearEddy",
+   "MESH",
+   [
+    "R18 / Aircraft Turbulence"
+   ],
+   true,
+   true,
+   [
+    "MX / R18 Tern Shear Eddy"
+   ],
+   [],
+   null
+  ],
+  [
+   "R20 / Visibility Blizzard",
+   "MESH",
+   [
+    "R20 / Blizzard Atmosphere"
+   ],
+   false,
+   false,
+   [
+    "MX / R20 Visibility Blizzard"
+   ],
+   [],
+   null
+  ],
+  [
+   "R21 / OTS Ridge Spindrift",
+   "MESH",
+   [
+    "R21 / OTS Foreground Ridge"
+   ],
+   false,
+   true,
+   [
+    "MX / R21 Spindrift"
+   ],
+   [],
+   null
+  ],
+  [
+   "R22 / S04 terminal wind radar",
+   "MESH",
+   [
+    "R22 / S04 Deck Dressing"
+   ],
+   false,
+   false,
+   [
+    "R22 / S04 / Manganese steel",
+    "R22 / S04 / Galvanized",
+    "R22 / S04 / Signal vermilion",
+    "R22 / S04 / Reflective ice"
+   ],
+   [
+    "Rolled edges"
+   ],
+   null
+  ],
+  [
+   "R22 / S04 terminal wind radar / worklight shells",
+   "MESH",
+   [
+    "R22 / S04 Deck Dressing"
+   ],
+   false,
+   false,
+   [
+    "R22 / S04 / Stop glass"
+   ],
+   [
+    "Rolled edges"
+   ],
+   null
+  ],
+  [
+   "S02 / cut / Concrete shear key 00 -1",
+   "MESH",
+   [
+    "S02 | clearance only · original surfaces"
+   ],
+   false,
+   false,
+   [
+    "MX / PBR Concrete049 / RC / glacial pier lifts"
+   ],
+   [],
+   null
+  ],
+  [
+   "S02 / cut / Shear key face plate 00 -1",
+   "MESH",
+   [
+    "S02 | clearance only · original surfaces"
+   ],
+   false,
+   false,
+   [
+    "Steel / Weathering plate"
+   ],
+   [],
+   null
+  ],
+  [
+   "S02 / cut / Concrete shear key 00 1",
+   "MESH",
+   [
+    "S02 | clearance only · original surfaces"
+   ],
+   false,
+   false,
+   [
+    "MX / PBR Concrete049 / RC / glacial pier lifts"
+   ],
+   [],
+   null
+  ],
+  [
+   "S02 / cut / Shear key face plate 00 1",
+   "MESH",
+   [
+    "S02 | clearance only · original surfaces"
+   ],
+   false,
+   false,
+   [
+    "Steel / Weathering plate"
+   ],
+   [],
+   null
+  ],
+  [
+   "S02 / cut / Concrete shear key 01 -1",
+   "MESH",
+   [
+    "S02 | clearance only · original surfaces"
+   ],
+   false,
+   false,
+   [
+    "MX / PBR Concrete049 / RC / glacial pier lifts"
+   ],
+   [],
+   null
+  ],
+  [
+   "S02 / cut / Shear key face plate 01 -1",
+   "MESH",
+   [
+    "S02 | clearance only · original surfaces"
+   ],
+   false,
+   false,
+   [
+    "Steel / Weathering plate"
+   ],
+   [],
+   null
+  ],
+  [
+   "S02 / cut / Concrete shear key 01 1",
+   "MESH",
+   [
+    "S02 | clearance only · original surfaces"
+   ],
+   false,
+   false,
+   [
+    "MX / PBR Concrete049 / RC / glacial pier lifts"
+   ],
+   [],
+   null
+  ],
+  [
+   "S02 / cut / Shear key face plate 01 1",
+   "MESH",
+   [
+    "S02 | clearance only · original surfaces"
+   ],
+   false,
+   false,
+   [
+    "Steel / Weathering plate"
+   ],
+   [],
+   null
+  ],
+  [
+   "S02 / cut / Concrete shear key 02 -1",
+   "MESH",
+   [
+    "S02 | clearance only · original surfaces"
+   ],
+   false,
+   false,
+   [
+    "MX / PBR Concrete049 / RC / glacial pier lifts"
+   ],
+   [],
+   null
+  ],
+  [
+   "S02 / cut / Shear key face plate 02 -1",
+   "MESH",
+   [
+    "S02 | clearance only · original surfaces"
+   ],
+   false,
+   false,
+   [
+    "Steel / Weathering plate"
+   ],
+   [],
+   null
+  ],
+  [
+   "S02 / cut / Concrete shear key 02 1",
+   "MESH",
+   [
+    "S02 | clearance only · original surfaces"
+   ],
+   false,
+   false,
+   [
+    "MX / PBR Concrete049 / RC / glacial pier lifts"
+   ],
+   [],
+   null
+  ],
+  [
+   "S02 / cut / Shear key face plate 02 1",
+   "MESH",
+   [
+    "S02 | clearance only · original surfaces"
+   ],
+   false,
+   false,
+   [
+    "Steel / Weathering plate"
+   ],
+   [],
+   null
+  ],
+  [
+   "S02 / cut / Concrete shear key 03 -1",
+   "MESH",
+   [
+    "S02 | clearance only · original surfaces"
+   ],
+   false,
+   false,
+   [
+    "MX / PBR Concrete049 / RC / glacial pier lifts"
+   ],
+   [],
+   null
+  ],
+  [
+   "S02 / cut / Shear key face plate 03 -1",
+   "MESH",
+   [
+    "S02 | clearance only · original surfaces"
+   ],
+   false,
+   false,
+   [
+    "Steel / Weathering plate"
+   ],
+   [],
+   null
+  ],
+  [
+   "S02 / cut / Concrete shear key 03 1",
+   "MESH",
+   [
+    "S02 | clearance only · original surfaces"
+   ],
+   false,
+   false,
+   [
+    "MX / PBR Concrete049 / RC / glacial pier lifts"
+   ],
+   [],
+   null
+  ],
+  [
+   "S02 / cut / Shear key face plate 03 1",
+   "MESH",
+   [
+    "S02 | clearance only · original surfaces"
+   ],
+   false,
+   false,
+   [
+    "Steel / Weathering plate"
+   ],
+   [],
+   null
+  ],
+  [
+   "L | Aperture window",
+   "MESH",
+   [
+    "02  •  Caret lips and inlet trunks"
+   ],
+   false,
+   false,
+   [
+    "MX22 | Fluorosilicone seals"
+   ],
+   [],
+   null
+  ],
+  [
+   "L | Aperture window | reveal",
+   "MESH",
+   [
+    "02  •  Caret lips and inlet trunks"
+   ],
+   false,
+   false,
+   [
+    "MX22 | Unpainted fittings"
+   ],
+   [],
+   null
+  ],
+  [
+   "R | Aperture window",
+   "MESH",
+   [
+    "02  •  Caret lips and inlet trunks"
+   ],
+   false,
+   false,
+   [
+    "MX22 | Fluorosilicone seals"
+   ],
+   [],
+   null
+  ],
+  [
+   "R | Aperture window | reveal",
+   "MESH",
+   [
+    "02  •  Caret lips and inlet trunks"
+   ],
+   false,
+   false,
+   [
+    "MX22 | Unpainted fittings"
+   ],
+   [],
+   null
+  ],
+  [
+   "Single piece smoke canopy",
+   "MESH",
+   [
+    "07  •  Recessed cockpit and gold bubble"
+   ],
+   false,
+   false,
+   [
+    "MX22 | Canopy | gold interference and smoke quartz",
+    "MX22 | 01 | ferrite charcoal • upper",
+    "MX22 | 09 | upper seam veil"
+   ],
+   [],
+   null
+  ],
+  [
+   "L | F119 • shear mixing 00",
+   "MESH",
+   [
+    "F22_Afterburner_FX"
+   ],
+   true,
+   true,
+   [
+    "MX22 | Exhaust | shear mixing"
+   ],
+   [],
+   null
+  ],
+  [
+   "L | F119 • shear mixing 01",
+   "MESH",
+   [
+    "F22_Afterburner_FX"
+   ],
+   true,
+   true,
+   [
+    "MX22 | Exhaust | shear mixing"
+   ],
+   [],
+   null
+  ],
+  [
+   "L | F119 • shear mixing 02",
+   "MESH",
+   [
+    "F22_Afterburner_FX"
+   ],
+   true,
+   true,
+   [
+    "MX22 | Exhaust | shear mixing"
+   ],
+   [],
+   null
+  ],
+  [
+   "L | F119 • shear mixing 03",
+   "MESH",
+   [
+    "F22_Afterburner_FX"
+   ],
+   true,
+   true,
+   [
+    "MX22 | Exhaust | shear mixing"
+   ],
+   [],
+   null
+  ],
+  [
+   "R | F119 • shear mixing 00",
+   "MESH",
+   [
+    "F22_Afterburner_FX"
+   ],
+   true,
+   true,
+   [
+    "MX22 | Exhaust | shear mixing"
+   ],
+   [],
+   null
+  ],
+  [
+   "R | F119 • shear mixing 01",
+   "MESH",
+   [
+    "F22_Afterburner_FX"
+   ],
+   true,
+   true,
+   [
+    "MX22 | Exhaust | shear mixing"
+   ],
+   [],
+   null
+  ],
+  [
+   "R | F119 • shear mixing 02",
+   "MESH",
+   [
+    "F22_Afterburner_FX"
+   ],
+   true,
+   true,
+   [
+    "MX22 | Exhaust | shear mixing"
+   ],
+   [],
+   null
+  ],
+  [
+   "R | F119 • shear mixing 03",
+   "MESH",
+   [
+    "F22_Afterburner_FX"
+   ],
+   true,
+   true,
+   [
+    "MX22 | Exhaust | shear mixing"
+   ],
+   [],
+   null
+  ],
+  [
+   "L | PV F119 thermal wake",
+   "MESH",
+   [
+    "F22_Afterburner_FX"
+   ],
+   false,
+   false,
+   [
+    "PV F119 | short thermal wake"
+   ],
+   [],
+   null
+  ],
+  [
+   "R | PV F119 thermal wake",
+   "MESH",
+   [
+    "F22_Afterburner_FX"
+   ],
+   false,
+   false,
+   [
+    "PV F119 | short thermal wake"
+   ],
+   [],
+   null
+  ],
+  [
+   "Wind shell",
+   "MESH",
+   [
+    "S01 / 原人物"
+   ],
+   true,
+   true,
+   [
+    "coat"
+   ],
+   [],
+   null
+  ],
+  [
+   "OTS · Hood / wind shell",
+   "MESH",
+   [
+    "S01 / 原人物"
+   ],
+   false,
+   false,
+   [
+    "OTS / hood"
+   ],
+   [
+    "Tailored Catmull-Clark"
+   ],
+   null
+  ],
+  [
+   "R22.3 / S01 Body Crosswind",
+   "MESH",
+   [
+    "S01 / 原人物"
+   ],
+   true,
+   true,
+   [
+    "R22.3 / S01 S01 Body Crosswind / ice"
+   ],
+   [
+    "Wind / fractional frame"
+   ],
+   null
+  ],
+  [
+   "Atlas B / Wind packed snow",
+   "MESH",
+   [
+    "AX218 / 初版机身"
+   ],
+   false,
+   false,
+   [
+    "MX / Atlas B / Wind packed snow"
+   ],
+   [],
+   null
+  ],
+  [
+   "Atlas_Clay_B / Downstream bearing",
+   "MESH",
+   [
+    "AX218 / 初版机身"
+   ],
+   false,
+   false,
+   [
+    "MX / Atlas B / Duct & Rotor Hardware"
+   ],
+   [],
+   null
+  ],
+  [
+   "Atlas_Clay_B / Downstream bearing.001",
+   "MESH",
+   [
+    "AX218 / 初版机身"
+   ],
+   false,
+   false,
+   [
+    "MX / Atlas B / Duct & Rotor Hardware"
+   ],
+   [],
+   null
+  ],
+  [
+   "Atlas_Clay_B / Windshield seal",
+   "MESH",
+   [
+    "AX218 / 初版机身"
+   ],
+   false,
+   false,
+   [
+    "MX / Atlas B / Panel joint"
+   ],
+   [],
+   null
+  ],
+  [
+   "Atlas_Clay_B / Windshield seal.001",
+   "MESH",
+   [
+    "AX218 / 初版机身"
+   ],
+   false,
+   false,
+   [
+    "MX / Atlas B / Panel joint"
+   ],
+   [],
+   null
+  ],
+  [
+   "Atlas_Clay_B / Windshield seal.002",
+   "MESH",
+   [
+    "AX218 / 初版机身"
+   ],
+   false,
+   false,
+   [
+    "MX / Atlas B / Panel joint"
+   ],
+   [],
+   null
+  ],
+  [
+   "Atlas_Clay_B / Windshield seal.003",
+   "MESH",
+   [
+    "AX218 / 初版机身"
+   ],
+   false,
+   false,
+   [
+    "MX / Atlas B / Panel joint"
+   ],
+   [],
+   null
+  ],
+  [
+   "R4 | Frost on windward ledges",
+   "MESH",
+   [
+    "原车 313"
+   ],
+   false,
+   false,
+   [
+    "R4 | Flake",
+    "R4 | Slurry"
+   ],
+   [],
+   null
+  ],
+  [
+   "Rime | 迎风积雪颗粒",
+   "MESH",
+   [
+    "03 / Expedition pack • webbing"
+   ],
+   false,
+   false,
+   [
+    "23 • Crystal | 冻雪颗粒 | 随动"
+   ],
+   [],
+   null
+  ],
+  [
+   "Wind • VHF cradle",
+   "EMPTY",
+   [
+    "04 / Climbing gear • radio"
+   ],
+   false,
+   false,
+   [],
+   [],
+   null
+  ],
+  [
+   "Wind • clip 01",
+   "EMPTY",
+   [
+    "04 / Climbing gear • radio"
+   ],
+   false,
+   false,
+   [],
+   [],
+   null
+  ],
+  [
+   "Wind • clip 02",
+   "EMPTY",
+   [
+    "04 / Climbing gear • radio"
+   ],
+   false,
+   false,
+   [],
+   [],
+   null
+  ],
+  [
+   "Wind • clip 03",
+   "EMPTY",
+   [
+    "04 / Climbing gear • radio"
+   ],
+   false,
+   false,
+   [],
+   [],
+   null
+  ],
+  [
+   "Wind • clip 04",
+   "EMPTY",
+   [
+    "04 / Climbing gear • radio"
+   ],
+   false,
+   false,
+   [],
+   [],
+   null
+  ],
+  [
+   "Wind • clip 05",
+   "EMPTY",
+   [
+    "04 / Climbing gear • radio"
+   ],
+   false,
+   false,
+   [],
+   [],
+   null
+  ],
+  [
+   "Hood / wind shell",
+   "MESH",
+   [
+    "05 / Hood • storm flap • goggles"
+   ],
+   false,
+   false,
+   [
+    "02 • Hood | B02 迎风兜帽"
+   ],
+   [
+    "Limit surface",
+    "Cloth thickness"
+   ],
+   null
+  ],
+  [
+   "Hood / shearling welt",
+   "CURVE",
+   [
+    "07 / Hood • two lengths of windblown fur"
+   ],
+   false,
+   false,
+   [
+    "09 • Seal | 羊羔绒"
+   ],
+   [],
+   null
+  ],
+  [
+   "EXPLORER-07.Cockpit.Windscreen",
+   "MESH",
+   [
+    "02   极地探测车   /   EXPLORER-07"
+   ],
+   false,
+   false,
+   [
+    "EXPLORER-07 / Hull   ·   PBR"
+   ],
+   [],
+   null
+  ],
+  [
+   "Atlas B / Wind packed snow.001",
+   "MESH",
+   [
+    "R21.2 / Atlas Variant B.001"
+   ],
+   false,
+   false,
+   [
+    "MX / Atlas B / Wind packed snow.001"
+   ],
+   [],
+   null
+  ],
+  [
+   "Atlas_Clay_B / Windshield seal.004",
+   "MESH",
+   [
+    "Atlas_Clay_B | 02  Pressure glazing.001"
+   ],
+   false,
+   false,
+   [
+    "MX / Atlas B / Panel joint.001"
+   ],
+   [],
+   null
+  ],
+  [
+   "Atlas_Clay_B / Windshield seal.005",
+   "MESH",
+   [
+    "Atlas_Clay_B | 02  Pressure glazing.001"
+   ],
+   false,
+   false,
+   [
+    "MX / Atlas B / Panel joint.001"
+   ],
+   [],
+   null
+  ],
+  [
+   "Atlas_Clay_B / Windshield seal.006",
+   "MESH",
+   [
+    "Atlas_Clay_B | 02  Pressure glazing.001"
+   ],
+   false,
+   false,
+   [
+    "MX / Atlas B / Panel joint.001"
+   ],
+   [],
+   null
+  ],
+  [
+   "Atlas_Clay_B / Windshield seal.007",
+   "MESH",
+   [
+    "Atlas_Clay_B | 02  Pressure glazing.001"
+   ],
+   false,
+   false,
+   [
+    "MX / Atlas B / Panel joint.001"
+   ],
+   [],
+   null
+  ],
+  [
+   "Atlas_Clay_B / Downstream bearing.002",
+   "MESH",
+   [
+    "Atlas_Clay_B | 07  Port nacelle.001"
+   ],
+   false,
+   false,
+   [
+    "MX / Atlas B / Duct & Rotor Hardware.001"
+   ],
+   [],
+   null
+  ],
+  [
+   "Atlas_Clay_B / Downstream bearing.003",
+   "MESH",
+   [
+    "Atlas_Clay_B | 08  Starboard nacelle.001"
+   ],
+   false,
+   false,
+   [
+    "MX / Atlas B / Duct & Rotor Hardware.001"
+   ],
+   [],
+   null
+  ],
+  [
+   "SL 313 / 02_Salvage.Fog.L",
+   "LIGHT",
+   [
+    "SL 313 / 02  开路"
+   ],
+   false,
+   false,
+   [],
+   [],
+   null
+  ],
+  [
+   "SL 313 / 02_Salvage.Fog.R",
+   "LIGHT",
+   [
+    "SL 313 / 02  开路"
+   ],
+   false,
+   false,
+   [],
+   [],
+   null
+  ],
+  [
+   "SL 047 / 04_Tanker.Fog.L",
+   "LIGHT",
+   [
+    "SL 047 / 04  重载"
+   ],
+   false,
+   false,
+   [],
+   [],
+   null
+  ],
+  [
+   "SL 047 / 04_Tanker.Fog.R",
+   "LIGHT",
+   [
+    "SL 047 / 04  重载"
+   ],
+   false,
+   false,
+   [],
+   [],
+   null
+  ],
+  [
+   "SL 241 / 03_Arctic.Fog.L",
+   "LIGHT",
+   [
+    "SL 241 / 03  极昼"
+   ],
+   false,
+   false,
+   [],
+   [],
+   null
+  ],
+  [
+   "SL 241 / 03_Arctic.Fog.R",
+   "LIGHT",
+   [
+    "SL 241 / 03  极昼"
+   ],
+   false,
+   false,
+   [],
+   [],
+   null
+  ],
+  [
+   "SL 632 / 01_Surv.Fog.L",
+   "LIGHT",
+   [
+    "SL 632 / 01  守望"
+   ],
+   false,
+   false,
+   [],
+   [],
+   null
+  ],
+  [
+   "SL 632 / 01_Surv.Fog.R",
+   "LIGHT",
+   [
+    "SL 632 / 01  守望"
+   ],
+   false,
+   false,
+   [],
+   [],
+   null
+  ],
+  [
+   "SL 516 / 04_Tanker.Fog.L",
+   "LIGHT",
+   [
+    "SL 516 / 04  重载"
+   ],
+   false,
+   false,
+   [],
+   [],
+   null
+  ],
+  [
+   "SL 516 / 04_Tanker.Fog.R",
+   "LIGHT",
+   [
+    "SL 516 / 04  重载"
+   ],
+   false,
+   false,
+   [],
+   [],
+   null
+  ],
+  [
+   "SL 286 / 04_Tanker.Fog.L",
+   "LIGHT",
+   [
+    "SL 286 / 04  重载"
+   ],
+   false,
+   false,
+   [],
+   [],
+   null
+  ],
+  [
+   "SL 286 / 04_Tanker.Fog.R",
+   "LIGHT",
+   [
+    "SL 286 / 04  重载"
+   ],
+   false,
+   false,
+   [],
+   [],
+   null
+  ],
+  [
+   "西跨 / 防撞护栏与风积雪 01",
+   "EMPTY",
+   [
+    "SL01 / 桥梁细化"
+   ],
+   false,
+   false,
+   [],
+   [],
+   null
+  ],
+  [
+   "西跨 / 防撞护栏与风积雪 02",
+   "EMPTY",
+   [
+    "SL01 / 桥梁细化"
+   ],
+   false,
+   false,
+   [],
+   [],
+   null
+  ],
+  [
+   "西跨 / 防撞护栏与风积雪 03",
+   "EMPTY",
+   [
+    "SL01 / 桥梁细化"
+   ],
+   false,
+   false,
+   [],
+   [],
+   null
+  ],
+  [
+   "西跨 / 防撞护栏与风积雪 04",
+   "EMPTY",
+   [
+    "SL01 / 桥梁细化"
+   ],
+   false,
+   false,
+   [],
+   [],
+   null
+  ],
+  [
+   "西跨 / 防撞护栏与风积雪 05",
+   "EMPTY",
+   [
+    "SL01 / 桥梁细化"
+   ],
+   false,
+   false,
+   [],
+   [],
+   null
+  ],
+  [
+   "西跨 / 防撞护栏与风积雪 06",
+   "EMPTY",
+   [
+    "SL01 / 桥梁细化"
+   ],
+   false,
+   false,
+   [],
+   [],
+   null
+  ],
+  [
+   "西跨 / 防撞护栏与风积雪 07",
+   "EMPTY",
+   [
+    "SL01 / 桥梁细化"
+   ],
+   false,
+   false,
+   [],
+   [],
+   null
+  ],
+  [
+   "西跨 / 防撞护栏与风积雪 08",
+   "EMPTY",
+   [
+    "SL01 / 桥梁细化"
+   ],
+   false,
+   false,
+   [],
+   [],
+   null
+  ],
+  [
+   "西跨 / 防撞护栏与风积雪 09",
+   "EMPTY",
+   [
+    "SL01 / 桥梁细化"
+   ],
+   false,
+   false,
+   [],
+   [],
+   null
+  ],
+  [
+   "西跨 / 防撞护栏与风积雪 10",
+   "EMPTY",
+   [
+    "SL01 / 桥梁细化"
+   ],
+   false,
+   false,
+   [],
+   [],
+   null
+  ],
+  [
+   "西跨 / 防撞护栏与风积雪 11",
+   "EMPTY",
+   [
+    "SL01 / 桥梁细化"
+   ],
+   false,
+   false,
+   [],
+   [],
+   null
+  ],
+  [
+   "西跨 / 防撞护栏与风积雪 12",
+   "EMPTY",
+   [
+    "SL01 / 桥梁细化"
+   ],
+   false,
+   false,
+   [],
+   [],
+   null
+  ],
+  [
+   "西跨 / 防撞护栏与风积雪 13",
+   "EMPTY",
+   [
+    "SL01 / 桥梁细化"
+   ],
+   false,
+   false,
+   [],
+   [],
+   null
+  ],
+  [
+   "西跨 / 防撞护栏与风积雪 14",
+   "EMPTY",
+   [
+    "SL01 / 桥梁细化"
+   ],
+   false,
+   false,
+   [],
+   [],
+   null
+  ],
+  [
+   "西跨 / 防撞护栏与风积雪 15",
+   "EMPTY",
+   [
+    "SL01 / 桥梁细化"
+   ],
+   false,
+   false,
+   [],
+   [],
+   null
+  ],
+  [
+   "西跨 / 防撞护栏与风积雪 16",
+   "EMPTY",
+   [
+    "SL01 / 桥梁细化"
+   ],
+   false,
+   false,
+   [],
+   [],
+   null
+  ],
+  [
+   "西跨 / 防撞护栏与风积雪 17",
+   "EMPTY",
+   [
+    "SL01 / 桥梁细化"
+   ],
+   false,
+   false,
+   [],
+   [],
+   null
+  ],
+  [
+   "西跨 / 防撞护栏与风积雪 18",
+   "EMPTY",
+   [
+    "SL01 / 桥梁细化"
+   ],
+   false,
+   false,
+   [],
+   [],
+   null
+  ],
+  [
+   "西跨 / 防撞护栏与风积雪 19",
+   "EMPTY",
+   [
+    "SL01 / 桥梁细化"
+   ],
+   false,
+   false,
+   [],
+   [],
+   null
+  ],
+  [
+   "西跨 / 防撞护栏与风积雪 20",
+   "EMPTY",
+   [
+    "SL01 / 桥梁细化"
+   ],
+   false,
+   false,
+   [],
+   [],
+   null
+  ]
+ ],
+ "mats": [
+  "02 • Hood | B02 迎风兜帽",
+  "10 • Abrasion | 烟灰补强布",
+  "10 • Abrasion | 烟灰补强布 | 随动",
+  "AV  /  路肩 · 风压雪壳",
+  "AX 218  /  冷雾散射",
+  "Blowing snow / plumes",
+  "BR  /  路肩 · 风压雪壳",
+  "MX / Atlas B / Smoked Armored Canopy",
+  "MX / Atlas B / Smoked Armored Canopy.001",
+  "MX / Atlas B / Wind packed snow",
+  "MX / Atlas B / Wind packed snow.001",
+  "MX / R18 B07 Contact Mist",
+  "MX / R18 Jet Shear Eddy",
+  "MX / R18 Jet Turbulent Wake",
+  "MX / R18 Tern Jet Wake",
+  "MX / R18 Tern Shear Eddy",
+  "MX / R18 Tower Base Mist",
+  "MX / R18 Turbine Vortex Mist",
+  "MX / R20 Visibility Blizzard",
+  "MX / R21 Spindrift",
+  "MX / wind grit particles",
+  "MX / wind snow particles",
+  "MX22 | Canopy | gold interference and smoke quartz",
+  "MX22 | Exhaust | shear mixing",
+  "MX22 | Flight suit | smoke olive",
+  "MX22 | Visor | dark smoked mirror",
+  "PV / Spindrift / S03",
+  "PV / Spindrift / S04",
+  "PV F119 | short thermal wake",
+  "R22.3 / S01 S01 Body Crosswind / ice",
+  "R4 | Window",
+  "S02 / 烟灰夹层玻璃  /  Smoke",
+  "S02 / 烟灰夹层玻璃  /  Smoke.001",
+  "S02 / 烟灰夹层玻璃  /  Smoke.002",
+  "S02 / 烟灰夹层玻璃  /  Smoke.003",
+  "Spindrift / Driven snow",
+  "Spindrift / Ice",
+  "Spindrift / Veil",
+  "TW  /  路肩 · 风压雪壳",
+  "Wind / frost scatter 0",
+  "Wind / frost scatter 0.001",
+  "Wind / frost scatter 0.002",
+  "Wind / frost scatter 0.003",
+  "Wind / frost scatter 0.004",
+  "Wind / frost scatter 0.005",
+  "Wind / frost scatter 0.006",
+  "Wind / frost scatter 0.007",
+  "Wind / frost scatter 0.008",
+  "Wind / frost scatter 0.009",
+  "Wind / frost scatter 1",
+  "Wind / frost scatter 1.001",
+  "Wind / frost scatter 1.002",
+  "Wind / frost scatter 1.003",
+  "Wind / frost scatter 1.004",
+  "Wind / frost scatter 1.005",
+  "Wind / frost scatter 1.006",
+  "Wind / frost scatter 1.007",
+  "Wind / frost scatter 1.008",
+  "Wind / frost scatter 1.009",
+  "Wind / frost scatter 2",
+  "Wind / frost scatter 2.001",
+  "Wind / frost scatter 2.002",
+  "Wind / frost scatter 2.003",
+  "Wind / frost scatter 2.004",
+  "Wind / frost scatter 2.005",
+  "Wind / frost scatter 2.006",
+  "Wind / frost scatter 2.007",
+  "Wind / frost scatter 2.008",
+  "Wind / frost scatter 2.009",
+  "Wind / frost scatter 3",
+  "Wind / frost scatter 3.001",
+  "Wind / frost scatter 3.002",
+  "Wind / frost scatter 3.003",
+  "Wind / frost scatter 3.004",
+  "Wind / frost scatter 3.005",
+  "Wind / frost scatter 3.006",
+  "Wind / frost scatter 3.007",
+  "Wind / frost scatter 3.008",
+  "Wind / frost scatter 3.009",
+  "Wind / frost scatter 4",
+  "Wind / frost scatter 4.001",
+  "Wind / frost scatter 4.002",
+  "Wind / frost scatter 4.003",
+  "Wind / frost scatter 4.004",
+  "Wind / frost scatter 4.005",
+  "Wind / frost scatter 4.006",
+  "Wind / frost scatter 4.007",
+  "Wind / frost scatter 4.008",
+  "Wind / frost scatter 4.009",
+  "Wind / frost scatter 5",
+  "Wind / frost scatter 5.001",
+  "Wind / frost scatter 5.002",
+  "Wind / frost scatter 5.003",
+  "Wind / frost scatter 5.004",
+  "Wind / frost scatter 5.005",
+  "Wind / frost scatter 5.006",
+  "Wind / frost scatter 5.007",
+  "Wind / frost scatter 5.008",
+  "Wind / frost scatter 5.009",
+  "Wind / frost scatter 6",
+  "Wind / frost scatter 6.001",
+  "Wind / frost scatter 6.002",
+  "Wind / frost scatter 6.003",
+  "Wind / frost scatter 6.004",
+  "Wind / frost scatter 6.005",
+  "Wind / frost scatter 6.006",
+  "Wind / frost scatter 6.007",
+  "Wind / frost scatter 6.008",
+  "Wind / frost scatter 6.009",
+  "Wind / frost scatter 7",
+  "Wind / frost scatter 7.001",
+  "Wind / frost scatter 7.002",
+  "Wind / frost scatter 7.003",
+  "Wind / frost scatter 7.004",
+  "Wind / frost scatter 7.005",
+  "Wind / frost scatter 7.006",
+  "Wind / frost scatter 7.007",
+  "Wind / frost scatter 7.008",
+  "Wind / frost scatter 7.009",
+  "Wind / frost scatter 8",
+  "Wind / frost scatter 8.001",
+  "Wind / frost scatter 8.002",
+  "Wind / frost scatter 8.003",
+  "Wind / frost scatter 8.004",
+  "Wind / frost scatter 8.005",
+  "Wind / frost scatter 8.006",
+  "Wind / frost scatter 8.007",
+  "Wind / frost scatter 8.008",
+  "Wind / frost scatter 8.009"
+ ],
+ "groups": [
+  "AV 00   /   金属风化总控",
+  "BR 00   /   风化总控",
+  "MX22 | Atomised RAM, melt lines and windward rime",
+  "R22.3 / S01 Body Crosswind",
+  "SL   /   03    车身积雪  ·  Drift",
+  "SL   /   03    车身积雪  ·  Drift.001",
+  "SL   /   03    车身积雪  ·  Drift.002",
+  "SL   /   03    车身积雪  ·  Drift.003",
+  "TW 00   /   风化总控"
+ ],
+ "node_hits": {
+  "02   /   Ice grains": [
+   [
+    "Named Attribute.008",
+    "Wind shadow in B",
+    ""
+   ]
+  ],
+  "03   /   Wet frost": [
+   [
+    "Named Attribute.008",
+    "Wind shadow in B",
+    ""
+   ]
+  ],
+  "AV 01   /   盐蚀钢构": [
+   [
+    "Group",
+    "风化总控",
+    ""
+   ]
+  ],
+  "BR 01   /   旧漆 · 盐蚀 · 顶霜": [
+   [
+    "Group",
+    "风化总控",
+    ""
+   ]
+  ],
+  "MX22 | Atomised RAM, melt lines and windward rime": [
+   [
+    "Noise Texture.002",
+    "Slipstream rain scour",
+    ""
+   ],
+   [
+    "Attribute.002",
+    "MX | Windward",
+    "MX | Windward"
+   ]
+  ],
+  "R20 / Pelting M01 / MidNear": [
+   [
+    "R20_Gust phase",
+    "R20_Gust phase",
+    ""
+   ],
+   [
+    "R20_Cross gust",
+    "R20_Cross gust",
+    ""
+   ],
+   [
+    "R20_Stochastic drift",
+    "R20_Stochastic drift",
+    ""
+   ]
+  ],
+  "R20 / Pelting M01 / Near": [
+   [
+    "R20_Gust phase",
+    "R20_Gust phase",
+    ""
+   ],
+   [
+    "R20_Cross gust",
+    "R20_Cross gust",
+    ""
+   ],
+   [
+    "R20_Stochastic drift",
+    "R20_Stochastic drift",
+    ""
+   ]
+  ],
+  "R20 / Pelting M02 / MidNear": [
+   [
+    "R20_Gust phase",
+    "R20_Gust phase",
+    ""
+   ],
+   [
+    "R20_Cross gust",
+    "R20_Cross gust",
+    ""
+   ],
+   [
+    "R20_Stochastic drift",
+    "R20_Stochastic drift",
+    ""
+   ]
+  ],
+  "R20 / Pelting M02 / Near": [
+   [
+    "R20_Gust phase",
+    "R20_Gust phase",
+    ""
+   ],
+   [
+    "R20_Cross gust",
+    "R20_Cross gust",
+    ""
+   ],
+   [
+    "R20_Stochastic drift",
+    "R20_Stochastic drift",
+    ""
+   ]
+  ],
+  "R20 / Pelting M03 / MidNear": [
+   [
+    "R20_Gust phase",
+    "R20_Gust phase",
+    ""
+   ],
+   [
+    "R20_Cross gust",
+    "R20_Cross gust",
+    ""
+   ],
+   [
+    "R20_Stochastic drift",
+    "R20_Stochastic drift",
+    ""
+   ]
+  ],
+  "R20 / Pelting M03 / Near": [
+   [
+    "R20_Gust phase",
+    "R20_Gust phase",
+    ""
+   ],
+   [
+    "R20_Cross gust",
+    "R20_Cross gust",
+    ""
+   ],
+   [
+    "R20_Stochastic drift",
+    "R20_Stochastic drift",
+    ""
+   ]
+  ],
+  "R20 / Pelting M04 / MidNear": [
+   [
+    "R20_Gust phase",
+    "R20_Gust phase",
+    ""
+   ],
+   [
+    "R20_Cross gust",
+    "R20_Cross gust",
+    ""
+   ],
+   [
+    "R20_Stochastic drift",
+    "R20_Stochastic drift",
+    ""
+   ]
+  ],
+  "R20 / Pelting M04 / Near": [
+   [
+    "R20_Gust phase",
+    "R20_Gust phase",
+    ""
+   ],
+   [
+    "R20_Cross gust",
+    "R20_Cross gust",
+    ""
+   ],
+   [
+    "R20_Stochastic drift",
+    "R20_Stochastic drift",
+    ""
+   ]
+  ],
+  "R20 / Pelting M05 / MidNear": [
+   [
+    "R20_Gust phase",
+    "R20_Gust phase",
+    ""
+   ],
+   [
+    "R20_Cross gust",
+    "R20_Cross gust",
+    ""
+   ],
+   [
+    "R20_Stochastic drift",
+    "R20_Stochastic drift",
+    ""
+   ]
+  ],
+  "R20 / Pelting M05 / Near": [
+   [
+    "R20_Gust phase",
+    "R20_Gust phase",
+    ""
+   ],
+   [
+    "R20_Cross gust",
+    "R20_Cross gust",
+    ""
+   ],
+   [
+    "R20_Stochastic drift",
+    "R20_Stochastic drift",
+    ""
+   ]
+  ],
+  "R20 / Pelting M06 / MidNear": [
+   [
+    "R20_Gust phase",
+    "R20_Gust phase",
+    ""
+   ],
+   [
+    "R20_Cross gust",
+    "R20_Cross gust",
+    ""
+   ],
+   [
+    "R20_Stochastic drift",
+    "R20_Stochastic drift",
+    ""
+   ]
+  ],
+  "R20 / Pelting M06 / Near": [
+   [
+    "R20_Gust phase",
+    "R20_Gust phase",
+    ""
+   ],
+   [
+    "R20_Cross gust",
+    "R20_Cross gust",
+    ""
+   ],
+   [
+    "R20_Stochastic drift",
+    "R20_Stochastic drift",
+    ""
+   ]
+  ],
+  "R21 / Pelting S01 / MidNear": [
+   [
+    "R20_Gust phase",
+    "R20_Gust phase",
+    ""
+   ],
+   [
+    "R20_Cross gust",
+    "R20_Cross gust",
+    ""
+   ],
+   [
+    "R20_Stochastic drift",
+    "R20_Stochastic drift",
+    ""
+   ]
+  ],
+  "R21 / Pelting S01 / Near": [
+   [
+    "R20_Gust phase",
+    "R20_Gust phase",
+    ""
+   ],
+   [
+    "R20_Cross gust",
+    "R20_Cross gust",
+    ""
+   ],
+   [
+    "R20_Stochastic drift",
+    "R20_Stochastic drift",
+    ""
+   ]
+  ],
+  "R21 / Pelting S03 / MidNear": [
+   [
+    "R20_Gust phase",
+    "R20_Gust phase",
+    ""
+   ],
+   [
+    "R20_Cross gust",
+    "R20_Cross gust",
+    ""
+   ],
+   [
+    "R20_Stochastic drift",
+    "R20_Stochastic drift",
+    ""
+   ]
+  ],
+  "R21 / Pelting S03 / Near": [
+   [
+    "R20_Gust phase",
+    "R20_Gust phase",
+    ""
+   ],
+   [
+    "R20_Cross gust",
+    "R20_Cross gust",
+    ""
+   ],
+   [
+    "R20_Stochastic drift",
+    "R20_Stochastic drift",
+    ""
+   ]
+  ],
+  "R21 / Pelting S05 / MidNear.001": [
+   [
+    "R20_Gust phase",
+    "R20_Gust phase",
+    ""
+   ],
+   [
+    "R20_Cross gust",
+    "R20_Cross gust",
+    ""
+   ],
+   [
+    "R20_Stochastic drift",
+    "R20_Stochastic drift",
+    ""
+   ]
+  ],
+  "R21 / Pelting S05 / Near.001": [
+   [
+    "R20_Gust phase",
+    "R20_Gust phase",
+    ""
+   ],
+   [
+    "R20_Cross gust",
+    "R20_Cross gust",
+    ""
+   ],
+   [
+    "R20_Stochastic drift",
+    "R20_Stochastic drift",
+    ""
+   ]
+  ],
+  "R22 / Pelting S04 / MidNear": [
+   [
+    "R20_Gust phase",
+    "R20_Gust phase",
+    ""
+   ],
+   [
+    "R20_Cross gust",
+    "R20_Cross gust",
+    ""
+   ],
+   [
+    "R20_Stochastic drift",
+    "R20_Stochastic drift",
+    ""
+   ]
+  ],
+  "R22 / Pelting S04 / Near": [
+   [
+    "R20_Gust phase",
+    "R20_Gust phase",
+    ""
+   ],
+   [
+    "R20_Cross gust",
+    "R20_Cross gust",
+    ""
+   ],
+   [
+    "R20_Stochastic drift",
+    "R20_Stochastic drift",
+    ""
+   ]
+  ],
+  "R22.3 / S01 Body Impact Spray": [
+   [
+    "Object Info",
+    "OTS · Hood / wind shell",
+    ""
+   ]
+  ],
+  "SL   /   02    操作磨损  ·  Contact": [
+   [
+    "Noise Texture.002",
+    "风蚀块面",
+    ""
+   ]
+  ],
+  "SL   /   02    操作磨损  ·  Contact.001": [
+   [
+    "Noise Texture.002",
+    "风蚀块面",
+    ""
+   ]
+  ],
+  "SL   /   02    操作磨损  ·  Contact.002": [
+   [
+    "Noise Texture.002",
+    "风蚀块面",
+    ""
+   ]
+  ],
+  "SL   /   02    操作磨损  ·  Contact.003": [
+   [
+    "Noise Texture.002",
+    "风蚀块面",
+    ""
+   ]
+  ],
+  "SL   /   03    车身积雪  ·  Drift": [
+   [
+    "Attribute",
+    "SL · Drift",
+    "SL · Drift"
+   ]
+  ],
+  "SL   /   03    车身积雪  ·  Drift.001": [
+   [
+    "Attribute",
+    "SL · Drift",
+    "SL · Drift"
+   ]
+  ],
+  "SL   /   03    车身积雪  ·  Drift.002": [
+   [
+    "Attribute",
+    "SL · Drift",
+    "SL · Drift"
+   ]
+  ],
+  "SL   /   03    车身积雪  ·  Drift.003": [
+   [
+    "Attribute",
+    "SL · Drift",
+    "SL · Drift"
+   ]
+  ],
+  "SL   /   04    玻璃霜边  ·  Sweep": [
+   [
+    "Noise Texture",
+    "风霜",
+    ""
+   ]
+  ],
+  "SL   /   04    玻璃霜边  ·  Sweep.001": [
+   [
+    "Noise Texture",
+    "风霜",
+    ""
+   ]
+  ],
+  "SL   /   04    玻璃霜边  ·  Sweep.002": [
+   [
+    "Noise Texture",
+    "风霜",
+    ""
+   ]
+  ],
+  "SL   /   04    玻璃霜边  ·  Sweep.003": [
+   [
+    "Noise Texture",
+    "风霜",
+    ""
+   ]
+  ],
+  "SL   /   ENAMEL     老化漆膜与钢底": [
+   [
+    "Group",
+    "操作磨损与风化",
+    ""
+   ]
+  ],
+  "SL   /   ENAMEL     老化漆膜与钢底.001": [
+   [
+    "Group",
+    "操作磨损与风化",
+    ""
+   ]
+  ],
+  "SL   /   ENAMEL     老化漆膜与钢底.002": [
+   [
+    "Group",
+    "操作磨损与风化",
+    ""
+   ]
+  ],
+  "SL   /   ENAMEL     老化漆膜与钢底.003": [
+   [
+    "Group",
+    "操作磨损与风化",
+    ""
+   ]
+  ],
+  "SL 四项 M01 · SL   /   ENAMEL     老化漆膜与钢底": [
+   [
+    "Group",
+    "操作磨损与风化",
+    ""
+   ]
+  ],
+  "SL 四项 M01 · SL   /   ENAMEL     老化漆膜与钢底.001": [
+   [
+    "Group",
+    "操作磨损与风化",
+    ""
+   ]
+  ],
+  "SL 四项 M01 · SL   /   ENAMEL     老化漆膜与钢底.002": [
+   [
+    "Group",
+    "操作磨损与风化",
+    ""
+   ]
+  ],
+  "SL 四项 M01 · SL   /   ENAMEL     老化漆膜与钢底.003": [
+   [
+    "Group",
+    "操作磨损与风化",
+    ""
+   ]
+  ],
+  "SL 四项 M02 · SL   /   ENAMEL     老化漆膜与钢底": [
+   [
+    "Group",
+    "操作磨损与风化",
+    ""
+   ]
+  ],
+  "SL 四项 M02 · SL   /   ENAMEL     老化漆膜与钢底.001": [
+   [
+    "Group",
+    "操作磨损与风化",
+    ""
+   ]
+  ],
+  "SL 四项 M02 · SL   /   ENAMEL     老化漆膜与钢底.002": [
+   [
+    "Group",
+    "操作磨损与风化",
+    ""
+   ]
+  ],
+  "SL 四项 M02 · SL   /   ENAMEL     老化漆膜与钢底.003": [
+   [
+    "Group",
+    "操作磨损与风化",
+    ""
+   ]
+  ],
+  "SL 四项 M03 · SL   /   ENAMEL     老化漆膜与钢底": [
+   [
+    "Group",
+    "操作磨损与风化",
+    ""
+   ]
+  ],
+  "SL 四项 M03 · SL   /   ENAMEL     老化漆膜与钢底.001": [
+   [
+    "Group",
+    "操作磨损与风化",
+    ""
+   ]
+  ],
+  "SL 四项 M03 · SL   /   ENAMEL     老化漆膜与钢底.002": [
+   [
+    "Group",
+    "操作磨损与风化",
+    ""
+   ]
+  ],
+  "SL 四项 M03 · SL   /   ENAMEL     老化漆膜与钢底.003": [
+   [
+    "Group",
+    "操作磨损与风化",
+    ""
+   ]
+  ],
+  "TW 01   /   锈蚀钢构": [
+   [
+    "Group",
+    "风化总控",
+    ""
+   ]
+  ],
+  "TW 02   /   C03 混凝土 · 流挂与冻融": [
+   [
+    "Group",
+    "风化总控",
+    ""
+   ]
+  ],
+  "Shader Nodetree": [
+   [
+    "R19_S3_Windward -W",
+    "R19_S3_Windward -W",
+    ""
+   ],
+   [
+    "R19_S3_Windward rime",
+    "R19_S3_Windward rime",
+    ""
+   ]
+  ]
+ },
+ "air_objs": [],
+ "animated": {
+  "Scene Collection": 17,
+  "10   /   Watch": 2,
+  "11   /   Courier flight": 17,
+  "14   /   Atlas": 3,
+  "14   /   Tern": 1,
+  "14   /   Pika": 5,
+  "07   /   Aurora · cloud sea": 1,
+  "12   /   Photography": 5,
+  "28  /  Signal lanterns": 4,
+  "24  /  Orographic transport": 9,
+  "26  /  Advected snow": 30,
+  "24  /  Orographic transport.001": 5,
+  "44  /  Rift · four layers of mountain air": 4,
+  "54 / Aircraft · departures and arrivals": 8,
+  "57  /  Stormlight · blowing snow and cloud breaks": 3,
+  "58  /  South · approach lights and wash": 5,
+  "66 / Transit · six cameras": 6,
+  "67 / Transit · windward spindrift": 2,
+  "96 / Atmospheric particles · snow": 4,
+  "96 / Atmospheric particles · wind grit": 2,
+  "99 / Cable contact detail · clamps and rime": 480,
+  "R20 / Blizzard Pelting": 12,
+  "R21 / Hero Explorer": 1,
+  "R21 / Storyboard Cameras": 3,
+  "R21 / Storyboard Pelting": 4,
+  "Atlas_Clay_B | 07  Port nacelle": 1,
+  "Atlas_Clay_B | 08  Starboard nacelle": 1,
+  "Unit 313  /  cargo": 5,
+  "Unit 047  /  pressure tank": 5,
+  "Unit 128  /  cargo": 5,
+  "Unit 241  /  pressure tank": 5,
+  "Unit 632  /  cargo": 5,
+  "Unit 961  /  pressure tank": 5,
+  "Unit 208  /  cargo": 5,
+  "Unit 516  /  pressure tank": 5,
+  "Unit 286  /  cargo": 5,
+  "Unit 705  /  pressure tank": 5,
+  "Unit 804  /  cargo": 5,
+  "Unit 357  /  pressure tank": 5,
+  "Unit 620  /  cargo": 5,
+  "Unit 192  /  pressure tank": 5,
+  "Unit 456  /  cargo": 5,
+  "08    /    S01 crosswind    •    24–46 m per second": 18,
+  "T237  /  401": 5,
+  "T237  /  402": 5,
+  "T237  /  403": 5,
+  "T237  /  404": 5,
+  "T237  /  510": 5,
+  "T237  /  511": 5,
+  "T237  /  512": 5,
+  "T237  /  513": 5,
+  "T237  /  610": 5,
+  "T237  /  611": 5,
+  "T237  /  612": 5,
+  "T237  /  613": 5,
+  "T237  /  751": 5,
+  "T237  /  752": 5,
+  "T237  /  810": 5,
+  "T237  /  811": 5,
+  "T237  /  812": 5,
+  "T237  /  830": 5,
+  "T237  /  831": 5,
+  "T237  /  832": 5,
+  "F22 / Flight controls": 4,
+  "R22.3 / RedBox Edge Rail": 12,
+  "00 | 分镜相机 · 12": 11,
+  "S02B | cockpit and flight only": 4,
+  "01  /  S01B   •   COCKPIT": 1,
+  "01 | V5 加长备选 · 1633–2082": 4,
+  "S01 / 原人物": 2,
+  "原车 047": 54,
+  "原车 128": 64,
+  "原车 961": 54,
+  "原车 208": 64,
+  "原车 516": 55,
+  "原车 286": 64,
+  "原车 705": 55,
+  "原车 804": 64,
+  "原车 357": 54,
+  "原车 620": 64,
+  "原车 192": 54,
+  "原车 456": 64,
+  "原车 401": 54,
+  "原车 402": 64,
+  "原车 403": 54,
+  "原车 404": 64,
+  "原车 510": 64,
+  "原车 511": 54,
+  "原车 512": 64,
+  "原车 513": 54,
+  "原车 610": 54,
+  "原车 611": 64,
+  "原车 612": 54,
+  "原车 613": 64,
+  "原车 751": 54,
+  "原车 752": 64,
+  "原车 810": 54,
+  "原车 811": 64,
+  "原车 812": 54,
+  "原车 830": 54,
+  "原车 831": 64,
+  "原车 832": 54,
+  "04 / Climbing gear • radio": 6,
+  "01   履带吊车   /   SALVAGE-04": 8,
+  "02   极地探测车   /   EXPLORER-07": 8,
+  "Atlas_Clay_B | 07  Port nacelle.001": 1,
+  "Atlas_Clay_B | 08  Starboard nacelle.001": 1,
+  "SL 313 / 02  开路": 23,
+  "SL 047 / 04  重载": 65,
+  "SL 128 / 03  极昼": 52,
+  "SL 241 / 03  极昼": 24,
+  "SL 632 / 01  守望": 22,
+  "SL 961 / 02  开路": 57,
+  "SL 208 / 03  极昼": 52,
+  "SL 516 / 04  重载": 65,
+  "SL 286 / 04  重载": 65,
+  "SL 705 / 01  守望": 54,
+  "SL 804 / 03  极昼": 52,
+  "SL 357 / 04  重载": 53,
+  "SL 620 / 01  守望": 54,
+  "SL 192 / 02  开路": 57,
+  "SL 456 / 03  极昼": 52,
+  "SL 401 / 04  重载": 53,
+  "SL 402 / 01  守望": 54,
+  "SL 403 / 02  开路": 57,
+  "SL 404 / 03  极昼": 52,
+  "SL 510 / 04  重载": 53,
+  "SL 511 / 01  守望": 54,
+  "SL 512 / 02  开路": 57,
+  "SL 513 / 03  极昼": 52,
+  "SL 610 / 04  重载": 53,
+  "SL 611 / 01  守望": 54,
+  "SL 612 / 02  开路": 57,
+  "SL 613 / 03  极昼": 52,
+  "SL 751 / 04  重载": 53,
+  "SL 752 / 01  守望": 54,
+  "SL 810 / 02  开路": 57,
+  "SL 811 / 03  极昼": 52,
+  "SL 812 / 04  重载": 53,
+  "SL 830 / 01  守望": 54,
+  "SL 831 / 02  开路": 57,
+  "SL 832 / 03  极昼": 52,
+  "S04 · Outlying ridges": 4,
+  "S04 · Suspended ice": 4
+ }
+}

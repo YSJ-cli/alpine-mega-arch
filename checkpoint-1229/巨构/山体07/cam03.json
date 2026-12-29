@@ -1,0 +1,3213 @@
+{
+ "241": {
+  "eye": [
+   -2509.869140625,
+   -1354.9063720703125,
+   580.6619873046875
+  ],
+  "uv": [
+   0.38292976660347977,
+   0.2719987063910027
+  ],
+  "dist": 1467.2001823200542,
+  "pixels": 1.600154148585096,
+  "count": {
+   "S": 117,
+   "N": 13,
+   "C": 220,
+   "O": 2,
+   "T": 43,
+   "E": 7,
+   "F": 4
+  },
+  "grid": [
+   "SSSSSSSS                        ",
+   "SSSNNSSSSC                      ",
+   "SSSNNNNNSSSC                    ",
+   "SSSSNNNNNSSSCS                  ",
+   "CSSSSSOONTTTSSS                 ",
+   "CCCCCTTTTTTTCSSSS               ",
+   "CCTTTTTTTTTTTEEESCSS            ",
+   "CCCTTTTTTTTTTEEEESSSS           ",
+   "CCCCCCCCTTTTTFSSSSCSSS          ",
+   "CCCCCCCCCTTTTFSSSSSSSSSC        ",
+   "CCCCCCCCCCTTTFSSSSSSSSSCCS      ",
+   "CCCCCCCCCCCCCFSSSSCCSSSSSSSS    ",
+   "CCCCCCCCCCCCCCSSCCCCCCSSCSSCSS  ",
+   "CCCCCCCCCCCCCCCCCCCCCCCSSSSSCSS ",
+   "CCCCCCCCCCCCCCCCCCCCCCCCSSSSSCSC",
+   "CCCCCCCCCCCCCCCCCCCCCCCCCCSSSSSC",
+   "CCCCCCCCCCCCCCCCCCCCCCCCCCCCSSSS",
+   "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCS"
+  ],
+  "depth": {
+   "S": [
+    1512.16,
+    3085.15,
+    9610.65
+   ],
+   "N": [
+    3030.36,
+    3249.51,
+    3619.07
+   ],
+   "C": [
+    746.56,
+    1068.31,
+    4942.24
+   ],
+   "O": [
+    1859.86,
+    1908.43,
+    1952.14
+   ],
+   "T": [
+    1171.85,
+    1249.72,
+    1345.39
+   ],
+   "E": [
+    3450.57,
+    3646.05,
+    4114.94
+   ],
+   "F": [
+    1827.28,
+    1925.01,
+    2067.47
+   ]
+  },
+  "slope": {
+   "S": [
+    0.394,
+    0.577,
+    0.835
+   ],
+   "N": [
+    0.322,
+    0.435,
+    0.752
+   ],
+   "C": [
+    0.695,
+    0.864,
+    0.972
+   ],
+   "O": [
+    0.383,
+    0.521,
+    0.66
+   ],
+   "T": [
+    0.364,
+    0.466,
+    0.623
+   ],
+   "E": [
+    0.416,
+    0.504,
+    0.722
+   ],
+   "F": [
+    0.445,
+    0.679,
+    0.929
+   ]
+  }
+ },
+ "270": {
+  "eye": [
+   -2357.682861328125,
+   -1286.06103515625,
+   548.19482421875
+  ],
+  "uv": [
+   0.42681177878715637,
+   0.3211931649864214
+  ],
+  "dist": 1298.134296728867,
+  "pixels": 1.759549810466875,
+  "count": {
+   "S": 133,
+   "N": 10,
+   "C": 190,
+   "O": 2,
+   "T": 51,
+   "E": 7,
+   "F": 6
+  },
+  "grid": [
+   "SSSSSSSS                        ",
+   "SSSSSSSSS                       ",
+   "SSSSSNNSSSS                     ",
+   "SSSSSNNNNSSSC                   ",
+   "SSSSSNNNNSSSSCC                 ",
+   "CCSSSSSOOTTTTSCCS               ",
+   "CCCCCCTTTTTTTTSSSC              ",
+   "CCTTTTTTTTTTTTEEESSSS           ",
+   "CCCTTTTTTTTTTTEEEESSSS          ",
+   "CCCCCCCTTTTTTTFFSSSCSSSS        ",
+   "CCCCCCCCCCTTTTFSSSSSSSSSSC      ",
+   "CCCCCCCCCCCTTTFSSSSSSSSSSCC     ",
+   "CCCCCCCCCCCCTTFSSSSSSSSSSSSCC   ",
+   "CCCCCCCCCCCCCCFSSSSCCCCSSCSCCSS ",
+   "CCCCCCCCCCCCCCCSSSCCCCCCSSSCSSCS",
+   "CCCCCCCCCCCCCCCCSCCCCCCCCCSSSSSC",
+   "CCCCCCCCCCCCCCCCCCCCCCCCCCCSSSSS",
+   "CCCCCCCCCCCCCCCCCCCCCCCCCCCCSSSS"
+  ],
+  "depth": {
+   "S": [
+    1367.47,
+    2667.13,
+    6901.58
+   ],
+   "N": [
+    2891.59,
+    3062.4,
+    3221.9
+   ],
+   "C": [
+    726.31,
+    939.28,
+    6365.49
+   ],
+   "O": [
+    1660.9,
+    1713.46,
+    1760.77
+   ],
+   "T": [
+    1022.04,
+    1079.14,
+    1165.8
+   ],
+   "E": [
+    3280.12,
+    3439.84,
+    3544.63
+   ],
+   "F": [
+    1627.9,
+    1728.89,
+    1958.42
+   ]
+  },
+  "slope": {
+   "S": [
+    0.358,
+    0.597,
+    0.831
+   ],
+   "N": [
+    0.234,
+    0.371,
+    0.583
+   ],
+   "C": [
+    0.72,
+    0.878,
+    0.974
+   ],
+   "O": [
+    0.642,
+    0.669,
+    0.696
+   ],
+   "T": [
+    0.35,
+    0.446,
+    0.619
+   ],
+   "E": [
+    0.37,
+    0.55,
+    0.848
+   ],
+   "F": [
+    0.53,
+    0.618,
+    0.807
+   ]
+  }
+ },
+ "313": {
+  "eye": [
+   -2132.873046875,
+   -1177.703857421875,
+   499.6969909667969
+  ],
+  "uv": [
+   0.4891480887959917,
+   0.43687234617835846
+  ],
+  "dist": 1045.6319404586045,
+  "pixels": 2.1244072581126665,
+  "count": {
+   "S": 160,
+   "N": 9,
+   "C": 97,
+   "O": 2,
+   "T": 85,
+   "E": 8,
+   "F": 9
+  },
+  "grid": [
+   "SSSSSS                          ",
+   "SSSSSSS                         ",
+   "SSSSSSSS                        ",
+   "SSSSSSSSSSS                     ",
+   "SSSSSSSSSSSS                    ",
+   "SSSSSSSNNNNSSS                  ",
+   "SSSSSSSNNNNNSSSC                ",
+   "CCSSSSSSOOTTTTTSCS              ",
+   "CCCCCSSTTTTTTTTTCSSS            ",
+   "CCTTTTTTTTTTTTTTEESSCS          ",
+   "CTTTTTTTTTTTTTTTEEEESSCS        ",
+   "CCTTTTTTTTTTTTTTFFEECSSSSS      ",
+   "CCCCCCTTTTTTTTTTFFSSSSSSSSSS    ",
+   "CCCCCCCCCCCTTTTTFFSSSSSSSSSSCC  ",
+   "CCCCCCCCCCCTTTTTFSSSSSSSSSSSSCCS",
+   "CCCCCCCCCCCCTTTTTSSSSSSSSSSSSSSC",
+   "CCCCCCCCCCCCCTTTFSSSSSSSCSSSSSSS",
+   "CCCCCCCCCCCCCCCCFSSSSSSCCCCSSSSS"
+  ],
+  "depth": {
+   "S": [
+    1170.91,
+    2125.32,
+    5811.11
+   ],
+   "N": [
+    2742.89,
+    2904.47,
+    3124.28
+   ],
+   "C": [
+    643.12,
+    746.97,
+    6918.54
+   ],
+   "O": [
+    1516.06,
+    1604.64,
+    1684.36
+   ],
+   "T": [
+    791.5,
+    837.14,
+    914.55
+   ],
+   "E": [
+    2993.52,
+    3128.03,
+    3396.9
+   ],
+   "F": [
+    1370.01,
+    1557.56,
+    1837.32
+   ]
+  },
+  "slope": {
+   "S": [
+    0.385,
+    0.593,
+    0.801
+   ],
+   "N": [
+    0.21,
+    0.364,
+    0.748
+   ],
+   "C": [
+    0.735,
+    0.891,
+    0.968
+   ],
+   "O": [
+    0.766,
+    0.856,
+    0.945
+   ],
+   "T": [
+    0.355,
+    0.479,
+    0.675
+   ],
+   "E": [
+    0.31,
+    0.35,
+    0.574
+   ],
+   "F": [
+    0.513,
+    0.635,
+    0.842
+   ]
+  }
+ },
+ "350": {
+  "eye": [
+   -1936.1527099609375,
+   -1076.3677978515625,
+   458.7849426269531
+  ],
+  "uv": [
+   0.5050811399819813,
+   0.4215621087623109
+  ],
+  "dist": 822.2668115295403,
+  "pixels": 2.7047536730144097,
+  "count": {
+   "S": 155,
+   "N": 6,
+   "T": 144,
+   "C": 48,
+   "E": 10,
+   "F": 8
+  },
+  "grid": [
+   "SSSSSS                          ",
+   "SSSSSSS                         ",
+   "SSSSSSSS                        ",
+   "SSSSSSSSSSS                     ",
+   "SSSSSSSSSSSS                    ",
+   "SSSSSSSNNNNSSS                  ",
+   "SSSSSSSNNTTTTTTC                ",
+   "SSSSSSTTTTTTTTTTCS              ",
+   "CCTTTTTTTTTTTTTTCSSC            ",
+   "TTTTTTTTTTTTTTTTTESSSC          ",
+   "TTTTTTTTTTTTTTTTTEEEESSSS       ",
+   "TTTTTTTTTTTTTTTTTEEEESSSSS      ",
+   "TTTTTTTTTTTTTTTTTFFFESSCSSSS    ",
+   "CCTTTTTTTTTTTTTTTFSSSSSSSSSSSS  ",
+   "CCCCTCCCTTTTTTTTTFSSSSSSSSSSSSCS",
+   "CCCCCCCCCTTTTTTTTFSSSSSSSSSSSSSS",
+   "CCCCCCCCCCTTTTTTTFSSSSSSSSSSSSSS",
+   "CCCCCCCCCCCTTTTTTFSSSSSSSSSSSSSS"
+  ],
+  "depth": {
+   "S": [
+    1003.08,
+    1946.44,
+    5332.13
+   ],
+   "N": [
+    2529.78,
+    2705.44,
+    2807.09
+   ],
+   "T": [
+    601.66,
+    629.35,
+    711.15
+   ],
+   "C": [
+    536.49,
+    578.03,
+    7685.96
+   ],
+   "E": [
+    2794.22,
+    2951.05,
+    3199.77
+   ],
+   "F": [
+    1245.35,
+    1335.67,
+    1740.9
+   ]
+  },
+  "slope": {
+   "S": [
+    0.367,
+    0.565,
+    0.784
+   ],
+   "N": [
+    0.27,
+    0.406,
+    0.596
+   ],
+   "T": [
+    0.358,
+    0.459,
+    0.645
+   ],
+   "C": [
+    0.697,
+    0.877,
+    0.974
+   ],
+   "E": [
+    0.29,
+    0.493,
+    0.661
+   ],
+   "F": [
+    0.601,
+    0.8,
+    0.899
+   ]
+  }
+ },
+ "390": {
+  "eye": [
+   -1715.8341064453125,
+   -956.0708618164062,
+   424.8727722167969
+  ],
+  "uv": [
+   0.5030919478715259,
+   0.4358368619698065
+  ],
+  "dist": 570.2445366834787,
+  "pixels": 3.894903878164147,
+  "count": {
+   "S": 121,
+   "T": 199,
+   "C": 9,
+   "E": 13,
+   "F": 11
+  },
+  "grid": [
+   "                                ",
+   "SSSSS                           ",
+   "SSSSSS                          ",
+   "SSSSSSS                         ",
+   "SSSSSSSSSSS                     ",
+   "SSSSSSSSSSSSTT                  ",
+   "SSSSTTTTTTTTTT                  ",
+   "STTTTTTTTTTTTTTC                ",
+   "TTTTTTTTTTTTTTTTCCS             ",
+   "TTTTTTTTTTTTTTTTTCSSC           ",
+   "TTTTTTTTTTTTTTTTTESSSSSCS       ",
+   "TTTTTTTTTTTTTTTTTEEEEESSSSS     ",
+   "TTTTTTTTTTTTTTTTTEEEEECSSSSSS   ",
+   "TTTTTTTTTTTTTTTTTFFFEESSCCSSSSS ",
+   "TTTTTTTTTTTTTTTTTTFFSSSSSSSSSSSS",
+   "TTTTTTTTTTTTTTTTTTFFSSSSSSSSSSSS",
+   "TTTTTTTTTTTTTTTTTTFFSSSSSSSSSSSS",
+   "TTTTTTTTTTTTTTTTTTFFSSSSSSSSSSSS"
+  ],
+  "depth": {
+   "S": [
+    1012.69,
+    2684.48,
+    5692.38
+   ],
+   "T": [
+    377.59,
+    403.76,
+    458.38
+   ],
+   "C": [
+    3133.23,
+    5580.92,
+    7639.48
+   ],
+   "E": [
+    2498.1,
+    2645.48,
+    2909.11
+   ],
+   "F": [
+    1056.92,
+    1189.3,
+    1355.36
+   ]
+  },
+  "slope": {
+   "S": [
+    0.319,
+    0.539,
+    0.782
+   ],
+   "T": [
+    0.328,
+    0.428,
+    0.609
+   ],
+   "C": [
+    0.475,
+    0.88,
+    0.925
+   ],
+   "E": [
+    0.303,
+    0.447,
+    0.661
+   ],
+   "F": [
+    0.34,
+    0.701,
+    0.845
+   ]
+  }
+ },
+ "420": {
+  "eye": [
+   -1545.5128173828125,
+   -859.01318359375,
+   412.4473876953125
+  ],
+  "uv": [
+   0.48956754836638705,
+   0.43451728666082506
+  ],
+  "dist": 374.2579886807623,
+  "pixels": 5.936388201412748,
+  "count": {
+   "S": 86,
+   "T": 215,
+   "C": 11,
+   "E": 20,
+   "F": 13
+  },
+  "grid": [
+   "                                ",
+   "                                ",
+   "SSSS                            ",
+   "SSSSS    T                      ",
+   "SSSSSS  TTT                     ",
+   "TTTTSTTTTTTT                    ",
+   "TTTTTTTTTTTTT                   ",
+   "TTTTTTTTTTTTTTC                 ",
+   "TTTTTTTTTTTTTTTTCS              ",
+   "TTTTTTTTTTTTTTTTCCSSCC          ",
+   "TTTTTTTTTTTTTTTTTEESSSSSSS      ",
+   "TTTTTTTTTTTTTTTTTEEEEESSSSSSS   ",
+   "TTTTTTTTTTTTTTTTTEEEEEESSCSSSSS ",
+   "TTTTTTTTTTTTTTTTTEEEEEESCCCSSSSS",
+   "TTTTTTTTTTTTTTTTTTFFFFESCSSSSSSS",
+   "TTTTTTTTTTTTTTTTTTFFFFSSSSSSSSSS",
+   "TTTTTTTTTTTTTTTTTTFFFSSSSSSSSSSS",
+   "TTTTTTTTTTTTTTTTTTTFFSSSSSSSSSSS"
+  ],
+  "depth": {
+   "S": [
+    972.28,
+    2898.34,
+    5202.29
+   ],
+   "T": [
+    208.53,
+    233.16,
+    282.73
+   ],
+   "C": [
+    2911.82,
+    3603.81,
+    12398.47
+   ],
+   "E": [
+    2317.94,
+    2475.25,
+    2787.43
+   ],
+   "F": [
+    909.57,
+    1071.69,
+    1257.3
+   ]
+  },
+  "slope": {
+   "S": [
+    0.319,
+    0.485,
+    0.782
+   ],
+   "T": [
+    0.372,
+    0.494,
+    0.661
+   ],
+   "C": [
+    0.537,
+    0.666,
+    0.913
+   ],
+   "E": [
+    0.312,
+    0.451,
+    0.702
+   ],
+   "F": [
+    0.4,
+    0.574,
+    0.835
+   ]
+  }
+ },
+ "430": {
+  "eye": [
+   -1488.140625,
+   -825.7061157226562,
+   410.9336242675781
+  ],
+  "uv": [
+   0.48728374384074397,
+   0.4282080520744308
+  ],
+  "dist": 308.03803339746645,
+  "pixels": 7.217344947876546,
+  "count": {
+   "S": 76,
+   "T": 233,
+   "C": 10,
+   "E": 20,
+   "F": 16
+  },
+  "grid": [
+   "                                ",
+   "                                ",
+   "SS    TTT                       ",
+   "SSSSTTTTTT                      ",
+   "STTTTTTTTT                      ",
+   "TTTTTTTTTTTT                    ",
+   "TTTTTTTTTTTTT                   ",
+   "TTTTTTTTTTTTTTT                 ",
+   "TTTTTTTTTTTTTTTTCCS             ",
+   "TTTTTTTTTTTTTTTTSCSSSC          ",
+   "TTTTTTTTTTTTTTTTTEESSSSSSSS     ",
+   "TTTTTTTTTTTTTTTTTEEEEEESSSSSSS  ",
+   "TTTTTTTTTTTTTTTTTTEEEEESSCCSSSSS",
+   "TTTTTTTTTTTTTTTTTTEEEEESSCCCSSSS",
+   "TTTTTTTTTTTTTTTTTTFFFFEESCSSSSSS",
+   "TTTTTTTTTTTTTTTTTTFFFFFSSSSSSSSS",
+   "TTTTTTTTTTTTTTTTTTFFFFSSSSSSSSSS",
+   "TTTTTTTTTTTTTTTTTTTFFFSSSSSSSSSS"
+  ],
+  "depth": {
+   "S": [
+    921.17,
+    2880.15,
+    5300.19
+   ],
+   "T": [
+    161.94,
+    181.43,
+    233.7
+   ],
+   "C": [
+    2850.2,
+    3041.81,
+    6874.07
+   ],
+   "E": [
+    2272.34,
+    2442.6,
+    2759.18
+   ],
+   "F": [
+    840.9,
+    1036.2,
+    1182.48
+   ]
+  },
+  "slope": {
+   "S": [
+    0.297,
+    0.506,
+    0.731
+   ],
+   "T": [
+    0.43,
+    0.523,
+    0.648
+   ],
+   "C": [
+    0.469,
+    0.798,
+    0.91
+   ],
+   "E": [
+    0.342,
+    0.432,
+    0.708
+   ],
+   "F": [
+    0.472,
+    0.755,
+    0.938
+   ]
+  }
+ },
+ "440": {
+  "eye": [
+   -1430.6217041015625,
+   -792.0549926757812,
+   410.5586853027344
+  ],
+  "uv": [
+   0.4878289803109002,
+   0.42192280450698033
+  ],
+  "dist": 241.58484871388933,
+  "pixels": 9.207946953372188,
+  "count": {
+   "T": 258,
+   "C": 12,
+   "S": 69,
+   "E": 25,
+   "F": 15
+  },
+  "grid": [
+   "TTTTTT                          ",
+   "TTTTTTT                         ",
+   "TTTTTTTT                        ",
+   "TTTTTTTTT                       ",
+   "TTTTTTTTTT                      ",
+   "TTTTTTTTTTT                     ",
+   "TTTTTTTTTTTTT                   ",
+   "TTTTTTTTTTTTTTTC                ",
+   "TTTTTTTTTTTTTTTTSCSC            ",
+   "TTTTTTTTTTTTTTTTTCSSSSCSSS      ",
+   "TTTTTTTTTTTTTTTTTEEESESSSSSSS   ",
+   "TTTTTTTTTTTTTTTTTTEEEEEESSSSSSSS",
+   "TTTTTTTTTTTTTTTTTTEEEEEESSCCSSSS",
+   "TTTTTTTTTTTTTTTTTTEEEEEESSCCCSSS",
+   "TTTTTTTTTTTTTTTTTTEFFFEESSCSSSSS",
+   "TTTTTTTTTTTTTTTTTTTFFFFFCSSSSSSS",
+   "TTTTTTTTTTTTTTTTTTTFFFFSSSSSSSSS",
+   "TTTTTTTTTTTTTTTTTTTFFFSSSSSSSSSS"
+  ],
+  "depth": {
+   "T": [
+    119.16,
+    133.31,
+    196.34
+   ],
+   "C": [
+    2712.56,
+    2965.46,
+    19344.47
+   ],
+   "S": [
+    873.06,
+    2824.8,
+    6473.75
+   ],
+   "E": [
+    2197.62,
+    2392.94,
+    2751.29
+   ],
+   "F": [
+    781.34,
+    1006.18,
+    1128.08
+   ]
+  },
+  "slope": {
+   "T": [
+    0.434,
+    0.538,
+    0.707
+   ],
+   "C": [
+    0.462,
+    0.762,
+    0.969
+   ],
+   "S": [
+    0.263,
+    0.479,
+    0.77
+   ],
+   "E": [
+    0.307,
+    0.459,
+    0.82
+   ],
+   "F": [
+    0.422,
+    0.583,
+    0.883
+   ]
+  }
+ },
+ "445": {
+  "eye": [
+   -1401.8345947265625,
+   -775.122802734375,
+   410.7448425292969
+  ],
+  "uv": [
+   0.4945975625945695,
+   0.4169435777730417
+  ],
+  "dist": 208.323074323085,
+  "pixels": 10.68104939212656,
+  "count": {
+   "T": 257,
+   "S": 59,
+   "C": 16,
+   "E": 29,
+   "F": 18
+  },
+  "grid": [
+   "TTTTT                           ",
+   "TTTTTT                          ",
+   "TTTTTTT                         ",
+   "TTTTTTTTT                       ",
+   "TTTTTTTTTT                      ",
+   "TTTTTTTTTTT                     ",
+   "TTTTTTTTTTTTS                   ",
+   "TTTTTTTTTTTTTTTCC               ",
+   "TTTTTTTTTTTTTTTTSCCS            ",
+   "TTTTTTTTTTTTTTTTTCCSSSSCSSS     ",
+   "TTTTTTTTTTTTTTTTTEEEEEESSSSSSS  ",
+   "TTTTTTTTTTTTTTTTTTEEEEEESSSSSSSS",
+   "TTTTTTTTTTTTTTTTTTEEEEEEESCCCSSS",
+   "TTTTTTTTTTTTTTTTTTTEEEEEESCCCCSS",
+   "TTTTTTTTTTTTTTTTTTTEFFEEESSCSSSS",
+   "TTTTTTTTTTTTTTTTTTTFFFFFFCSSSSSS",
+   "TTTTTTTTTTTTTTTTTTTFFFFFFSSSSSSS",
+   "TTTTTTTTTTTTTTTTTTTTFFFFSSSSSSSS"
+  ],
+  "depth": {
+   "T": [
+    97.92,
+    110.79,
+    168.73
+   ],
+   "S": [
+    849.18,
+    2828.79,
+    8092.02
+   ],
+   "C": [
+    2697.43,
+    2955.57,
+    11640.86
+   ],
+   "E": [
+    2153.61,
+    2323.81,
+    2813.9
+   ],
+   "F": [
+    806.31,
+    992.34,
+    1146.09
+   ]
+  },
+  "slope": {
+   "T": [
+    0.437,
+    0.557,
+    0.734
+   ],
+   "S": [
+    0.286,
+    0.536,
+    0.821
+   ],
+   "C": [
+    0.5,
+    0.794,
+    0.961
+   ],
+   "E": [
+    0.268,
+    0.465,
+    0.729
+   ],
+   "F": [
+    0.358,
+    0.552,
+    0.836
+   ]
+  }
+ },
+ "449": {
+  "eye": [
+   -1378.800537109375,
+   -761.5328369140625,
+   411.0498962402344
+  ],
+  "uv": [
+   0.5048502693290784,
+   0.4157093926930164
+  ],
+  "dist": 181.7227588050661,
+  "pixels": 12.246006917072485,
+  "count": {
+   "T": 261,
+   "S": 51,
+   "R": 1,
+   "C": 19,
+   "E": 31,
+   "F": 17
+  },
+  "grid": [
+   "TTTTT                           ",
+   "TTTTT                           ",
+   "TTTTTTT                         ",
+   "TTTTTTTT                        ",
+   "TTTTTTTTTT                      ",
+   "TTTTTTTTTTTT                    ",
+   "TTTTTTTTTTTTS                   ",
+   "TTTTTTTTTTTTTTTRC               ",
+   "TTTTTTTTTTTTTTTTTCCCS           ",
+   "TTTTTTTTTTTTTTTTTSCCSSSCCSS     ",
+   "TTTTTTTTTTTTTTTTTTEEESESSSSSSSS ",
+   "TTTTTTTTTTTTTTTTTTEEEEEEESSSSSSS",
+   "TTTTTTTTTTTTTTTTTTTEEEEEECSCCCSS",
+   "TTTTTTTTTTTTTTTTTTTEEEEEEESCCCCS",
+   "TTTTTTTTTTTTTTTTTTTEEEFEEESCCSSS",
+   "TTTTTTTTTTTTTTTTTTTTFFFFFECSSSSS",
+   "TTTTTTTTTTTTTTTTTTTTFFFFFFSSSSSS",
+   "TTTTTTTTTTTTTTTTTTTTFFFFFSSSSSSS"
+  ],
+  "depth": {
+   "T": [
+    79.84,
+    96.5,
+    154.8
+   ],
+   "S": [
+    855.39,
+    3018.72,
+    7730.48
+   ],
+   "R": [
+    171.58,
+    171.58,
+    171.58
+   ],
+   "C": [
+    2694.82,
+    2932.85,
+    8066.88
+   ],
+   "E": [
+    2123.27,
+    2291.65,
+    2650.0
+   ],
+   "F": [
+    741.79,
+    968.36,
+    1097.25
+   ]
+  },
+  "slope": {
+   "T": [
+    0.454,
+    0.588,
+    0.768
+   ],
+   "S": [
+    0.324,
+    0.594,
+    0.809
+   ],
+   "R": [
+    0.963,
+    0.963,
+    0.963
+   ],
+   "C": [
+    0.525,
+    0.779,
+    0.894
+   ],
+   "E": [
+    0.276,
+    0.465,
+    0.724
+   ],
+   "F": [
+    0.524,
+    0.719,
+    0.912
+   ]
+  }
+ },
+ "454": {
+  "eye": [
+   -1350.0107421875,
+   -744.4932250976562,
+   411.6008605957031
+  ],
+  "uv": [
+   0.5146168564326029,
+   0.4193638016562156
+  ],
+  "dist": 148.51997762579714,
+  "pixels": 14.98367834682526,
+  "count": {
+   "T": 259,
+   "S": 50,
+   "R": 1,
+   "C": 19,
+   "E": 34,
+   "F": 18
+  },
+  "grid": [
+   "TTT                             ",
+   "TTTTT                           ",
+   "TTTTTT                          ",
+   "TTTTTTT                         ",
+   "TTTTTTTTT                       ",
+   "TTTTTTTTTTTS                    ",
+   "TTTTTTTTTTTTSS                  ",
+   "TTTTTTTTTTTTTTTRCC              ",
+   "TTTTTTTTTTTTTTTTTSCSCC          ",
+   "TTTTTTTTTTTTTTTTTSSCSSSSCCSSS   ",
+   "TTTTTTTTTTTTTTTTTTSEEESESSSSSSSS",
+   "TTTTTTTTTTTTTTTTTTEEEEEEEESSSSSS",
+   "TTTTTTTTTTTTTTTTTTTEEEEEEECSSSCS",
+   "TTTTTTTTTTTTTTTTTTTTEEEEEEESSCCC",
+   "TTTTTTTTTTTTTTTTTTTTEEEEEEESSCCS",
+   "TTTTTTTTTTTTTTTTTTTTFFFFFFECCSSS",
+   "TTTTTTTTTTTTTTTTTTTTTFFFFFFCCSSS",
+   "TTTTTTTTTTTTTTTTTTTTTFFFFFFSSSSS"
+  ],
+  "depth": {
+   "T": [
+    61.32,
+    77.08,
+    129.38
+   ],
+   "S": [
+    855.13,
+    3173.33,
+    9141.15
+   ],
+   "R": [
+    144.61,
+    144.61,
+    144.61
+   ],
+   "C": [
+    2594.16,
+    2912.02,
+    9323.0
+   ],
+   "E": [
+    2096.83,
+    2268.04,
+    2588.46
+   ],
+   "F": [
+    814.63,
+    959.6,
+    1122.14
+   ]
+  },
+  "slope": {
+   "T": [
+    0.485,
+    0.651,
+    0.83
+   ],
+   "S": [
+    0.339,
+    0.625,
+    0.776
+   ],
+   "R": [
+    0.554,
+    0.554,
+    0.554
+   ],
+   "C": [
+    0.507,
+    0.74,
+    0.918
+   ],
+   "E": [
+    0.308,
+    0.455,
+    0.687
+   ],
+   "F": [
+    0.421,
+    0.631,
+    0.839
+   ]
+  }
+ },
+ "458": {
+  "eye": [
+   -1326.9859619140625,
+   -730.8211059570312,
+   412.15740966796875
+  ],
+  "uv": [
+   0.5209049067704657,
+   0.4219705635451642
+  ],
+  "dist": 122.04202644935019,
+  "pixels": 18.237919583786603,
+  "count": {
+   "T": 257,
+   "S": 47,
+   "C": 18,
+   "R": 1,
+   "E": 40,
+   "F": 17
+  },
+  "grid": [
+   "TT                              ",
+   "TTT                             ",
+   "TTTTT                           ",
+   "TTTTTT                          ",
+   "TTTTTTTTT                       ",
+   "TTTTTTTTTTSS                    ",
+   "TTTTTTTTTTTSSC                  ",
+   "TTTTTTTTTTTTTTTRSCC             ",
+   "TTTTTTTTTTTTTTTTTSSCSCSS        ",
+   "TTTTTTTTTTTTTTTTTTSCCSSSSSCSSS  ",
+   "TTTTTTTTTTTTTTTTTTSEEEESESSSSSSS",
+   "TTTTTTTTTTTTTTTTTTTEEEEEEEESSSSS",
+   "TTTTTTTTTTTTTTTTTTTEEEEEEEEESSSS",
+   "TTTTTTTTTTTTTTTTTTTTEEEEEEEESSCC",
+   "TTTTTTTTTTTTTTTTTTTTTEEEEEEESSCC",
+   "TTTTTTTTTTTTTTTTTTTTTCFFFEEECCSC",
+   "TTTTTTTTTTTTTTTTTTTTTFFFFFFFCCSS",
+   "TTTTTTTTTTTTTTTTTTTTTTFFFFFFFSSS"
+  ],
+  "depth": {
+   "T": [
+    52.82,
+    60.9,
+    110.51
+   ],
+   "S": [
+    955.08,
+    3311.43,
+    9453.37
+   ],
+   "C": [
+    2084.12,
+    2783.35,
+    11866.27
+   ],
+   "R": [
+    125.25,
+    125.25,
+    125.25
+   ],
+   "E": [
+    2072.03,
+    2233.28,
+    2662.66
+   ],
+   "F": [
+    843.22,
+    956.69,
+    1120.07
+   ]
+  },
+  "slope": {
+   "T": [
+    0.464,
+    0.625,
+    0.819
+   ],
+   "S": [
+    0.35,
+    0.563,
+    0.774
+   ],
+   "C": [
+    0.512,
+    0.776,
+    0.963
+   ],
+   "R": [
+    0.491,
+    0.491,
+    0.491
+   ],
+   "E": [
+    0.285,
+    0.453,
+    0.667
+   ],
+   "F": [
+    0.444,
+    0.647,
+    0.849
+   ]
+  }
+ },
+ "460": {
+  "eye": [
+   -1315.4771728515625,
+   -723.9723510742188,
+   412.4691162109375
+  ],
+  "uv": [
+   0.5254029702835756,
+   0.4203100053759336
+  ],
+  "dist": 108.85495577926197,
+  "pixels": 20.459381010412375,
+  "count": {
+   "T": 253,
+   "S": 49,
+   "R": 2,
+   "C": 16,
+   "E": 45,
+   "F": 18
+  },
+  "grid": [
+   "T                               ",
+   "TT                              ",
+   "TTTT                            ",
+   "TTTTTTS                         ",
+   "TTTTTTTTT                       ",
+   "TTTTTTTTTSSSS                   ",
+   "TTTTTTTTTTSSSSS                 ",
+   "TTTTTTTTTTTTTTTRSSCS            ",
+   "TTTTTTTTTTTTTTTTTRSCCCSSS       ",
+   "TTTTTTTTTTTTTTTTTTSSCCSSSSCSCSS ",
+   "TTTTTTTTTTTTTTTTTTSSEEEEEESSSSSS",
+   "TTTTTTTTTTTTTTTTTTTEEEEEEEEESSSS",
+   "TTTTTTTTTTTTTTTTTTTEEEEEEEEESSSS",
+   "TTTTTTTTTTTTTTTTTTTTEEEEEEEEESSC",
+   "TTTTTTTTTTTTTTTTTTTTTEEEEEEEESSC",
+   "TTTTTTTTTTTTTTTTTTTTTCEFFFEEECCC",
+   "TTTTTTTTTTTTTTTTTTTTTTFFFFFFFCCS",
+   "TTTTTTTTTTTTTTTTTTTTTTFFFFFFFFSS"
+  ],
+  "depth": {
+   "T": [
+    43.48,
+    51.68,
+    99.69
+   ],
+   "S": [
+    1239.77,
+    3344.28,
+    10353.62
+   ],
+   "R": [
+    102.0,
+    106.32,
+    110.2
+   ],
+   "C": [
+    2004.48,
+    3067.32,
+    7419.73
+   ],
+   "E": [
+    2069.66,
+    2230.54,
+    2627.71
+   ],
+   "F": [
+    852.66,
+    942.89,
+    1183.08
+   ]
+  },
+  "slope": {
+   "T": [
+    0.432,
+    0.615,
+    0.834
+   ],
+   "S": [
+    0.328,
+    0.619,
+    0.853
+   ],
+   "R": [
+    0.297,
+    0.52,
+    0.742
+   ],
+   "C": [
+    0.499,
+    0.741,
+    0.94
+   ],
+   "E": [
+    0.281,
+    0.431,
+    0.582
+   ],
+   "F": [
+    0.458,
+    0.713,
+    0.847
+   ]
+  }
+ },
+ "462": {
+  "eye": [
+   -1303.9713134765625,
+   -717.1159057617188,
+   412.8009948730469
+  ],
+  "uv": [
+   0.5313189694883453,
+   0.4162322751825816
+  ],
+  "dist": 95.72429455357475,
+  "pixels": 23.291537877153054,
+  "count": {
+   "T": 256,
+   "S": 51,
+   "R": 2,
+   "C": 13,
+   "E": 48,
+   "F": 19
+  },
+  "grid": [
+   "                                ",
+   "TT                              ",
+   "TTTT                            ",
+   "TTTTTTSS                        ",
+   "TTTTTTTTS                       ",
+   "TTTTTTTTTSSSSS                  ",
+   "TTTTTTTTTTSSSSSS                ",
+   "TTTTTTTTTTTTTTTRSSCCCS          ",
+   "TTTTTTTTTTTTTTTTTRSSCCSSSS      ",
+   "TTTTTTTTTTTTTTTTTTSSCCCSSSSSSSSS",
+   "TTTTTTTTTTTTTTTTTTTSEEEESEEESSSS",
+   "TTTTTTTTTTTTTTTTTTTEEEEEEEEEESSS",
+   "TTTTTTTTTTTTTTTTTTTTEEEEEEEEECSS",
+   "TTTTTTTTTTTTTTTTTTTTTEEEEEEEEESS",
+   "TTTTTTTTTTTTTTTTTTTTTEEEEEEEEESS",
+   "TTTTTTTTTTTTTTTTTTTTTTCEFFFEEECS",
+   "TTTTTTTTTTTTTTTTTTTTTTFFFFFFFFCC",
+   "TTTTTTTTTTTTTTTTTTTTTTTFFFFFFFFS"
+  ],
+  "depth": {
+   "T": [
+    34.36,
+    43.34,
+    94.22
+   ],
+   "S": [
+    1457.33,
+    3331.58,
+    9083.77
+   ],
+   "R": [
+    83.79,
+    88.08,
+    91.94
+   ],
+   "C": [
+    2024.2,
+    3410.97,
+    10230.26
+   ],
+   "E": [
+    2053.47,
+    2220.14,
+    2618.43
+   ],
+   "F": [
+    846.66,
+    933.63,
+    1173.82
+   ]
+  },
+  "slope": {
+   "T": [
+    0.406,
+    0.66,
+    0.883
+   ],
+   "S": [
+    0.318,
+    0.578,
+    0.853
+   ],
+   "R": [
+    0.401,
+    0.602,
+    0.802
+   ],
+   "C": [
+    0.676,
+    0.794,
+    0.982
+   ],
+   "E": [
+    0.299,
+    0.453,
+    0.707
+   ],
+   "F": [
+    0.406,
+    0.629,
+    0.877
+   ]
+  }
+ },
+ "464": {
+  "eye": [
+   -1292.468505859375,
+   -710.2521362304688,
+   413.1513977050781
+  ],
+  "uv": [
+   0.5365419398897623,
+   0.40937017562476374
+  ],
+  "dist": 82.67751362096541,
+  "pixels": 27.006898065038712,
+  "count": {
+   "T": 256,
+   "S": 52,
+   "R": 2,
+   "C": 11,
+   "E": 52,
+   "F": 20
+  },
+  "grid": [
+   "                                ",
+   "T                               ",
+   "TTT                             ",
+   "TTTTTT S                        ",
+   "TTTTTTSSSS                      ",
+   "TTTTTTTTSSSSSS                  ",
+   "TTTTTTTTTSSTSSSSSS              ",
+   "TTTTTTTTTTTTTTTRRSSSCCSS        ",
+   "TTTTTTTTTTTTTTTTTTSSSCSSSSCS    ",
+   "TTTTTTTTTTTTTTTTTTTSSCSSSSSSSSCS",
+   "TTTTTTTTTTTTTTTTTTTSSEEESEEEEESS",
+   "TTTTTTTTTTTTTTTTTTTTEEEEEEEEEESS",
+   "TTTTTTTTTTTTTTTTTTTTEEEEEEEEEEEC",
+   "TTTTTTTTTTTTTTTTTTTTTEEEEEEEEEES",
+   "TTTTTTTTTTTTTTTTTTTTTTEEEEEEEEES",
+   "TTTTTTTTTTTTTTTTTTTTTTCCEFFFEEEC",
+   "TTTTTTTTTTTTTTTTTTTTTTTFFFFFFFFC",
+   "TTTTTTTTTTTTTTTTTTTTTTTFFFFFFFFF"
+  ],
+  "depth": {
+   "T": [
+    24.48,
+    35.88,
+    83.73
+   ],
+   "S": [
+    2367.23,
+    3205.33,
+    5888.0
+   ],
+   "R": [
+    76.99,
+    80.41,
+    83.48
+   ],
+   "C": [
+    1910.68,
+    3148.24,
+    6766.23
+   ],
+   "E": [
+    2038.92,
+    2193.3,
+    2546.88
+   ],
+   "F": [
+    849.39,
+    917.4,
+    1085.94
+   ]
+  },
+  "slope": {
+   "T": [
+    0.371,
+    0.648,
+    0.96
+   ],
+   "S": [
+    0.37,
+    0.539,
+    0.845
+   ],
+   "R": [
+    0.911,
+    0.919,
+    0.927
+   ],
+   "C": [
+    0.7,
+    0.821,
+    0.99
+   ],
+   "E": [
+    0.261,
+    0.451,
+    0.658
+   ],
+   "F": [
+    0.451,
+    0.671,
+    0.886
+   ]
+  }
+ },
+ "466": {
+  "eye": [
+   -1280.96875,
+   -703.3817138671875,
+   413.5190734863281
+  ],
+  "uv": [
+   0.5437279564760251,
+   0.40209371641570707
+  ],
+  "dist": 69.76331352685024,
+  "pixels": 32.07132408261337,
+  "count": {
+   "T": 258,
+   "S": 55,
+   "C": 15,
+   "R": 3,
+   "E": 57,
+   "F": 19
+  },
+  "grid": [
+   "                                ",
+   "                                ",
+   "TTT                             ",
+   "TTTTSS  SS                      ",
+   "TTTTTSSSSSS                     ",
+   "TTTTTTTSSSSSSSSS                ",
+   "TTTTTTTTTTTTSSSSSSSCC           ",
+   "TTTTTTTTTTTTTTTRRSSSSSCCCSCS    ",
+   "TTTTTTTTTTTTTTTTTTRSSSCCSSSSSCCS",
+   "TTTTTTTTTTTTTTTTTTTSSSSEEESSSSSS",
+   "TTTTTTTTTTTTTTTTTTTTSSEEEEEEEEEE",
+   "TTTTTTTTTTTTTTTTTTTTSEEEEEEEEEEE",
+   "TTTTTTTTTTTTTTTTTTTTTEEEEEEEEEEE",
+   "TTTTTTTTTTTTTTTTTTTTTCEEEEEEEEEE",
+   "TTTTTTTTTTTTTTTTTTTTTTCCEEEEEEEE",
+   "TTTTTTTTTTTTTTTTTTTTTTTCCEFFFEEE",
+   "TTTTTTTTTTTTTTTTTTTTTTTTFFFFFFFF",
+   "TTTTTTTTTTTTTTTTTTTTTTTTFFFFFFFF"
+  ],
+  "depth": {
+   "T": [
+    18.48,
+    32.0,
+    73.86
+   ],
+   "S": [
+    2239.41,
+    3139.59,
+    8484.36
+   ],
+   "C": [
+    1870.72,
+    5798.72,
+    20418.0
+   ],
+   "R": [
+    63.11,
+    63.9,
+    68.39
+   ],
+   "E": [
+    2022.86,
+    2176.82,
+    2544.69
+   ],
+   "F": [
+    693.94,
+    905.74,
+    980.56
+   ]
+  },
+  "slope": {
+   "T": [
+    0.386,
+    0.594,
+    0.997
+   ],
+   "S": [
+    0.334,
+    0.562,
+    0.873
+   ],
+   "C": [
+    0.732,
+    0.943,
+    0.992
+   ],
+   "R": [
+    0.332,
+    0.575,
+    0.882
+   ],
+   "E": [
+    0.333,
+    0.466,
+    0.676
+   ],
+   "F": [
+    0.546,
+    0.648,
+    0.825
+   ]
+  }
+ },
+ "468": {
+  "eye": [
+   -1269.47265625,
+   -696.5052490234375,
+   413.9024963378906
+  ],
+  "uv": [
+   0.55446076531307,
+   0.38568718712956335
+  ],
+  "dist": 57.07361420174227,
+  "pixels": 39.37106367721858,
+  "count": {
+   "T": 267,
+   "C": 19,
+   "S": 64,
+   "N": 1,
+   "R": 5,
+   "E": 50,
+   "F": 22
+  },
+  "grid": [
+   "                                ",
+   "                                ",
+   "TT                              ",
+   "TTTCCSSSSSSS                    ",
+   "TTTTCSSSSSSSS SS                ",
+   "TTTTTTTTSSSSSSSSSSCS            ",
+   "TTTTTTTTTTTTTTSNSSSSSSCCCSS     ",
+   "TTTTTTTTTTTTTTTRRRSSSSSSCSSSSSCS",
+   "TTTTTTTTTTTTTTTTTTRRSSSSCCCSSSSS",
+   "TTTTTTTTTTTTTTTTTTTTSSSSEEEEEEEE",
+   "TTTTTTTTTTTTTTTTTTTTTSSEEEEEEEEE",
+   "TTTTTTTTTTTTTTTTTTTTTCEEEEEEEEEE",
+   "TTTTTTTTTTTTTTTTTTTTTTCEEEEEEEEE",
+   "TTTTTTTTTTTTTTTTTTTTTTCCEEEEEEEE",
+   "TTTTTTTTTTTTTTTTTTTTTTTCCCEEEEEE",
+   "TTTTTTTTTTTTTTTTTTTTTTTTFFFFFFFF",
+   "TTTTTTTTTTTTTTTTTTTTTTTTTFFFFFFF",
+   "TTTTTTTTTTTTTTTTTTTTTTTTTFFFFFFF"
+  ],
+  "depth": {
+   "T": [
+    17.76,
+    30.46,
+    67.16
+   ],
+   "C": [
+    1862.61,
+    3518.34,
+    7856.45
+   ],
+   "S": [
+    2155.43,
+    3189.52,
+    6703.21
+   ],
+   "N": [
+    2135.73,
+    2135.73,
+    2135.73
+   ],
+   "R": [
+    47.86,
+    49.13,
+    58.95
+   ],
+   "E": [
+    2011.74,
+    2160.99,
+    2496.35
+   ],
+   "F": [
+    676.01,
+    894.51,
+    957.26
+   ]
+  },
+  "slope": {
+   "T": [
+    0.362,
+    0.608,
+    0.997
+   ],
+   "C": [
+    0.78,
+    0.906,
+    0.993
+   ],
+   "S": [
+    0.365,
+    0.575,
+    0.809
+   ],
+   "N": [
+    0.353,
+    0.353,
+    0.353
+   ],
+   "R": [
+    0.387,
+    0.863,
+    0.922
+   ],
+   "E": [
+    0.304,
+    0.436,
+    0.764
+   ],
+   "F": [
+    0.444,
+    0.643,
+    0.832
+   ]
+  }
+ },
+ "470": {
+  "eye": [
+   -1257.9798583984375,
+   -689.6232299804688,
+   414.30047607421875
+  ],
+  "uv": [
+   0.5646357390331256,
+   0.3675404889721384
+  ],
+  "dist": 44.79940102210851,
+  "pixels": 50.4193788257702,
+  "count": {
+   "T": 279,
+   "S": 72,
+   "C": 25,
+   "N": 10,
+   "R": 15,
+   "E": 42,
+   "F": 16
+  },
+  "grid": [
+   "                                ",
+   "T                               ",
+   "TTTSS      SS                   ",
+   "TTTTSSCSSSSSSSS  S              ",
+   "TTTTTTTTSSSSSSSSSSSSS           ",
+   "TTTTTTTTTTSSTSSNSSSSSSSSCCCCSS  ",
+   "TTTTTTTTTTTTRRRRNNNSSSSSSSSCCSSS",
+   "TTTTTTTTTTTTTTRRRRRRNSSSSSSCCSSS",
+   "TTTTTTTTTTTTTTTTTRRRRNSSSSSEEEES",
+   "TTTTTTTTTTTTTTTTTTRTTNNSSSEEEEEE",
+   "TTTTTTTTTTTTTTTTTTTTTTNSEEEEEEEE",
+   "TTTTTTTTTTTTTTTTTTTTTTNCEEEEEEEE",
+   "TTTTTTTTTTTTTTTTTTTTTTCCCCEEEEEE",
+   "TTTTTTTTTTTTTTTTTTTTTTTCCCCEEEEE",
+   "TTTTTTTTTTTTTTTTTTTTTTTTCCCCCEEE",
+   "TTTTTTTTTTTTTTTTTTTTTTTTTCFFFCEE",
+   "TTTTTTTTTTTTTTTTTTTTTTTTTFFFFFFF",
+   "TTTTTTTTTTTTTTTTTTTTTTTTTTFFFFFF"
+  ],
+  "depth": {
+   "T": [
+    17.23,
+    26.7,
+    75.14
+   ],
+   "S": [
+    1698.54,
+    2952.09,
+    7166.56
+   ],
+   "C": [
+    1655.52,
+    2066.99,
+    8462.1
+   ],
+   "N": [
+    1989.72,
+    2241.51,
+    2326.39
+   ],
+   "R": [
+    33.3,
+    39.06,
+    50.38
+   ],
+   "E": [
+    1998.47,
+    2188.33,
+    2538.52
+   ],
+   "F": [
+    668.58,
+    888.6,
+    950.19
+   ]
+  },
+  "slope": {
+   "T": [
+    0.321,
+    0.577,
+    0.998
+   ],
+   "S": [
+    0.339,
+    0.58,
+    0.826
+   ],
+   "C": [
+    0.765,
+    0.982,
+    0.996
+   ],
+   "N": [
+    0.373,
+    0.449,
+    0.51
+   ],
+   "R": [
+    0.329,
+    0.8,
+    0.956
+   ],
+   "E": [
+    0.317,
+    0.452,
+    0.654
+   ],
+   "F": [
+    0.52,
+    0.73,
+    0.817
+   ]
+  }
+ },
+ "471": {
+  "eye": [
+   -1252.23486328125,
+   -686.1802368164062,
+   414.5044250488281
+  ],
+  "uv": [
+   0.5625842203475546,
+   0.3617689960868139
+  ],
+  "dist": 38.94164666740567,
+  "pixels": 58.03027301941104,
+  "count": {
+   "T": 280,
+   "S": 78,
+   "C": 38,
+   "N": 19,
+   "R": 22,
+   "E": 30,
+   "F": 14
+  },
+  "grid": [
+   "                                ",
+   "TTSS                            ",
+   "TTTSSSSCCSSSSSS                 ",
+   "TTTTTSSSCSSSSSSSSSSS            ",
+   "TTTTTTTTTSSSSSSSSSSSSSSSCS      ",
+   "TTTTTTTTTTTTTSSNNNNSSSSSSSSCCCSS",
+   "TTTTTTTTTTRRRRRRRNNNNSSSSSSSSCSS",
+   "TTTTTTTTTTTTTRRRRRRNNNNSSSSSCCCC",
+   "TTTTTTTTTTTTTTTTRRRRRNNSSSSSSEEE",
+   "TTTTTTTTTTTTTTTTTRRRTTNNSSSEEEEE",
+   "TTTTTTTTTTTTTTTTTRTTTTNNCCEEEEEE",
+   "TTTTTTTTTTTTTTTTTTTTTTNCCCEEEEEE",
+   "TTTTTTTTTTTTTTTTTTTTTTTCCCCEEEEE",
+   "TTTTTTTTTTTTTTTTTTTTTTTCCCCCCEEE",
+   "TTTTTTTTTTTTTTTTTTTTTTTTCCCCCCEE",
+   "TTTTTTTTTTTTTTTTTTTTTTTTTCCFFCCC",
+   "TTTTTTTTTTTTTTTTTTTTTTTTTTFFFFFF",
+   "TTTTTTTTTTTTTTTTTTTTTTTTTTFFFFFF"
+  ],
+  "depth": {
+   "T": [
+    16.94,
+    25.69,
+    63.77
+   ],
+   "S": [
+    1466.21,
+    2844.09,
+    6940.34
+   ],
+   "C": [
+    1585.66,
+    2108.46,
+    9044.07
+   ],
+   "N": [
+    1858.28,
+    2116.61,
+    2288.34
+   ],
+   "R": [
+    27.96,
+    33.46,
+    42.93
+   ],
+   "E": [
+    2046.89,
+    2194.43,
+    2530.13
+   ],
+   "F": [
+    674.09,
+    901.26,
+    957.23
+   ]
+  },
+  "slope": {
+   "T": [
+    0.328,
+    0.575,
+    0.998
+   ],
+   "S": [
+    0.323,
+    0.514,
+    0.786
+   ],
+   "C": [
+    0.826,
+    0.988,
+    0.997
+   ],
+   "N": [
+    0.301,
+    0.437,
+    0.554
+   ],
+   "R": [
+    0.292,
+    0.76,
+    0.954
+   ],
+   "E": [
+    0.31,
+    0.451,
+    0.677
+   ],
+   "F": [
+    0.456,
+    0.705,
+    0.918
+   ]
+  }
+ },
+ "472": {
+  "eye": [
+   -1246.4908447265625,
+   -682.7360229492188,
+   414.7115478515625
+  ],
+  "uv": [
+   0.5515785325167982,
+   0.3620931738143174
+  ],
+  "dist": 33.40247578439234,
+  "pixels": 67.48247620650255,
+  "count": {
+   "T": 275,
+   "S": 85,
+   "C": 42,
+   "N": 31,
+   "R": 36,
+   "E": 19,
+   "F": 10
+  },
+  "grid": [
+   "T                               ",
+   "TTTSSSS        S                ",
+   "TTTTSSSSSCSSSSSSS  SS           ",
+   "TTTTTTTTSSSSSSSSSSSSSSS         ",
+   "TTTTTTTTTTTSSSSSSSSSSSSSSSSCCCS ",
+   "TTTTTTTTTTTTTTSSNNNNNSSSSSSSSSCC",
+   "TTTTTTTTRRRRRRRRRNNNNSNNSSSSSSSC",
+   "TTTTTTTTTTTRRRRRRRRNNNNNNSSSSSSC",
+   "TTTTTTTTTTTTTRRRRRRRRNNNNSSSSSSE",
+   "TTTTTTTTTTTTTTTRRRRRRNNNNNSSSEEE",
+   "TTTTTTTTTTTTTTTRRRRTTTNNNNCEEEEE",
+   "TTTTTTTTTTTTTTTTRTTTTTTNCCCEEEEE",
+   "TTTTTTTTTTTTTTTTTTTTTTTCCCCCCEEE",
+   "TTTTTTTTTTTTTTTTTTTTTTTCCCCCCCEE",
+   "TTTTTTTTTTTTTTTTTTTTTTTTCCCCCCCC",
+   "TTTTTTTTTTTTTTTTTTTTTTTTTCCCCCCC",
+   "TTTTTTTTTTTTTTTTTTTTTTTTTTCCFFFF",
+   "TTTTTTTTTTTTTTTTTTTTTTTTTTFFFFFF"
+  ],
+  "depth": {
+   "T": [
+    16.66,
+    24.0,
+    93.44
+   ],
+   "S": [
+    1520.6,
+    2805.59,
+    4296.08
+   ],
+   "C": [
+    1465.08,
+    1920.88,
+    6693.19
+   ],
+   "N": [
+    1768.96,
+    2035.44,
+    2385.84
+   ],
+   "R": [
+    22.45,
+    29.22,
+    37.74
+   ],
+   "E": [
+    2117.97,
+    2268.62,
+    2523.49
+   ],
+   "F": [
+    685.84,
+    879.82,
+    933.04
+   ]
+  },
+  "slope": {
+   "T": [
+    0.355,
+    0.597,
+    0.998
+   ],
+   "S": [
+    0.3,
+    0.592,
+    0.863
+   ],
+   "C": [
+    0.838,
+    0.992,
+    0.997
+   ],
+   "N": [
+    0.338,
+    0.482,
+    0.777
+   ],
+   "R": [
+    0.348,
+    0.787,
+    0.962
+   ],
+   "E": [
+    0.304,
+    0.418,
+    0.542
+   ],
+   "F": [
+    0.439,
+    0.757,
+    0.928
+   ]
+  }
+ },
+ "473": {
+  "eye": [
+   -1240.7476806640625,
+   -679.2906494140625,
+   414.921630859375
+  ],
+  "uv": [
+   0.524104197262891,
+   0.3666035836830701
+  ],
+  "dist": 28.368993093924423,
+  "pixels": 79.06780480312503,
+  "count": {
+   "T": 254,
+   "S": 96,
+   "C": 53,
+   "N": 45,
+   "R": 57,
+   "E": 9,
+   "F": 5
+  },
+  "grid": [
+   "TTTSS                           ",
+   "TTTTSSSSSSS  SSSSS              ",
+   "TTTTTTSSSSSCSSSSSSS SSS         ",
+   "TTTTTTTTTTSSSSSSSSSSSSSSCCSS    ",
+   "TTTTTTTTTTTTSTSSSSSNSNSSSSSSSSCC",
+   "TTTTTTTTTTTTTRTSSSNNNNNSSSSSSSSS",
+   "TTTTTTTRRRRRRRRRSNNNNNNNNSSSSSSS",
+   "TTTTTTTTRRRRRRRRRRNNNNNNNNSSSSSS",
+   "TTTTTTTTTTRRRRRRRRRRNNNNNNNSSSSS",
+   "TTTTTTTTTTTRRRRRRRRRRNNNNNNSSSSE",
+   "TTTTTTTTTTTTRRRRRRRRTNNNNNNCCSEE",
+   "TTTTTTTTTTTTRRRRRRTTTTNNNCCCCEEE",
+   "TTTTTTTTTTTTTRRRTTTTTTTCCCCCCCEE",
+   "TTTTTTTTTTTTTTTTTTTTTTTCCCCCCCCE",
+   "TTTTTTTTTTTTTTTTTTTTTTTCCCCCCCCC",
+   "TTTTTTTTTTTTTTTTTTTTTTTTCCCCCCCC",
+   "TTTTTTTTTTTTTTTTTTTTTTTTCCCCCCCF",
+   "TTTTTTTTTTTTTTTTTTTTTTTTTCCCFFFF"
+  ],
+  "depth": {
+   "T": [
+    17.32,
+    23.11,
+    93.81
+   ],
+   "S": [
+    1363.81,
+    2753.41,
+    4370.12
+   ],
+   "C": [
+    1312.78,
+    1759.94,
+    6275.84
+   ],
+   "N": [
+    1665.11,
+    1960.59,
+    2236.43
+   ],
+   "R": [
+    18.74,
+    24.14,
+    32.87
+   ],
+   "E": [
+    2156.65,
+    2307.23,
+    2452.38
+   ],
+   "F": [
+    719.02,
+    902.12,
+    938.15
+   ]
+  },
+  "slope": {
+   "T": [
+    0.346,
+    0.633,
+    0.998
+   ],
+   "S": [
+    0.329,
+    0.543,
+    0.81
+   ],
+   "C": [
+    0.973,
+    0.991,
+    0.998
+   ],
+   "N": [
+    0.29,
+    0.433,
+    0.691
+   ],
+   "R": [
+    0.265,
+    0.723,
+    0.975
+   ],
+   "E": [
+    0.276,
+    0.361,
+    0.576
+   ],
+   "F": [
+    0.516,
+    0.709,
+    0.938
+   ]
+  }
+ },
+ "474": {
+  "eye": [
+   -1235.00537109375,
+   -675.843994140625,
+   415.13446044921875
+  ],
+  "uv": [
+   0.46500588226584016,
+   0.37636962566991716
+  ],
+  "dist": 24.15896240837343,
+  "pixels": 92.81855373417373,
+  "count": {
+   "T": 207,
+   "S": 98,
+   "C": 62,
+   "N": 64,
+   "R": 97,
+   "O": 6,
+   "E": 2
+  },
+  "grid": [
+   "TTTTSSSSS         S             ",
+   "TTTTTSSSSSSSCSSSSSSS   S        ",
+   "TTTTTTTTTSSSSSSSSSSSSSSSS       ",
+   "TTTTTTTTTTTSSSSSSSSSSSSSSSSSSSSS",
+   "TTTTTTTTTTTTTTTSSSSNNNNNSSSSSSSS",
+   "TTTTTTTTTTRRRRTTSSSNNNNNNNSSSSSS",
+   "TTTTRRRRRRRRRRRTTSSNNNNNNNNSSSSS",
+   "TTTTTRRRRRRRRRRRTOONNNNNNNNNSSSS",
+   "TTTTTRRRRRRRRRRRRTOONNNNNNNNNSSS",
+   "TTTTTTRRRRRRRRRRRRRONNNNNNNNNSSS",
+   "TTTTTTRRRRRRRRRRRRRRNNNNNNNNNCSS",
+   "TTTTTTRRRRRRRRRRRRTTONNNNNNNNCCE",
+   "TTTTTTTRRRRRRRRRTTTTTCCCCCCCCCCE",
+   "TTTTTTTRRRRRRRRTTTTTTTCCCCCCCCCC",
+   "TTTTTTTTRRRTTTTTTTTTTTCCCCCCCCCC",
+   "TTTTTTTTTTTTTTTTTTTTTTCCCCCCCCCC",
+   "TTTTTTTTTTTTTTTTTTTTTTTCCCCCCCCC",
+   "TTTTTTTTTTTTTTTTTTTTTTTCCCCCCCCC"
+  ],
+  "depth": {
+   "T": [
+    16.92,
+    22.99,
+    96.27
+   ],
+   "S": [
+    1361.65,
+    2752.59,
+    4330.22
+   ],
+   "C": [
+    1192.14,
+    1577.59,
+    2318.9
+   ],
+   "N": [
+    1614.21,
+    1925.64,
+    2257.65
+   ],
+   "R": [
+    16.85,
+    19.87,
+    30.72
+   ],
+   "O": [
+    676.95,
+    689.91,
+    703.58
+   ],
+   "E": [
+    2314.87,
+    2342.36,
+    2367.11
+   ]
+  },
+  "slope": {
+   "T": [
+    0.338,
+    0.581,
+    0.997
+   ],
+   "S": [
+    0.32,
+    0.553,
+    0.811
+   ],
+   "C": [
+    0.985,
+    0.992,
+    0.997
+   ],
+   "N": [
+    0.325,
+    0.438,
+    0.685
+   ],
+   "R": [
+    0.289,
+    0.793,
+    0.971
+   ],
+   "O": [
+    0.492,
+    0.64,
+    0.794
+   ],
+   "E": [
+    0.257,
+    0.263,
+    0.27
+   ]
+  }
+ },
+ "475": {
+  "eye": [
+   -1229.263916015625,
+   -672.3961181640625,
+   415.34979248046875
+  ],
+  "uv": [
+   0.3562838689526866,
+   0.39720162523297264
+  ],
+  "dist": 21.267022506682586,
+  "pixels": 109.14952075404172,
+  "count": {
+   "T": 141,
+   "S": 106,
+   "C": 63,
+   "N": 68,
+   "R": 151,
+   "O": 16
+  },
+  "grid": [
+   "TTTTTSSSSSSS      SS            ",
+   "TTTTTTSSSSSSSCCSSSSSSS  SS      ",
+   "TTTTTTTTTTSSSSSSSSSSSSSSSSS     ",
+   "TTTTTTTTTTTTSSSSSSSSSSSSSSSSSSSS",
+   "TTTTTTTTTTTTTTTSSSSSNNNNNSSSSSSS",
+   "TTTTTTTRRRRRTTTTSSSSNNNNNSNSSSSS",
+   "RRRRRRRRRRRRRTTTTSSNNNNNNNNNSSSS",
+   "RRRRRRRRRRRRRRTTTOOONNNNNNNNNNSS",
+   "RRRRRRRRRRRRRRTTTTOOONNNNNNNNNSS",
+   "RRRRRRRRRRRRRRRTTTSOONNNNNNNNNNS",
+   "RRRRRRRRRRRRRRRRTTSOONNNNNNNNNNS",
+   "RRRRRRRRRRRRRRRRRTTOONNNNNNNNNCC",
+   "RRRRRRRRRRRRRRRRTTTSOCCCCCCCCCCC",
+   "RRRRRRRRRRRRRTTTTTTTOCCCCCCCCCCC",
+   "RRRRRRRRRRRRTTTTTTTTOSCCCCCCCCCC",
+   "RRRRRRRRRTTTTTTTTTTTOSSCCCCCCCCC",
+   "RRRRRTTTTTTTTTTTTTTTTSSCCCCCCCCC",
+   "RRTTTTTTTTTTTTTTTTTTTSSCCCCCCCCC"
+  ],
+  "depth": {
+   "T": [
+    17.45,
+    43.72,
+    105.25
+   ],
+   "S": [
+    635.63,
+    2631.84,
+    4183.09
+   ],
+   "C": [
+    1187.48,
+    1557.47,
+    2397.59
+   ],
+   "N": [
+    1610.41,
+    1917.29,
+    2263.24
+   ],
+   "R": [
+    16.18,
+    18.53,
+    30.49
+   ],
+   "O": [
+    661.45,
+    677.05,
+    694.31
+   ]
+  },
+  "slope": {
+   "T": [
+    0.331,
+    0.603,
+    0.988
+   ],
+   "S": [
+    0.345,
+    0.554,
+    0.821
+   ],
+   "C": [
+    0.976,
+    0.992,
+    0.998
+   ],
+   "N": [
+    0.3,
+    0.452,
+    0.642
+   ],
+   "R": [
+    0.273,
+    0.748,
+    0.97
+   ],
+   "O": [
+    0.474,
+    0.638,
+    0.788
+   ]
+  }
+ },
+ "476": {
+  "eye": [
+   -1223.5233154296875,
+   -668.947021484375,
+   415.5675964355469
+  ],
+  "uv": [
+   0.17009270360418194,
+   0.4309292760483996
+  ],
+  "dist": 20.26588509774338,
+  "pixels": 131.67966051805783,
+  "count": {
+   "T": 163,
+   "S": 111,
+   "C": 62,
+   "N": 70,
+   "R": 120,
+   "O": 18
+  },
+  "grid": [
+   "TTTTSSSSSSSS      SS            ",
+   "TTTTTSSSSSSSSCCSSSSSSS   S      ",
+   "TTTTTTTTTTSSSSSSSSSSSSSSSSS     ",
+   "TTTTTTTTTTTSTSSSSSSSSSSSSSSSSSSS",
+   "TTTTTTTTTTTTTTSSSSSSNNNNNSSSSSSS",
+   "TTTTRRRRRTTTTTTTSSSSNNNNNNNSSSSS",
+   "RRRRRRRRRRTTTTTTSSSSNNNNNNNNNSSS",
+   "RRRRRRRRRRTTTTTTTOOONNNNNNNNNNSS",
+   "RRRRRRRRRRRTTTTTTOOOONNNNNNNNNSS",
+   "RRRRRRRRRRRTTTTTTSSOONNNNNNNNNNS",
+   "RRRRRRRRRRRTTTTTTTSOONNNNNNNNNNS",
+   "RRRRRRRRRRRTTTTTTTSOONNNNNNNNNNC",
+   "RRRRRRRRRRRRTTTTTTTSOCCCCCCCCCCC",
+   "RRRRRRRRRRRRTTTTTTTSOCCCCCCCCCCC",
+   "RRRRRRRRRRRTTTTTTTTTOSCCCCCCCCCC",
+   "RRRRRRRTRTTTTTTTTTTTOSSCCCCCCCCC",
+   "RRRRRTTTTTTTTTTTTTTTOSSCCCCCCCCC",
+   "RRRTTTTTTTTTTTTTTTTTTSSCCCCCCCCC"
+  ],
+  "depth": {
+   "T": [
+    17.82,
+    62.11,
+    106.81
+   ],
+   "S": [
+    617.74,
+    2542.97,
+    4170.41
+   ],
+   "C": [
+    1199.41,
+    1570.98,
+    2295.73
+   ],
+   "N": [
+    1606.79,
+    1900.12,
+    2304.7
+   ],
+   "R": [
+    16.57,
+    18.22,
+    31.63
+   ],
+   "O": [
+    657.67,
+    673.57,
+    688.48
+   ]
+  },
+  "slope": {
+   "T": [
+    0.464,
+    0.614,
+    0.888
+   ],
+   "S": [
+    0.336,
+    0.558,
+    0.821
+   ],
+   "C": [
+    0.977,
+    0.991,
+    0.997
+   ],
+   "N": [
+    0.293,
+    0.431,
+    0.615
+   ],
+   "R": [
+    0.306,
+    0.691,
+    0.964
+   ],
+   "O": [
+    0.446,
+    0.647,
+    0.727
+   ]
+  }
+ },
+ "478": {
+  "eye": [
+   -1212.04541015625,
+   -662.0448608398438,
+   416.0094909667969
+  ],
+  "uv": [
+   -0.8096268136634854,
+   0.5835383800831739
+  ],
+  "dist": 24.429743846929583,
+  "pixels": 256.8544601561975,
+  "count": {
+   "C": 66,
+   "S": 136,
+   "T": 240,
+   "N": 63,
+   "O": 24,
+   "E": 2
+  },
+  "grid": [
+   "CSCSSSSSSSS                     ",
+   "TTTTSSSSSSSSCSSSSSSS            ",
+   "TTTTTTTSSSSSSSSSSSSSSSSSS       ",
+   "TTTTTTTTTSSSSSSSSSSSSSSSSSS     ",
+   "TTTTTTTTTTSSSSSSSSSSNNSSSSSSSSSC",
+   "TTTTTTTTTTTTTSSSSSSNNNNNNSSSSSSS",
+   "TTTTTTTTTTTTTTSSSSSNNNNNSNNSSSSS",
+   "TTTTTTTTTTTTTTOOOOONNNNNNNNNSSSS",
+   "TTTTTTTTTTTTTTTOOOOONNNNNNNNNSSS",
+   "TTTTTTTTTTTTTTTSSOOONNNNNNNNNSSS",
+   "TTTTTTTTTTTTTTTSSSOONNNNNNNNNSSS",
+   "TTTTTTTTTTTTTTTTTSOONNNNNNNNNCSS",
+   "TTTTTTTTTTTTTTTTTSOOCCCCCCNNNCCE",
+   "TTTTTTTTTTTTTTTTTSSOCCCCCCCCCCCE",
+   "TTTTTTTTTTTTTTTTTTSOSCCCCCCCCCCC",
+   "TTTTTTTTTTTTTTTTTTSOSCCCCCCCCCCC",
+   "TTTTTTTTTTTTTTTTTTOOSSCCCCCCCCCC",
+   "TTTTTTTTTTTTTTTTTTTSSSCCCCCCCCCC"
+  ],
+  "depth": {
+   "C": [
+    1218.88,
+    1617.19,
+    3336.67
+   ],
+   "S": [
+    599.36,
+    2406.96,
+    4146.55
+   ],
+   "T": [
+    26.0,
+    57.49,
+    110.25
+   ],
+   "N": [
+    1593.23,
+    1909.14,
+    2246.5
+   ],
+   "O": [
+    648.37,
+    666.03,
+    717.96
+   ],
+   "E": [
+    2304.45,
+    2355.47,
+    2401.38
+   ]
+  },
+  "slope": {
+   "C": [
+    0.975,
+    0.992,
+    0.996
+   ],
+   "S": [
+    0.312,
+    0.548,
+    0.795
+   ],
+   "T": [
+    0.445,
+    0.559,
+    0.83
+   ],
+   "N": [
+    0.283,
+    0.455,
+    0.727
+   ],
+   "O": [
+    0.396,
+    0.649,
+    0.895
+   ],
+   "E": [
+    0.279,
+    0.391,
+    0.503
+   ]
+  }
+ },
+ "482": {
+  "eye": [
+   -1189.099365234375,
+   -648.2266235351562,
+   416.9160461425781
+  ],
+  "uv": [
+   1.6508565129627308,
+   0.2424940975355429
+  ],
+  "dist": 45.23474420321047,
+  "pixels": -124.88044187022784,
+  "count": {
+   "S": 176,
+   "C": 69,
+   "N": 52,
+   "T": 111,
+   "O": 29,
+   "E": 36
+  },
+  "grid": [
+   "SSSSSS                          ",
+   "SSSSSSSSC                       ",
+   "SSSSSSSSCCSSSSSS                ",
+   "SSSSSSSSSSSSSSSSS  S            ",
+   "SSSSSSSSSSSSSSSSSSSSS           ",
+   "SSSSSSSSSSSSSSSSNSSSSSSS        ",
+   "TTTTSSSSSSSSSSSNNNNNSSSSSSC     ",
+   "TTTTTSSSSSSSSSSNNNNNNSSSSSSCCCSS",
+   "TTTTTTSOOOOOOOONNNNNNNSSSSSSSCCC",
+   "TTTTTTTOOOOOOOONNNNNNNNSSSSSCCCS",
+   "TTTTTTTSSOSSOOONNNNNNNNSSSSSSESS",
+   "TTTTTTTTSSSSSSONNNNNNNNNSSSEEEEE",
+   "TTTTTTTTTSTTSSOONNNNNNNNCEEEEEEE",
+   "TTTTTTTTTTTTSSOOCCCCCCCCCEEEEEEE",
+   "TTTTTTTTTTTTSSOOCCCCCCCCCCEEEEEE",
+   "TTTTTTTTTTTTTSSSCCCCCCCCCCCEEEEE",
+   "TTTTTTTTTTTTTSSOSCCCCCCCCCCCCEEE",
+   "TTTTTTTTTTTTTSOSSCCCCCCCCCCCCCEE"
+  ],
+  "depth": {
+   "S": [
+    562.46,
+    1700.34,
+    4031.16
+   ],
+   "C": [
+    1215.63,
+    1696.24,
+    5972.02
+   ],
+   "N": [
+    1572.76,
+    1826.6,
+    2190.41
+   ],
+   "T": [
+    65.0,
+    94.65,
+    325.6
+   ],
+   "O": [
+    624.57,
+    645.84,
+    720.92
+   ],
+   "E": [
+    1964.15,
+    2124.49,
+    2356.86
+   ]
+  },
+  "slope": {
+   "S": [
+    0.323,
+    0.525,
+    0.868
+   ],
+   "C": [
+    0.879,
+    0.991,
+    0.998
+   ],
+   "N": [
+    0.301,
+    0.445,
+    0.65
+   ],
+   "T": [
+    0.353,
+    0.471,
+    0.709
+   ],
+   "O": [
+    0.495,
+    0.684,
+    0.978
+   ],
+   "E": [
+    0.343,
+    0.464,
+    0.526
+   ]
+  }
+ },
+ "490": {
+  "eye": [
+   -1143.239013671875,
+   -620.5416870117188,
+   418.8026123046875
+  ],
+  "uv": [
+   0.6678189448043068,
+   0.2830474166989798
+  ],
+  "dist": 96.19615510168614,
+  "pixels": -24.972545934318564,
+  "count": {
+   "S": 147,
+   "N": 72,
+   "C": 76,
+   "O": 29,
+   "E": 57,
+   "F": 22
+  },
+  "grid": [
+   "                                ",
+   "SSS                             ",
+   "SSSSS                           ",
+   "SSSSSSSSSS                      ",
+   "SSSSSSSSSSS                     ",
+   "SSSSSNNSSSSSSSS                 ",
+   "SSSSNNNNNNSSSSSSCSSS            ",
+   "SSSNNNNNNNSNSSSSSSCSSSS         ",
+   "SSSNNNNNNNNNNSSSSSCCSSSSSSSS    ",
+   "SOSNNNNNNNNNNNSSSEEEESEESSSSSSSS",
+   "OOOONNNNNNNNNNSSEEEEEEEEEESSSSSS",
+   "OOOONNNNNNNNNNNEEEEEEEEEEESSSSSS",
+   "OOOONNNNNNNNNCCCEEEEEEEEEESSCCCC",
+   "SOOOSNNNNNCCCCCCCCEEEEEEEESSCCCS",
+   "SSOOOSCCCCCCCCCCCCCEEEEEEECCSCSS",
+   "SSOOOOCCCCCCCCCCCCCCCEEEEECCSSSS",
+   "SSOOOOCCCCCCCCCCCFFFFFFFFFFCSSSS",
+   "SSSOOSSCCCCCCCCCFFFFFFFFFFFFSSSS"
+  ],
+  "depth": {
+   "S": [
+    572.22,
+    2693.7,
+    5561.07
+   ],
+   "N": [
+    1536.11,
+    1733.11,
+    2127.28
+   ],
+   "C": [
+    1247.9,
+    1595.29,
+    2839.14
+   ],
+   "O": [
+    600.01,
+    613.35,
+    632.49
+   ],
+   "E": [
+    1867.48,
+    2031.54,
+    2399.63
+   ],
+   "F": [
+    748.9,
+    800.15,
+    967.17
+   ]
+  },
+  "slope": {
+   "S": [
+    0.336,
+    0.58,
+    0.804
+   ],
+   "N": [
+    0.262,
+    0.407,
+    0.561
+   ],
+   "C": [
+    0.664,
+    0.989,
+    0.995
+   ],
+   "O": [
+    0.388,
+    0.63,
+    0.685
+   ],
+   "E": [
+    0.323,
+    0.424,
+    0.71
+   ],
+   "F": [
+    0.528,
+    0.7,
+    0.904
+   ]
+  }
+ },
+ "500": {
+  "eye": [
+   -1086.6666259765625,
+   -585.1470336914062,
+   423.1561584472656
+  ],
+  "uv": [
+   0.5697632752810329,
+   0.3614933049839774
+  ],
+  "dist": 162.12985591630974,
+  "pixels": -13.964835231327202,
+  "count": {
+   "S": 119,
+   "C": 56,
+   "N": 99,
+   "E": 58,
+   "F": 4
+  },
+  "grid": [
+   "                                ",
+   "                                ",
+   "                                ",
+   "                                ",
+   "SS                              ",
+   "SSSS   S                        ",
+   "SSSSSSSSS                       ",
+   "SSSSSSSSSSSSSC                  ",
+   "SSNNNNNNSSSSSSSSCCSSS           ",
+   "SNNNNNNNSNSSSSSSCCSSSSSSSSSSS   ",
+   "SNNNNNNNNNNNSSSSSESESSEESSSSSSSS",
+   "NNNNNNNNNNNNNSSSEEEEEEEEESSSSSSS",
+   "NNNNNNNNNNNNNSSEEEEEEEEEESSCCCSS",
+   "NNNNNNNNNNNNNNCEEEEEEEEEESSCCCCS",
+   "NNNNNNNNNNNNNCCCEEEEEEEEEESSCSSS",
+   "SNNNNNNNNNNCCCCCCCEEEEEEEECCSSSS",
+   "SNNNNNNNNCCCCCCCCCCEEEEEEECCSSSS",
+   "SSSNNNCCCCCCCCCCCCCCCCFFFFCCSSSS"
+  ],
+  "depth": {
+   "S": [
+    1251.53,
+    2757.04,
+    5645.4
+   ],
+   "C": [
+    1503.26,
+    1810.89,
+    3926.04
+   ],
+   "N": [
+    1483.72,
+    1670.6,
+    2051.79
+   ],
+   "E": [
+    1826.54,
+    1975.82,
+    2412.45
+   ],
+   "F": [
+    930.87,
+    990.49,
+    1018.02
+   ]
+  },
+  "slope": {
+   "S": [
+    0.324,
+    0.577,
+    0.842
+   ],
+   "C": [
+    0.587,
+    0.989,
+    0.997
+   ],
+   "N": [
+    0.245,
+    0.443,
+    0.619
+   ],
+   "E": [
+    0.306,
+    0.445,
+    0.65
+   ],
+   "F": [
+    0.71,
+    0.859,
+    0.964
+   ]
+  }
+ },
+ "528": {
+  "eye": [
+   -969.7512817382812,
+   -464.049560546875,
+   501.6268310546875
+  ],
+  "uv": [
+   0.6699746938619474,
+   0.4930633908030662
+  ],
+  "dist": 337.4146134510412,
+  "pixels": -6.942230214052091,
+  "count": {
+   "S": 101,
+   "C": 20,
+   "N": 5
+  },
+  "grid": [
+   "                                ",
+   "                                ",
+   "                                ",
+   "                                ",
+   "                                ",
+   "                                ",
+   "                                ",
+   "                                ",
+   "                                ",
+   "                                ",
+   "                                ",
+   "                                ",
+   "                                ",
+   "                              SC",
+   "    SSSSSSSSSSSSSCSSSCCCSCCCSSSS",
+   "CSCSSSSSSSSSSSSSSSSSSSSSCCCCSSSS",
+   "CSSSSSSSSSSSSSSSSSSSSSSSSCCCCSSS",
+   "SSSSSSSSSSSNNNNNSSSSSSSSSSCSSSSS"
+  ],
+  "depth": {
+   "S": [
+    1810.4,
+    2699.18,
+    6267.18
+   ],
+   "C": [
+    2775.37,
+    5080.67,
+    7365.15
+   ],
+   "N": [
+    1779.23,
+    1862.69,
+    1893.6
+   ]
+  },
+  "slope": {
+   "S": [
+    0.362,
+    0.611,
+    0.826
+   ],
+   "C": [
+    0.687,
+    0.86,
+    0.982
+   ],
+   "N": [
+    0.298,
+    0.391,
+    0.71
+   ]
+  }
+ },
+ "580": {
+  "eye": [
+   -743.2263793945312,
+   -120.97311401367188,
+   568.1826171875
+  ],
+  "uv": [
+   0.04778769055611132,
+   -0.46581163824248584
+  ],
+  "dist": 740.7398961511389,
+  "pixels": -5.217129084500593,
+  "count": {
+   "S": 191,
+   "E": 12,
+   "C": 227,
+   "N": 129
+  },
+  "grid": [
+   "     SSSSSSSSSSSSSSEEEEEEECCCCCC",
+   "   SSSSSSSSSSSSSSSCEEEEECCCCCCCC",
+   "   SSSSSSSSSNNNNNNCCCCCCCCCCCCCC",
+   "   SSSSSSSSNNNNNNNNCCCCCCCCCCCCC",
+   "  SSSSSSSNNSNNNNNNNCCCCCCCCCCCCC",
+   " SSSSSSSNNNNNNNNNNNCCCCCCCCCCCCC",
+   "SSSSSSSSNNNNNNNNNNNCCCCCCCCCCCCC",
+   "SSSSSSSNNNNNNNNNNNNCCCCCCCCCCCCC",
+   "SSSSSSNNNNNNNNNNNNNCCCCCCCCCCCCC",
+   "SSSSSSNNNNNNNNNNNNNCCCCCCCCCCCCC",
+   "SSSSSSNNNNNNNNNNNNNCCCCCCCCCCCCC",
+   "SSSSSSSNNNNNNNNNNNCCCCCCCCCCCCCC",
+   "SSSSSSSSNNNNNNNNNNCCCCCCCCCCCCCC",
+   "SSSSSSSSSSNNNNNNNNCCCCCCCCCCCCCC",
+   "SSSSSSSSSSSSSNNNNCCCCCCCCCCCCCCC",
+   "SSSSSSSSSSSSSSSSSSCCCCCCCCCCCCCC",
+   "SSSSSSSSSSSSSSSSSSCCCCCCCCCCCCCC",
+   "SSSSSSSSSSSSSSSSSSSCCCCCSSSSCCCC"
+  ],
+  "depth": {
+   "S": [
+    933.4,
+    1793.24,
+    3352.36
+   ],
+   "E": [
+    1628.15,
+    1697.4,
+    1836.44
+   ],
+   "C": [
+    988.73,
+    1149.1,
+    1584.84
+   ],
+   "N": [
+    1074.11,
+    1282.12,
+    1628.78
+   ]
+  },
+  "slope": {
+   "S": [
+    0.325,
+    0.528,
+    0.781
+   ],
+   "E": [
+    0.246,
+    0.403,
+    0.608
+   ],
+   "C": [
+    0.979,
+    0.992,
+    0.997
+   ],
+   "N": [
+    0.291,
+    0.45,
+    0.756
+   ]
+  }
+ },
+ "600": {
+  "eye": [
+   -672.8994140625,
+   -79.98993682861328,
+   352.029052734375
+  ],
+  "uv": [
+   5.311124587148048,
+   6.835762774549825
+  ],
+  "dist": 803.2599020334849,
+  "pixels": 33.506622063342654,
+  "count": {
+   "C": 171,
+   "F": 246,
+   "S": 154,
+   "T": 5
+  },
+  "grid": [
+   "CCCCCCCCCCCCCCCFFFFFFFFFFFFFFFFF",
+   "CCCCCCCCCCCCCCCFFFFFFFFFFFFFFFFF",
+   "CCCCCCCCCCCCCCCFFFFFFFFFFFFFFFFF",
+   "CCCCCCCCCCCCCCCFFFFFFFFFFFFFFFFF",
+   "CCCCCCCCCCCCCCCFFFFFFFFFFFFFFFFF",
+   "CCCCCCCCCCCCCCCCFFFFFFFFFFFFFFFF",
+   "CCCCCCCCCCCCCCCCFFFFFFFFFFFFFFFF",
+   "CCCCCCCCCCCCCCCCFFFFFFFFFFFFFFFF",
+   "CCCCCCCCCCCCCCCCFFFFFFFFFFFFFFFF",
+   "CCCCCCCCCSSSSCCSFSFFFFFFFFFFFFFF",
+   "CCCCCCCCCSSSSSSSSSSFFFFFFFFFFFFF",
+   "SCCCCCCCSSSSSSSSSSSSFFFFFFFFFFFF",
+   "SSCCCCSSSSSSSSSSSSSSSFFFFFFFFFFF",
+   "SSSSCSSSSSSSSSSSSSSSFFFFFFFFFFFF",
+   "SSSSSSSSSSSSSSSSSSSSSFFFFFFFFFFF",
+   "SSSSSSSSSSSSSSSSSSSSSFFFFFFFFFFF",
+   "SSSSSSSSSSSSSSSSSSSSSSSFFFFFFFFT",
+   "SSSSSSSSSSSSSSSSSSSSSSSSFFTTFTFT"
+  ],
+  "depth": {
+   "C": [
+    768.28,
+    853.2,
+    941.59
+   ],
+   "F": [
+    486.42,
+    572.96,
+    728.9
+   ],
+   "S": [
+    456.83,
+    634.79,
+    858.36
+   ],
+   "T": [
+    661.09,
+    679.66,
+    705.07
+   ]
+  },
+  "slope": {
+   "C": [
+    0.978,
+    0.992,
+    0.997
+   ],
+   "F": [
+    0.281,
+    0.523,
+    0.879
+   ],
+   "S": [
+    0.329,
+    0.441,
+    0.663
+   ],
+   "T": [
+    0.498,
+    0.579,
+    0.613
+   ]
+  }
+ }
+}

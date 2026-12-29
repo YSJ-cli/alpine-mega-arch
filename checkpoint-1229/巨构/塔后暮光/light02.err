@@ -1,0 +1,2 @@
+C:\Users\83871\Documents\ChatGPT\巨构\塔后暮光\render.py:41: DeprecationWarning: 'Scene.compositing_node_group' is expected to be removed in Blender 6.0
+  assert r.use_motion_blur and r.use_compositing and s.compositing_node_group

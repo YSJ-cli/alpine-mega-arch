@@ -1,0 +1,105 @@
+Material Output  OUTPUT_MATERIAL []
+   0 Surface < Mix Shader Shader
+   2 Displacement 0.00,0.00,0.00
+   3 Thickness 0.0
+Geometry  NEW_GEOMETRY []
+Principled BSDF  BSDF_PRINCIPLED [('distribution', 'MULTI_GGX')]
+   0 Base Color < Mix (Legacy).001 Color
+   1 Metallic 0.0
+   2 Roughness 0.949999988079071
+   3 IOR 1.5
+   4 Alpha 1.0
+   5 Thin Wall False
+   6 Normal < Bump Normal
+   8 Diffuse Roughness 0.0
+   9 Subsurface Weight 0.0
+   10 Subsurface Radius 1.00,0.20,0.10
+   11 Subsurface Scale 0.004999999888241291
+   13 Subsurface Anisotropy 0.0
+   14 Specular IOR Level 0.07999999821186066
+   15 Specular Tint 1.00,1.00,1.00,1.00
+   16 Anisotropic 0.0
+   17 Anisotropic Rotation 0.0
+   18 Tangent 0.00,0.00,0.00
+   19 Transmission Weight 0.0
+   20 Transmission Dispersion Scale 0.0
+   21 Transmission Dispersion Abbe Number 20.0
+   22 Coat Weight 0.0
+   23 Coat Roughness 0.029999999329447746
+   24 Coat IOR 1.5
+   25 Coat Tint 1.00,1.00,1.00,1.00
+   26 Coat Normal 0.00,0.00,0.00
+   27 Sheen Weight 0.0
+   28 Sheen Roughness 0.5
+   29 Sheen Tint 1.00,1.00,1.00,1.00
+   30 Emission Color 0.33,0.40,0.50,1.00
+   31 Emission Strength < Math.008 Value
+   32 Thin Film Thickness 0.0
+   33 Thin Film IOR 1.3300000429153442
+Noise Texture Boiling turrets TEX_NOISE []
+   0 Vector < Geometry Position
+   2 Scale 0.026000000536441803
+   3 Detail 5.0
+   4 Roughness 0.5799999833106995
+   5 Lacunarity 2.0
+   8 Distortion 0.0
+Math  MATH [('operation', 'SUBTRACT')]
+   0 Value < Noise Texture Factor
+   1 Value 0.2800000011920929
+Math.001  MATH [('operation', 'MULTIPLY')]
+   0 Value < Math Value
+   1 Value 2.2727272510528564
+Mix (Legacy)  MIX_RGB [('blend_type', 'MIX')]
+   0 Factor < Math.001 Value
+   1 Color1 0.43,0.47,0.53,1.00
+   2 Color2 0.80,0.78,0.71,1.00
+Separate XYZ  SEPXYZ []
+   0 Vector < Geometry Position
+Math.002  MATH [('operation', 'SUBTRACT')]
+   0 Value < Noise Texture Factor
+   1 Value 0.5
+Math.003  MATH [('operation', 'MULTIPLY')]
+   0 Value < Math.002 Value
+   1 Value 128.0
+Math.004  MATH [('operation', 'ADD')]
+   0 Value < Separate XYZ Z
+   1 Value < Math.003 Value
+Math.005  MATH [('operation', 'SUBTRACT')]
+   0 Value < Math.004 Value
+   1 Value -264.0
+Math.006  MATH [('operation', 'MULTIPLY')]
+   0 Value < Math.005 Value
+   1 Value 0.0042553190141916275
+Mix (Legacy).001  MIX_RGB [('blend_type', 'MIX')]
+   0 Factor < Math.006 Value
+   1 Color1 0.10,0.14,0.19,1.00
+   2 Color2 < Mix (Legacy) Color
+Math.007  MATH [('operation', 'MULTIPLY')]
+   0 Value < Math.006 Value
+   1 Value 0.2329999953508377
+Math.008  MATH [('operation', 'ADD')]
+   0 Value 0.07999999821186066
+   1 Value < Math.007 Value
+Bump  BUMP []
+   0 Strength 0.31299999356269836
+   1 Distance 14.0
+   2 Filter Width 0.10000000149011612
+   3 Height < Noise Texture Factor
+   4 Normal 0.00,0.00,0.00
+Light Path  LIGHT_PATH []
+Math.009  MATH [('operation', 'SUBTRACT')]
+   0 Value < Light Path Ray Length
+   1 Value 108.0
+Math.010  MATH [('operation', 'MULTIPLY')]
+   0 Value < Math.009 Value
+   1 Value 0.00010699999984353781
+Math.011  MATH [('operation', 'MULTIPLY')]
+   0 Value < Math.010 Value
+   1 Value 0.8399999737739563
+Emission  EMISSION []
+   0 Color 0.18,0.29,0.41,1.00
+   1 Strength 0.5400000214576721
+Mix Shader  MIX_SHADER []
+   0 Factor < Math.011 Value
+   1 Shader < Principled BSDF BSDF
+   2 Shader < Emission Emission

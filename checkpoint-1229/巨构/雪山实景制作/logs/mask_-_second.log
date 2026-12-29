@@ -1,0 +1,9 @@
+C:\Users\83871\Documents\ChatGPT\巨构\雪山实景制作\scripts\mask.py:17: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  blank=bpy.data.materials.new('exclusion');blank.use_nodes=True
+start 09B_313_mask
+00:08.578  render           | Saved: 'C:\Users\83871\Documents\ChatGPT\巨构\雪山实景制作\原图\09B_313_mask.png'
+start 09B_420_mask
+00:10.156  render           | Saved: 'C:\Users\83871\Documents\ChatGPT\巨构\雪山实景制作\原图\09B_420_mask.png'
+start 10A_313_mask
+00:11.437  render           | Saved: 'C:\Users\83871\Documents\ChatGPT\巨构\雪山实景制作\原图\10A_313_mask.png'
+start 10A_420_mask

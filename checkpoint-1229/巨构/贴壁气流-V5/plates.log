@@ -1,0 +1,23 @@
+00:02.250  blend            | Read blend: "D:\巨构查阅\贴壁气流-V4-5857916\雪线巨拱_贴壁横风V4.blend"
+Stratocumulus · opaque multiple scatter core ['cloud'] (815409, 3) limits [-27949.828   -27987.457     -431.99994] [28050.172   28012.543     409.46262]
+Snow range  /  42 km ['rock'] (1014049, 3) limits [-21000.      -21000.        -794.35223] [21000.     21000.      1148.7203]
+R21 / OTS Sastrugi Ridge ['MX / R21 Sastrugi Snow'] (409600, 3) limits [-1253.8513   -674.5706    379.72345] [-1211.7655   -630.7746    406.70654]
+Traverse / wind cornice ['rock'] (210320, 3) limits [-1917.1423  -1369.686    -599.47815] [-593.8054     43.338623  452.4594  ]
+East cut ['rock'] (187580, 3) limits [  460.      -844.     -1229.8674] [1935.      784.      219.6853]
+Northern abutment ['rock'] (187580, 3) limits [ -844.       460.     -1218.8613] [ 784.      1935.       232.96358]
+Foreground nunatak · cornice ['rock'] (438306, 3) limits [-1260.     -1380.     -1263.5953] [ 135.      -115.        96.43982]
+sampled Stratocumulus · opaque multiple scatter core
+sampled Snow range  /  42 km
+camp heights 379.0293 406.68954
+START explorer V5 · review
+01:38.500  render           | Saved: 'C:\Users\83871\Documents\ChatGPT\巨构\贴壁气流-V5\explorer.exr'
+OK explorer
+START camp V5 · review
+02:26.688  render           | Saved: 'C:\Users\83871\Documents\ChatGPT\巨构\贴壁气流-V5\camp.exr'
+OK camp
+START convoy V5 · review
+03:56.266  render           | Saved: 'C:\Users\83871\Documents\ChatGPT\巨构\贴壁气流-V5\convoy.exr'
+OK convoy
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

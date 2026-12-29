@@ -1,0 +1,47 @@
+flank 698 0.1
+flank 728 1.9
+flank 758 3.5
+flank 788 5.7
+flank 818 7.5
+done flank
+wide 707 0.1
+wide 737 2.0
+wide 767 4.0
+wide 797 6.1
+wide 827 8.0
+done wide
+waist 715 0.1
+waist 745 2.2
+waist 775 4.4
+waist 805 6.5
+waist 835 8.7
+waist 865 11.0
+done waist
+crown 697 0.2
+crown 727 2.3
+crown 757 4.3
+crown 787 6.3
+crown 817 8.5
+done crown
+cross 714 0.2
+cross 744 1.8
+cross 774 3.8
+cross 804 6.0
+cross 834 8.1
+done cross
+valley 736 0.4
+valley 766 2.8
+valley 796 5.2
+valley 826 8.8
+done valley
+arch 691 0.4
+arch 721 2.9
+arch 751 5.6
+arch 781 8.6
+arch 811 11.9
+done arch
+table 741 0.2
+table 771 2.9
+table 801 4.8
+table 831 7.8
+done table

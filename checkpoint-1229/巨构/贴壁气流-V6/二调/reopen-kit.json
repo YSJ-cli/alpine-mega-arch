@@ -1,0 +1,57 @@
+{
+ "name": "雪线巨拱_雪雾V6B_可追加.blend",
+ "blender": "5.3.1",
+ "collection": "SL_AIR_06 | 横风 · 贴壁雪雾",
+ "controls": {
+  "Speed": 6.0,
+  "Density": 0.5,
+  "Eddy": 1.0,
+  "Gust": 1.0,
+  "WindMS": 31.0
+ },
+ "times": [
+  1.0,
+  25.0,
+  26.0,
+  27.0,
+  87.0,
+  752.0,
+  765.0,
+  2082.0
+ ],
+ "missing": [],
+ "packed_images": 2,
+ "packed_volumes": 0,
+ "independent": true,
+ "domains": 287,
+ "checksum": "4be26bbfb41fbb0572280dbeeab06f4b7b979007a17c5f60209961bb7bae2443",
+ "fps": 30,
+ "resolution": [
+  1600,
+  900
+ ],
+ "regions": {
+  "SL06 | 拱肋": 18,
+  "SL06 | 塔腰": 7,
+  "SL06 | 塔冠": 6,
+  "SL06 | 承台": 9,
+  "SL06 | 低空水雾": 36,
+  "SL06 | 山谷": 20,
+  "SL06 | 山脊": 27,
+  "SL06 | 桥面车队": 23,
+  "SL06 | 营地车辆": 8,
+  "SL06 | 探险者": 8,
+  "SL06 | 南北引桥": 13,
+  "SL06 | 桥间散雾": 47,
+  "SL06 | 外移雾带": 8,
+  "SL06 | 横风散片": 49,
+  "SL06 | 近景保留": 8
+ },
+ "gust": [
+  0.85,
+  2.25,
+  3.75,
+  5.15
+ ],
+ "disabled_autoexec": true
+}

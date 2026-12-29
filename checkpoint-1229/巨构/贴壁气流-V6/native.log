@@ -1,0 +1,32 @@
+00:11.515  blend            | Read blend: "D:\巨构查阅\贴壁气流-V6-5857916\雪线巨拱_雪雾V6_可追加.blend"
+verified {'name': '雪线巨拱_雪雾V6_可追加.blend', 'blender': '5.3.1', 'collection': 'SL_AIR_06 | 横风 · 贴壁雪雾', 'controls': {'Speed': 6.0, 'Density': 0.5, 'Eddy': 1.0, 'Gust': 1.0, 'WindMS': 31.0}, 'times': [1.0, 25.0, 26.0, 27.0, 87.0, 752.0, 765.0, 2082.0], 'missing': [], 'packed_images': 2, 'packed_volumes': 0, 'independent': True, 'domains': 230, 'checksum': 'a59486797c4c266eca0a376bbd04299057d1710a518986f2fa15edfca7f1b3db'}
+mat [('VOLUME_COEFFICIENTS', '雪雾消光与天空补光', [('Weight', False), ('Absorption Coefficients', True), ('Scatter Coefficients', False), ('Anisotropy', False), ('IOR', False), ('Backscatter', False), ('Alpha', False), ('Diameter', False), ('Emission Coefficients', True)]), ('OUTPUT_MATERIAL', 'Material Output', [('Surface', False), ('Volume', True), ('Displacement', False), ('Thickness', False)])]
+settings 128 6
+packed True 0.0
+time 752.0 frame 752
+00:35.875  render           | Saved: 'C:\Users\83871\Documents\ChatGPT\巨构\贴壁气流-V6\final-flank-752.exr'
+ok flank
+time 87.0 frame 87
+01:21.843  render           | Saved: 'C:\Users\83871\Documents\ChatGPT\巨构\贴壁气流-V6\final-explorer-87.exr'
+ok explorer
+time 760.0 frame 760
+01:26.047  render           | Saved: 'C:\Users\83871\Documents\ChatGPT\巨构\贴壁气流-V6\final-water-760.exr'
+ok water
+time 765.0 frame 765
+01:40.109  render           | Saved: 'C:\Users\83871\Documents\ChatGPT\巨构\贴壁气流-V6\final-flank-765.exr'
+ok flank
+time 800.0 frame 800
+01:56.593  render           | Saved: 'C:\Users\83871\Documents\ChatGPT\巨构\贴壁气流-V6\final-crown-800.exr'
+ok crown
+time 752.0 frame 752
+02:01.593  render           | Saved: 'C:\Users\83871\Documents\ChatGPT\巨构\贴壁气流-V6\final-wide-752.exr'
+ok wide
+time 800.0 frame 800
+02:07.187  render           | Saved: 'C:\Users\83871\Documents\ChatGPT\巨构\贴壁气流-V6\final-cross-800.exr'
+ok cross
+time 752.0 frame 752
+02:18.718  render           | Saved: 'C:\Users\83871\Documents\ChatGPT\巨构\贴壁气流-V6\final-waist-752.exr'
+ok waist
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

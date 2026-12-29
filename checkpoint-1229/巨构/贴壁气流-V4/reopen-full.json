@@ -1,0 +1,23 @@
+{
+  "file": "雪线巨拱_贴壁横风V4.blend",
+  "version": "5.3.1",
+  "missing": [],
+  "count": 69,
+  "collections": {
+    "SL_AIR_04 · 拱肋": 25,
+    "SL_AIR_04 · 塔腰": 16,
+    "SL_AIR_04 · 塔冠": 15,
+    "SL_AIR_04 · 承台": 13
+  },
+  "controls": {
+    "Speed": 6.0,
+    "Density": 1.0,
+    "Gust": 1.0,
+    "Eddy": 1.0,
+    "WindMS": 31.0,
+    "Yaw": -75.0
+  },
+  "framecheck": {
+    "752": "463a530d0586ca672b410189ef15537f5c1d3d726e733ae075093670fcbb6b48"
+  }
+}

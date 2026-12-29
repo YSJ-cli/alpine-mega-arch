@@ -1,0 +1,16 @@
+checked all segments 1680
+[mov,mp4,m4a,3gp,3g2,mj2 @ 000001e0ff362180] moov atom not found
+D:\巨构查阅\贴壁气流-V6-5857916\二调-分散版\V5_与_V6B_移位同帧对比.mp4: Invalid data found when processing input
+Traceback (most recent call last):
+  File "C:\Users\83871\Documents\ChatGPT\巨构\贴壁气流-V6\二调\test_media.py", line 29, in <module>
+    info=probe(video,n)
+         ^^^^^^^^^^^^^^
+  File "C:\Users\83871\Documents\ChatGPT\巨构\贴壁气流-V6\二调\test_media.py", line 13, in probe
+    s=json.loads(sp.check_output(['ffprobe','-v','error','-select_streams','v:0','-show_entries','stream=width,height,r_frame_rate,duration,nb_frames','-of','json',str(path)]))['streams'][0]
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\83871\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\subprocess.py", line 466, in check_output
+    return run(*popenargs, stdout=PIPE, timeout=timeout, check=True,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\83871\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-show_entries', 'stream=width,height,r_frame_rate,duration,nb_frames', '-of', 'json', 'D:\\巨构查阅\\贴壁气流-V6-5857916\\二调-分散版\\V5_与_V6B_移位同帧对比.mp4']' returned non-zero exit status 1.

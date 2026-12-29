@@ -1,0 +1,28 @@
+05:14:49 free=193 MB target=850 MB
+05:15:08 free=246 MB target=850 MB
+05:15:26 free=156 MB target=850 MB
+05:15:45 free=202 MB target=850 MB
+05:16:04 free=266 MB target=850 MB
+05:16:24 free=202 MB target=850 MB
+05:16:45 free=220 MB target=850 MB
+05:17:05 free=489 MB target=850 MB
+05:17:23 free=452 MB target=850 MB
+05:17:42 free=326 MB target=850 MB
+05:18:02 free=346 MB target=850 MB
+05:18:22 free=228 MB target=850 MB
+05:18:40 free=255 MB target=850 MB
+05:18:58 free=339 MB target=850 MB
+05:19:17 free=187 MB target=850 MB
+05:19:36 free=594 MB target=850 MB
+05:19:54 free=578 MB target=850 MB
+05:20:13 free=421 MB target=850 MB
+05:20:31 free=371 MB target=850 MB
+05:20:49 free=229 MB target=850 MB
+05:21:08 free=233 MB target=850 MB
+05:21:28 free=372 MB target=850 MB
+05:21:46 free=318 MB target=850 MB
+05:22:05 free=82 MB target=850 MB
+05:22:23 free=400 MB target=850 MB
+05:22:42 free=1115 MB target=850 MB
+05:26:51 completed film
+05:27:03 completed deliver

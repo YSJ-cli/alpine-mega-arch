@@ -1,0 +1,303 @@
+{
+ "measured": {
+  "90": {
+   "cam": "S01 | 拍摄机位",
+   "energy": 4.8,
+   "alt": 10.0,
+   "practicals": 290,
+   "lamp": [
+    52.92,
+    52.92
+   ],
+   "arc": 0.0,
+   "ev": 0.0,
+   "exp": 0.08,
+   "snow": 1536
+  },
+  "193": {
+   "cam": "S02 | 拍摄机位",
+   "energy": 4.8,
+   "alt": 10.0,
+   "practicals": 290,
+   "lamp": [
+    52.92,
+    52.92
+   ],
+   "arc": 0.0,
+   "ev": 0.0,
+   "exp": 0.08,
+   "snow": 3694
+  },
+  "210": {
+   "cam": "S02 | 拍摄机位",
+   "energy": 4.8,
+   "alt": 10.0,
+   "practicals": 290,
+   "lamp": [
+    52.92,
+    52.92
+   ],
+   "arc": 0.0,
+   "ev": 0.0,
+   "exp": 0.08,
+   "snow": 3701
+  },
+  "228": {
+   "cam": "S02 | 拍摄机位",
+   "energy": 4.8,
+   "alt": 10.0,
+   "practicals": 290,
+   "lamp": [
+    52.92,
+    52.92
+   ],
+   "arc": 0.0,
+   "ev": 0.0,
+   "exp": 0.08,
+   "snow": 3803
+  },
+  "420": {
+   "cam": "S02B | 舱内参考 · 停渲",
+   "energy": 4.8,
+   "alt": 10.0,
+   "practicals": 290,
+   "lamp": [
+    52.92,
+    52.92
+   ],
+   "arc": 0.0,
+   "ev": 0.0,
+   "exp": 0.08,
+   "snow": 779
+  },
+  "528": {
+   "cam": "S02B | 舱内参考 · 停渲",
+   "energy": 4.8,
+   "alt": 10.0,
+   "practicals": 290,
+   "lamp": [
+    52.92,
+    52.92
+   ],
+   "arc": 0.0,
+   "ev": 0.0,
+   "exp": 0.08,
+   "snow": 860
+  },
+  "646": {
+   "cam": "S03 | 拍摄机位",
+   "energy": 4.8,
+   "alt": 10.0,
+   "practicals": 290,
+   "lamp": [
+    52.92,
+    52.92
+   ],
+   "arc": 0.0,
+   "ev": 0.0,
+   "exp": 0.08,
+   "snow": 1424
+  },
+  "1179": {
+   "cam": "T05 | 拍摄机位",
+   "energy": 4.8,
+   "alt": 10.0,
+   "practicals": 290,
+   "lamp": [
+    52.92,
+    52.92
+   ],
+   "arc": 0.0,
+   "ev": 0.0,
+   "exp": 0.08,
+   "snow": 899
+  },
+  "1180": {
+   "cam": "T06 | 拍摄机位",
+   "energy": 0.936,
+   "alt": 3.5,
+   "practicals": 23,
+   "lamp": [
+    52.92,
+    52.92
+   ],
+   "arc": 0.0,
+   "ev": 0.0,
+   "exp": 0.08,
+   "evaluated_lamps": [
+    "Refuge lamp",
+    "Refuge lamp.001"
+   ],
+   "snow": 872
+  },
+  "1249": {
+   "cam": "T06 | 拍摄机位",
+   "energy": 0.936,
+   "alt": 3.5,
+   "practicals": 23,
+   "lamp": [
+    52.92,
+    52.92
+   ],
+   "arc": 0.0,
+   "ev": 0.0,
+   "exp": 0.08,
+   "evaluated_lamps": [
+    "Refuge lamp",
+    "Refuge lamp.001"
+   ],
+   "snow": 991
+  },
+  "1377": {
+   "cam": "T08 | 拍摄机位",
+   "energy": 0.936,
+   "alt": 3.5,
+   "practicals": 23,
+   "lamp": [
+    52.92,
+    52.92
+   ],
+   "arc": 0.0,
+   "ev": 0.0,
+   "exp": 0.08,
+   "evaluated_lamps": [
+    "Refuge lamp",
+    "Refuge lamp.001"
+   ],
+   "snow": 982
+  },
+  "1392": {
+   "cam": "T08 | 拍摄机位",
+   "energy": 0.936,
+   "alt": 3.5,
+   "practicals": 23,
+   "lamp": [
+    52.92,
+    52.92
+   ],
+   "arc": 0.0,
+   "ev": 0.0,
+   "exp": 0.08,
+   "evaluated_lamps": [
+    "Refuge lamp",
+    "Refuge lamp.001"
+   ],
+   "snow": 1008
+  },
+  "1393": {
+   "cam": "T09 | 拍摄机位",
+   "energy": 0.936,
+   "alt": 3.5,
+   "practicals": 23,
+   "lamp": [
+    52.92,
+    52.92
+   ],
+   "arc": 1.0,
+   "ev": 1.0,
+   "exp": 0.08,
+   "evaluated_lamps": [
+    "Refuge lamp",
+    "Refuge lamp.001"
+   ],
+   "snow": 766
+  },
+  "1486": {
+   "cam": "T09 | 拍摄机位",
+   "energy": 0.936,
+   "alt": 3.5,
+   "practicals": 23,
+   "lamp": [
+    52.92,
+    52.92
+   ],
+   "arc": 1.0,
+   "ev": 1.0,
+   "exp": 0.08,
+   "evaluated_lamps": [
+    "Refuge lamp",
+    "Refuge lamp.001"
+   ],
+   "snow": 898
+  },
+  "1498": {
+   "cam": "T09 | 拍摄机位",
+   "energy": 0.936,
+   "alt": 3.5,
+   "practicals": 23,
+   "lamp": [
+    52.92,
+    52.92
+   ],
+   "arc": 1.0,
+   "ev": 1.0,
+   "exp": 0.08,
+   "evaluated_lamps": [
+    "Refuge lamp",
+    "Refuge lamp.001"
+   ],
+   "snow": 819
+  },
+  "1578": {
+   "cam": "T09 | 拍摄机位",
+   "energy": 0.936,
+   "alt": 3.5,
+   "practicals": 23,
+   "lamp": [
+    52.92,
+    52.92
+   ],
+   "arc": 1.0,
+   "ev": 1.0,
+   "exp": 0.08,
+   "evaluated_lamps": [
+    "Refuge lamp",
+    "Refuge lamp.001"
+   ],
+   "snow": 912
+  },
+  "1579": {
+   "cam": "T12 | 拍摄机位",
+   "energy": 4.8,
+   "alt": 10.0,
+   "practicals": 260,
+   "lamp": [
+    52.92,
+    52.92
+   ],
+   "arc": 0.0,
+   "ev": 0.0,
+   "exp": 0.08,
+   "snow": 511
+  },
+  "1858": {
+   "cam": "V5L | 01 座舱",
+   "energy": 4.8,
+   "alt": 10.0,
+   "practicals": 260,
+   "lamp": [
+    52.92,
+    52.92
+   ],
+   "arc": 0.0,
+   "ev": 0.0,
+   "exp": 0.08,
+   "snow": 829
+  },
+  "1992": {
+   "cam": "V5L | 01 座舱",
+   "energy": 4.8,
+   "alt": 10.0,
+   "practicals": 260,
+   "lamp": [
+    52.92,
+    52.92
+   ],
+   "arc": 0.0,
+   "ev": 0.0,
+   "exp": 0.08,
+   "snow": 778
+  }
+ },
+ "sha256": "7665d7527df2c726281a49e9fe3c9026fd0457d46242f4b2992d2d03cfb3ec40"
+}

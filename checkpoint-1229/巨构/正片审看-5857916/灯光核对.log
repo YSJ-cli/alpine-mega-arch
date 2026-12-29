@@ -1,0 +1,13 @@
+00:01.547  blend            | Read blend: "D:\巨构查阅\默认分支\.git\lfs\objects\8b\9b\8b9bc03393867c90b5e912762c2a7d1907485d7c99bdee244cff7f7605c88d4c"
+OBS 90 {'cam': 'S01 | 拍摄机位', 'sun': [['Stormlight · 10°', 4.8, 10.0, [0.62, 0.78, 1.0]]], 'lamps': 306, 'camp': [['Refuge lamp', 52.92], ['Refuge lamp.001', 52.92]], 'exp': 0.08, 'dusk': None}
+OBS 640 {'cam': 'S03 | 拍摄机位', 'sun': [['Stormlight · 10°', 4.8, 10.0, [0.62, 0.78, 1.0]]], 'lamps': 306, 'camp': [['Refuge lamp', 52.92], ['Refuge lamp.001', 52.92]], 'exp': 0.08, 'dusk': None}
+OBS 1179 {'cam': 'T05 | 拍摄机位', 'sun': [['Stormlight · 10°', 4.8, 10.0, [0.62, 0.78, 1.0]]], 'lamps': 306, 'camp': [['Refuge lamp', 52.92], ['Refuge lamp.001', 52.92]], 'exp': 0.08, 'dusk': None}
+OBS 1249 {'cam': 'T06 | 拍摄机位', 'sun': [['Stormlight · 10°', 4.8, 10.0, [0.62, 0.78, 1.0]]], 'lamps': 306, 'camp': [['Refuge lamp', 52.92], ['Refuge lamp.001', 52.92]], 'exp': 0.08, 'dusk': None}
+OBS 1377 {'cam': 'T08 | 拍摄机位', 'sun': [['Stormlight · 10°', 4.8, 10.0, [0.62, 0.78, 1.0]]], 'lamps': 306, 'camp': [['Refuge lamp', 52.92], ['Refuge lamp.001', 52.92]], 'exp': 0.08, 'dusk': None}
+OBS 1486 {'cam': 'T09 | 拍摄机位', 'sun': [['Stormlight · 10°', 4.8, 10.0, [0.62, 0.78, 1.0]]], 'lamps': 306, 'camp': [['Refuge lamp', 52.92], ['Refuge lamp.001', 52.92]], 'exp': 0.08, 'dusk': None}
+OBS 1498 {'cam': 'T09 | 拍摄机位', 'sun': [['Stormlight · 10°', 4.8, 10.0, [0.62, 0.78, 1.0]]], 'lamps': 306, 'camp': [['Refuge lamp', 52.92], ['Refuge lamp.001', 52.92]], 'exp': 0.08, 'dusk': None}
+OBS 1579 {'cam': 'T12 | 拍摄机位', 'sun': [['Stormlight · 10°', 4.8, 10.0, [0.62, 0.78, 1.0]]], 'lamps': 270, 'camp': [['Refuge lamp', 52.92], ['Refuge lamp.001', 52.92]], 'exp': 0.08, 'dusk': None}
+FINISHED-AUDIT  0 [('ViewLayer', [])]
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

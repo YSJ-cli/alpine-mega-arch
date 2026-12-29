@@ -1,0 +1,17 @@
+00:02.500  blend            | Read blend: "C:\Users\83871\Documents\ChatGPT\巨构\山体08\雪线巨拱_联合08_雪山.blend"
+LINKED 03 + 13  /  斜层岩壁与风积雪 {'artist_snow.webp', 'artist_rock.webp'}
+LINKED MX / R21 Sastrugi Snow {'artist_snow.webp'}
+LINKED S02  /  岩壁、雪槽与风蚀脊 {'artist_snow.webp', 'artist_rock.webp'}
+CHECK07 {1: ['S01 | 拍摄机位', ['Snow range  /  42 km', 'Northern abutment']], 180: ['S01 | 拍摄机位', ['Snow range  /  42 km', 'Northern abutment']], 181: ['S02 | 拍摄机位', ['S02  /  艾格峰 · 北壁', 'S02  /  北侧前坡']], 193: ['S02 | 拍摄机位', ['S02  /  艾格峰 · 北壁', 'S02  /  北侧前坡']], 228: ['S02 | 拍摄机位', ['S02  /  艾格峰 · 北壁', 'S02  /  北侧前坡']], 240: ['S02 | 拍摄机位', ['S02  /  艾格峰 · 北壁', 'S02  /  北侧前坡']], 241: ['S02B | 舱内参考 · 停渲', ['Snow range  /  42 km', 'Northern abutment']], 1723: ['V5L | 01 座舱', ['Snow range  /  42 km', 'Northern abutment']], 210: ['S02 | 拍摄机位', ['S02  /  艾格峰 · 北壁', 'S02  /  北侧前坡']]}
+frame 313 S02B | 舱内参考 · 停渲 loc [-2132.873046875, -1177.703857421875, 499.6969909667969] focus False exposure 0.07999999821186066
+frame 420 S02B | 舱内参考 · 停渲 loc [-1545.5128173828125, -859.01318359375, 412.4473876953125] focus False exposure 0.07999999821186066
+frame 474 S02B | 舱内参考 · 停渲 loc [-1235.00537109375, -675.843994140625, 415.13446044921875] focus False exposure 0.07999999821186066
+frame 528 S02B | 舱内参考 · 停渲 loc [-969.7512817382812, -464.049560546875, 501.6268310546875] focus False exposure 0.07999999821186066
+frame 1486 T09 | 拍摄机位 loc [-405.4697570800781, -19.733243942260742, 105.85713958740234] focus False exposure 0.07999999821186066
+frame 1723 V5L | 01 座舱 loc [-2037.848388671875, -1129.5048828125, 479.3266296386719] focus False exposure 0.07999999821186066
+frame 210 S02 | 拍摄机位 loc [-35.71050262451172, -377.71612548828125, 299.39569091796875] focus False exposure 0.07999999821186066
+Info: Saved as "雪线巨拱_联合08B_雪山.blend"
+SAVED08B 1697769276
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit
