@@ -1,0 +1,17 @@
+START 2026-12-28T21:58:47.8556162-08:00 shots=4..13
+still_ready shot=4 sample=1 frame=619 bytes=11079042
+FAST_START 2026-12-28T22:02:45.4852402-08:00 shots=4..13 samples=8
+still_ready shot=4 sample=2 frame=646 bytes=11079041
+still_ready shot=4 sample=3 frame=672 bytes=11079041
+shot_ready shot=4 count=3
+QUICK_START 2026-12-28T22:07:08.2401044-08:00 shots=5..13 samples=2 bounces=2
+still_ready shot=5 sample=1 frame=709 bytes=11079041
+still_ready shot=5 sample=2 frame=736 bytes=11079041
+still_ready shot=5 sample=3 frame=762 bytes=11079041
+shot_ready shot=5 count=3
+FINAL_START 2026-12-28T22:11:27.5978849-08:00 shots=6..13 samples=1 bounces=1
+still_ready shot=6 sample=1 frame=811 bytes=11079041
+still_ready shot=6 sample=2 frame=856 bytes=11079041
+still_ready shot=6 sample=3 frame=900 bytes=11079041
+shot_ready shot=6 count=3
+still_ready shot=7 sample=1 frame=961 bytes=11079041

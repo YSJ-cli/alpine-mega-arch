@@ -1,0 +1,21 @@
+{
+ "seconds": 14,
+ "bytes": 12642007,
+ "verified": 420,
+ "unique": 420,
+ "source_protected": true,
+ "v2_protected": true,
+ "old_peaks": [
+  27.3781,
+  17.4744
+ ],
+ "new_peaks": [
+  0.2394,
+  0.365
+ ],
+ "reviewed": false,
+ "remaining": [
+  "tower",
+  "roof"
+ ]
+}

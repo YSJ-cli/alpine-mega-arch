@@ -1,0 +1,243 @@
+{
+  "source": "合并实装.blend",
+  "source_bytes": 1496926427,
+  "source_sha256": "8b9bc03393867c90b5e912762c2a7d1907485d7c99bdee244cff7f7605c88d4c",
+  "samples": 24,
+  "runner_sha256": "8c458f40194d5984b4573b44586f1109287d1b7f5a3ccc6968733390ac9dd68e",
+  "frames": [
+    {
+      "shot": 1,
+      "sample": 1,
+      "frame": 37,
+      "file": "镜01_张01_帧0037.png"
+    },
+    {
+      "shot": 1,
+      "sample": 2,
+      "frame": 90,
+      "file": "镜01_张02_帧0090.png"
+    },
+    {
+      "shot": 1,
+      "sample": 3,
+      "frame": 144,
+      "file": "镜01_张03_帧0144.png"
+    },
+    {
+      "shot": 2,
+      "sample": 1,
+      "frame": 193,
+      "file": "镜02_张01_帧0193.png"
+    },
+    {
+      "shot": 2,
+      "sample": 2,
+      "frame": 210,
+      "file": "镜02_张02_帧0210.png"
+    },
+    {
+      "shot": 2,
+      "sample": 3,
+      "frame": 228,
+      "file": "镜02_张03_帧0228.png"
+    },
+    {
+      "shot": 3,
+      "sample": 1,
+      "frame": 313,
+      "file": "镜03_张01_帧0313.png"
+    },
+    {
+      "shot": 3,
+      "sample": 2,
+      "frame": 420,
+      "file": "镜03_张02_帧0420.png"
+    },
+    {
+      "shot": 3,
+      "sample": 3,
+      "frame": 528,
+      "file": "镜03_张03_帧0528.png"
+    },
+    {
+      "shot": 4,
+      "sample": 1,
+      "frame": 619,
+      "file": "镜04_张01_帧0619.png"
+    },
+    {
+      "shot": 4,
+      "sample": 2,
+      "frame": 646,
+      "file": "镜04_张02_帧0646.png"
+    },
+    {
+      "shot": 4,
+      "sample": 3,
+      "frame": 672,
+      "file": "镜04_张03_帧0672.png"
+    },
+    {
+      "shot": 5,
+      "sample": 1,
+      "frame": 709,
+      "file": "镜05_张01_帧0709.png"
+    },
+    {
+      "shot": 5,
+      "sample": 2,
+      "frame": 736,
+      "file": "镜05_张02_帧0736.png"
+    },
+    {
+      "shot": 5,
+      "sample": 3,
+      "frame": 762,
+      "file": "镜05_张03_帧0762.png"
+    },
+    {
+      "shot": 6,
+      "sample": 1,
+      "frame": 811,
+      "file": "镜06_张01_帧0811.png"
+    },
+    {
+      "shot": 6,
+      "sample": 2,
+      "frame": 856,
+      "file": "镜06_张02_帧0856.png"
+    },
+    {
+      "shot": 6,
+      "sample": 3,
+      "frame": 900,
+      "file": "镜06_张03_帧0900.png"
+    },
+    {
+      "shot": 7,
+      "sample": 1,
+      "frame": 961,
+      "file": "镜07_张01_帧0961.png"
+    },
+    {
+      "shot": 7,
+      "sample": 2,
+      "frame": 1006,
+      "file": "镜07_张02_帧1006.png"
+    },
+    {
+      "shot": 7,
+      "sample": 3,
+      "frame": 1050,
+      "file": "镜07_张03_帧1050.png"
+    },
+    {
+      "shot": 8,
+      "sample": 1,
+      "frame": 1101,
+      "file": "镜08_张01_帧1101.png"
+    },
+    {
+      "shot": 8,
+      "sample": 2,
+      "frame": 1130,
+      "file": "镜08_张02_帧1130.png"
+    },
+    {
+      "shot": 8,
+      "sample": 3,
+      "frame": 1159,
+      "file": "镜08_张03_帧1159.png"
+    },
+    {
+      "shot": 9,
+      "sample": 1,
+      "frame": 1208,
+      "file": "镜09_张01_帧1208.png"
+    },
+    {
+      "shot": 9,
+      "sample": 2,
+      "frame": 1249,
+      "file": "镜09_张02_帧1249.png"
+    },
+    {
+      "shot": 9,
+      "sample": 3,
+      "frame": 1290,
+      "file": "镜09_张03_帧1290.png"
+    },
+    {
+      "shot": 10,
+      "sample": 1,
+      "frame": 1334,
+      "file": "镜10_张01_帧1334.png"
+    },
+    {
+      "shot": 10,
+      "sample": 2,
+      "frame": 1356,
+      "file": "镜10_张02_帧1356.png"
+    },
+    {
+      "shot": 10,
+      "sample": 3,
+      "frame": 1377,
+      "file": "镜10_张03_帧1377.png"
+    },
+    {
+      "shot": 11,
+      "sample": 1,
+      "frame": 1430,
+      "file": "镜11_张01_帧1430.png"
+    },
+    {
+      "shot": 11,
+      "sample": 2,
+      "frame": 1486,
+      "file": "镜11_张02_帧1486.png"
+    },
+    {
+      "shot": 11,
+      "sample": 3,
+      "frame": 1541,
+      "file": "镜11_张03_帧1541.png"
+    },
+    {
+      "shot": 12,
+      "sample": 1,
+      "frame": 1590,
+      "file": "镜12_张01_帧1590.png"
+    },
+    {
+      "shot": 12,
+      "sample": 2,
+      "frame": 1606,
+      "file": "镜12_张02_帧1606.png"
+    },
+    {
+      "shot": 12,
+      "sample": 3,
+      "frame": 1621,
+      "file": "镜12_张03_帧1621.png"
+    },
+    {
+      "shot": 13,
+      "sample": 1,
+      "frame": 1723,
+      "file": "镜13_张01_帧1723.png"
+    },
+    {
+      "shot": 13,
+      "sample": 2,
+      "frame": 1858,
+      "file": "镜13_张02_帧1858.png"
+    },
+    {
+      "shot": 13,
+      "sample": 3,
+      "frame": 1992,
+      "file": "镜13_张03_帧1992.png"
+    }
+  ]
+}
