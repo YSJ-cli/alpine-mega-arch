@@ -1,5 +1,17 @@
 # 雪线巨拱 · Alpine Mega-Arch
 
+## 制作交接 · 13 镜
+
+[主片 · 合并实装](outputs/雪线巨拱_四项实装/合并实装.blend) · [贴壁气流工程](outputs/雪线巨拱_贴壁气流/雪线巨拱_贴壁气流01.blend) · [可追加气流组件](outputs/雪线巨拱_贴壁气流/贴壁气流_可追加.blend)
+
+三份工程使用 Git LFS。请按[下载说明](handoff/2026-12-28/README.md#工程文件)拉取，主片和气流实验可分别打开。
+
+[39 张静帧审看](outputs/主片39张审看/README.md) · [贴壁气流双镜联看](outputs/雪线巨拱_贴壁气流/03_多镜头实验/雪线巨拱_贴壁流雾_双镜联看.mp4) · [公司续作说明](handoff/2026-12-28/README.md)
+
+审看图保留 2560 × 1440 分辨率。无损 PNG 原件在制作机，分支保留原图索引。
+
+## 早期单帧工程
+
 Blender 5.3.1 / Cycles　·　暮色双隧　·　35 mm　·　第 440 帧
 
 [后续精修计划](NEXT_PLAN.md)　·　[当前工程](outputs/Alpine_Afterglow_0440.blend)　·　[全景原尺寸预览](outputs/Alpine_Afterglow_0440.jpg)　·　[审图与核验记录](REPORT.md)

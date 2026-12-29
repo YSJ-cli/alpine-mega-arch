@@ -1,0 +1,362 @@
+{
+  "source": "../主片39张静帧PNG/静帧索引.json",
+  "format": "JPEG",
+  "resolution": [
+    2560,
+    1440
+  ],
+  "lossless": false,
+  "records": [
+    {
+      "shot": 1,
+      "sample": 1,
+      "frame": 37,
+      "file": "镜01_张01_帧0037.jpg",
+      "size": 753982,
+      "sha256": "f6bfde2ea00eac3eaea1af83170819a6cddce7f4d5537c98f5fd10027e91d1ca",
+      "quality": 96
+    },
+    {
+      "shot": 1,
+      "sample": 2,
+      "frame": 90,
+      "file": "镜01_张02_帧0090.jpg",
+      "size": 769928,
+      "sha256": "c1ea864b08cead6adcd5f4039b9c786b362b0e13f76700f6710ae2cd995f1e45",
+      "quality": 96
+    },
+    {
+      "shot": 1,
+      "sample": 3,
+      "frame": 144,
+      "file": "镜01_张03_帧0144.jpg",
+      "size": 865035,
+      "sha256": "3adc23152490d4589ed27bee59ce580f32041d47697dde43b1bea12a7d93e98d",
+      "quality": 96
+    },
+    {
+      "shot": 2,
+      "sample": 1,
+      "frame": 193,
+      "file": "镜02_张01_帧0193.jpg",
+      "size": 922554,
+      "sha256": "26bdd06cc73a47e497e97c666c69024df691ac69813e8778c59ecf0bba7d770d",
+      "quality": 94
+    },
+    {
+      "shot": 2,
+      "sample": 2,
+      "frame": 210,
+      "file": "镜02_张02_帧0210.jpg",
+      "size": 906488,
+      "sha256": "f01cd00e3ebb2575609844965750d192072a58ab845e65ea82cf439f6e7356af",
+      "quality": 94
+    },
+    {
+      "shot": 2,
+      "sample": 3,
+      "frame": 228,
+      "file": "镜02_张03_帧0228.jpg",
+      "size": 928846,
+      "sha256": "40a8a15b1f550bf0f0563ab934842d711729214d1af289a93b767858eea5cf75",
+      "quality": 94
+    },
+    {
+      "shot": 3,
+      "sample": 1,
+      "frame": 313,
+      "file": "镜03_张01_帧0313.jpg",
+      "size": 672012,
+      "sha256": "3aff3b87cdde5430fa616e123acfe4c95a8b9dd769d1f7aa73406bd69fc49114",
+      "quality": 96
+    },
+    {
+      "shot": 3,
+      "sample": 2,
+      "frame": 420,
+      "file": "镜03_张02_帧0420.jpg",
+      "size": 680574,
+      "sha256": "f891a13c7f94cf5ac1393dd475432398f5d2012942927f550b6bbe27b30ba0c9",
+      "quality": 96
+    },
+    {
+      "shot": 3,
+      "sample": 3,
+      "frame": 528,
+      "file": "镜03_张03_帧0528.jpg",
+      "size": 582614,
+      "sha256": "09d498d83241006ccad3421537e24ceb8e565dfbc756820396dcb054d635f26d",
+      "quality": 96
+    },
+    {
+      "shot": 4,
+      "sample": 1,
+      "frame": 619,
+      "file": "镜04_张01_帧0619.jpg",
+      "size": 901834,
+      "sha256": "e61d0a0802ba4a92190b808b0f8e3c337c2c1fb0228fc9e07b3d23bf41e2e820",
+      "quality": 96
+    },
+    {
+      "shot": 4,
+      "sample": 2,
+      "frame": 646,
+      "file": "镜04_张02_帧0646.jpg",
+      "size": 858051,
+      "sha256": "e0f44e40b279a24e2bfad0cdc0b78fa27ad1b50707082b620dbf7ac2f9dd165c",
+      "quality": 96
+    },
+    {
+      "shot": 4,
+      "sample": 3,
+      "frame": 672,
+      "file": "镜04_张03_帧0672.jpg",
+      "size": 953190,
+      "sha256": "4361e7bb4e74d48e6872ee40dd0f698a74693c51b33b13469bd0c9a1b114b206",
+      "quality": 96
+    },
+    {
+      "shot": 5,
+      "sample": 1,
+      "frame": 709,
+      "file": "镜05_张01_帧0709.jpg",
+      "size": 949353,
+      "sha256": "5a766b3d6218463563d617b31fcb76b2b5b069a31e658c56f101a0353a6e324d",
+      "quality": 94
+    },
+    {
+      "shot": 5,
+      "sample": 2,
+      "frame": 736,
+      "file": "镜05_张02_帧0736.jpg",
+      "size": 953728,
+      "sha256": "27ed05ac274f3b73b5110f8ab41894a06297078ef3a7441fc94a684256a3e31d",
+      "quality": 94
+    },
+    {
+      "shot": 5,
+      "sample": 3,
+      "frame": 762,
+      "file": "镜05_张03_帧0762.jpg",
+      "size": 966739,
+      "sha256": "d8401fa09e5dffe5ad4ffbc847a35d915af59abf1c70bc6bbf8a1315069ff62e",
+      "quality": 94
+    },
+    {
+      "shot": 6,
+      "sample": 1,
+      "frame": 811,
+      "file": "镜06_张01_帧0811.jpg",
+      "size": 792851,
+      "sha256": "d3deac2898ba48b266cf21a2d530060ea50ac8b9b493daeb9f65b1fc0b014486",
+      "quality": 96
+    },
+    {
+      "shot": 6,
+      "sample": 2,
+      "frame": 856,
+      "file": "镜06_张02_帧0856.jpg",
+      "size": 821483,
+      "sha256": "a20621f66948ea67b262827ddced27be81f9df5db49d44b1cd82cd3f37be0d02",
+      "quality": 96
+    },
+    {
+      "shot": 6,
+      "sample": 3,
+      "frame": 900,
+      "file": "镜06_张03_帧0900.jpg",
+      "size": 817919,
+      "sha256": "640b326a36355f4b010e873c9b5aef23407da51aac7ddea73ad9a1ae33c318df",
+      "quality": 96
+    },
+    {
+      "shot": 7,
+      "sample": 1,
+      "frame": 961,
+      "file": "镜07_张01_帧0961.jpg",
+      "size": 870688,
+      "sha256": "cfa44d38b2b6e52e336c7d96f7ab1521e67bdc0b1043440707799860cf4fe452",
+      "quality": 94
+    },
+    {
+      "shot": 7,
+      "sample": 2,
+      "frame": 1006,
+      "file": "镜07_张02_帧1006.jpg",
+      "size": 863460,
+      "sha256": "ca19ddb2c74675985f83e01d17ebeb408082e756da5c97b4b783b4a6b9f93e8a",
+      "quality": 94
+    },
+    {
+      "shot": 7,
+      "sample": 3,
+      "frame": 1050,
+      "file": "镜07_张03_帧1050.jpg",
+      "size": 853219,
+      "sha256": "9bb0a6c2a1680c1ae36328077521ed31b349d39f872efc88f80f8c94f728e4bd",
+      "quality": 94
+    },
+    {
+      "shot": 8,
+      "sample": 1,
+      "frame": 1101,
+      "file": "镜08_张01_帧1101.jpg",
+      "size": 871014,
+      "sha256": "280be234e82760360530218548bc362354cb8b68c4a76c6702d91ab5e91b08fe",
+      "quality": 92
+    },
+    {
+      "shot": 8,
+      "sample": 2,
+      "frame": 1130,
+      "file": "镜08_张02_帧1130.jpg",
+      "size": 893664,
+      "sha256": "043639420237d74afc5cee89f4619a3a91eb214f5d284b60e5d8ca93f92f782b",
+      "quality": 92
+    },
+    {
+      "shot": 8,
+      "sample": 3,
+      "frame": 1159,
+      "file": "镜08_张03_帧1159.jpg",
+      "size": 894929,
+      "sha256": "03c82f6cf23acb80d0691b68ac52f7b6bff265ba9bdef94e0ec1373c26d1b81c",
+      "quality": 92
+    },
+    {
+      "shot": 9,
+      "sample": 1,
+      "frame": 1208,
+      "file": "镜09_张01_帧1208.jpg",
+      "size": 863884,
+      "sha256": "e0c6ba664f431a8cdec62ffa3e7bf91cfd85323f4268ca0591955eec7fad24ff",
+      "quality": 94
+    },
+    {
+      "shot": 9,
+      "sample": 2,
+      "frame": 1249,
+      "file": "镜09_张02_帧1249.jpg",
+      "size": 857618,
+      "sha256": "f8a2022753da6b0751332f49040cdac6a1979a877c015d86e913740790857cbe",
+      "quality": 94
+    },
+    {
+      "shot": 9,
+      "sample": 3,
+      "frame": 1290,
+      "file": "镜09_张03_帧1290.jpg",
+      "size": 847645,
+      "sha256": "0c43c0c5feb3105b1812208087007659440c542fe6553e4dcfe89d29d4e8597d",
+      "quality": 94
+    },
+    {
+      "shot": 10,
+      "sample": 1,
+      "frame": 1334,
+      "file": "镜10_张01_帧1334.jpg",
+      "size": 980663,
+      "sha256": "c3cd77eac805cc8e8c9c66c4c9a2daef52467288d2914154db61c84de442779b",
+      "quality": 96
+    },
+    {
+      "shot": 10,
+      "sample": 2,
+      "frame": 1356,
+      "file": "镜10_张02_帧1356.jpg",
+      "size": 944913,
+      "sha256": "3423251231ec35706dadfdc5860d5a291959ceefa2776d319c17d3ea1a21957e",
+      "quality": 96
+    },
+    {
+      "shot": 10,
+      "sample": 3,
+      "frame": 1377,
+      "file": "镜10_张03_帧1377.jpg",
+      "size": 955818,
+      "sha256": "0d2494d850e3830df5ade60ada2bd4cf40efe5f5874588db8153418491b4ec07",
+      "quality": 96
+    },
+    {
+      "shot": 11,
+      "sample": 1,
+      "frame": 1430,
+      "file": "镜11_张01_帧1430.jpg",
+      "size": 958249,
+      "sha256": "783515be0bc4b36c7882459d622ec667f3706230464b8dd9cdbf051f5c66376d",
+      "quality": 96
+    },
+    {
+      "shot": 11,
+      "sample": 2,
+      "frame": 1486,
+      "file": "镜11_张02_帧1486.jpg",
+      "size": 945431,
+      "sha256": "6346c5fad178bc700d7f90714d1b2839cd5c864c7186a9b969f2f10d4b02a35d",
+      "quality": 96
+    },
+    {
+      "shot": 11,
+      "sample": 3,
+      "frame": 1541,
+      "file": "镜11_张03_帧1541.jpg",
+      "size": 865599,
+      "sha256": "80c7edeea3b0a4c2e3ea5078979e258a5ecd54b42954a9f6c6c481b47b8e2197",
+      "quality": 96
+    },
+    {
+      "shot": 12,
+      "sample": 1,
+      "frame": 1590,
+      "file": "镜12_张01_帧1590.jpg",
+      "size": 804650,
+      "sha256": "4f28e12d96da462e70565057d71cf7fb155e419a08241deca9c89bbe14d78601",
+      "quality": 94
+    },
+    {
+      "shot": 12,
+      "sample": 2,
+      "frame": 1606,
+      "file": "镜12_张02_帧1606.jpg",
+      "size": 986506,
+      "sha256": "2643fe4c3dcea4cd31327a3364977ee757187a399c6e25ffd86da948ae61f666",
+      "quality": 96
+    },
+    {
+      "shot": 12,
+      "sample": 3,
+      "frame": 1621,
+      "file": "镜12_张03_帧1621.jpg",
+      "size": 930679,
+      "sha256": "d1124a3e834e14e1d74cb56da6eb2b0ce1ba226cd16acf7483696bf055b56150",
+      "quality": 96
+    },
+    {
+      "shot": 13,
+      "sample": 1,
+      "frame": 1723,
+      "file": "镜13_张01_帧1723.jpg",
+      "size": 724923,
+      "sha256": "cb922b9aa89bd4fad4df690022d2d6340bab191fa78b13006d3dacdbe0e5a490",
+      "quality": 96
+    },
+    {
+      "shot": 13,
+      "sample": 2,
+      "frame": 1858,
+      "file": "镜13_张02_帧1858.jpg",
+      "size": 806162,
+      "sha256": "c683e668721cd9d78e5f9b1a84bc9ba49c15bad2f6d66ec4f3a1f02d80ddaa3a",
+      "quality": 94
+    },
+    {
+      "shot": 13,
+      "sample": 3,
+      "frame": 1992,
+      "file": "镜13_张03_帧1992.jpg",
+      "size": 870472,
+      "sha256": "6dd31d3813962ab08a51e973451f81db6fc2c274791309c44b1332eb9a6e3bf7",
+      "quality": 96
+    }
+  ]
+}
