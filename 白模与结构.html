@@ -1,0 +1,1072 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>雪线巨拱 · 幕后花絮｜白模与结构</title>
+<style>
+:root {
+  --ink:#112f40; --sub:#486171; --muted:#566c78; --line:#cdd9de; --paper:#f6f8f8;
+  --accent:#b83e1d; --flare:#f45c29; --nav:66px; --gutter:clamp(22px,5vw,94px);
+  --gap:clamp(10px,1vw,20px); --mono:"Cascadia Mono",Consolas,"SFMono-Regular",monospace;
+}
+* {box-sizing:border-box}
+html {scroll-padding-top:calc(var(--nav) + 18px); scrollbar-gutter:stable}
+body {margin:0; background:var(--paper); color:var(--ink); font:15px/1.5 "Segoe UI","PingFang SC","Microsoft YaHei",system-ui,sans-serif; -webkit-font-smoothing:antialiased}
+h1,h2,h3,h4,p {margin:0}
+button,input,a {color:inherit; font:inherit}
+a {text-decoration:none}
+button {background:none; border:0; padding:0; cursor:pointer}
+button,a {touch-action:manipulation}
+button:focus-visible,a:focus-visible,input[type=range]:focus-visible {outline:3px solid #e05b2f; outline-offset:3px}
+::selection {background:#ffd5b8; color:var(--ink)}
+.symbols {position:absolute; width:0; height:0; overflow:hidden}
+.icon {display:block; flex:none; width:18px; height:18px; stroke:currentColor; stroke-width:1.65; fill:none; stroke-linecap:round; stroke-linejoin:round}
+.wrap {width:calc(100% - 2 * var(--gutter)); max-width:1780px; margin-inline:auto}
+.nav-row,.brand,#tabs,#tabs a,#find,.eyebrow,.chapter-tag,.index-title,.shot-head,h4,.connections,.related,.compare,.caption,
+footer .wrap,.viewer-top,.viewer-bottom,.finder-foot,.query {display:flex; align-items:center}
+footer .wrap,.viewer-top,.viewer-bottom,.finder-foot,.query,.shot-head {justify-content:space-between; gap:14px}
+nav {position:sticky; top:0; z-index:3; background:#fcfdfd; border-bottom:1px solid #152c3914}
+.nav-row {display:grid; grid-template-columns:1fr auto 1fr; height:calc(var(--nav) - 1px)}
+.brand {justify-self:start; gap:12px; letter-spacing:.1em; font-size:20px; font-weight:750; white-space:nowrap}
+.brand svg {width:43px; height:32px}
+#tabs {height:100%; gap:clamp(24px,4.5vw,88px)}
+#tabs a {justify-content:center; position:relative; height:100%; font-size:16px; letter-spacing:.1em; font-weight:600; white-space:nowrap}
+#tabs a::after {content:""; position:absolute; bottom:-1px; inset-inline:0; height:3px; background:var(--flare); transform:scaleX(0); transition:transform .18s}
+#tabs a[aria-current]::after,#tabs a:hover::after {transform:scaleX(1)}
+#tabs a:hover,#tabs a[aria-current],#find:hover,.related:hover,.compare:hover,footer a:hover {color:var(--accent)}
+#find {justify-self:end; gap:9px; font-size:14px; color:var(--sub); padding-block:10px}
+kbd {background:white; border:1px solid var(--line); border-radius:4px; font:13px/20px var(--mono); width:21px}
+.cover {position:relative; isolation:isolate; display:flex; align-items:center; overflow:hidden; min-height:max(305px,25.625vw); background:linear-gradient(158deg,#f1f5f6 10%,#d9e8ef 68%,#ccdfe6)}
+.ridge {position:absolute; bottom:0; right:0; width:100%; z-index:-1; pointer-events:none}
+.cover-copy {padding-bottom:1.3vw}
+.eyebrow,.chapter-tag {font:600 12px/1.4 var(--mono); letter-spacing:.15em; text-transform:uppercase; gap:12px}
+.eyebrow {font:600 14px/1.4 "Segoe UI","Microsoft YaHei",sans-serif; color:var(--sub)}
+.eyebrow span {font:500 12px var(--mono); letter-spacing:.15em}
+.eyebrow::before {content:""; width:34px; height:3px; background:var(--flare)}
+h1 {font-size:clamp(60px,6.55vw,146px); line-height:1.15; font-weight:800; letter-spacing:-.045em; margin: .18em 0 .2em -.045em}
+.lead {font-size:clamp(15px,1.13vw,20px); color:#304e5d; letter-spacing:.07em}
+section {display:grid; grid-template-columns:clamp(166px,14vw,250px) minmax(0,1fr); column-gap:clamp(24px,3.5vw,70px); align-items:start; padding-block:clamp(38px,3.7vw,76px)}
+section+section {border-top:1px solid #9eb1ba}
+.chapter-index {position:sticky; top:calc(var(--nav) + 25px)}
+.chapter-tag {color:var(--muted); font-size:11px; font-weight:500; gap:10px}
+.chapter-tag b {font:600 16px var(--mono); color:var(--accent); letter-spacing:.02em}
+.chapter-tag::after {content:""; width:26px; height:1px; background:var(--flare); order:-1}
+.index-title {gap:16px; margin:6px 0 25px; align-items:baseline}
+.index-title h2 {font-size:clamp(38px,3.25vw,64px); letter-spacing:.035em; line-height:1.25; font-weight:750}
+.count {font-size:13px; color:var(--muted); white-space:nowrap}
+.index-entries {border-top:1px solid var(--line)}
+.topic {padding:13px 0; border-bottom:1px solid var(--line)}
+.topic>a {font-weight:600; letter-spacing:.02em; display:flex; align-items:center; justify-content:space-between; gap:8px}
+.topic>a .icon,.related .icon {width:15px; height:15px}
+.topic>a[aria-current],.topic>a:hover,.picks a:hover,.picks a[aria-current] {color:var(--accent)}
+.picks {display:flex; flex-wrap:wrap; gap:2px 14px; color:var(--sub); font-size:13px; margin-top:7px}
+.picks a {padding:3px 0}
+.picks a:hover,.related:hover {text-decoration:underline; text-underline-offset:4px}
+.series {position:relative; min-width:0}
+.series+.series {border-top:1px solid var(--line); margin-top:46px; padding-top:32px}
+.series-title {font-size:clamp(23px,1.9vw,36px); line-height:1.4; letter-spacing:.035em}
+.series-title small {font-size:13px; color:var(--muted); font-weight:400; letter-spacing:.02em; margin-left:18px}
+.series-title+.shot,.series-title+.grid {margin-top:21px}
+.shot {position:relative}
+.shot+.shot {margin-top:clamp(30px,2.7vw,52px)}
+.shot-head {flex-wrap:wrap; row-gap:7px; margin-bottom:13px}
+h4 {gap:12px; font-size:clamp(18px,1.35vw,27px); letter-spacing:.03em; line-height:1.35; font-weight:650}
+.code {font:600 14px/1.4 var(--mono); color:var(--accent); letter-spacing:.03em}
+h4 .code {padding-right:13px; border-right:1px solid #bbcbd2}
+.view {color:var(--sub); font-size:.82em; font-weight:400}
+.connections {gap:6px 16px; flex-wrap:wrap; color:var(--sub); font-size:13px}
+.related,.compare {gap:4px; padding-block:5px; white-space:nowrap}
+.related.up .icon {transform:scaleY(-1)}
+.compare {font-weight:600; gap:6px; color:var(--ink)}
+.shot:target .code,.shot.arrived .code {text-decoration:underline; text-decoration-color:var(--flare); text-underline-offset:5px}
+.alias {position:absolute; top:0}
+.grid {display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:18px var(--gap)}
+.four {grid-template-columns:repeat(4,minmax(0,1fr))}
+.frame {position:relative; display:flex; flex-direction:column; min-width:0; text-align:left; cursor:zoom-in}
+.frame img {display:block; width:100%; height:auto; aspect-ratio:16/9; object-fit:contain; background:white; outline:1px solid #1b37400b; outline-offset:-1px}
+.caption {gap:9px; width:100%; padding:10px 1px 0; color:#324e5c; font-size:14px; font-weight:500; letter-spacing:.035em}
+.caption .code {font-size:12px; font-weight:500; color:var(--muted)}
+.caption .icon {width:15px; height:15px; color:var(--muted)}
+.expand {position:absolute; top:8px; right:8px; display:grid; place-items:center; width:28px; height:28px; color:white; background:var(--ink); opacity:0; transition:opacity .16s}
+.expand .icon {width:16px; height:16px}
+@media (hover:hover) {
+  .frame:hover img {outline:1px solid var(--flare)}
+  .frame:hover .caption,.frame:hover .caption .icon,.frame:hover .code {color:var(--accent)}
+  .frame:hover .expand {opacity:1}
+}
+.frame:focus-visible .expand {opacity:1}
+.frame.arrived img,.singles .frame:target img {outline:2px solid var(--flare)}
+.frame.missing img {background:#e4ecee; color:#425862; padding:10px}
+footer {border-top:1px solid var(--line); color:var(--sub); font-size:13px}
+footer .wrap {padding-block:24px 36px; flex-wrap:wrap}
+body:has(dialog[open]) {overflow:hidden}
+dialog {border:0; padding:0; color:var(--ink)}
+dialog::backdrop {background:#0c2029a6}
+#finder {width:min(570px,92vw); margin:clamp(14px,12vh,130px) auto auto; border-radius:12px; background:white; box-shadow:0 16px 62px #07192040; overflow:hidden}
+.query {border-bottom:1px solid var(--line); padding:12px 16px; gap:12px}
+.query .icon {width:22px; height:22px; color:var(--sub)}
+#query {flex:1; padding:0; min-width:0; font-size:16px; border:none; outline:0}
+#dismiss {display:grid; place-items:center; width:32px; height:32px}
+#matches {max-height:min(54dvh,465px); overflow:auto; padding:6px; overscroll-behavior:contain}
+#matches button {display:flex; align-items:center; padding:10px 12px; gap:10px; width:100%; border-radius:6px; text-align:left; font-size:14px}
+#matches .code {margin:0; flex:0 0 37px}
+#matches small {margin-left:auto; white-space:nowrap; color:var(--muted); font-size:12px}
+#matches button:hover {background:var(--paper)}
+#matches button.active {background:#e4eef2; color:var(--accent)}
+#matches p {font-size:14px; padding:24px 12px; text-align:center}
+.finder-foot {border-top:1px solid #e4eced; padding:10px 18px; color:var(--sub); font-size:12px}
+#zoom {background:#0d202d; color:white; width:100%; height:100%; max-width:none; max-height:none; margin:0; padding:14px var(--gutter); overflow:hidden}
+#zoom[open] {display:grid; grid-template-columns:minmax(0,1fr); grid-template-rows:auto minmax(0,1fr) auto auto; gap:12px}
+.viewer-title {margin-right:auto}
+#place {color:#a8c8db; font-size:12px; margin-bottom:2px; letter-spacing:.06em}
+#caption {font-size:17px; line-height:1.4; letter-spacing:.02em; font-weight:550}
+#zoom button {color:#e2ecef; background:#243741; border-radius:5px; padding:9px 15px; font-size:14px; white-space:nowrap}
+#zoom button:hover {background:#38545c}
+#zoom button[aria-pressed=true] {background:#ffbd94; color:#112f40}
+#zoom #back,#zoom #scale {display:grid; place-items:center; padding:0; width:38px; height:38px; flex:none}
+#back .icon {height:22px; width:22px}
+#canvas {position:relative; grid-template: minmax(0,1fr) / minmax(0,1fr); min-height:0; overflow:hidden; display:grid; place-items:center; touch-action:none; cursor:zoom-in; user-select:none}
+#picture {width:100%; height:100%; min-height:0; min-width:0; object-fit:contain; pointer-events:none}
+#canvas.magnified {cursor:grab}
+#canvas.magnified:active {cursor:grabbing}
+#phases {display:flex; justify-content:center; flex-wrap:wrap; gap:6px}
+#phases:empty {display:none}
+.viewer-bottom {grid-row:4}
+#info {font:14px var(--mono); color:#e1ecee}
+.keys {font-size:13px; color:#afc2ca; margin-left:22px}
+.sr-only {position:absolute; width:1px; height:1px; margin:-1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap}
+#zoom #split {display:flex; align-items:center; justify-content:center; gap:6px; white-space:nowrap; height:38px; padding:0 12px}
+#zoom #split[hidden],#curtain[hidden] {display:none}
+#canvas {container-type:size}
+#canvas.comparing {cursor:default}
+#curtain {position:absolute; width:min(100%,177.77778cqh); aspect-ratio:16/9; --cut:50%; isolation:isolate}
+#before,#wipe {position:absolute; inset:0; width:100%; height:100%}
+#before {background:white center/contain no-repeat; clip-path:inset(0 calc(100% - var(--cut)) 0 0)}
+#left-label,#right-label {position:absolute; top:10px; font-size:13px; letter-spacing:.06em; background:#102c3cdc; color:white; padding:4px 10px; pointer-events:none}
+#left-label {left:10px}
+#right-label {right:10px}
+#seam {position:absolute; top:0; bottom:0; width:2px; background:var(--flare); left:var(--cut); transform:translateX(-50%); display:grid; place-content:center; pointer-events:none}
+#seam .icon {background:var(--flare); color:white; width:38px; height:38px; padding:7px; border-radius:50%; box-shadow:0 1px 9px #232b3336}
+#wipe {opacity:0; cursor:ew-resize; margin:0; touch-action:none; z-index:1; appearance:none; background:transparent}
+#wipe::-webkit-slider-thumb {appearance:none; width:1px; height:100%; background:transparent}
+#wipe::-moz-range-thumb {width:1px; height:100%; background:transparent}
+#wipe:focus-visible+#seam .icon {outline:3px solid #192f40; outline-offset:3px}
+@media (min-width:2200px) {
+  .cover-copy {position:relative; max-width:none; padding-left:6vw}
+}
+@media (max-height:725px) and (min-width:1151px) {
+  .topic {padding-block:8px}
+  .picks {margin-top:4px; gap:1px 12px}
+  .picks a {padding-block:1px}
+  .index-title {margin-bottom:12px}
+}
+@media (max-height:560px) {
+  .chapter-index {position:static}
+}
+@media (max-width:1250px) {
+  :root {--gutter:4vw}
+  .connections {gap:5px 12px}
+  .shot-head {column-gap:10px}
+  h4 {gap:9px}
+  .chapter-tag {gap:7px}
+  .index-title {gap:10px}
+  .index-title h2 {font-size:36px}
+  .cover-copy {padding-bottom:3vw}
+}
+@media (max-width:1150px) {
+  :root {--nav:60px}
+  section {display:block}
+  .chapter-index {position:static; display:flex; align-items:center; flex-wrap:wrap; gap:10px 20px; margin-bottom:22px}
+  .chapter-tag {flex-basis:100%}
+  .index-title {margin:0}
+  .index-entries {display:flex; align-items:center; border:0; margin-left:auto; flex-wrap:wrap; gap:6px 24px}
+  .topic {padding:0; border:none}
+  .topic>a {padding:6px 0; font-size:14px; gap:4px}
+  .picks,.keys {display:none}
+  .cover {min-height:285px}
+  h1 {font-size:6.8vw}
+  .lead {font-size:14px; letter-spacing:.025em}
+  .eyebrow {font-size:13px}
+  .eyebrow span {font-size:11px}
+}
+@media (max-width:860px) {
+  :root {--nav:57px}
+  .brand {font-size:17px; gap:8px}
+  .brand svg {width:35px}
+  #tabs a {font-size:15px}
+  #find kbd {display:none}
+  .cover {align-items:start; min-height:276px}
+  .cover-copy {padding-top:34px}
+  .lead {font-size:13px}
+  .eyebrow {gap:8px}
+  .eyebrow span {font-size:10px}
+  .four {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .shot-head {align-items:flex-start; flex-direction:column; gap:4px; margin-bottom:8px}
+  .shot-head:has(.connections:empty) {margin-bottom:12px}
+  .connections {gap:2px 18px}
+  .chapter-index {gap:6px 16px}
+  .index-entries {gap:8px 15px}
+  .series-title small {font-size:12px}
+}
+@media (max-width:700px) {
+  :root {--gutter:4.4vw; --nav:55px; --gap:10px}
+  .nav-row {display:flex; justify-content:space-between; gap:6px}
+  .brand {letter-spacing:.04em; gap:5px}
+  #find {padding:10px 0 10px 8px}
+  #find span {display:none}
+  #find .icon {width:20px; height:20px}
+  #tabs {gap:5vw}
+  #tabs a {font-size:14px; letter-spacing:.055em}
+  .cover {min-height:0}
+  .cover-copy {padding:27px 0 28vw}
+  .ridge {width:130%; right:0}
+  h1 {font-size:clamp(41px,8.8vw,58px); margin-block:9px 10px}
+  .eyebrow {font-size:12px}
+  .eyebrow::before {width:22px; height:2px}
+  .lead {letter-spacing:.04em}
+  section {padding-block:27px}
+  .chapter-index {margin-bottom:17px; gap:7px 14px}
+  .chapter-tag {font-size:10px; line-height:1.1}
+  .chapter-tag b {font-size:14px}
+  .chapter-tag::after {width:18px}
+  .index-title h2 {font-size:30px}
+  .index-title {gap:8px}
+  .count {font-size:12px}
+  .topic>a {font-size:13px}
+  .topic>a .icon {width:13px; height:13px}
+  .index-entries {gap:0 16px}
+  .series-title {font-size:21px}
+  .series-title small {margin-left:0; display:block; margin-top:6px}
+  .series-title+.shot,.series-title+.grid {margin-top:16px}
+  .series+.series {margin-top:28px; padding-top:22px}
+  h4 {font-size:16px; gap:9px}
+  h4 .code {font-size:13px; padding-right:8px}
+  .shot+.shot {margin-top:25px}
+  .connections {font-size:12px; column-gap:13px}
+  .related,.compare {gap:3px}
+  .compare .icon {width:16px; height:16px}
+  .grid {grid-template-columns:repeat(2,minmax(0,1fr)); row-gap:14px}
+  /* 合拢图独占一行，让最后两张微距在手机上并排。 */
+  .shot .frame:nth-child(7):nth-last-child(3),.shot .frame:nth-child(3):last-child {grid-column:1/-1}
+  .caption {font-size:12px; padding:6px 0 0; gap:6px; letter-spacing:.01em}
+  .caption .code {font-size:11px}
+  .caption .icon {width:14px; height:14px}
+  footer .wrap {padding:16px 0 24px; gap:12px}
+  #zoom {padding:10px}
+  #zoom[open] {gap:8px}
+  #zoom button {padding:8px 10px; font-size:13px}
+  #zoom #split,#zoom #scale,#zoom #back {width:34px; height:36px; padding:0}
+  #split span {display:none}
+  .viewer-top,.viewer-bottom {gap:6px}
+  #caption {font-size:14px}
+  #place {font-size:11px}
+  #phases {display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:5px}
+  #phases:has(:nth-child(4):last-child) {grid-template-columns:repeat(4,minmax(0,1fr))}
+  #phases button {font-size:12px; padding-inline:2px}
+  #info {font-size:13px}
+  #finder {margin-top:5dvh}
+  .query {gap:8px; padding:8px 10px}
+  #matches button {font-size:13px; padding:10px 6px; gap:5px}
+  #matches .code {flex-basis:33px; font-size:13px}
+  #left-label,#right-label {padding:3px 7px; font-size:11px; top:5px}
+  #left-label {left:5px}
+  #right-label {right:5px}
+}
+@media (max-width:530px) {
+  .index-entries {margin-left:0; flex-basis:100%; gap:2px 20px; order:2}
+  .chapter-tag {flex-basis:auto; order:1; margin-left:auto}
+  .chapter-tag::after {order:0}
+  .chapter-index {gap:5px; padding-bottom:8px; border-bottom:1px solid var(--line)}
+  .ridge {width:149%}
+  .cover-copy {padding-bottom:34vw}
+  #matches small {display:none}
+}
+@media (max-width:380px) {
+  :root {--gap:8px; --gutter:12px}
+  .brand {font-size:15px}
+  .brand svg {width:30px}
+  #tabs {gap:4vw}
+  .index-entries {column-gap:13px}
+  #zoom button {padding:7px 6px}
+  #info {font-size:12px}
+  .lead {font-size:12px}
+  .view {font-size:12px}
+}
+@media (max-height:500px) {
+  #zoom {padding:5px 12px}
+  #zoom[open] {gap:5px}
+  #zoom button {padding:5px; font-size:12px}
+  #caption {font-size:13px}
+  #place {display:none}
+  #finder {margin-top:4dvh}
+}
+@media (prefers-reduced-motion:reduce) {
+  *,*::before,*::after {transition:none!important}
+}
+</style>
+</head>
+<body id="all">
+<svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6 18 18M18 6 6 18"/></symbol>
+  <symbol id="i-up" viewBox="0 0 24 24"><path d="M5 4h14M6 13l6-6 6 6m-6-6v14"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 5l14 14M7 19h12V7"/></symbol>
+  <symbol id="i-expand" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></symbol>
+  <symbol id="i-cube" viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7zM3 7l9 5 9-5m-9 5v10"/></symbol>
+  <symbol id="i-palette" viewBox="0 0 24 24"><path d="M4 4h16v16H4zM4 12h16m-8 0v8"/><path d="M4 4h16v8H4z" fill="currentColor" fill-opacity=".18"/></symbol>
+  <symbol id="i-surface" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M6 14a7 7 0 0 1 8-8M4 17q9 4 14-5m-9 8q8-1 11-6"/></symbol>
+  <symbol id="i-shot" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="m3 17 6-6 5 5 3-3 5 5"/><circle cx="16" cy="9" r="1" fill="currentColor"/></symbol>
+  <symbol id="i-split" viewBox="0 0 24 24"><path d="M12 2v20M9 5H3v14h6m6 0h6V5h-6"/><path fill="currentColor" stroke="none" d="M13 5h8v14h-8z"/></symbol>
+  <symbol id="i-drag" viewBox="0 0 24 24"><path d="m7 7-5 5 5 5m10-10 5 5-5 5M12 5v14"/></symbol>
+</svg>
+<nav aria-label="花絮目录">
+  <div class="wrap nav-row">
+    <a class="brand" href="#all" aria-label="雪线巨拱，回到页首">
+      <svg viewBox="0 0 56 36" aria-hidden="true">
+        <path fill="currentColor" d="M0 32 18 7l6 9L35 0l21 32H45L35 15l-8 12-9-9-8 14z"/>
+        <path fill="var(--flare)" d="M8 35q19-23 40 0h-5q-15-14-30 0z"/>
+      </svg>雪线巨拱
+    </a>
+    <div id="tabs"></div>
+    <button id="find" aria-label="查找素材" aria-haspopup="dialog" aria-keyshortcuts="/">
+      <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><span>查找素材</span><kbd>/</kbd>
+    </button>
+  </div>
+</nav>
+<header class="cover">
+  <div class="wrap cover-copy">
+    <p class="eyebrow">幕后花絮 <span lang="en">Behind the scenes</span></p>
+    <h1>白模与结构</h1>
+    <p class="lead">从探险者的袖袋按扣，到横跨雪谷的悬索。</p>
+  </div>
+  <!-- 页眉的山脊与桥线只作装饰，不占用图库机位。 -->
+  <svg class="ridge" viewBox="0 0 1600 410" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="dawn" x2="0" y2="1">
+        <stop stop-color="#ff6639"/><stop offset="1" stop-color="#ffad6b"/>
+      </linearGradient>
+      <linearGradient id="drift" x2="0" y2="1">
+        <stop stop-color="#f9fbfa"/><stop offset="1" stop-color="#d8e5eb"/>
+      </linearGradient>
+      <linearGradient id="ice" x2="0" y2="1">
+        <stop stop-color="#8eaebf"/><stop offset="1" stop-color="#d8e6eb"/>
+      </linearGradient>
+      <linearGradient id="mist">
+        <stop stop-color="white" stop-opacity=".09"/><stop offset=".39" stop-color="white"/>
+      </linearGradient>
+      <mask id="haze" maskUnits="userSpaceOnUse" x="0" y="0" width="1600" height="410">
+        <rect width="1600" height="410" fill="url(#mist)"/>
+      </mask>
+      <g id="pylon">
+        <path d="M-18 83 -6 -75H5L18 83H9L0 -57 -10 83Z" fill="#24465b"/>
+        <path d="M-13 76 -4 -74M0 -66 12 78" stroke="#afc5cc" fill="none" stroke-width="2"/>
+        <path d="M-7-75H6M-5-66H5M-7-29H7M-11 23H11M-12 32H12" stroke="#24465b" stroke-width="4"/>
+        <path d="M-4-78H4" stroke="#f05a31" stroke-width="4"/>
+      </g>
+      <g id="convoy">
+        <path fill="#eb5425" d="M0 0V-8H14V0H16V-7H22L26-3V0Z"/>
+        <path fill="#17384b" d="M19-6h3l2 3h-5zM0 0h26v2H0z"/>
+        <circle cx="5" r="2"/><circle cx="11" r="2"/><circle cx="21" r="2"/>
+      </g>
+    </defs>
+    <circle cx="1112" cy="151" r="107" fill="url(#dawn)"/>
+    <g fill="#fffcf5" opacity=".68">
+      <path d="M843 133l110-3 35-6 135 4-48 2 82 2zM1076 141l129-6 89 4zM695 193l148-7 121 4z"/>
+      <path d="M1300 69l128-6 127 3zM1160 82l122-5 56 2z"/>
+    </g>
+    <!-- 远山和积雪的亮面 -->
+    <g mask="url(#haze)">
+    <path fill="#c5d9e1" d="m0 316 81-29 115 33 75-24 53 18 42-13 59 15 63-25 44-5 73-31 36 5 68-36 22 6 110-54 37 6 51-27 28 10 22-11 27 25 53-15 67 38 33-10 63-27 50 5 69 28 31-15 64 40 34-16 46 11 84-35v237H0Z"/>
+    <path fill="url(#drift)" d="M380 358 616 227l48 2 81-51 23 2 74-48 19 7 42-29 26 17 20 26 14 2 30 31 32 4 75 59 96 37 71 124H380Z"/>
+    <path fill="url(#ice)" d="m603 270 79-15 84-55 76-68-20 36-16 5-29 46 39-31-20 30 76-62 31-46-3 32 14-7 28 36 23 6 67 55-72-31-37-40 9 36-19-18-43 66 71-38 27 28 57 26 55 70-512 9z"/>
+    <path fill="#f8fbfa" d="m687 243 43-45 64-41 24-31 15-3 18-27 23 13 21 31 18 7 45 46 53 27-59-13-52-31-58 11-45 42-99 56z"/>
+    <path fill="#7194ab" d="m851 96 23 13 21 31 18 7 45 46 53 27-55-18-51-34-13 5-20-36 1 22-17-26-16 17 11-32-14 7z"/>
+    <path fill="#aac4d2" d="m970 326 101-86 54-18 40-36 39 13 121-94 26 1 42-38 45 43 18 2 72 37 72-63v323H940Z"/>
+    <!-- 主峰 -->
+    <path fill="url(#drift)" d="m968 319 96-74 38-13 23-19 37-12 26-23 33-4 21-25 23-9 29-44 16-3 13-21 9 1 36-50 16 18 16 3 40 39 19 3 52 61 24 4 65 49v210H940Z"/>
+    <path fill="#88a9bc" d="m1368 23 16 18 16 3 40 39 19 3 52 61 24 4 65 49v114l-83-38-74-62-80-57 22 42-34-18-20-70 19-48-19 21-25 30 18-41 8 1z"/>
+    <path fill="#51788f" d="m1368 23 16 18 16 3 40 39 19 3 52 61 24 4 65 49v73l-52-60-48-14-29-47-48-27 18 33-34-23-40-74 24 21-13-31z"/>
+    <path fill="#bcd0dc" d="M1367 49 1350 87l-24 28-11 32-40 32 36-15-59 63-52 19 27-36-54 28-84 19 91-50 26-25-10 24 45-23-22 26 39-32 39-53-38 24 41-45-15 33 21-19z"/>
+    <path fill="#e9f2f4" d="m1400 44 40 39 19 3 52 61 24 4 65 49v10l-67-50-28-6-49-47 4 15-19-30-18-9 8 14zM1368 23l-6 37 9 13-1 20 18 37-25-30-6 28-7-37 9-29z"/>
+    <path fill="#7397ab" d="m1154 328 94-92 19-3 47-37 6 8 35-28 47 32 50-12 72-74 17-1 59-54v274l-418 53z"/>
+    <path fill="#f4f7f8" d="m1377 248 75-52 72-74 17-1 59-54-28 44-21 10-20 31 6-21-18 10-10 31-7-6-24 31z"/>
+    <path fill="#e6f1f4" opacity=".8" d="m569 268 262-26 216 13 158-9 116 7-317 17-18 15-227 10zM1114 302l189-32 165 5-204 18z"/>
+    </g>
+    <!-- 桥面、吊索、钢拱与车队 -->
+    <g transform="translate(1040 267)" fill="none" stroke="#294b5e">
+      <path d="M-435 0H485" stroke-width="7"/>
+      <path d="M-435-4H485" stroke="#fcffff" stroke-width="2"/>
+      <path d="M-435 8H485M-434 4H485" stroke-width="2"/>
+      <path d="M-285 126Q0-114 285 126M-285 145Q0-131 285 145" stroke-width="5"/>
+      <path d="M-239 7v83m23-83v66m24-66v49m24-49v39m24-39v30m24-30v19m24-19v13m24-13v8m24-8v4M239 7v83M216 7v66M192 7v49M168 7v39M144 7v30M120 7v19M96 7v13M72 7v8M48 7v4" stroke-width="2"/>
+      <path d="M-478-8Q-328-12-249-76Q0 49 249-76Q355-7 473-8" stroke-width="2.7"/>
+      <path d="M-478-12Q-328-17-249-71Q0 56 249-71Q355-12 473-12"/>
+      <g id="hangers">
+        <path d="M20-13V0m20-15V0m20-17V0m20-20V0m20-23V0m20-28V0m20-33V0m20-39V0m20-46V0m20-54V0m20-63V0m20-71V0M270-63V0m20-52V0m20-44V0m20-36V0m20-29V0m20-22V0m20-17V0"/>
+        <path d="M312 6v132M322 6v132M374 6v116M380 6v116" stroke-width="4"/>
+      </g>
+      <use href="#hangers" transform="scale(-1 1)"/>
+      <use href="#pylon" x="-249"/><use href="#pylon" x="249"/>
+      <g stroke="none" fill="#122f42">
+        <use href="#convoy" x="-102" y="-6"/><use href="#convoy" x="-63" y="-6"/>
+      </g>
+    </g>
+    <path fill="#51758b" d="M238 410 532 291l99-8 9-12 61 7 64 44 77 26 103 62zm1362 0V209l-105 29-39 32-77 13-39 45-46 11-40 38-117 33z"/>
+    <path fill="#eef5f7" d="m354 394 178-103 99-8 9-12 61 7 64 44-69-29-12-7-72 28 32-20-49 11zm946-40 40-26 39-45 77-13 39-32 105-29-52 41-116 41-59 23z"/>
+    <path mask="url(#haze)" fill="#c1d5df" d="m0 322 172 58 156-25 45 6 157-25 44-19 34 6 68 45 102 42H0z"/>
+    <path fill="#22465a" d="M0 387 87 378l107 13 67-1 61 9 116-20 84 6 103-26 41 6 38-11 94 14 28 18 132 24H0zm1600 23V248l-97 45-86 22-68 44-60 1-128 50z"/>
+    <path fill="#eef5f7" d="m0 357 87 21 107 13 67-1 61 9 116-20 84 6 103-26 41 6 38-11 94 14-91-1-33 11-41-6-114 24-69-5-70 19H0zm1300 3 49-1 68-44 86-22 97-45-77 51-78 21-51 32 16-17z"/>
+    <path fill="#122f40" d="M1064 410l144-25 102-19 30-15 75 1 59-19 126-13v90z"/>
+    <path fill="#ecf4f7" d="m1064 410 144-25 102-19 30-15 75 1 59-19 126-13v11l-119 9-54 20-35-1-13 7-36-4-36 14-72 9-16 9z"/>
+    <g transform="translate(1387 352)">
+      <path d="M0 0v-64" stroke="#193747" stroke-width="2.4"/>
+      <path d="M1-64c16-8 23 6 45-2-15 14-32 7-45 18Z" fill="#f85e2d"/>
+    </g>
+  </svg>
+</header>
+<main id="overview" class="wrap" aria-label="白模与结构">
+  <div id="catalog"></div>
+</main>
+<footer>
+  <div class="wrap">
+    <span id="total"></span>
+    <a href="#all">回到页首 ↑</a>
+  </div>
+</footer>
+<dialog id="finder" aria-label="快速定位">
+  <div class="query">
+    <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
+    <input id="query" aria-label="输入编号、主题或名称" placeholder="查找编号或名称，如 09A、按扣、钢索" autocomplete="off" spellcheck="false" autofocus>
+    <button id="dismiss" aria-label="关闭定位"><svg class="icon" aria-hidden="true"><use href="#i-x"/></svg></button>
+  </div>
+  <span id="selection" class="sr-only" aria-live="polite"></span>
+  <div id="matches" role="group" aria-label="页内位置"></div>
+  <div class="finder-foot"><span id="found" role="status"></span><span>↑ ↓ 选择　Enter 前往</span></div>
+</dialog>
+<dialog id="zoom" aria-labelledby="caption">
+  <div class="viewer-top">
+    <div class="viewer-title">
+      <div id="place"></div>
+      <h2 id="caption" aria-live="polite"></h2>
+    </div>
+    <button id="split" aria-pressed="false" aria-label="切换左右对比" aria-keyshortcuts="C" title="左右对比（C）">
+      <svg class="icon" aria-hidden="true"><use href="#i-split"/></svg><span>对比</span>
+    </button>
+    <button id="scale" aria-label="切换细节放大" aria-pressed="false" title="放大细节（Z）">2×</button>
+    <button id="back" aria-label="关闭大图" title="关闭（Esc）" autofocus><svg class="icon" aria-hidden="true"><use href="#i-x"/></svg></button>
+  </div>
+  <div id="canvas">
+    <img id="picture" draggable="false" alt="">
+    <div id="curtain" hidden>
+      <div id="before" aria-hidden="true"></div>
+      <span id="left-label"></span><span id="right-label"></span>
+      <input type="range" id="wipe" min="0" max="100" value="50" aria-label="拖动对比分界">
+      <span id="seam"><svg class="icon" aria-hidden="true"><use href="#i-drag"/></svg></span>
+    </div>
+  </div>
+  <div id="phases" role="group" aria-label="切换阶段"></div>
+  <div class="viewer-bottom">
+    <button id="prev"></button>
+    <div><span id="info"></span><span class="keys">← → 切换　 ↑ ↓ 换阶段　 Z 放大　 Esc 关闭</span></div>
+    <button id="next"></button>
+  </div>
+</dialog>
+<script>
+const groups=[
+{"key":"fleet","title":"整车与车头","nav":"整车与车头","kind":"资产分层","unit":"机位","desc":"","items":[
+  {"id":"01A","label":"守望","name":"左前全车","images":[["白模","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/01/01A_1.jpg"],["基础分色","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/01/01A_2.jpg"],["完整材质","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/01/01A_3.jpg"],["氛围成片","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/01/01A_4.jpg"]]},
+  {"id":"02A","label":"开路","name":"车头与推铲","images":[["白模","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/02/02A_1.jpg"],["基础分色","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/02/02A_2.jpg"],["完整材质","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/02/02A_3.jpg"],["氛围成片","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/02/02A_4.jpg"]]},
+  {"id":"03A","label":"极昼","name":"极地工程车","images":[["白模","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/03/03A_1.jpg"],["基础分色","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/03/03A_2.jpg"],["完整材质","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/03/03A_3.jpg"],["氛围成片","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/03/03A_4.jpg"]]},
+  {"id":"04A","label":"重载","name":"罐车全貌","images":[["白模","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/04/04A_1.jpg"],["基础分色","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/04/04A_2.jpg"],["完整材质","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/04/04A_3.jpg"],["氛围成片","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/04/04A_4.jpg"]]},
+  {"id":"05A","label":"履带吊车","name":"重吊前侧","images":[["白模","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/05/05A_1.jpg"],["基础分色","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/05/05A_2.jpg"],["完整材质","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/05/05A_3.jpg"],["氛围成片","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/05/05A_4.jpg"]]},
+  {"id":"06A","label":"极地探测车","name":"低机位前侧","images":[["白模","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/06/06A_1.jpg"],["基础分色","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/06/06A_2.jpg"],["完整材质","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/06/06A_3.jpg"],["氛围成片","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/06/06A_4.jpg"]]}
+]},
+{"key":"parts","title":"零部件拆解","nav":"零部件拆解","kind":"拆解过程","unit":"组","desc":"前七张为同一机位，最后两张为微距。","items":[
+  {"id":"P01","label":"幕后拆件","name":"守望前轮","images":[["装配白模","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E5%B9%95%E5%90%8E%E6%8B%86%E4%BB%B6_%E7%99%BD%E5%BA%95/01_%E5%AE%88%E6%9C%9B%E5%89%8D%E8%BD%AE/01_01_%E8%A3%85%E9%85%8D%E7%99%BD%E6%A8%A1.jpg"],["半拆白模","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E5%B9%95%E5%90%8E%E6%8B%86%E4%BB%B6_%E7%99%BD%E5%BA%95/01_%E5%AE%88%E6%9C%9B%E5%89%8D%E8%BD%AE/01_02_%E5%8D%8A%E6%8B%86%E7%99%BD%E6%A8%A1.jpg"],["拆件白模","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E5%B9%95%E5%90%8E%E6%8B%86%E4%BB%B6_%E7%99%BD%E5%BA%95/01_%E5%AE%88%E6%9C%9B%E5%89%8D%E8%BD%AE/01_03_%E6%8B%86%E4%BB%B6%E7%99%BD%E6%A8%A1.jpg"],["拆件线框","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E5%B9%95%E5%90%8E%E6%8B%86%E4%BB%B6_%E7%99%BD%E5%BA%95/01_%E5%AE%88%E6%9C%9B%E5%89%8D%E8%BD%AE/01_03B_%E6%8B%86%E4%BB%B6%E7%BA%BF%E6%A1%86.jpg"],["结构分色","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E5%B9%95%E5%90%8E%E6%8B%86%E4%BB%B6_%E7%99%BD%E5%BA%95/01_%E5%AE%88%E6%9C%9B%E5%89%8D%E8%BD%AE/01_04_%E7%BB%93%E6%9E%84%E5%88%86%E8%89%B2.jpg"],["拆件材质","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E5%B9%95%E5%90%8E%E6%8B%86%E4%BB%B6_%E7%99%BD%E5%BA%95/01_%E5%AE%88%E6%9C%9B%E5%89%8D%E8%BD%AE/01_05_%E6%8B%86%E4%BB%B6%E6%9D%90%E8%B4%A8.jpg"],["合拢材质","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E5%B9%95%E5%90%8E%E6%8B%86%E4%BB%B6_%E7%99%BD%E5%BA%95/01_%E5%AE%88%E6%9C%9B%E5%89%8D%E8%BD%AE/01_06_%E5%90%88%E6%8B%A2%E6%9D%90%E8%B4%A8.jpg"],["微距白模","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E5%B9%95%E5%90%8E%E6%8B%86%E4%BB%B6_%E7%99%BD%E5%BA%95/01_%E5%AE%88%E6%9C%9B%E5%89%8D%E8%BD%AE/01_07_%E5%BE%AE%E8%B7%9D%E7%99%BD%E6%A8%A1.jpg"],["微距材质","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E5%B9%95%E5%90%8E%E6%8B%86%E4%BB%B6_%E7%99%BD%E5%BA%95/01_%E5%AE%88%E6%9C%9B%E5%89%8D%E8%BD%AE/01_08_%E5%BE%AE%E8%B7%9D%E6%9D%90%E8%B4%A8.jpg"]]},
+  {"id":"P02","label":"幕后拆件","name":"防寒外套","images":[["装配白模","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E5%B9%95%E5%90%8E%E6%8B%86%E4%BB%B6_%E7%99%BD%E5%BA%95/02_%E9%98%B2%E5%AF%92%E5%A4%96%E5%A5%97/02_01_%E8%A3%85%E9%85%8D%E7%99%BD%E6%A8%A1.jpg"],["半拆白模","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E5%B9%95%E5%90%8E%E6%8B%86%E4%BB%B6_%E7%99%BD%E5%BA%95/02_%E9%98%B2%E5%AF%92%E5%A4%96%E5%A5%97/02_02_%E5%8D%8A%E6%8B%86%E7%99%BD%E6%A8%A1.jpg"],["拆件白模","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E5%B9%95%E5%90%8E%E6%8B%86%E4%BB%B6_%E7%99%BD%E5%BA%95/02_%E9%98%B2%E5%AF%92%E5%A4%96%E5%A5%97/02_03_%E6%8B%86%E4%BB%B6%E7%99%BD%E6%A8%A1.jpg"],["拆件线框","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E5%B9%95%E5%90%8E%E6%8B%86%E4%BB%B6_%E7%99%BD%E5%BA%95/02_%E9%98%B2%E5%AF%92%E5%A4%96%E5%A5%97/02_03B_%E6%8B%86%E4%BB%B6%E7%BA%BF%E6%A1%86.jpg"],["结构分色","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E5%B9%95%E5%90%8E%E6%8B%86%E4%BB%B6_%E7%99%BD%E5%BA%95/02_%E9%98%B2%E5%AF%92%E5%A4%96%E5%A5%97/02_04_%E7%BB%93%E6%9E%84%E5%88%86%E8%89%B2.jpg"],["拆件材质","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E5%B9%95%E5%90%8E%E6%8B%86%E4%BB%B6_%E7%99%BD%E5%BA%95/02_%E9%98%B2%E5%AF%92%E5%A4%96%E5%A5%97/02_05_%E6%8B%86%E4%BB%B6%E6%9D%90%E8%B4%A8.jpg"],["合拢材质","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E5%B9%95%E5%90%8E%E6%8B%86%E4%BB%B6_%E7%99%BD%E5%BA%95/02_%E9%98%B2%E5%AF%92%E5%A4%96%E5%A5%97/02_06_%E5%90%88%E6%8B%A2%E6%9D%90%E8%B4%A8.jpg"],["微距白模","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E5%B9%95%E5%90%8E%E6%8B%86%E4%BB%B6_%E7%99%BD%E5%BA%95/02_%E9%98%B2%E5%AF%92%E5%A4%96%E5%A5%97/02_07_%E5%BE%AE%E8%B7%9D%E7%99%BD%E6%A8%A1.jpg"],["微距材质","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E5%B9%95%E5%90%8E%E6%8B%86%E4%BB%B6_%E7%99%BD%E5%BA%95/02_%E9%98%B2%E5%AF%92%E5%A4%96%E5%A5%97/02_08_%E5%BE%AE%E8%B7%9D%E6%9D%90%E8%B4%A8.jpg"]]},
+  {"id":"P03","label":"幕后拆件","name":"袖袋按扣","images":[["装配白模","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E5%B9%95%E5%90%8E%E6%8B%86%E4%BB%B6_%E7%99%BD%E5%BA%95/03_%E8%A2%96%E8%A2%8B%E6%8C%89%E6%89%A3/03_01_%E8%A3%85%E9%85%8D%E7%99%BD%E6%A8%A1.jpg"],["半拆白模","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E5%B9%95%E5%90%8E%E6%8B%86%E4%BB%B6_%E7%99%BD%E5%BA%95/03_%E8%A2%96%E8%A2%8B%E6%8C%89%E6%89%A3/03_02_%E5%8D%8A%E6%8B%86%E7%99%BD%E6%A8%A1.jpg"],["拆件白模","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E5%B9%95%E5%90%8E%E6%8B%86%E4%BB%B6_%E7%99%BD%E5%BA%95/03_%E8%A2%96%E8%A2%8B%E6%8C%89%E6%89%A3/03_03_%E6%8B%86%E4%BB%B6%E7%99%BD%E6%A8%A1.jpg"],["拆件线框","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E5%B9%95%E5%90%8E%E6%8B%86%E4%BB%B6_%E7%99%BD%E5%BA%95/03_%E8%A2%96%E8%A2%8B%E6%8C%89%E6%89%A3/03_03B_%E6%8B%86%E4%BB%B6%E7%BA%BF%E6%A1%86.jpg"],["结构分色","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E5%B9%95%E5%90%8E%E6%8B%86%E4%BB%B6_%E7%99%BD%E5%BA%95/03_%E8%A2%96%E8%A2%8B%E6%8C%89%E6%89%A3/03_04_%E7%BB%93%E6%9E%84%E5%88%86%E8%89%B2.jpg"],["拆件材质","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E5%B9%95%E5%90%8E%E6%8B%86%E4%BB%B6_%E7%99%BD%E5%BA%95/03_%E8%A2%96%E8%A2%8B%E6%8C%89%E6%89%A3/03_05_%E6%8B%86%E4%BB%B6%E6%9D%90%E8%B4%A8.jpg"],["合拢材质","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E5%B9%95%E5%90%8E%E6%8B%86%E4%BB%B6_%E7%99%BD%E5%BA%95/03_%E8%A2%96%E8%A2%8B%E6%8C%89%E6%89%A3/03_06_%E5%90%88%E6%8B%A2%E6%9D%90%E8%B4%A8.jpg"],["微距白模","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E5%B9%95%E5%90%8E%E6%8B%86%E4%BB%B6_%E7%99%BD%E5%BA%95/03_%E8%A2%96%E8%A2%8B%E6%8C%89%E6%89%A3/03_07_%E5%BE%AE%E8%B7%9D%E7%99%BD%E6%A8%A1.jpg"],["微距材质","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E5%B9%95%E5%90%8E%E6%8B%86%E4%BB%B6_%E7%99%BD%E5%BA%95/03_%E8%A2%96%E8%A2%8B%E6%8C%89%E6%89%A3/03_08_%E5%BE%AE%E8%B7%9D%E6%9D%90%E8%B4%A8.jpg"]]},
+  {"id":"P04","label":"幕后拆件","name":"雪地靴","images":[["装配白模","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E5%B9%95%E5%90%8E%E6%8B%86%E4%BB%B6_%E7%99%BD%E5%BA%95/04_%E9%9B%AA%E5%9C%B0%E9%9D%B4/04_01_%E8%A3%85%E9%85%8D%E7%99%BD%E6%A8%A1.jpg"],["半拆白模","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E5%B9%95%E5%90%8E%E6%8B%86%E4%BB%B6_%E7%99%BD%E5%BA%95/04_%E9%9B%AA%E5%9C%B0%E9%9D%B4/04_02_%E5%8D%8A%E6%8B%86%E7%99%BD%E6%A8%A1.jpg"],["拆件白模","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E5%B9%95%E5%90%8E%E6%8B%86%E4%BB%B6_%E7%99%BD%E5%BA%95/04_%E9%9B%AA%E5%9C%B0%E9%9D%B4/04_03_%E6%8B%86%E4%BB%B6%E7%99%BD%E6%A8%A1.jpg"],["拆件线框","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E5%B9%95%E5%90%8E%E6%8B%86%E4%BB%B6_%E7%99%BD%E5%BA%95/04_%E9%9B%AA%E5%9C%B0%E9%9D%B4/04_03B_%E6%8B%86%E4%BB%B6%E7%BA%BF%E6%A1%86.jpg"],["结构分色","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E5%B9%95%E5%90%8E%E6%8B%86%E4%BB%B6_%E7%99%BD%E5%BA%95/04_%E9%9B%AA%E5%9C%B0%E9%9D%B4/04_04_%E7%BB%93%E6%9E%84%E5%88%86%E8%89%B2.jpg"],["拆件材质","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E5%B9%95%E5%90%8E%E6%8B%86%E4%BB%B6_%E7%99%BD%E5%BA%95/04_%E9%9B%AA%E5%9C%B0%E9%9D%B4/04_05_%E6%8B%86%E4%BB%B6%E6%9D%90%E8%B4%A8.jpg"],["合拢材质","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E5%B9%95%E5%90%8E%E6%8B%86%E4%BB%B6_%E7%99%BD%E5%BA%95/04_%E9%9B%AA%E5%9C%B0%E9%9D%B4/04_06_%E5%90%88%E6%8B%A2%E6%9D%90%E8%B4%A8.jpg"],["微距白模","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E5%B9%95%E5%90%8E%E6%8B%86%E4%BB%B6_%E7%99%BD%E5%BA%95/04_%E9%9B%AA%E5%9C%B0%E9%9D%B4/04_07_%E5%BE%AE%E8%B7%9D%E7%99%BD%E6%A8%A1.jpg"],["微距材质","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E5%B9%95%E5%90%8E%E6%8B%86%E4%BB%B6_%E7%99%BD%E5%BA%95/04_%E9%9B%AA%E5%9C%B0%E9%9D%B4/04_08_%E5%BE%AE%E8%B7%9D%E6%9D%90%E8%B4%A8.jpg"]]},
+  {"id":"P05","label":"幕后拆件","name":"远征背包","images":[["装配白模","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E5%B9%95%E5%90%8E%E6%8B%86%E4%BB%B6_%E7%99%BD%E5%BA%95/05_%E8%BF%9C%E5%BE%81%E8%83%8C%E5%8C%85/05_01_%E8%A3%85%E9%85%8D%E7%99%BD%E6%A8%A1.jpg"],["半拆白模","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E5%B9%95%E5%90%8E%E6%8B%86%E4%BB%B6_%E7%99%BD%E5%BA%95/05_%E8%BF%9C%E5%BE%81%E8%83%8C%E5%8C%85/05_02_%E5%8D%8A%E6%8B%86%E7%99%BD%E6%A8%A1.jpg"],["拆件白模","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E5%B9%95%E5%90%8E%E6%8B%86%E4%BB%B6_%E7%99%BD%E5%BA%95/05_%E8%BF%9C%E5%BE%81%E8%83%8C%E5%8C%85/05_03_%E6%8B%86%E4%BB%B6%E7%99%BD%E6%A8%A1.jpg"],["拆件线框","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E5%B9%95%E5%90%8E%E6%8B%86%E4%BB%B6_%E7%99%BD%E5%BA%95/05_%E8%BF%9C%E5%BE%81%E8%83%8C%E5%8C%85/05_03B_%E6%8B%86%E4%BB%B6%E7%BA%BF%E6%A1%86.jpg"],["结构分色","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E5%B9%95%E5%90%8E%E6%8B%86%E4%BB%B6_%E7%99%BD%E5%BA%95/05_%E8%BF%9C%E5%BE%81%E8%83%8C%E5%8C%85/05_04_%E7%BB%93%E6%9E%84%E5%88%86%E8%89%B2.jpg"],["拆件材质","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E5%B9%95%E5%90%8E%E6%8B%86%E4%BB%B6_%E7%99%BD%E5%BA%95/05_%E8%BF%9C%E5%BE%81%E8%83%8C%E5%8C%85/05_05_%E6%8B%86%E4%BB%B6%E6%9D%90%E8%B4%A8.jpg"],["合拢材质","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E5%B9%95%E5%90%8E%E6%8B%86%E4%BB%B6_%E7%99%BD%E5%BA%95/05_%E8%BF%9C%E5%BE%81%E8%83%8C%E5%8C%85/05_06_%E5%90%88%E6%8B%A2%E6%9D%90%E8%B4%A8.jpg"],["微距白模","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E5%B9%95%E5%90%8E%E6%8B%86%E4%BB%B6_%E7%99%BD%E5%BA%95/05_%E8%BF%9C%E5%BE%81%E8%83%8C%E5%8C%85/05_07_%E5%BE%AE%E8%B7%9D%E7%99%BD%E6%A8%A1.jpg"],["微距材质","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E5%B9%95%E5%90%8E%E6%8B%86%E4%BB%B6_%E7%99%BD%E5%BA%95/05_%E8%BF%9C%E5%BE%81%E8%83%8C%E5%8C%85/05_08_%E5%BE%AE%E8%B7%9D%E6%9D%90%E8%B4%A8.jpg"]]},
+  {"id":"P06","label":"幕后拆件","name":"涵道转子","images":[["装配白模","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E5%B9%95%E5%90%8E%E6%8B%86%E4%BB%B6_%E7%99%BD%E5%BA%95/06_%E6%B6%B5%E9%81%93%E8%BD%AC%E5%AD%90/06_01_%E8%A3%85%E9%85%8D%E7%99%BD%E6%A8%A1.jpg"],["半拆白模","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E5%B9%95%E5%90%8E%E6%8B%86%E4%BB%B6_%E7%99%BD%E5%BA%95/06_%E6%B6%B5%E9%81%93%E8%BD%AC%E5%AD%90/06_02_%E5%8D%8A%E6%8B%86%E7%99%BD%E6%A8%A1.jpg"],["拆件白模","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E5%B9%95%E5%90%8E%E6%8B%86%E4%BB%B6_%E7%99%BD%E5%BA%95/06_%E6%B6%B5%E9%81%93%E8%BD%AC%E5%AD%90/06_03_%E6%8B%86%E4%BB%B6%E7%99%BD%E6%A8%A1.jpg"],["拆件线框","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E5%B9%95%E5%90%8E%E6%8B%86%E4%BB%B6_%E7%99%BD%E5%BA%95/06_%E6%B6%B5%E9%81%93%E8%BD%AC%E5%AD%90/06_03B_%E6%8B%86%E4%BB%B6%E7%BA%BF%E6%A1%86.jpg"],["结构分色","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E5%B9%95%E5%90%8E%E6%8B%86%E4%BB%B6_%E7%99%BD%E5%BA%95/06_%E6%B6%B5%E9%81%93%E8%BD%AC%E5%AD%90/06_04_%E7%BB%93%E6%9E%84%E5%88%86%E8%89%B2.jpg"],["拆件材质","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E5%B9%95%E5%90%8E%E6%8B%86%E4%BB%B6_%E7%99%BD%E5%BA%95/06_%E6%B6%B5%E9%81%93%E8%BD%AC%E5%AD%90/06_05_%E6%8B%86%E4%BB%B6%E6%9D%90%E8%B4%A8.jpg"],["合拢材质","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E5%B9%95%E5%90%8E%E6%8B%86%E4%BB%B6_%E7%99%BD%E5%BA%95/06_%E6%B6%B5%E9%81%93%E8%BD%AC%E5%AD%90/06_06_%E5%90%88%E6%8B%A2%E6%9D%90%E8%B4%A8.jpg"],["微距白模","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E5%B9%95%E5%90%8E%E6%8B%86%E4%BB%B6_%E7%99%BD%E5%BA%95/06_%E6%B6%B5%E9%81%93%E8%BD%AC%E5%AD%90/06_07_%E5%BE%AE%E8%B7%9D%E7%99%BD%E6%A8%A1.jpg"],["微距材质","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E5%B9%95%E5%90%8E%E6%8B%86%E4%BB%B6_%E7%99%BD%E5%BA%95/06_%E6%B6%B5%E9%81%93%E8%BD%AC%E5%AD%90/06_08_%E5%BE%AE%E8%B7%9D%E6%9D%90%E8%B4%A8.jpg"]]},
+  {"id":"P07","label":"幕后拆件","name":"前滑橇","images":[["装配白模","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E5%B9%95%E5%90%8E%E6%8B%86%E4%BB%B6_%E7%99%BD%E5%BA%95/07_%E5%89%8D%E6%BB%91%E6%A9%87/07_01_%E8%A3%85%E9%85%8D%E7%99%BD%E6%A8%A1.jpg"],["半拆白模","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E5%B9%95%E5%90%8E%E6%8B%86%E4%BB%B6_%E7%99%BD%E5%BA%95/07_%E5%89%8D%E6%BB%91%E6%A9%87/07_02_%E5%8D%8A%E6%8B%86%E7%99%BD%E6%A8%A1.jpg"],["拆件白模","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E5%B9%95%E5%90%8E%E6%8B%86%E4%BB%B6_%E7%99%BD%E5%BA%95/07_%E5%89%8D%E6%BB%91%E6%A9%87/07_03_%E6%8B%86%E4%BB%B6%E7%99%BD%E6%A8%A1.jpg"],["拆件线框","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E5%B9%95%E5%90%8E%E6%8B%86%E4%BB%B6_%E7%99%BD%E5%BA%95/07_%E5%89%8D%E6%BB%91%E6%A9%87/07_03B_%E6%8B%86%E4%BB%B6%E7%BA%BF%E6%A1%86.jpg"],["结构分色","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E5%B9%95%E5%90%8E%E6%8B%86%E4%BB%B6_%E7%99%BD%E5%BA%95/07_%E5%89%8D%E6%BB%91%E6%A9%87/07_04_%E7%BB%93%E6%9E%84%E5%88%86%E8%89%B2.jpg"],["拆件材质","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E5%B9%95%E5%90%8E%E6%8B%86%E4%BB%B6_%E7%99%BD%E5%BA%95/07_%E5%89%8D%E6%BB%91%E6%A9%87/07_05_%E6%8B%86%E4%BB%B6%E6%9D%90%E8%B4%A8.jpg"],["合拢材质","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E5%B9%95%E5%90%8E%E6%8B%86%E4%BB%B6_%E7%99%BD%E5%BA%95/07_%E5%89%8D%E6%BB%91%E6%A9%87/07_06_%E5%90%88%E6%8B%A2%E6%9D%90%E8%B4%A8.jpg"],["微距白模","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E5%B9%95%E5%90%8E%E6%8B%86%E4%BB%B6_%E7%99%BD%E5%BA%95/07_%E5%89%8D%E6%BB%91%E6%A9%87/07_07_%E5%BE%AE%E8%B7%9D%E7%99%BD%E6%A8%A1.jpg"],["微距材质","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E5%B9%95%E5%90%8E%E6%8B%86%E4%BB%B6_%E7%99%BD%E5%BA%95/07_%E5%89%8D%E6%BB%91%E6%A9%87/07_08_%E5%BE%AE%E8%B7%9D%E6%9D%90%E8%B4%A8.jpg"]]}
+]},
+{"key":"refined","title":"零件精修 · 同机位","nav":"零件精修","kind":"拆解过程","unit":"组","desc":"","items":[
+  {"id":"01","label":"同机位精修","name":"涵道叶根","images":[["装配","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E5%B9%95%E5%90%8E%E7%B2%BE%E4%BF%AE_%E6%8B%86%E4%BB%B6%C2%B7%E5%90%8C%E6%9C%BA%E4%BD%8D/01%20%E6%B6%B5%E9%81%93%E5%8F%B6%E6%A0%B9/01%20%E8%A3%85%E9%85%8D.jpg"],["半拆","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E5%B9%95%E5%90%8E%E7%B2%BE%E4%BF%AE_%E6%8B%86%E4%BB%B6%C2%B7%E5%90%8C%E6%9C%BA%E4%BD%8D/01%20%E6%B6%B5%E9%81%93%E5%8F%B6%E6%A0%B9/02%20%E5%8D%8A%E6%8B%86.jpg"],["拆开","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E5%B9%95%E5%90%8E%E7%B2%BE%E4%BF%AE_%E6%8B%86%E4%BB%B6%C2%B7%E5%90%8C%E6%9C%BA%E4%BD%8D/01%20%E6%B6%B5%E9%81%93%E5%8F%B6%E6%A0%B9/03%20%E6%8B%86%E5%BC%80.jpg"]]},
+  {"id":"02","label":"同机位精修","name":"前轮十组连接件","images":[["装配","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E5%B9%95%E5%90%8E%E7%B2%BE%E4%BF%AE_%E6%8B%86%E4%BB%B6%C2%B7%E5%90%8C%E6%9C%BA%E4%BD%8D/02%20%E5%89%8D%E8%BD%AE%E5%8D%81%E7%BB%84%E8%BF%9E%E6%8E%A5%E4%BB%B6/01%20%E8%A3%85%E9%85%8D.jpg"],["半拆","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E5%B9%95%E5%90%8E%E7%B2%BE%E4%BF%AE_%E6%8B%86%E4%BB%B6%C2%B7%E5%90%8C%E6%9C%BA%E4%BD%8D/02%20%E5%89%8D%E8%BD%AE%E5%8D%81%E7%BB%84%E8%BF%9E%E6%8E%A5%E4%BB%B6/02%20%E5%8D%8A%E6%8B%86.jpg"],["拆开","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E5%B9%95%E5%90%8E%E7%B2%BE%E4%BF%AE_%E6%8B%86%E4%BB%B6%C2%B7%E5%90%8C%E6%9C%BA%E4%BD%8D/02%20%E5%89%8D%E8%BD%AE%E5%8D%81%E7%BB%84%E8%BF%9E%E6%8E%A5%E4%BB%B6/03%20%E6%8B%86%E5%BC%80.jpg"]]},
+  {"id":"03","label":"同机位精修","name":"袖袋按扣","images":[["装配","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E5%B9%95%E5%90%8E%E7%B2%BE%E4%BF%AE_%E6%8B%86%E4%BB%B6%C2%B7%E5%90%8C%E6%9C%BA%E4%BD%8D/03%20%E8%A2%96%E8%A2%8B%E6%8C%89%E6%89%A3/01%20%E8%A3%85%E9%85%8D.jpg"],["半拆","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E5%B9%95%E5%90%8E%E7%B2%BE%E4%BF%AE_%E6%8B%86%E4%BB%B6%C2%B7%E5%90%8C%E6%9C%BA%E4%BD%8D/03%20%E8%A2%96%E8%A2%8B%E6%8C%89%E6%89%A3/02%20%E5%8D%8A%E6%8B%86.jpg"],["拆开","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E5%B9%95%E5%90%8E%E7%B2%BE%E4%BF%AE_%E6%8B%86%E4%BB%B6%C2%B7%E5%90%8C%E6%9C%BA%E4%BD%8D/03%20%E8%A2%96%E8%A2%8B%E6%8C%89%E6%89%A3/03%20%E6%8B%86%E5%BC%80.jpg"]]}
+]},
+{"key":"mechanics","title":"车辆局部结构","nav":"车辆局部","kind":"资产分层","unit":"机位","desc":"","items":[
+  {"id":"01B","label":"守望","name":"车尾行装","images":[["白模","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/01/01B_1.jpg"],["基础分色","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/01/01B_2.jpg"],["完整材质","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/01/01B_3.jpg"],["氛围成片","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/01/01B_4.jpg"]]},
+  {"id":"01C","label":"守望","name":"风挡和雨刷","images":[["白模","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/01/01C_1.jpg"],["基础分色","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/01/01C_2.jpg"],["完整材质","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/01/01C_3.jpg"],["氛围成片","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/01/01C_4.jpg"]]},
+  {"id":"02B","label":"开路","name":"吊臂与装载架","images":[["白模","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/02/02B_1.jpg"],["基础分色","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/02/02B_2.jpg"],["完整材质","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/02/02B_3.jpg"],["氛围成片","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/02/02B_4.jpg"]]},
+  {"id":"02C","label":"开路","name":"推铲与铲齿","images":[["白模","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/02/02C_1.jpg"],["基础分色","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/02/02C_2.jpg"],["完整材质","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/02/02C_3.jpg"],["氛围成片","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/02/02C_4.jpg"]]},
+  {"id":"03B","label":"极昼","name":"车顶设备","images":[["白模","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/03/03B_1.jpg"],["基础分色","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/03/03B_2.jpg"],["完整材质","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/03/03B_3.jpg"],["氛围成片","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/03/03B_4.jpg"]]},
+  {"id":"03C","label":"极昼","name":"前灯组与霜边","images":[["白模","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/03/03C_1.jpg"],["基础分色","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/03/03C_2.jpg"],["完整材质","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/03/03C_3.jpg"],["氛围成片","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/03/03C_4.jpg"]]},
+  {"id":"04B","label":"重载","name":"后部灯组","images":[["白模","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/04/04B_1.jpg"],["基础分色","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/04/04B_2.jpg"],["完整材质","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/04/04B_3.jpg"],["氛围成片","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/04/04B_4.jpg"]]},
+  {"id":"04C","label":"重载","name":"罐顶检修梯","images":[["白模","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/04/04C_1.jpg"],["基础分色","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/04/04C_2.jpg"],["完整材质","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/04/04C_3.jpg"],["氛围成片","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/04/04C_4.jpg"]]},
+  {"id":"05B","label":"履带吊车","name":"吊臂与吊钩","images":[["白模","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/05/05B_1.jpg"],["基础分色","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/05/05B_2.jpg"],["完整材质","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/05/05B_3.jpg"],["氛围成片","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/05/05B_4.jpg"]]},
+  {"id":"05C","label":"履带吊车","name":"主动轮和履带板","images":[["白模","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/05/05C_1.jpg"],["基础分色","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/05/05C_2.jpg"],["完整材质","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/05/05C_3.jpg"],["氛围成片","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/05/05C_4.jpg"]]},
+  {"id":"06B","label":"极地探测车","name":"后舱与登车梯","images":[["白模","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/06/06B_1.jpg"],["基础分色","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/06/06B_2.jpg"],["完整材质","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/06/06B_3.jpg"],["氛围成片","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/06/06B_4.jpg"]]},
+  {"id":"06C","label":"极地探测车","name":"风挡与侧舱门","images":[["白模","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/06/06C_1.jpg"],["基础分色","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/06/06C_2.jpg"],["完整材质","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/06/06C_3.jpg"],["氛围成片","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/06/06C_4.jpg"]]}
+]},
+{"key":"aircraft","title":"飞机、人物与座舱","nav":"飞机与人物","kind":"资产分层","unit":"机位","desc":"","items":[
+  {"id":"07A","label":"雪线夜航","name":"整机与双涵道","images":[["白模","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/07/07A_1.jpg"],["基础分色","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/07/07A_2.jpg"],["完整材质","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/07/07A_3.jpg"],["氛围成片","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/07/07A_4.jpg"]]},
+  {"id":"07B","label":"雪线夜航","name":"机头探照灯","images":[["白模","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/07/07B_1.jpg"],["基础分色","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/07/07B_2.jpg"],["完整材质","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/07/07B_3.jpg"],["氛围成片","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/07/07B_4.jpg"]]},
+  {"id":"07C","label":"雪线夜航","name":"涵道叶片","images":[["白模","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/07/07C_1.jpg"],["基础分色","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/07/07C_2.jpg"],["完整材质","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/07/07C_3.jpg"],["氛围成片","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/07/07C_4.jpg"]]},
+  {"id":"08A","label":"战机","name":"前上方全机","images":[["白模","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/08/08A_1.jpg"],["基础分色","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/08/08A_2.jpg"],["完整材质","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/08/08A_3.jpg"],["氛围成片","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/08/08A_4.jpg"]]},
+  {"id":"08B","label":"战机","name":"尾喷口与垂尾","images":[["白模","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/08/08B_1.jpg"],["基础分色","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/08/08B_2.jpg"],["完整材质","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/08/08B_3.jpg"],["氛围成片","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/08/08B_4.jpg"]]},
+  {"id":"08C","label":"战机","name":"座舱与风挡","images":[["白模","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/08/08C_1.jpg"],["基础分色","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/08/08C_2.jpg"],["完整材质","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/08/08C_3.jpg"],["氛围成片","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/08/08C_4.jpg"]]},
+  {"id":"09A","label":"探险者","name":"全身侧后","images":[["白模","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/09/09A_1.jpg"],["基础分色","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/09/09A_2.jpg"],["完整材质","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/09/09A_3.jpg"],["氛围成片","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/09/09A_4.jpg"]]},
+  {"id":"09B","label":"探险者","name":"风帽与围巾","images":[["白模","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/09/09B_1.jpg"],["基础分色","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/09/09B_2.jpg"],["完整材质","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/09/09B_3.jpg"],["氛围成片","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/09/09B_4.jpg"]]},
+  {"id":"09C","label":"探险者","name":"背包绳组与锁扣","images":[["白模","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/09/09C_1.jpg"],["基础分色","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/09/09C_2.jpg"],["完整材质","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/09/09C_3.jpg"],["氛围成片","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/09/09C_4.jpg"]]},
+  {"id":"11A","label":"机舱驾驶盘","name":"仪表台全景","images":[["白模","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/11/11A_1.jpg"],["基础分色","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/11/11A_2.jpg"],["完整材质","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/11/11A_3.jpg"],["氛围成片","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/11/11A_4.jpg"]]},
+  {"id":"11B","label":"机舱驾驶盘","name":"双手握盘","images":[["白模","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/11/11B_1.jpg"],["基础分色","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/11/11B_2.jpg"],["完整材质","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/11/11B_3.jpg"],["氛围成片","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/11/11B_4.jpg"]]},
+  {"id":"11C","label":"机舱驾驶盘","name":"右手与红色按钮","images":[["白模","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/11/11C_1.jpg"],["基础分色","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/11/11C_2.jpg"],["完整材质","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/11/11C_3.jpg"],["氛围成片","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/11/11C_4.jpg"]]}
+]},
+{"key":"cables","title":"钢索与吊索","nav":"钢索与吊索","kind":"资产分层","unit":"机位","desc":"","items":[
+  {"id":"10A","label":"悬索桥","name":"主缆夹座","images":[["白模","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/10/10A_1.jpg"],["基础分色","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/10/10A_2.jpg"],["完整材质","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/10/10A_3.jpg"],["氛围成片","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/10/10A_4.jpg"]]},
+  {"id":"10B","label":"悬索桥","name":"吊索下锚座","images":[["白模","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/10/10B_1.jpg"],["基础分色","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/10/10B_2.jpg"],["完整材质","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/10/10B_3.jpg"],["氛围成片","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/10/10B_4.jpg"]]},
+  {"id":"10C","label":"悬索桥","name":"绞股钢丝与索箍","images":[["白模","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/10/10C_1.jpg"],["基础分色","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/10/10C_2.jpg"],["完整材质","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/10/10C_3.jpg"],["氛围成片","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E8%B5%84%E4%BA%A7%E5%88%86%E5%B1%82_%E7%99%BD%E5%BA%95/plates/10/10C_4.jpg"]]}
+]},
+{"key":"scene","title":"场景白模","nav":"场景白模","kind":"单帧参考","unit":"张","desc":"","items":[
+  {"id":"S12","label":"场景白模","name":"西桥车队侧面","images":[["场景白模","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E5%A4%9A%E8%A7%92%E5%BA%A6%E7%99%BD%E6%A8%A1/12_%E8%A5%BF%E6%A1%A5%E8%BD%A6%E9%98%9F%E4%BE%A7%E9%9D%A2.jpg"]]},
+  {"id":"S10","label":"场景白模","name":"东桥出洞","images":[["场景白模","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E5%A4%9A%E8%A7%92%E5%BA%A6%E7%99%BD%E6%A8%A1/10_%E4%B8%9C%E6%A1%A5%E5%87%BA%E6%B4%9E.jpg"]]},
+  {"id":"S05","label":"场景白模","name":"西桥沿车道","images":[["场景白模","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E5%A4%9A%E8%A7%92%E5%BA%A6%E7%99%BD%E6%A8%A1/05_%E8%A5%BF%E6%A1%A5%E6%B2%BF%E8%BD%A6%E9%81%93.jpg"]]},
+  {"id":"S04","label":"场景白模","name":"桥面俯视剖面","images":[["场景白模","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E5%A4%9A%E8%A7%92%E5%BA%A6%E7%99%BD%E6%A8%A1/04_%E6%A1%A5%E9%9D%A2%E4%BF%AF%E8%A7%86%E5%89%96%E9%9D%A2.jpg"]]},
+  {"id":"S06","label":"场景白模","name":"中央塔与桥腹","images":[["场景白模","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E5%A4%9A%E8%A7%92%E5%BA%A6%E7%99%BD%E6%A8%A1/06_%E4%B8%AD%E5%A4%AE%E5%A1%94%E4%B8%8E%E6%A1%A5%E8%85%B9.jpg"]]},
+  {"id":"S03","label":"场景白模","name":"完整俯视","images":[["场景白模","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E5%A4%9A%E8%A7%92%E5%BA%A6%E7%99%BD%E6%A8%A1/03_%E5%AE%8C%E6%95%B4%E4%BF%AF%E8%A7%86.jpg"]]},
+  {"id":"S01","label":"场景白模","name":"西南斜俯视","images":[["场景白模","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E5%A4%9A%E8%A7%92%E5%BA%A6%E7%99%BD%E6%A8%A1/01_%E8%A5%BF%E5%8D%97%E6%96%9C%E4%BF%AF%E8%A7%86.jpg"]]},
+  {"id":"S02","label":"场景白模","name":"东北斜俯视","images":[["场景白模","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E5%A4%9A%E8%A7%92%E5%BA%A6%E7%99%BD%E6%A8%A1/02_%E4%B8%9C%E5%8C%97%E6%96%9C%E4%BF%AF%E8%A7%86.jpg"]]},
+  {"id":"S07","label":"场景白模","name":"南桥与 Atlas 泊位","images":[["场景白模","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E5%A4%9A%E8%A7%92%E5%BA%A6%E7%99%BD%E6%A8%A1/07_%E5%8D%97%E6%A1%A5%E4%B8%8E%20Atlas%20%E6%B3%8A%E4%BD%8D.jpg"]]},
+  {"id":"S11","label":"场景白模","name":"Atlas 泊位近景","images":[["场景白模","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E5%A4%9A%E8%A7%92%E5%BA%A6%E7%99%BD%E6%A8%A1/11_Atlas%20%E6%B3%8A%E4%BD%8D%E8%BF%91%E6%99%AF.jpg"]]},
+  {"id":"S09","label":"场景白模","name":"检修廊飞机近掠","images":[["场景白模","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E5%A4%9A%E8%A7%92%E5%BA%A6%E7%99%BD%E6%A8%A1/09_%E6%A3%80%E4%BF%AE%E5%BB%8A%E9%A3%9E%E6%9C%BA%E8%BF%91%E6%8E%A0.jpg"]]},
+  {"id":"S08","label":"场景白模","name":"雪脊人物过肩","images":[["场景白模","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E5%A4%9A%E8%A7%92%E5%BA%A6%E7%99%BD%E6%A8%A1/08_%E9%9B%AA%E8%84%8A%E4%BA%BA%E7%89%A9%E8%BF%87%E8%82%A9.jpg"]]}
+]},
+{"key":"refs","title":"桥梁节点材质参考","nav":"桥梁材质","kind":"单帧参考","unit":"张","desc":"","items":[
+  {"id":"R19","label":"材质参考","name":"索塔支承","images":[["材质参考","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E6%A1%A5%E9%9D%A2%E4%B8%8E%E6%8A%A4%E6%A0%8F/%E9%A2%84%E8%A7%88/19_%E7%B4%A2%E5%A1%94%E6%94%AF%E6%89%BF.jpg"]]},
+  {"id":"R20","label":"材质参考","name":"压板搭接","images":[["材质参考","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E6%A1%A5%E9%9D%A2%E4%B8%8E%E6%8A%A4%E6%A0%8F/%E9%A2%84%E8%A7%88/20_%E5%8E%8B%E6%9D%BF%E6%90%AD%E6%8E%A5.jpg"]]},
+  {"id":"R21","label":"材质参考","name":"销端锁片","images":[["材质参考","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E6%A1%A5%E9%9D%A2%E4%B8%8E%E6%8A%A4%E6%A0%8F/%E9%A2%84%E8%A7%88/21_%E9%94%80%E7%AB%AF%E9%94%81%E7%89%87.jpg"]]},
+  {"id":"R03","label":"材质参考","name":"上夹座","images":[["材质参考","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E6%A1%A5%E9%9D%A2%E4%B8%8E%E6%8A%A4%E6%A0%8F/%E9%A2%84%E8%A7%88/03_%E4%B8%8A%E5%A4%B9%E5%BA%A7.jpg"]]},
+  {"id":"R04","label":"材质参考","name":"下锚座","images":[["材质参考","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E6%A1%A5%E9%9D%A2%E4%B8%8E%E6%8A%A4%E6%A0%8F/%E9%A2%84%E8%A7%88/04_%E4%B8%8B%E9%94%9A%E5%BA%A7.jpg"]]},
+  {"id":"R05","label":"材质参考","name":"切段","images":[["材质参考","file:///D:/ChatGPT/%E5%B7%A8%E6%9E%84/outputs/%E9%9B%AA%E7%BA%BF%E5%B7%A8%E6%8B%B1_%E6%A1%A5%E9%9D%A2%E4%B8%8E%E6%8A%A4%E6%A0%8F/%E9%A2%84%E8%A7%88/05_%E5%88%87%E6%AE%B5.jpg"]]}
+]}
+];
+
+const get = id => document.getElementById(id);
+const tabs = get('tabs'), catalog = get('catalog'), zoom = get('zoom');
+const shots = [];
+const pad = n => String(n).padStart(2, '0');
+function add(parent, tag, cls, text) {
+  const node = document.createElement(tag);
+  if (cls) node.className = cls;
+  if (text) node.textContent = text;
+  parent.append(node);
+  return node;
+}
+
+function icon(host, name) {
+  const ns = 'http://www.w3.org/2000/svg';
+  const svg = document.createElementNS(ns,'svg');
+  svg.setAttribute('class','icon');
+  svg.setAttribute('aria-hidden','true');
+  const use = document.createElementNS(ns,'use');
+  use.setAttribute('href','#i-' + name);
+  svg.append(use);
+  host.append(svg);
+}
+
+// 原始清单保留旧编号、地址和阶段顺序。这里按主题编排同一组图的阅读位置。
+const sources = new Map(groups.flatMap(group => group.items.map(item =>
+  [group.key + '-' + item.id,{...item,group,anchor:group.key + '-' + item.id}]
+)));
+const collect = key => groups.find(g => g.key === key).items.map(item => key + '-' + item.id);
+function vehicleDetails(car) {
+  return collect('mechanics').filter(key => {
+    const detail = sources.get(key);
+    return detail.label === car.label && detail.id.slice(0,2) === car.id.slice(0,2);
+  });
+}
+const chapters = [
+  {key:'people',name:'人物',en:'Explorer',topics:[
+    {key:'explorer',name:'探险者',rows:['aircraft-09A','aircraft-09B','aircraft-09C']},
+    {key:'gear',name:'服装与配件',rows:['parts-P02','parts-P03','refined-03','parts-P04','parts-P05']}
+  ]},
+  {key:'vehicles',name:'车辆',en:'Transport',topics:[
+    {key:'fleet',name:'整车与局部',rows:collect('fleet').flatMap(anchor => [anchor,...vehicleDetails(sources.get(anchor))])},
+    {key:'aircraft',name:'飞行器与座舱',rows:collect('aircraft').filter(key => !key.startsWith('aircraft-09'))},
+    {key:'parts',name:'车辆配件',rows:['parts-P01','refined-02','parts-P06','refined-01','parts-P07']}
+  ]},
+  {key:'scenes',name:'场景',en:'Landscape',topics:[
+    {key:'scene',name:'场景白模',rows:collect('scene')},
+    {key:'cables',name:'钢索与吊索',rows:collect('cables')},
+    {key:'refs',name:'桥梁材质参考',rows:collect('refs')}
+  ]}
+];
+
+const total = [...sources.values()].reduce((sum,shot) => sum + shot.images.length,0);
+get('total').textContent = '雪线巨拱　/　白模与结构　·　' + total + ' 张';
+
+// 每辆车仅关联原编号相同的两个局部。跨题材的链接按已知对应关系列出。
+const related = {
+  'fleet-01A': [['parts-P01','前轮拆解']],
+  'parts-P01': [['fleet-01A','守望整车'],['refined-02','前轮精修']],
+  'refined-02': [['parts-P01','前轮拆解']],
+  'parts-P03': [['refined-03','按扣精修']],
+  'refined-03': [['parts-P03','按扣拆解']],
+  'parts-P06': [['refined-01','叶根精修'],['aircraft-07C','涵道叶片']],
+  'refined-01': [['parts-P06','转子拆解'],['aircraft-07C','涵道叶片']],
+  'aircraft-07C': [['parts-P06','转子拆解'],['refined-01','叶根精修']]
+};
+for (const car of groups.find(g => g.key === 'fleet').items) {
+  const carId = 'fleet-' + car.id;
+  const targets = vehicleDetails(car).map(key => [key,sources.get(key).name]);
+  related[carId] = [...targets,...(related[carId] || [])];
+  for (const [id] of targets) {
+    related[id] = [[carId,car.label + '整车'],...targets.filter(([target]) => target !== id)];
+  }
+}
+
+function makeFrame(grid, shot, phase) {
+  const [stage,source] = shot.images[phase];
+  const single = shot.images.length === 1;
+  const title = shot.title + ' · ' + stage;
+  const button = add(grid,'button','frame');
+  if (single) button.id = shot.anchor;
+  button.setAttribute('aria-label','放大 ' + title);
+  button.setAttribute('aria-haspopup','dialog');
+  const image = add(button,'img');
+  image.width = 1920;
+  image.height = 1080;
+  image.alt = title;
+  image.loading = shot.index < 2 ? 'eager' : 'lazy';
+  image.decoding = 'async';
+  image.onerror = () => {
+    button.classList.add('missing');
+    image.alt = '本机文件不可用 · ' + title;
+  };
+  image.src = source;
+  const caption = add(button,'span','caption');
+  if (shot.images.length === 4) icon(caption,['cube','palette','surface','shot'][phase]);
+  if (single || shot.images.length === 9) add(caption,'span','code',single ? shot.id : pad(phase+1));
+  caption.append(single ? shot.name : stage);
+  icon(add(button,'span','expand'),'expand');
+  button.onclick = () => openFrame(shot.index,phase);
+  shot.frames.push(button);
+}
+
+// 三个章节共用一个连续的查看顺序。局部目录只负责跳转。
+function makeShot(series,shot) {
+  const row = add(series,'article','shot');
+  row.id = shot.anchor;
+  // 兼容拆分前两个旧目录的页内链接。
+  if (shot.anchor === 'mechanics-01B') add(row,'span','alias').id = 'mechanics';
+  if (shot.anchor === 'refined-02') add(row,'span','alias').id = 'refined';
+  const bar = add(row,'div','shot-head');
+  const heading = add(bar,'h4');
+  add(heading,'span','code',shot.id);
+  heading.append(shot.layers ? shot.label : shot.name);
+  add(heading,'span','view',shot.layers ? shot.name : shot.variant);
+  const links = add(bar,'div','connections');
+  for (const [target,label] of related[shot.anchor] || []) {
+    const link = add(links,'a','related',label);
+    link.href = '#' + target;
+    if (get(target)) link.classList.add('up');
+    icon(link,'arrow');
+  }
+  if (shot.pair) {
+    const compare = add(links,'button','compare');
+    icon(compare,'split');
+    compare.append(shot.layers ? '白模与成片对比' : '微距对比');
+    compare.setAttribute('aria-haspopup','dialog');
+    compare.setAttribute('aria-label',shot.nameText + ' · ' + compare.textContent);
+    compare.onclick = () => openFrame(shot.index,shot.pair[1],true);
+  }
+  return add(row,'div',shot.layers ? 'grid four' : 'grid');
+}
+
+let frameIndex = 0;
+chapters.forEach((chapter,number) => {
+  const start = frameIndex;
+  chapter.link = add(tabs,'a','',chapter.name);
+  chapter.link.href = '#' + chapter.key;
+  const section = add(catalog,'section');
+  section.id = chapter.key;
+  const rail = add(section,'div','chapter-index');
+  const tag = add(rail,'div','chapter-tag');
+  tag.setAttribute('aria-hidden','true');
+  add(tag,'b','',pad(number+1));
+  tag.append(chapter.en);
+  const head = add(rail,'div','index-title');
+  const title = add(head,'h2','',chapter.name);
+  title.id = chapter.key + '-heading';
+  section.setAttribute('aria-labelledby',title.id);
+  const names = add(rail,'div','index-entries');
+  const body = add(section,'div','plates');
+  for (const [topicIndex,topic] of chapter.topics.entries()) {
+    const menu = add(names,'div','topic');
+    topic.link = add(menu,'a','',topic.name);
+    topic.link.href = '#' + topic.key;
+    icon(topic.link,'arrow');
+    const series = add(body,'div','series');
+    series.id = topic.key;
+    const single = sources.get(topic.rows[0]).images.length === 1;
+    const heading = add(series,'h3',topicIndex || single ? 'series-title' : 'sr-only',topic.name);
+    if (topic.key === 'gear' || topic.key === 'parts') {
+      add(heading,'small','','拆解图前七张为同一机位，最后两张为微距。');
+    }
+    const singles = single ? add(series,'div','grid singles') : null;
+    const listed = new Set();
+    const pickItems = ['gear','fleet','aircraft','parts'].includes(topic.key);
+    const picks = pickItems ? add(menu,'div','picks') : null;
+    for (const [itemNumber,anchor] of topic.rows.entries()) {
+      const item = sources.get(anchor);
+      const size = item.images.length;
+      const layers = size === 4;
+      const name = (layers ? item.label + ' · ' : '') + item.name;
+      const variant = size === 9 ? '拆解' : size === 3 ? '同机位精修' : '';
+      const pair = layers ? [0,3] : size === 9 ? [7,8] : null;
+      const shot = {...item,chapter,topic,layers,pair,variant,index:shots.length,itemNumber,frameIndex,
+        frames:[],nameText:name,title:item.id + '　' + name + (variant ? ' · ' + variant : '')};
+      shots.push(shot);
+      frameIndex += size;
+      const short = layers ? item.label : item.name;
+      if (picks && !listed.has(short) && size !== 3) {
+        add(picks,'a','',short).href = '#' + anchor;
+        listed.add(short);
+      }
+      const grid = singles || makeShot(series,shot);
+      item.images.forEach((_,phase) => makeFrame(grid,shot,phase));
+    }
+  }
+  add(head,'span','count',(frameIndex - start) + ' 张');
+});
+
+// 在滚动和改变窗口尺寸时同步章节、子栏目和侧边锚点。
+const nav = document.querySelector('nav');
+const anchors = [...document.querySelectorAll('#tabs a,.index-entries a')].map(link => ({
+  link, target:get(link.hash.slice(1)), chapter:link.closest('section')
+}));
+let pending = false;
+function markSection() {
+  pending = false;
+  const top = nav.getBoundingClientRect().bottom + 78;
+  const bottom = scrollY + innerHeight >= document.documentElement.scrollHeight - 2;
+  let chapter, topic, pick;
+  for (const entry of anchors) {
+    const {link,target,chapter:parent} = entry;
+    if (!bottom && target.getBoundingClientRect().top > top) continue;
+    if (!parent) chapter = entry;
+    else if (parent === chapter?.target) {
+      if (target.classList.contains('series')) {topic = entry; pick = null}
+      else pick = entry;
+    }
+  }
+  for (const entry of anchors) {
+    const active = entry === chapter || entry === topic || entry === pick;
+    if (active && !entry.link.hasAttribute('aria-current')) entry.link.setAttribute('aria-current','location');
+    else if (!active && entry.link.hasAttribute('aria-current')) entry.link.removeAttribute('aria-current');
+  }
+}
+window.addEventListener('scroll',() => {
+  if (!pending) requestAnimationFrame(markSection);
+  pending = true;
+},{passive:true});
+window.addEventListener('pageshow',markSection);
+markSection();
+
+// 定位只改变滚动位置，目录中的 222 张图始终同时存在。
+const finder = get('finder'), query = get('query'), matches = get('matches');
+let hits = [], selected = -1;
+const normalize = value => value.normalize('NFKC').trim().toLowerCase();
+const searchData = shots.map(shot => {
+  const {id,nameText,label,variant,chapter,topic,group,images} = shot;
+  const terms = [id,nameText,label,variant,chapter.name,topic.name,group.kind];
+  if (group.key !== 'aircraft') terms.push(group.nav);
+  if (topic.key === 'aircraft') terms.push('飞机');
+  if (topic.key === 'gear') terms.push('人物配件');
+  if (topic.key === 'fleet') terms.push('整车与车头');
+  const text = normalize(terms.join(' '));
+  return {shot,id:normalize(id),name:normalize(nameText),text,stages:images.map(([stage]) => normalize(stage))};
+});
+function matchingStage(entry,words) {
+  // 名称匹配优先。指定阶段时直接定位到对应的那一张。
+  const remaining = words.filter(word => !entry.text.includes(word));
+  if (!remaining.length) return 0;
+  return entry.stages.findIndex(stage => remaining.every(word => stage.includes(word)));
+}
+function selectHit(next) {
+  if (!hits.length) {get('selection').textContent = ''; return}
+  matches.children[selected]?.classList.remove('active');
+  selected = (next + hits.length) % hits.length;
+  const button = matches.children[selected];
+  button.classList.add('active');
+  get('selection').textContent = button.textContent;
+  const b = button.getBoundingClientRect(), box = matches.getBoundingClientRect();
+  if (b.top < box.top) matches.scrollTop -= box.top - b.top;
+  if (b.bottom > box.bottom) matches.scrollTop += b.bottom - box.bottom;
+}
+function goTo({shot,phase}) {
+  finder.close();
+  const target = get(shot.anchor);
+  if (location.hash !== '#' + shot.anchor) location.hash = shot.anchor;
+  target.scrollIntoView({block:'start'});
+  const frame = shot.frames[phase];
+  if (phase > 0 && frame.getBoundingClientRect().bottom > innerHeight) {
+    frame.scrollIntoView({block:'center'});
+  }
+  frame.focus({preventScroll:true});
+  pulse(frame);
+}
+function fillResults() {
+  const term = normalize(query.value);
+  const words = term.split(/\s+/);
+  const rank = x => x.id === term ? 0 : x.name === term ? 1 : x.id.startsWith(term) ? 2 : x.name.includes(term) ? 3 : 4;
+  hits = searchData.map(x => ({...x,phase:matchingStage(x,words)}))
+    .filter(x => x.phase !== -1).sort((a,b) => rank(a) - rank(b));
+  matches.replaceChildren();
+  matches.scrollTop = 0;
+  selected = -1;
+  for (const hit of hits) {
+    const {shot,phase} = hit;
+    const b = add(matches,'button');
+    add(b,'span','code',shot.id);
+    const detail = phase > 0 ? shot.images[phase][0] : shot.variant;
+    add(b,'span','',shot.nameText + (detail ? ' · ' + detail : ''));
+    add(b,'small','',shot.chapter.name + ' / ' + shot.topic.name);
+    b.onclick = () => goTo(hit);
+  }
+  if (!hits.length) add(matches,'p','','没有匹配项，请换个编号或名称。');
+  get('found').textContent = hits.length + ' 个位置';
+  selectHit(0);
+}
+function openFinder() {
+  query.value = '';
+  finder.showModal();
+  fillResults();
+  query.focus();
+}
+get('find').onclick = openFinder;
+get('dismiss').onclick = () => finder.close();
+query.oninput = fillResults;
+finder.addEventListener('click',event => {
+  const box = finder.getBoundingClientRect();
+  if (event.target === finder && (event.clientX < box.left || event.clientX > box.right || event.clientY < box.top || event.clientY > box.bottom)) finder.close();
+});
+finder.addEventListener('keydown',event => {
+  if (event.isComposing) return;
+  if (event.key === 'ArrowDown' || event.key === 'ArrowUp') {
+    event.preventDefault();
+    query.focus({preventScroll:true});
+    selectHit(selected + (event.key === 'ArrowDown' ? 1 : -1));
+  } else if (event.key === 'Enter' && event.target === query && hits[selected]) {
+    event.preventDefault();
+    goTo(hits[selected]);
+  }
+});
+document.addEventListener('keydown',event => {
+  if (event.key !== '/' || event.altKey || event.metaKey || event.ctrlKey || event.isComposing || zoom.open || finder.open) return;
+  event.preventDefault();
+  openFinder();
+});
+
+// 同机位左右对照。滑块使用原生范围控件，未对照时不额外加载图片。
+const split = get('split'), curtain = get('curtain'), wipe = get('wipe');
+let comparing = false;
+function updateDivider() {
+  curtain.style.setProperty('--cut',wipe.value + '%');
+  wipe.setAttribute('aria-valuetext','左图占 ' + wipe.value + '%');
+}
+wipe.oninput = updateDivider;
+function setComparison(on) {
+  const shot = shots[position], pair = shot.pair;
+  comparing = Boolean(on && pair);
+  split.setAttribute('aria-pressed',String(comparing));
+  split.querySelector('span').textContent = comparing ? '结束对比' : '对比';
+  canvas.classList.toggle('comparing',comparing);
+  curtain.hidden = !comparing;
+  document.querySelector('#zoom .keys').textContent = comparing
+    ? '拖动分界线对比　 C 结束对比　 Esc 关闭'
+    : '← → 切换　 ↑ ↓ 换阶段　 Z 放大　 Esc 关闭';
+  if (!comparing) {
+    get('before').style.backgroundImage = '';
+    return;
+  }
+  const [left,right] = pair;
+  const [label,src] = shot.images[left];
+  const other = shot.images[right][0];
+  setScale(false);
+  get('before').style.backgroundImage = 'url("' + src + '")';
+  get('left-label').textContent = label;
+  get('right-label').textContent = other;
+  wipe.setAttribute('aria-label','拖动对比左侧' + label + '与右侧' + other);
+  wipe.value = 50;
+  updateDivider();
+  get('caption').textContent = shot.title + ' · ' + label + ' / ' + other;
+  get('info').textContent = (shot.frameIndex + left + 1) + ' + ' + (shot.frameIndex + right + 1) + ' / ' + total;
+  for (const button of phases.children) button.setAttribute('aria-pressed','false');
+}
+function toggleComparison() {
+  const pair = shots[position].pair;
+  if (!pair) return;
+  const next = !comparing;
+  showStage(next ? pair[1] : stage);
+  if (next) setComparison(true);
+}
+split.onclick = toggleComparison;
+
+// 大图始终使用原文件。切换同机位的阶段时保留放大位置。
+const picture = get('picture'), phases = get('phases'), canvas = get('canvas');
+const scale = get('scale');
+let position = 0, stage = 0, origin, keepLocation = true;
+let magnified = false, offsetX = 0, offsetY = 0, pointer = null;
+function applyPan(x,y) {
+  const w = canvas.clientWidth, h = canvas.clientHeight;
+  const boundX = Math.max(0, Math.min(w,h*16/9) - w/2);
+  const boundY = Math.max(0, Math.min(h,w*9/16) - h/2);
+  offsetX = Math.min(boundX,Math.max(-boundX,x));
+  offsetY = Math.min(boundY,Math.max(-boundY,y));
+  picture.style.transform = magnified ? 'translate(' + offsetX + 'px,' + offsetY + 'px) scale(2)' : '';
+}
+function setScale(on,x=0,y=0) {
+  if (on && comparing) showStage(stage);
+  magnified = on;
+  scale.setAttribute('aria-pressed',String(on));
+  scale.textContent = on ? '1×' : '2×';
+  scale.title = on ? '恢复全图（Z）' : '放大细节（Z）';
+  scale.setAttribute('aria-label',scale.title);
+  canvas.classList.toggle('magnified',on);
+  applyPan(x,y);
+}
+scale.onclick = () => setScale(!magnified);
+// 画幅的滑动由指针事件处理，避免惯性滚动截走下一次点按。
+canvas.addEventListener('touchstart',event => {if (!comparing) event.preventDefault()},{passive:false});
+canvas.onpointerdown = event => {
+  if (comparing || !event.isPrimary || event.button !== 0) return;
+  pointer = {id:event.pointerId,x:event.clientX,y:event.clientY,left:offsetX,top:offsetY};
+  canvas.setPointerCapture(event.pointerId);
+};
+canvas.onpointermove = event => {
+  if (pointer?.id !== event.pointerId || !magnified) return;
+  applyPan(pointer.left + event.clientX - pointer.x, pointer.top + event.clientY - pointer.y);
+};
+canvas.onpointerup = event => {
+  if (pointer?.id !== event.pointerId) return;
+  const dx = event.clientX - pointer.x, dy = event.clientY - pointer.y;
+  pointer = null;
+  if (Math.hypot(dx,dy) < 6) {
+    const box = canvas.getBoundingClientRect();
+    if (magnified) setScale(false);
+    else setScale(true,box.left + box.width/2 - event.clientX,box.top + box.height/2 - event.clientY);
+  } else if (!magnified && event.pointerType === 'touch') {
+    if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy) * 1.4) move(dx < 0 ? 1 : -1);
+    else if (Math.abs(dy) > 45 && Math.abs(dy) > Math.abs(dx) * 1.4) stepStage(dy < 0 ? 1 : -1);
+  }
+};
+canvas.onlostpointercapture = () => {pointer = null};
+window.addEventListener('resize',() => {
+  markSection();
+  if (zoom.open && magnified) applyPan(offsetX,offsetY);
+});
+function showStage(next) {
+  if (comparing) setComparison(false);
+  stage = next;
+  const shot = shots[position];
+  const [name,source] = shot.images[stage];
+  const title = shot.title + ' · ' + name;
+  get('caption').textContent = title;
+  get('info').textContent = (shot.frameIndex + stage + 1) + ' / ' + total;
+  picture.alt = title;
+  picture.src = source;
+  for (const [i,button] of Array.from(phases.children).entries()) {
+    button.setAttribute('aria-pressed',String(i === stage));
+  }
+}
+function stepStage(delta) {
+  const count = shots[position].images.length;
+  if (count > 1) showStage((stage + delta + count) % count);
+}
+function showShot(index,phase) {
+  position = index;
+  setScale(false);
+  const shot = shots[index];
+  const single = shot.images.length === 1;
+  const unit = single ? '张' : shot.images.length === 4 ? '机位' : '组';
+  split.hidden = !shot.pair;
+  get('place').textContent = shot.chapter.name + ' / ' + shot.topic.name + '　' + (shot.itemNumber+1) + ' / ' + shot.topic.rows.length;
+  get('prev').textContent = '← 上一' + unit;
+  get('next').textContent = '下一' + unit + ' →';
+  const focused = phases.contains(document.activeElement);
+  phases.replaceChildren();
+  if (!single) {
+    shot.images.forEach(([name],i) => {
+      const button = add(phases,'button','',name);
+      button.onclick = () => showStage(i);
+      button.setAttribute('aria-keyshortcuts',String(i+1));
+    });
+  }
+  showStage(phase);
+  if (focused) (phases.children[phase] || get('back')).focus({preventScroll:true});
+}
+function openFrame(index,phase,compare=false) {
+  origin = shots[index].frames[phase];
+  keepLocation = true;
+  showShot(index,phase);
+  if (compare) setComparison(true);
+  zoom.showModal();
+}
+function move(delta) {
+  const next = (position + delta + shots.length) % shots.length;
+  const follow = comparing && shots[next].pair;
+  const nextStage = follow ? follow[1] : shots[position].images.length === shots[next].images.length ? stage : 0;
+  showShot(next,nextStage);
+  if (follow) setComparison(true);
+}
+function pulse(frame) {
+  frame.classList.add('arrived');
+  setTimeout(() => frame.classList.remove('arrived'),1300);
+}
+get('back').onclick = () => zoom.close();
+get('prev').onclick = () => move(-1);
+get('next').onclick = () => move(1);
+zoom.addEventListener('close',() => {
+  if (zoom.open) return;
+  if (comparing) setComparison(false);
+  picture.removeAttribute('src');
+  pointer = null;
+  if (!keepLocation) return;
+  const frame = shots[position].frames[stage];
+  if (frame !== origin) {
+    const box = frame.getBoundingClientRect();
+    if (box.top < nav.getBoundingClientRect().bottom || box.bottom > innerHeight) {
+      frame.scrollIntoView({block:'center'});
+    }
+    frame.focus({preventScroll:true});
+    pulse(frame);
+  }
+});
+window.addEventListener('hashchange',() => {
+  if (zoom.open) {keepLocation = false; zoom.close()}
+  if (finder.open) finder.close();
+});
+zoom.addEventListener('keydown',event => {
+  if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+  const key = event.key, count = shots[position].images.length;
+  if (event.target === wipe && key.startsWith('Arrow')) return;
+  if (key === 'ArrowLeft' || key === 'ArrowRight') {
+    move(key === 'ArrowLeft' ? -1 : 1);
+  } else if (key === 'ArrowUp' || key === 'ArrowDown') {
+    stepStage(key === 'ArrowUp' ? -1 : 1);
+  } else if (/^[1-9]$/.test(key) && Number(key) <= count) {
+    showStage(Number(key)-1);
+  } else if (key.toLowerCase() === 'c') {
+    toggleComparison();
+  } else if (key.toLowerCase() === 'z') {
+    setScale(!magnified);
+  } else return;
+  event.preventDefault();
+  if (phases.contains(document.activeElement)) phases.children[stage]?.focus({preventScroll:true});
+});
+</script>
+</body>
+</html>
