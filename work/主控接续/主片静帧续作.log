@@ -15,3 +15,6 @@ still_ready shot=6 sample=2 frame=856 bytes=11079041
 still_ready shot=6 sample=3 frame=900 bytes=11079041
 shot_ready shot=6 count=3
 still_ready shot=7 sample=1 frame=961 bytes=11079041
+still_ready shot=7 sample=2 frame=1006 bytes=11079041
+still_ready shot=7 sample=3 frame=1050 bytes=11079041
+shot_ready shot=7 count=3
