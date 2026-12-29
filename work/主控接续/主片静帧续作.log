@@ -38,3 +38,8 @@ still_ready shot=12 sample=1 frame=1590 bytes=11079041
 still_ready shot=12 sample=2 frame=1606 bytes=11079041
 still_ready shot=12 sample=3 frame=1621 bytes=11079041
 shot_ready shot=12 count=3
+still_ready shot=13 sample=1 frame=1723 bytes=11079038
+still_ready shot=13 sample=2 frame=1858 bytes=11079038
+still_ready shot=13 sample=3 frame=1992 bytes=11079038
+shot_ready shot=13 count=3
+FINAL_EXIT 0 2026-12-28T22:30:12.0433018-08:00

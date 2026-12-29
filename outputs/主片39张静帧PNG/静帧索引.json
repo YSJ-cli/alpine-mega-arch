@@ -511,6 +511,48 @@
       "format": "PNG",
       "lossless": true,
       "seconds": 41.25
+    },
+    {
+      "shot": 13,
+      "sample": 1,
+      "frame": 1723,
+      "camera": "V5L | 01 座舱",
+      "file": "镜13_张01_帧1723.png",
+      "size": 11079038,
+      "sha256": "85dd4f1406ff2800b60f21801a1d26c39519199dec217e8d068c1ef4d728dee9",
+      "width": 2560,
+      "height": 1440,
+      "format": "PNG",
+      "lossless": true,
+      "seconds": 51.38
+    },
+    {
+      "shot": 13,
+      "sample": 2,
+      "frame": 1858,
+      "camera": "V5L | 01 座舱",
+      "file": "镜13_张02_帧1858.png",
+      "size": 11079038,
+      "sha256": "80f22d8275290575810827d6b8e1571c8574d2e32f580e5557ac780e2062c332",
+      "width": 2560,
+      "height": 1440,
+      "format": "PNG",
+      "lossless": true,
+      "seconds": 50.01
+    },
+    {
+      "shot": 13,
+      "sample": 3,
+      "frame": 1992,
+      "camera": "V5L | 01 座舱",
+      "file": "镜13_张03_帧1992.png",
+      "size": 11079038,
+      "sha256": "ef48a224ca44c8d42c5d0c2dab60fdc975880433632c0c38f18d25ce3f3cea65",
+      "width": 2560,
+      "height": 1440,
+      "format": "PNG",
+      "lossless": true,
+      "seconds": 53.73
     }
   ]
 }
