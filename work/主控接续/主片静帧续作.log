@@ -22,3 +22,7 @@ still_ready shot=8 sample=1 frame=1101 bytes=11079041
 still_ready shot=8 sample=2 frame=1130 bytes=11079041
 still_ready shot=8 sample=3 frame=1159 bytes=11079041
 shot_ready shot=8 count=3
+still_ready shot=9 sample=1 frame=1208 bytes=11079041
+still_ready shot=9 sample=2 frame=1249 bytes=11079041
+still_ready shot=9 sample=3 frame=1290 bytes=11079041
+shot_ready shot=9 count=3
