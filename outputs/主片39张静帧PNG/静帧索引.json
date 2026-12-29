@@ -385,6 +385,48 @@
       "format": "PNG",
       "lossless": true,
       "seconds": 40.46
+    },
+    {
+      "shot": 10,
+      "sample": 1,
+      "frame": 1334,
+      "camera": "T08 | 拍摄机位",
+      "file": "镜10_张01_帧1334.png",
+      "size": 11079041,
+      "sha256": "04dad3308d7926a7b25b74af61392ea8a4e98d7918ab35ae709e1fd1012f2ced",
+      "width": 2560,
+      "height": 1440,
+      "format": "PNG",
+      "lossless": true,
+      "seconds": 45.78
+    },
+    {
+      "shot": 10,
+      "sample": 2,
+      "frame": 1356,
+      "camera": "T08 | 拍摄机位",
+      "file": "镜10_张02_帧1356.png",
+      "size": 11079041,
+      "sha256": "4b18f945806dc6fb19698e8fa9baf5b46ade036f492c163ed04d8b2f90e05e6b",
+      "width": 2560,
+      "height": 1440,
+      "format": "PNG",
+      "lossless": true,
+      "seconds": 42.84
+    },
+    {
+      "shot": 10,
+      "sample": 3,
+      "frame": 1377,
+      "camera": "T08 | 拍摄机位",
+      "file": "镜10_张03_帧1377.png",
+      "size": 11079041,
+      "sha256": "52bc2874d1091d158a99c8a04603d79135ae5734d305674b81d66ae31e39b47a",
+      "width": 2560,
+      "height": 1440,
+      "format": "PNG",
+      "lossless": true,
+      "seconds": 43.87
     }
   ]
 }
