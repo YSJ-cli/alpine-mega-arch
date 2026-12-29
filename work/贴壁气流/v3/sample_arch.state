@@ -1,0 +1,8 @@
+{
+ "job": "sample_arch",
+ "phase": "error",
+ "time": 1798523150.950027,
+ "pid": 26676,
+ "code": 1,
+ "log": "sample_arch_214548.log"
+}
