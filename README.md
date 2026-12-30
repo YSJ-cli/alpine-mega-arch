@@ -1,4 +1,10 @@
-# 雪线巨拱 · 2026-12-29 断点
+# 雪线巨拱 · 公司接班 R3
+
+[接收与校验](company-r3/START-HERE.md) · [接班提示词](company-r3/PROMPT.txt) · [工作流与模型](company-r3/WORKFLOW.md) · [合并记录](company-r3/records/交付.md)
+
+在 `me` 分支使用 `company-r3`。联合 09B 合并版 R3 已包含座舱、贴壁气流和第 11 镜灯光。先执行接收校验，不恢复渲染。下方档案中的接手和排队指令已过期。
+
+## 历史断点 · 2026-12-29
 
 [换机接手与文件校验](checkpoint-1229/接手.md) · [异机验收清单](checkpoint-1229/巨构/总控验收_1229/异机验收清单.md) · [监理接班说明](checkpoint-1229/supervisor/START-HERE.txt)
 

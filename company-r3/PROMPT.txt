@@ -1,0 +1,9 @@
+请接管《雪线巨拱》，你是公司端唯一总控，使用 12zx-vip/gpt-6.3-astra，Max。全部工作限定在真实 D 盘，临时文件、Git、Git LFS、下载和缓存也放 D 盘。图片在打开、预览、嵌入或发送前先逐张确认 0 < 实际字节数 < 1,000,000，超限保留原件，另存压缩副本并复核。禁止整页截图和图片编码。
+
+仓库为 https://github.com/YSJ-cli/alpine-mega-arch.git，分支 me。先保护已有分支和本地修改。若没有干净的 me 检出，在 D 盘新目录设进程 TEMP、TMP、TMPDIR 及 GIT_LFS_SKIP_SMUDGE=1，用 git clone --depth 1 --single-branch --branch me --filter=blob:none --sparse 克隆，再用 git sparse-checkout set company-r3。已有克隆先核对远端提交和工作树，禁止覆盖或强制重置。
+
+用 UTF-8 读取根目录 AGENTS.md、company-r3/START-HERE.md、WORKFLOW.md、records/当前验收.csv、records/事项跟踪.csv 和 records/交付.md。按 START-HERE.md 执行 Restore.ps1，核实 09B_Approved_R3.blend 的整文件字节数及 SHA-256。只接收 R3，旧断点与历史作业不恢复。
+
+我授权你在公司端本项目查重后分别创建或复用一位答疑助理和一位值守助理，使用 WORKFLOW.md 中指定的模型、档位与 assistants 下的首条消息。登记本地路由并核实两人实际接手。禁止迁移旧会话 ID、重开已结任务或自动换模型。将来有具体修改再开 pirten/gpt-6.3-astra、Max、快速的独立制作会话。
+
+座舱、贴壁气流、第 11 镜灯光已合入 R3。保留第 07 镜日光。不接管在制探险者，塔下云海暂停，不重做未同步项。此时只接收、核实并汇报版本、三项状态、24 项清单、两位助理是否就位和下一步。未经我另行明确确认，不渲染、不试算出图、不排队、不合并新内容、不推送。

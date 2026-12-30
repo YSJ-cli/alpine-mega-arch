@@ -1,0 +1,149 @@
+{
+ "tested": [],
+ "status": "in_progress",
+ "sha256": "c13690e9983ccacebaa22af2e60af615c9415a4e2fcc02052ec3daca2b3adc70",
+ "bytes": 5014566430,
+ "blender": [
+  5,
+  3,
+  1
+ ],
+ "protected": {
+  "cars": 1966,
+  "lights": 306,
+  "snow": 30
+ },
+ "flow": {
+  "branches": 15,
+  "domains": 287,
+  "levels": [
+   83,
+   51,
+   51,
+   51,
+   51
+  ],
+  "controls": {
+   "Density": 0.5,
+   "Speed": 6.0,
+   "WindMS": 31.0,
+   "Gust": 1.0,
+   "Eddy": 1.0
+  },
+  "time": 1006,
+  "packed": 2,
+  "verified_shells": 137,
+  "shell_triangles": 3642374
+ },
+ "dependencies": {
+  "packed": 228,
+  "packed_volumes": 17,
+  "libraries": 0,
+  "unpacked_images": 0,
+  "weak_refs": 17,
+  "weak_paths_missing": 3,
+  "weak_count": 18658,
+  "other_paths": 0,
+  "stale_weak_links": 3
+ },
+ "input_counts": {
+  "objects": 18821,
+  "meshes": 13495,
+  "actions": 666,
+  "materials": 1091,
+  "cameras": 32,
+  "worlds": 1,
+  "lights": 283,
+  "collections": 324,
+  "shape_keys": 89,
+  "node_groups": 109,
+  "texts": 4,
+  "scenes": 1
+ },
+ "all_actions_unchanged": true,
+ "original_materials_unchanged": true,
+ "textures_paths_unchanged": true,
+ "markers": [
+  [
+   1,
+   "S01",
+   "S01 | 拍摄机位"
+  ],
+  [
+   181,
+   "S02",
+   "S02 | 拍摄机位"
+  ],
+  [
+   241,
+   "S02B · HOLD",
+   "S02B | 舱内参考 · 停渲"
+  ],
+  [
+   601,
+   "S03",
+   "S03 | 拍摄机位"
+  ],
+  [
+   691,
+   "S04",
+   "S04 | 拍摄机位"
+  ],
+  [
+   781,
+   "S05",
+   "S05 | 拍摄机位"
+  ],
+  [
+   931,
+   "S06",
+   "S06 | 拍摄机位"
+  ],
+  [
+   1081,
+   "T05",
+   "T05 | 拍摄机位"
+  ],
+  [
+   1180,
+   "T06",
+   "T06 | 拍摄机位"
+  ],
+  [
+   1319,
+   "T08",
+   "T08 | 拍摄机位"
+  ],
+  [
+   1393,
+   "T09",
+   "T09 | 拍摄机位"
+  ],
+  [
+   1579,
+   "T12",
+   "T12 | 拍摄机位"
+  ],
+  [
+   1633,
+   "S02B_V5_LONG | HOLD",
+   "V5L | 01 座舱"
+  ]
+ ],
+ "shots": {
+  "03": {
+   "first": 241,
+   "last": 600,
+   "lens_drops": 106
+  },
+  "13": {
+   "first": 1633,
+   "last": 2082,
+   "lens_drops": 106
+  }
+ },
+ "packets": 810,
+ "live_mesh": [],
+ "drivers": {},
+ "rendered": false
+}

@@ -1,0 +1,267 @@
+{
+ "Snowline-Receipt/received-99b4618/checkpoint-1229/巨构/山体08/雪线巨拱_联合09B_高低雪线.blend": {
+  "sha256": "37e66032742117696d61a07616f8acd48eaaecbfb65be237c02ef296fbb50f40",
+  "bytes": 1728129018,
+  "pinned": true
+ },
+ "Snowline-Receipt/received-99b4618/checkpoint-1229/巨构/塔后暮光/左移试灯/T09-1486-C.json": {
+  "sha256": "3b5ce689b26bcd79aafe795fb735b012a0370e5cdd848c4baa03d44fb43ae507",
+  "bytes": 1313,
+  "pinned": true
+ },
+ "Snowline-Canopy-Storm-R1/__init__.py": {
+  "sha256": "1a02f44f0c6c2a9b0759fd0d0d9983d645931d9cede2bf57559ca3799d5cc394",
+  "bytes": 133,
+  "pinned": true
+ },
+ "Snowline-Canopy-Storm-R1/audit.py": {
+  "sha256": "b41d4ae6113e96c5f158f0d5a5ec862afe7a735d13b694cc9fd7922dfa3f0b1f",
+  "bytes": 8342,
+  "pinned": true
+ },
+ "Snowline-Canopy-Storm-R1/canopy.npz": {
+  "sha256": "ebfa1ab457e3b75f47f0b2b7d5f7c4223bc38dd559debc3fe7b7644e06ed6103",
+  "bytes": 124744,
+  "pinned": true
+ },
+ "Snowline-Canopy-Storm-R1/controls.json": {
+  "sha256": "6dee05982fdd6b872be7e5e83dd9231908db8c081a3a240adf5004bb9783514d",
+  "bytes": 1314,
+  "pinned": true
+ },
+ "Snowline-Canopy-Storm-R1/edge_guard.py": {
+  "sha256": "5a22cc1736bd2e68e38d52242b4036b4a61ca57278369d377ae1ecdad27778dd",
+  "bytes": 2346,
+  "pinned": true
+ },
+ "Snowline-Canopy-Storm-R1/exposure_03.json": {
+  "sha256": "58f5f729c5ba94a817a67c28177b7f306d7fb4c8d734a1836ea19089acb2e046",
+  "bytes": 5133,
+  "pinned": true
+ },
+ "Snowline-Canopy-Storm-R1/exposure_13.json": {
+  "sha256": "c248b3325a1fdb7830ce808550dbf25bcaaf90a73e6732d6c7cb3d68d19ce69c",
+  "bytes": 5474,
+  "pinned": true
+ },
+ "Snowline-Canopy-Storm-R1/final_geometry.json": {
+  "sha256": "48d405346cafbca55cf9da1fdaf86884ed3211c5d355a8e11fa5ebd2fa351e66",
+  "bytes": 16401,
+  "pinned": true
+ },
+ "Snowline-Canopy-Storm-R1/finish_report.py": {
+  "sha256": "6ae6a4cc7ca0c0a3699723ae84b0071c3d83c122de3dfd5905a043e5c04758b4",
+  "bytes": 557,
+  "pinned": true
+ },
+ "Snowline-Canopy-Storm-R1/flight.py": {
+  "sha256": "0392295280c82f6fb048d350f5357c1168f5fa7667f604c8c13e83bb74ee0e95",
+  "bytes": 3024,
+  "pinned": true
+ },
+ "Snowline-Canopy-Storm-R1/gauges.py": {
+  "sha256": "d2fe33091faf479ed8899bbf61b5ccf845b1589fe3e5e7bd4f549ba82e70a43f",
+  "bytes": 1838,
+  "pinned": true
+ },
+ "Snowline-Canopy-Storm-R1/inputs.py": {
+  "sha256": "30728df28bed1cd5f34b3b363d07795e4a8e2768fd2d40abe076805122cea19e",
+  "bytes": 1560,
+  "pinned": true
+ },
+ "Snowline-Canopy-Storm-R1/interface.py": {
+  "sha256": "348de12c43a11263849ccb5e19292fcbb5fcef84e7a15504e8a1b63ac5c346d3",
+  "bytes": 3996,
+  "pinned": true
+ },
+ "Snowline-Canopy-Storm-R1/metrics_03.json": {
+  "sha256": "dd167c4d8f5d0f67ee51907c3da612b782c484c9701a92487cb96764d213b4e3",
+  "bytes": 15248,
+  "pinned": true
+ },
+ "Snowline-Canopy-Storm-R1/packet_tests.py": {
+  "sha256": "c44488569de05b85a549b1e7373b001de6393daba01e4b286f84898136782996",
+  "bytes": 5955,
+  "pinned": true
+ },
+ "Snowline-Canopy-Storm-R1/parameters.py": {
+  "sha256": "1636a1bdc3c79c7daaa7eb5ce3e53f7f338a5893ca7a1ea1a8e1dd45d6904184",
+  "bytes": 2195,
+  "pinned": true
+ },
+ "Snowline-Canopy-Storm-R1/qualification.json": {
+  "sha256": "0acfeb809cb8e75789387851732c1151c532f82e85716b9a76b4fddb731191a2",
+  "bytes": 16416,
+  "pinned": true
+ },
+ "Snowline-Canopy-Storm-R1/qualification.py": {
+  "sha256": "c650ca450d855a1f1f30940f509709a1e4df80ee520289f3de745b2ca9ff8c92",
+  "bytes": 5296,
+  "pinned": true
+ },
+ "Snowline-Canopy-Storm-R1/results_03.json": {
+  "sha256": "bb78889d1ccc776516e06c9dc6a965e782ee17f81d7ce87ed0f2c0ff3c231f6c",
+  "bytes": 15288,
+  "pinned": true
+ },
+ "Snowline-Canopy-Storm-R1/results_13.json": {
+  "sha256": "037ef339afc4868bafdf0b2038e56e66673d6260c85ebea7bc1b9febdb7b347d",
+  "bytes": 16206,
+  "pinned": true
+ },
+ "Snowline-Canopy-Storm-R1/shapes.py": {
+  "sha256": "e96d1e8513c7306bb43c9099db57865fc2aae1e045f1019278e2901e37ec94fb",
+  "bytes": 7463,
+  "pinned": true
+ },
+ "Snowline-Canopy-Storm-R1/sightline.py": {
+  "sha256": "1e7106451d047c5c88ce19f5b9bb2eadad271832fc658dd63f337ce5005aef41",
+  "bytes": 1431,
+  "pinned": true
+ },
+ "Snowline-Canopy-Storm-R1/sightlines.json": {
+  "sha256": "12ebf9422e24b95b5f15147c96e1f0dfdbb9d6bed53a15e8cd1edd9f88a05290",
+  "bytes": 427,
+  "pinned": true
+ },
+ "Snowline-Canopy-Storm-R1/storm.py": {
+  "sha256": "033d93312b5caf6f562d48063beb44950662000879d8d86fa1b611c8ecee8543",
+  "bytes": 5844,
+  "pinned": true
+ },
+ "Snowline-Canopy-Storm-R1/surface.py": {
+  "sha256": "bd267159fe0aeee9cbbfeadd8be8737d0a9669cc47ada511c07bacd0f73d15f1",
+  "bytes": 3809,
+  "pinned": true
+ },
+ "Snowline-Canopy-Storm-R1/survey.py": {
+  "sha256": "059cd8c29a0f17b3e10fabe804ff3ab4b5ed0f42b403cb80862af3384a67130a",
+  "bytes": 2173,
+  "pinned": true
+ },
+ "Snowline-Canopy-Storm-R1/water.py": {
+  "sha256": "4eccdb48851a9bf9664dde72ec991ade78f729eaf73198b0d824822386be1e39",
+  "bytes": 7214,
+  "pinned": true
+ },
+ "Snowline-Canopy-Storm-R1/wind_survey.json": {
+  "sha256": "71f4b6db95312c2df5d72b28d6706b95308850fbbe3b59151dcfe63f6d4b9269",
+  "bytes": 12410,
+  "pinned": true
+ },
+ "Snowline-Canopy-Storm-R1/交付.md": {
+  "sha256": "388e6b749c9d3cfa205207170c3739297ff3d1e4c23808754ff2ea480bb3e55e",
+  "bytes": 8884,
+  "pinned": true
+ },
+ "Snowline-Canopy-Storm-R1/接入.md": {
+  "sha256": "f430d35477f33baba3cf63094de3abb823a566d11a1d922df3288d1d44ea9dbc",
+  "bytes": 5596,
+  "pinned": true
+ },
+ "Snowline-Airflow-Length-R1/profile.json": {
+  "sha256": "f75425f31076db6f9c6bc58d7df67e6a7734438719733324a1c85a59d552b6f9",
+  "bytes": 95269,
+  "pinned": true
+ },
+ "Snowline-Airflow-Length-R1/贴壁气流_四档长度_R1.blend": {
+  "sha256": "bf1bb39065f43ebc282c9a10750abc2ef25bb68333d24b833c03e7fcc15ebd42",
+  "bytes": 79506439,
+  "pinned": true
+ },
+ "Snowline-Airflow-Length-R1/audit/inputs.json": {
+  "sha256": "0fcf46b282b5d36135d26c59ae558494145b4aab1600a06e4828c1d2d8e4f0fc",
+  "bytes": 811,
+  "pinned": true
+ },
+ "Snowline-Airflow-Length-R1/audit/mesh.json": {
+  "sha256": "122abe629c0bd19831be156da2357d0c82c89b016254f373b12ab1bfa3620807",
+  "bytes": 43794,
+  "pinned": true
+ },
+ "Snowline-Airflow-Length-R1/audit/reopen.json": {
+  "sha256": "3aa33134d2b0cac494b495591c7507d5af2d67ad8f4ccb9a292f83601bbba2b5",
+  "bytes": 1700,
+  "pinned": true
+ },
+ "Snowline-Airflow-Length-R1/evidence/solid.json": {
+  "sha256": "21ba4e38de7a598aa7c968318fb21d191ae5a4c5798ea66ffaec3b4d9f12bef8",
+  "bytes": 5838911,
+  "pinned": true
+ },
+ "Snowline-Airflow-Length-R1/evidence/solid.npz": {
+  "sha256": "1f980c0d044581f778156b47a3bdb853bc27b042ca43862af068677a21af340c",
+  "bytes": 42459704,
+  "pinned": true
+ },
+ "Snowline-Receipt/received-99b4618/checkpoint-1229/巨构/贴壁气流-V7/routes.npy": {
+  "sha256": "67906308f749e35506f064e6ab5ee8f7244cf91e87516c3aab92c3726a92b2fa",
+  "bytes": 1763456,
+  "pinned": true
+ },
+ "Snowline-Receipt/received-99b4618/checkpoint-1229/巨构/贴壁气流-V7/domains.json": {
+  "sha256": "2d7e60aab41c08f5cee0168d6b2059e745bc15217b60a938846c1a04444375cc",
+  "bytes": 285102,
+  "pinned": true
+ },
+ "Snowline-Cockpit-Lens-R2/lens_r2.py": {
+  "sha256": "ec3d4186fcc75281f3b0157e9e01e02f797142a4b4b3771b1c5cb62fd1bee83d",
+  "bytes": 7930,
+  "pinned": false
+ },
+ "Snowline-Cockpit-Lens-R2/caps.py": {
+  "sha256": "c2382f155501c87cad6b4bbd543c63a9f7b2c75779dd318c19f9c38701707024",
+  "bytes": 5166,
+  "pinned": false
+ },
+ "Snowline-Cockpit-Lens-R2/bridge.py": {
+  "sha256": "36323daffba437b9564277cfd9d162f717802cdc6ceae26753dbb181135030df",
+  "bytes": 3539,
+  "pinned": false
+ },
+ "Snowline-Cockpit-Lens-R2/aperture.json": {
+  "sha256": "1cc7cff074c3a4f30587f2eb672ae54511e744756a89ce2af8331b49e3444980",
+  "bytes": 6497,
+  "pinned": false
+ },
+ "Snowline-Cockpit-Lens-R2/verification.json": {
+  "sha256": "4423716780885d613388a51936fe6e21575a0c120cb3f0fa655dfaf6e5c00da6",
+  "bytes": 19526,
+  "pinned": false
+ },
+ "Snowline-Cockpit-Lens-R2/check_status.json": {
+  "sha256": "95f8c4edb20c210f261227babb853f0ecb2988c24acc058cc3f3faee431f2625",
+  "bytes": 94,
+  "pinned": false
+ },
+ "Snowline-Cockpit-Review-01/inspect_host.py": {
+  "sha256": "3ae8b159d575509a09d96dce80372e9b6189e7e6145fb1a8142caf2c3386d557",
+  "bytes": 4387,
+  "pinned": false
+ },
+ "Snowline-Cockpit-Review-01/cockpit_review.py": {
+  "sha256": "182a693fd1f24a72910dba553b2f7ce1deb1fc7c252089e84b91b93424027e41",
+  "bytes": 15685,
+  "pinned": false
+ },
+ "Snowline-Merge-Repair-02/contract.py": {
+  "sha256": "4aa8fcf9c5b18585544f44eb734ddc193f2804969ce3422ead3e0a6239f4c5cd",
+  "bytes": 5596,
+  "pinned": false
+ },
+ "Snowline-Merge-Repair-02/light11.py": {
+  "sha256": "6601beed48b4e2be854377039d737d560263280fbbf67388fe23560e9856151a",
+  "bytes": 12851,
+  "pinned": false
+ },
+ "Snowline-Combined-Review-01/combined.py": {
+  "sha256": "075756a39ed4b2f7179fad4b947e34650b442ec06bc106b1ec9d34c81fdc31c0",
+  "bytes": 27657,
+  "pinned": false
+ },
+ "Snowline-Combined-Review-01/check.py": {
+  "sha256": "516e5ced1d8e49c7ae0d055ee26e69f195ce3de3f2ca2efb23383666530bd06c",
+  "bytes": 6034,
+  "pinned": false
+ }
+}

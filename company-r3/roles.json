@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "branch": "me",
+  "roles": {
+    "lead": {
+      "model": "12zx-vip/gpt-6.3-astra",
+      "thinking": "max",
+      "prompt": "PROMPT.txt"
+    },
+    "qa": {
+      "model": "12zx-vip/gpt-6.3-astra",
+      "thinking": "max",
+      "title": "雪线巨拱｜公司 · 答疑助理",
+      "prompt": "assistants/QA.txt"
+    },
+    "watch": {
+      "model": "workbuddy/deepseek-v4.1-flash",
+      "thinking": "high",
+      "title": "雪线巨拱｜公司 · 值守助理",
+      "prompt": "assistants/WATCH.txt"
+    },
+    "production": {
+      "model": "pirten/gpt-6.3-astra",
+      "thinking": "max",
+      "speed": "fast",
+      "prompt": "assistants/PRODUCTION.txt",
+      "createOnDemand": true
+    }
+  },
+  "initialProduction": [],
+  "automaticRender": false,
+  "automaticResume": false
+}

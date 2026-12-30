@@ -1,0 +1,33 @@
+{
+ "dependencies": {
+  "packed": 228,
+  "packed_volumes": 17,
+  "libraries": 0,
+  "unpacked_images": 0,
+  "weak_refs": 17,
+  "weak_paths_missing": 3,
+  "weak_count": 18658,
+  "other_paths": 0,
+  "stale_weak_links": 3
+ },
+ "uncategorized": [],
+ "weak": {
+  "source-f16c664c3157a3.blend": 930,
+  "source-537ced5add57a0.blend": 2376,
+  "source-1296f93176a779.blend": 2,
+  "source-9d6fd8def1e440.blend": 954,
+  "source-3f9259390c0371.blend": 810,
+  "source-a9f896607982e4.blend": 108,
+  "source-c4a76b42162a93.blend": 1868,
+  "source-7a6c99d2f3bb4c.blend": 48,
+  "source-b8c55a30d8f5a4.blend": 392,
+  "source-9bcd3b135bc454.blend": 610,
+  "source-7989d4f7109f2c.blend": 66,
+  "source-6a661fa30ccdd6.blend": 5454,
+  "source-ae811e5312b849.blend": 294,
+  "source-67112aa8e1dd26.blend": 2408,
+  "source-358f3ae057c4a4.blend": 618,
+  "source-3ad4c6a2d4af91.blend": 94,
+  "source-3c83bab8c23ddc.blend": 1626
+ }
+}
