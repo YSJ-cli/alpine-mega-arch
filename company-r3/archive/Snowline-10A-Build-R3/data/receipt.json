@@ -1,0 +1,16 @@
+{
+  "bytes": 1787771391,
+  "sha256": "c1c34bee30033d3b958102e5a560652d6bdb9d322ee7bc31756152ffad4f6587",
+  "source": {
+    "巨构/山体08/雪线巨拱_联合09B_高低雪线.blend": "37e66032742117696d61a07616f8acd48eaaecbfb65be237c02ef296fbb50f40",
+    "巨构/山体08/far_data.npz": "34c62a4e4db46e40149acca9f82aa73694e0b88bf66a7c9c112fc2ea52b22122",
+    "巨构/山体08/low09.npz": "d894e7dfc3e6e5ce1d8b22e47d716822b973dcb855aba312c8581aea297b9a40",
+    "巨构/山体08/near_data.npz": "1109ac5f7cebe159d9a9297334962da987ecf17ca8245c2a4e735c8db46c313a",
+    "巨构/山体08/high09.npy": "c75ece725c4997439f0ad1de0a9212ce97c13bb3cea3fde1bc8792a413622527",
+    "巨构/雪山验收/来图原件/snow_windpack_basecolor.webp": "dedfe692abcc4815de7526745c5e2731ffe6cdce5da2b227bf865c51256108b2",
+    "巨构/雪山验收/来图原件/gneiss_scree_basecolor.webp": "3cdd7043f8f54d934674cdf78781f8cea6bd6c0456bd040297b98e68e019010c",
+    "巨构/雪山验收/来图原件/snow_scoured_ice_basecolor.webp": "b7bd6f51f54e73fed6330df821d44b529731aa9682775c5185ab2b2134d0a344"
+  },
+  "version": "5.3.1",
+  "verified": true
+}

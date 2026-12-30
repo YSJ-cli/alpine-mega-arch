@@ -1,0 +1,300 @@
+{
+  "horizon_sha256": "5b64d654680fa235b248875c0fa2d2dc378413fc93969fc344f1237385ed4f30",
+  "version": [
+    5,
+    3,
+    1
+  ],
+  "rendered": false,
+  "near": {
+    "vertices": 932668,
+    "topology": "42fa119b3dbaf26688433a78e19adeec4e2359e2e3a223bad008cc382eda627b",
+    "xyz_sha256": "61dd7c4303e17df0ffd6c5b529f23dfe77be839723ab13a2193dd6208aeee121",
+    "changed": 487467,
+    "hard": 58707,
+    "protected": 74370,
+    "max_error": 3.04924415104324e-05,
+    "locked_error": 0.0,
+    "graph": {
+      "material": "10A R3 / 近坡 · 斜层岩壁与风积雪",
+      "reachable": 166,
+      "source_nodes": 112,
+      "original_normal": true,
+      "original_inputs_unchanged_except_snowline": true,
+      "frustum_coefficients": {
+        "313": {
+          "pack": [
+            329947,
+            0.22881860745765453
+          ],
+          "ice": [
+            70371,
+            0.19256857963945684
+          ],
+          "scree": [
+            2159,
+            0.08000891494255026
+          ]
+        },
+        "420": {
+          "pack": [
+            242659,
+            0.43792558043146895
+          ],
+          "ice": [
+            49405,
+            0.3591077215329759
+          ],
+          "scree": [
+            691,
+            0.07820190279784409
+          ]
+        },
+        "474": {
+          "pack": [
+            108425,
+            0.4399999976158142
+          ],
+          "ice": [
+            41582,
+            0.3799999952316284
+          ],
+          "scree": [
+            1560,
+            0.13604635947284666
+          ]
+        },
+        "1723": {
+          "pack": [
+            331696,
+            0.26332681380918954
+          ],
+          "ice": [
+            70778,
+            0.21932949553333722
+          ],
+          "scree": [
+            2262,
+            0.09136926843927966
+          ]
+        },
+        "1812": {
+          "pack": [
+            242659,
+            0.4379255850750254
+          ],
+          "ice": [
+            49405,
+            0.35910772202780206
+          ],
+          "scree": [
+            691,
+            0.07820190488921507
+          ]
+        }
+      }
+    },
+    "B_real": [
+      0.241424560546875,
+      0.563934326171875,
+      1.230316162109375,
+      1.668243408203125
+    ]
+  },
+  "low": {
+    "vertices": 817848,
+    "topology": "3ca5934bd6ba8a6af25b5d173d6f4657c75355ccb409e79ff28e2ccd1b7d53eb",
+    "xyz_sha256": "57085192cc96b9f480a54f3086d0fc33246aba13f6f2376fe626aa27eda5b7d6",
+    "changed": 93445,
+    "hard": 60350,
+    "protected": 61247,
+    "max_error": 7.62939453125e-06,
+    "locked_error": 0.0,
+    "graph": {
+      "material": "09 / 谷口片麻岩 · 风积薄雪",
+      "reachable": 164,
+      "source_nodes": 113,
+      "original_normal": true,
+      "original_inputs_unchanged_except_snowline": true,
+      "frustum_coefficients": {
+        "313": {
+          "pack": [
+            20336,
+            0.19825018227240718
+          ],
+          "ice": [
+            3931,
+            0.1791535318695426
+          ],
+          "scree": [
+            395,
+            0.03975297755099433
+          ]
+        },
+        "420": {
+          "pack": [
+            0,
+            0.0
+          ],
+          "ice": [
+            0,
+            0.0
+          ],
+          "scree": [
+            0,
+            0.0
+          ]
+        },
+        "474": {
+          "pack": [
+            0,
+            0.0
+          ],
+          "ice": [
+            0,
+            0.0
+          ],
+          "scree": [
+            0,
+            0.0
+          ]
+        },
+        "1723": {
+          "pack": [
+            11706,
+            0.21846294210088021
+          ],
+          "ice": [
+            1854,
+            0.18570473922836253
+          ],
+          "scree": [
+            221,
+            0.04735530996785026
+          ]
+        },
+        "1812": {
+          "pack": [
+            0,
+            0.0
+          ],
+          "ice": [
+            0,
+            0.0
+          ],
+          "scree": [
+            0,
+            0.0
+          ]
+        }
+      }
+    }
+  },
+  "far": {
+    "vertices": 2236508,
+    "topology": "edf60b6463a190cf41b4f29fba6af0c928195380f524724f4d0fb21595c76e37",
+    "xyz_sha256": "6e82434e6ab0c82ec7e4ef91c7063e2ead1b6a433bb07a0c6447a5b8f01e0dc3",
+    "changed": 301490,
+    "min_change_radius": 6870.6806640625,
+    "range": [
+      -794.3522338867188,
+      1166.13525390625
+    ],
+    "dz": [
+      0.0,
+      599.0331420898438
+    ]
+  },
+  "pictures": {
+    "pack": {
+      "name": "snow_windpack_basecolor.webp",
+      "sha256": "dedfe692abcc4815de7526745c5e2731ffe6cdce5da2b227bf865c51256108b2",
+      "size": 194164
+    },
+    "scree": {
+      "name": "gneiss_scree_basecolor.webp",
+      "sha256": "3cdd7043f8f54d934674cdf78781f8cea6bd6c0456bd040297b98e68e019010c",
+      "size": 315702
+    },
+    "ice": {
+      "name": "snow_scoured_ice_basecolor.webp",
+      "sha256": "b7bd6f51f54e73fed6330df821d44b529731aa9682775c5185ab2b2134d0a344",
+      "size": 180602
+    }
+  },
+  "consistency": {
+    "objects": 18821,
+    "actions": {
+      "actions": 666,
+      "curves": 1948,
+      "points": 243839,
+      "sha256": "eec27f7fcfba6d0358eb926c276e91dd03f70206334fe7ea0276bb2299454a54"
+    },
+    "external": {
+      "weak_references": 18040,
+      "all_paths_weak": true,
+      "distinct_weak": 16,
+      "non_weak_missing": 0,
+      "packed_originals": 226,
+      "original_hash": "505e86dc4c0ef34ae6454deec611f2d8640a1acd4a0d5cced9b9565b96d410f7",
+      "libraries": 0,
+      "media": {},
+      "types": {
+        ".blend": 9020
+      },
+      "unique_missing_file_paths": 3,
+      "distinct": 16,
+      "missing_hash": "25de835b5259f8f77f923c73d567ffbb9a08e7f854bc10764337d250deb326f5"
+    },
+    "checked_frames": 72,
+    "original_objects_match": true
+  },
+  "cut_tests": {
+    "1": {
+      "near": 0.0,
+      "far": 0.0,
+      "color": 0.0
+    },
+    "240": {
+      "near": 0.0,
+      "far": 0.0,
+      "color": 0.0
+    },
+    "241": {
+      "near": 0.0,
+      "far": 0.0,
+      "color": 1.0
+    },
+    "600": {
+      "near": 0.0,
+      "far": 0.0,
+      "color": 1.0
+    },
+    "601": {
+      "near": 0.0,
+      "far": 0.0,
+      "color": 0.0
+    },
+    "1632": {
+      "near": 0.0,
+      "far": 0.0,
+      "color": 0.0
+    },
+    "1633": {
+      "near": 0.0,
+      "far": 0.0,
+      "color": 1.0
+    },
+    "2082": {
+      "near": 0.0,
+      "far": 0.0,
+      "color": 1.0
+    },
+    "2083": {
+      "near": 0.0,
+      "far": 0.0,
+      "color": 0.0
+    }
+  },
+  "ok": true
+}

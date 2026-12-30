@@ -1,0 +1,252 @@
+{
+  "example": {
+    "previous_frame": 473,
+    "hit_frame": 474,
+    "contact_time": 473.1411315976111,
+    "id": 47401775,
+    "face": 4877,
+    "root": [
+      5.572559665889475,
+      0.47926152049100584,
+      0.8933727781281411
+    ],
+    "normal": [
+      0.13837664696858268,
+      0.9664743869535197,
+      0.21628491148610043
+    ],
+    "raw_rel_body": [
+      -211.13747502316542,
+      -44.06448180933422,
+      -8.297294821125444
+    ],
+    "local_approach_body": [
+      -169.78349073738215,
+      -131.56069215762327,
+      21.328562297257452
+    ],
+    "arrival_start_uv": [
+      0.7080784268189974,
+      0.5312334251960398
+    ],
+    "arrival_end_uv": [
+      0.7229517953043498,
+      0.4955478531011637
+    ],
+    "contact_prev_camera_uv": [
+      0.7343783009222298,
+      0.4772664671171713
+    ],
+    "contact_uv": [
+      0.7810640890352959,
+      0.48055785704387677
+    ],
+    "arrival_alpha": 0.12484075855414402,
+    "hit_alpha": 0.6757045074389492,
+    "powder_arms": 1,
+    "impact_error": 0.0,
+    "surviving_bead": 46101931,
+    "merged": true,
+    "root_to_bead_mm": 6.576945833897196,
+    "wet_at_impact": true,
+    "next_frame_bead": true,
+    "next_frame_trace": true,
+    "next_root_to_bead_mm": 26.73999118405795
+  },
+  "packets": {
+    "474": {
+      "arrival": {
+        "vertices": 12084,
+        "triangles": 10070,
+        "min_normal_gap_mm": 0.1723077330109951,
+        "below_1um": 0,
+        "outside_xy": 16086,
+        "max_range_m": 12.31438876072717,
+        "zero_area": 327
+      },
+      "impact": {
+        "vertices": 27104,
+        "triangles": 23716,
+        "min_normal_gap_mm": 0.11143263666463389,
+        "below_1um": 0,
+        "outside_xy": 1348,
+        "max_range_m": 2.6178901478135295,
+        "zero_area": 0
+      },
+      "powder": {
+        "vertices": 28016,
+        "triangles": 21012,
+        "min_normal_gap_mm": 0.1723077330109951,
+        "below_1um": 0,
+        "outside_xy": 5232,
+        "max_range_m": 2.6042351795582483,
+        "zero_area": 435
+      },
+      "bead": {
+        "vertices": 30379,
+        "triangles": 42888,
+        "min_normal_gap_mm": 0.11144211367272705,
+        "below_1um": 0,
+        "outside_xy": 3334,
+        "max_range_m": 2.581860264651975,
+        "zero_area": 0
+      },
+      "trail": {
+        "vertices": 153340,
+        "triangles": 76670,
+        "min_normal_gap_mm": 0.06682125587131982,
+        "below_1um": 0,
+        "outside_xy": 3330,
+        "max_range_m": 2.622390685898321,
+        "zero_area": 0
+      }
+    },
+    "477": {
+      "arrival": {
+        "vertices": 10800,
+        "triangles": 9000,
+        "min_normal_gap_mm": 0.20082764883723395,
+        "below_1um": 0,
+        "outside_xy": 13811,
+        "max_range_m": 12.624758355216779,
+        "zero_area": 325
+      },
+      "impact": {
+        "vertices": 26928,
+        "triangles": 23562,
+        "min_normal_gap_mm": 0.10004501660553601,
+        "below_1um": 0,
+        "outside_xy": 1337,
+        "max_range_m": 2.5964446775337966,
+        "zero_area": 0
+      },
+      "powder": {
+        "vertices": 27440,
+        "triangles": 20580,
+        "min_normal_gap_mm": 0.2916142132705622,
+        "below_1um": 0,
+        "outside_xy": 5795,
+        "max_range_m": 2.60117424149189,
+        "zero_area": 369
+      },
+      "bead": {
+        "vertices": 30838,
+        "triangles": 43536,
+        "min_normal_gap_mm": 0.11140759210050834,
+        "below_1um": 0,
+        "outside_xy": 2992,
+        "max_range_m": 2.556512450614768,
+        "zero_area": 0
+      },
+      "trail": {
+        "vertices": 150012,
+        "triangles": 75006,
+        "min_normal_gap_mm": 0.06682125587131982,
+        "below_1um": 0,
+        "outside_xy": 3779,
+        "max_range_m": 2.6248566622187033,
+        "zero_area": 0
+      }
+    }
+  },
+  "exposure_samples": {
+    "241": [
+      137,
+      135
+    ],
+    "259": [
+      161,
+      159
+    ],
+    "277": [
+      128,
+      127
+    ],
+    "295": [
+      133,
+      132
+    ],
+    "313": [
+      148,
+      145
+    ],
+    "331": [
+      139,
+      139
+    ],
+    "349": [
+      128,
+      127
+    ],
+    "367": [
+      125,
+      124
+    ],
+    "385": [
+      126,
+      123
+    ],
+    "403": [
+      130,
+      128
+    ],
+    "421": [
+      136,
+      134
+    ],
+    "439": [
+      105,
+      104
+    ],
+    "457": [
+      126,
+      125
+    ],
+    "473": [
+      55,
+      53
+    ],
+    "474": [
+      39,
+      36
+    ],
+    "475": [
+      42,
+      41
+    ],
+    "493": [
+      122,
+      120
+    ],
+    "511": [
+      129,
+      129
+    ],
+    "529": [
+      139,
+      137
+    ],
+    "547": [
+      151,
+      150
+    ],
+    "565": [
+      138,
+      136
+    ],
+    "583": [
+      137,
+      134
+    ],
+    "600": [
+      126,
+      124
+    ]
+  },
+  "exposure_counts": [
+    2800,
+    2762
+  ],
+  "diagonal_share": 0.9864285714285714,
+  "guards": true
+}

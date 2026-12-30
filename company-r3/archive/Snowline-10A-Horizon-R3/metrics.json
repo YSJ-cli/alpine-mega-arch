@@ -1,0 +1,348 @@
+{
+  "grid": {
+    "vertices": 2236508,
+    "changed": 301490,
+    "max_uplift": 599.0331420898438,
+    "original_minmax": [
+      -794.3522338867188,
+      1148.7203369140625
+    ],
+    "new_minmax": [
+      -794.3522338867188,
+      1166.13525390625
+    ],
+    "xy_bitwise_equal": true,
+    "outer_2500_identical": true,
+    "central_13000_identical": true,
+    "affected_face_to_flight_rectangle_lower_bound": 6441.803226735045,
+    "gradient_uplift_p50_p95_p99_max": [
+      0.10735519602894783,
+      0.38733890056610104,
+      0.5336906099319452,
+      0.8068834543228149
+    ]
+  },
+  "shots": {
+    "03": {
+      "before": {
+        "frame_clip": {
+          "frames": 338,
+          "samples": 18559
+        },
+        "frame_rim": {
+          "frames": 105,
+          "samples": 364
+        },
+        "frame_last_km": {
+          "frames": 225,
+          "samples": 1057
+        },
+        "frame_outer_loss": {
+          "frames": 225,
+          "samples": 1057
+        },
+        "guard_rim": {
+          "frames": 313,
+          "samples": 1571
+        },
+        "guard_last_km": {
+          "frames": 346,
+          "samples": 6366
+        },
+        "rear_rim": {
+          "frames": 359,
+          "samples": 9055
+        },
+        "rear_last_km": {
+          "frames": 360,
+          "samples": 25506
+        },
+        "all_rim": {
+          "frames": 360,
+          "samples": 15801
+        },
+        "all_last_km": {
+          "frames": 360,
+          "samples": 51495
+        },
+        "all_outer_loss": {
+          "frames": 360,
+          "samples": 51491
+        },
+        "all_clip": {
+          "frames": 343,
+          "samples": 18923
+        },
+        "guard_over_distance": {
+          "frames": 355,
+          "samples": 19929
+        },
+        "rear_over_distance": {
+          "frames": 360,
+          "samples": 43199
+        },
+        "all_over_distance": {
+          "frames": 360,
+          "samples": 120742
+        }
+      },
+      "after": {
+        "frame_clip": {
+          "frames": 0,
+          "samples": 0
+        },
+        "frame_rim": {
+          "frames": 0,
+          "samples": 0
+        },
+        "frame_last_km": {
+          "frames": 0,
+          "samples": 0
+        },
+        "frame_outer_loss": {
+          "frames": 0,
+          "samples": 0
+        },
+        "guard_rim": {
+          "frames": 0,
+          "samples": 0
+        },
+        "guard_last_km": {
+          "frames": 0,
+          "samples": 0
+        },
+        "rear_rim": {
+          "frames": 0,
+          "samples": 0
+        },
+        "rear_last_km": {
+          "frames": 0,
+          "samples": 0
+        },
+        "all_rim": {
+          "frames": 0,
+          "samples": 0
+        },
+        "all_last_km": {
+          "frames": 0,
+          "samples": 0
+        },
+        "all_outer_loss": {
+          "frames": 0,
+          "samples": 0
+        },
+        "all_clip": {
+          "frames": 0,
+          "samples": 0
+        },
+        "guard_over_distance": {
+          "frames": 0,
+          "samples": 0
+        },
+        "rear_over_distance": {
+          "frames": 0,
+          "samples": 0
+        },
+        "all_over_distance": {
+          "frames": 0,
+          "samples": 0
+        }
+      },
+      "elevation_change_median_p95_max_deg": [
+        0.49140856774156083,
+        1.115676507798966,
+        1.8540056462107835
+      ],
+      "max_rise_frame_az": [
+        472,
+        91.0
+      ],
+      "max_depth_in_frame": 16034.872136481687,
+      "max_all_distance": 16823.89232948169,
+      "peak_clip_deg": [
+        0.982479630585705,
+        0.0
+      ],
+      "peak_outer_km_deg": [
+        0.6313364814915865,
+        0.0
+      ],
+      "all_margin_km_deg": 0.04774830792582008,
+      "radius_p10_p50_p90_far": [
+        11875.953122907937,
+        14076.876131726047,
+        15487.578035749955
+      ],
+      "radius_before_angles_no_longer_in_frame": 227
+    },
+    "13": {
+      "before": {
+        "frame_clip": {
+          "frames": 0,
+          "samples": 0
+        },
+        "frame_rim": {
+          "frames": 450,
+          "samples": 4259
+        },
+        "frame_last_km": {
+          "frames": 450,
+          "samples": 13724
+        },
+        "frame_outer_loss": {
+          "frames": 450,
+          "samples": 13721
+        },
+        "guard_rim": {
+          "frames": 394,
+          "samples": 1771
+        },
+        "guard_last_km": {
+          "frames": 441,
+          "samples": 7689
+        },
+        "rear_rim": {
+          "frames": 450,
+          "samples": 12729
+        },
+        "rear_last_km": {
+          "frames": 450,
+          "samples": 34252
+        },
+        "all_rim": {
+          "frames": 450,
+          "samples": 21570
+        },
+        "all_last_km": {
+          "frames": 450,
+          "samples": 74126
+        },
+        "all_outer_loss": {
+          "frames": 450,
+          "samples": 74122
+        },
+        "all_clip": {
+          "frames": 0,
+          "samples": 0
+        },
+        "guard_over_distance": {
+          "frames": 0,
+          "samples": 0
+        },
+        "rear_over_distance": {
+          "frames": 0,
+          "samples": 0
+        },
+        "all_over_distance": {
+          "frames": 0,
+          "samples": 0
+        }
+      },
+      "after": {
+        "frame_clip": {
+          "frames": 0,
+          "samples": 0
+        },
+        "frame_rim": {
+          "frames": 0,
+          "samples": 0
+        },
+        "frame_last_km": {
+          "frames": 0,
+          "samples": 0
+        },
+        "frame_outer_loss": {
+          "frames": 0,
+          "samples": 0
+        },
+        "guard_rim": {
+          "frames": 0,
+          "samples": 0
+        },
+        "guard_last_km": {
+          "frames": 0,
+          "samples": 0
+        },
+        "rear_rim": {
+          "frames": 0,
+          "samples": 0
+        },
+        "rear_last_km": {
+          "frames": 0,
+          "samples": 0
+        },
+        "all_rim": {
+          "frames": 0,
+          "samples": 0
+        },
+        "all_last_km": {
+          "frames": 0,
+          "samples": 0
+        },
+        "all_outer_loss": {
+          "frames": 0,
+          "samples": 0
+        },
+        "all_clip": {
+          "frames": 0,
+          "samples": 0
+        },
+        "guard_over_distance": {
+          "frames": 0,
+          "samples": 0
+        },
+        "rear_over_distance": {
+          "frames": 0,
+          "samples": 0
+        },
+        "all_over_distance": {
+          "frames": 0,
+          "samples": 0
+        }
+      },
+      "elevation_change_median_p95_max_deg": [
+        0.5035769575196141,
+        1.0925972624016878,
+        1.8540056438412393
+      ],
+      "max_rise_frame_az": [
+        1864,
+        91.0
+      ],
+      "max_depth_in_frame": 23442.92994277392,
+      "max_all_distance": 27087.59062365042,
+      "peak_clip_deg": [
+        0.0,
+        0.0
+      ],
+      "peak_outer_km_deg": [
+        0.7508042056520747,
+        0.0
+      ],
+      "all_margin_km_deg": 0.04091625001876675,
+      "radius_p10_p50_p90_far": [
+        11205.432229885319,
+        13606.56301810189,
+        15317.37847287672
+      ],
+      "radius_before_angles_no_longer_in_frame": 186
+    }
+  },
+  "uncovered": [],
+  "far_only_dense": {
+    "increment_deg": 0.125,
+    "samples": 2332800,
+    "failures": []
+  },
+  "baseline_slope_errors": [
+    4.839878497975292e-16,
+    4.839878497975292e-16
+  ],
+  "inputs_sha256": {
+    "far_data.npz": "34c62a4e4db46e40149acca9f82aa73694e0b88bf66a7c9c112fc2ea52b22122",
+    "cameras.csv": "0475e36ead41be29f9e90fa97b5b995c308a89f3d7d179b012c0480200dcff27",
+    "profile03.npz": "3ddecbddca33aae08e151f2fd1c573089be43d86c315aa87b3c62754729958e3",
+    "profile13.npz": "afb398dbb3ac2e4cf39478a0b8c951808c49145a0bb09f37866a86523423191d"
+  },
+  "sha256": "5b64d654680fa235b248875c0fa2d2dc378413fc93969fc344f1237385ed4f30"
+}

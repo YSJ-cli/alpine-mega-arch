@@ -1,0 +1,26 @@
+{
+  "03": {
+    "hud": {
+      "triangles": 16896,
+      "intersections": 0,
+      "frame": 474
+    },
+    "body": {
+      "triangles": 1943650,
+      "intersections": 0,
+      "frame": 474
+    }
+  },
+  "13": {
+    "hud": {
+      "triangles": 16896,
+      "intersections": 0,
+      "frame": 1865
+    },
+    "body": {
+      "triangles": 1943650,
+      "intersections": 0,
+      "frame": 1865
+    }
+  }
+}

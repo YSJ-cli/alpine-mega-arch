@@ -1,0 +1,698 @@
+{
+  "name": "Snowline_09B_0752_WorldSnow_R1.blend",
+  "bytes": 3829120669,
+  "sha256": "11d7de48639aa5cc24f0f3e379ef9663d85bbde7553d2f122122974966956102",
+  "encoding": "gzip",
+  "parts": [
+    {
+      "file": "Snow752.001.bin",
+      "bytes": 2776455,
+      "sha256": "d9f8b064f6c023bdfba545ac334f7fd47cfb4edd6b0aa2645f75f097814cb26e",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.002.bin",
+      "bytes": 14031963,
+      "sha256": "85d2af398ff9dbc6c095c79aaf045a70da48803a3236e13f0d5a8873a6eaccf7",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.003.bin",
+      "bytes": 26149598,
+      "sha256": "1687f8d011b1cd99b02a26b8430e3eb5b986aa82ce61c6568c02136db93e82e5",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.004.bin",
+      "bytes": 24795430,
+      "sha256": "e5d2414866876f6f6b886905d832196e16f28b45d4427240a21e1c59083f4198",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.005.bin",
+      "bytes": 27009412,
+      "sha256": "0cd3e393122cf86dfa52b929b0d7ec733e4b788ff2dfa4121b15c357494fd06b",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.006.bin",
+      "bytes": 17193713,
+      "sha256": "5734f062f3132acd6c9c96d8edb1df92579ae5e595bd0cf67336a746fdec3e2b",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.007.bin",
+      "bytes": 12140893,
+      "sha256": "0f66d9f910f95b6ce3a2864a80677dae3a92d24e532f0a1df998ab898bae5446",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.008.bin",
+      "bytes": 13636638,
+      "sha256": "373a496072b892404795e2810bc20e02996d01e56b1877d6f792c38935c20bd7",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.009.bin",
+      "bytes": 11539103,
+      "sha256": "cf9af2f45d12032a28d56be01f69c4a2c1296713938c83a9b60c23b10b937779",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.010.bin",
+      "bytes": 15487698,
+      "sha256": "db12d0a9d60250df0c680633a0a5fb3589e2f1585cd57541912836b60d412828",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.011.bin",
+      "bytes": 13514744,
+      "sha256": "b21fee7d06c2b283df47825247ae3d0fcdadb9e967422ef5d2ee71a795887f67",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.012.bin",
+      "bytes": 16421857,
+      "sha256": "9de2916d7c1753dc8af9ed3eaf0b9bbab80eee44f36f2aa4f55a8a2b19e5e062",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.013.bin",
+      "bytes": 15295693,
+      "sha256": "6e517c06ebf8ec50a2b0161828894408c066e665f697b9f38992ecd06297b939",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.014.bin",
+      "bytes": 20514036,
+      "sha256": "fbe53fdf9bf15c84d16a3dcd68b3bee1e843f5936f410226f927f6fe85af2842",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.015.bin",
+      "bytes": 21656304,
+      "sha256": "8fcc88224826066f54b403b173ea4e63412cdec6a5b718adfb7361d491635573",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.016.bin",
+      "bytes": 15955708,
+      "sha256": "4bf56a9cdf391b3c9c1412f11ce19f369ed14087c7d6d117e15a43c94012ce3b",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.017.bin",
+      "bytes": 18189167,
+      "sha256": "014d7a6c8bbd652b7797600a4d1830377b9d64a73bbf83de4d43dc698e61f4ed",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.018.bin",
+      "bytes": 14955773,
+      "sha256": "e2e6134a9cecb3f6fb42cb22ddaeadf63445b0e1d8654dc3fbf7b3284f1171d6",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.019.bin",
+      "bytes": 19355554,
+      "sha256": "f1fdaf2f7350f336f288cbfec6ebdd8284f574a21acb49a319e34cbb7ca5ba9d",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.020.bin",
+      "bytes": 9348303,
+      "sha256": "48d181b455d7438a65061e2e492497752b76803c83530e090661ed5502a5a533",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.021.bin",
+      "bytes": 14145787,
+      "sha256": "1a7c54447d088fc0ff1bc9bd474465d77d338af9015ae66e63ecbdfbfa190b65",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.022.bin",
+      "bytes": 10847339,
+      "sha256": "e31255336ee45cffe9334ff7487617b4224478c174e87c3e8338ad0ae1fd738e",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.023.bin",
+      "bytes": 13475448,
+      "sha256": "721877f8bc04cb869070ddfbabf3f5f8b1881d53db7db8cf0c58833fa2d8dbca",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.024.bin",
+      "bytes": 11522173,
+      "sha256": "12d54d3400829c8a8a7151378bfd9083968a266311bf94032f892dde750988ec",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.025.bin",
+      "bytes": 15267291,
+      "sha256": "bae4f3d498e5177ebf88fae0c7a224559ba69ada11ff6bc26ea4c6c5f7e5d4fb",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.026.bin",
+      "bytes": 16405948,
+      "sha256": "9702635a9ad348b626a26cfd816dbdedcffc65c8f5deb02caceff9e2aed87d57",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.027.bin",
+      "bytes": 16156010,
+      "sha256": "3d2876d237ee781ecbe9c8d942ec8354f28f5fab3c6a8d297833ee98bd34c607",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.028.bin",
+      "bytes": 16134933,
+      "sha256": "68f3bbe5fc8eccc0605e48d840e5f7bd3170fc9f4c876268f86e78ffbb6b4bca",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.029.bin",
+      "bytes": 17360574,
+      "sha256": "7279f48a788abaabd6163e046d61194442fec84dd4623586f9dc2ff73ca8848f",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.030.bin",
+      "bytes": 16823679,
+      "sha256": "290e3106f9b2842dc8a62231242e8505cfab60d731a9a8ba0f3acb82cedf1ef1",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.031.bin",
+      "bytes": 14370728,
+      "sha256": "9788766e5363b03461a759141d458dd831cb0df4715e81fd1746ea6b7f7df5ff",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.032.bin",
+      "bytes": 11689274,
+      "sha256": "bd9a97a578b742fcd6d20f031745b5f4cea80f8d364da1fabb5bfaa7c84ed903",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.033.bin",
+      "bytes": 12565057,
+      "sha256": "c19808d6b75e85ab1f8e790e2cb020a62132d874f1fad683cff84f4f8eba14d5",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.034.bin",
+      "bytes": 14155860,
+      "sha256": "5a34b3c78c84b2cd3c52bdc346ecc864f96f5c9304df8961db9245a9a6a00c1a",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.035.bin",
+      "bytes": 10678450,
+      "sha256": "e73729b1f210766ed2ed48b25fb7cc5e0d81a585da2626058c5763816ac55ec5",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.036.bin",
+      "bytes": 15228637,
+      "sha256": "d8a7b4a950f54083a70c653d105a20d6ebcf2fec3548d72d6e93a973ea0383b8",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.037.bin",
+      "bytes": 12654702,
+      "sha256": "ead6c8cdb37f5eacf714a8aceb41ab59bea5e4af3b9b9e027757e8ff7e19db53",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.038.bin",
+      "bytes": 6193803,
+      "sha256": "51281e2475e5c6c99bb244b2c0c2c60ace07e45ed3eb3ec4985f77a4d9a38721",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.039.bin",
+      "bytes": 11365681,
+      "sha256": "794547c45ee5de163b8880de64d37c62de99ced7588fc06479ff7b653fd3511a",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.040.bin",
+      "bytes": 10382350,
+      "sha256": "e2db029e02db118c7492e4f7523231204b862adf722451891e36bd56404310d3",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.041.bin",
+      "bytes": 14270243,
+      "sha256": "3e58f9d74fd0ee07496d340117ec3b42864d6b3b0b3fbab9c60b5ce15b0cdafc",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.042.bin",
+      "bytes": 12243516,
+      "sha256": "1dec9ae96d1299c3f44f259476487d15ce0a79ceefe99e1b030d0ce2c4ed9ee2",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.043.bin",
+      "bytes": 5318932,
+      "sha256": "917a9403841ff76da747abc065240f246d7a496a459af5f49b8b28f030432f67",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.044.bin",
+      "bytes": 15264982,
+      "sha256": "3ad1e66ae8086eac3a45d7ba9230eda44c6f57ae3eef25ff8f66a47803d7bdf6",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.045.bin",
+      "bytes": 12681134,
+      "sha256": "3e60c070580a9cb108d8f81b77eff06a622cd1cf126b7100ca6e39cdab990c43",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.046.bin",
+      "bytes": 12199223,
+      "sha256": "94f398489ee0c316d85444c90420651598b4323eaddc93eb044367c41b81cf25",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.047.bin",
+      "bytes": 4605029,
+      "sha256": "f83742ad933fda4badf7a722645abf86b5f3205443533e709e67499d80ac49c1",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.048.bin",
+      "bytes": 15433735,
+      "sha256": "d25b083fcc4b28ebaea468ef99014408a93e6b9c0b67b9c7514ef8ffe9ad59d6",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.049.bin",
+      "bytes": 12238927,
+      "sha256": "89afc2b97013020d8bdcf75e1ba4c990cddd2e7e54404b44822ed9f7dcbd81fa",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.050.bin",
+      "bytes": 11306272,
+      "sha256": "fc3f059dbd4eab12c2dd9ecfa4384d1c724332bf376c70b0ca52182ecf481fa9",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.051.bin",
+      "bytes": 10445685,
+      "sha256": "3f15a3baaf1d5600ff6539a1a49d9aea01a4b1bd7b5bc2141d2c6acd69fbaa3f",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.052.bin",
+      "bytes": 11244588,
+      "sha256": "71d9796b08e3c3858d4376dc02d0a0b5204ff70b7b84516386c6d6986e2e07fd",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.053.bin",
+      "bytes": 12591659,
+      "sha256": "02b1fee06808091133f5fd8a773460e66154df1b08da7783a4094eaaf2ecaa57",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.054.bin",
+      "bytes": 12079373,
+      "sha256": "f3a01cf459dd121b586d07d34274a195688e71160340f6a7b22c64a3b1d022ad",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.055.bin",
+      "bytes": 7369193,
+      "sha256": "44991e6ddc2ac65f9d86c9a5569a8232279ce1bb82c60bce7a02401c3f014706",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.056.bin",
+      "bytes": 14004776,
+      "sha256": "156def8125e8bf6e5d5f770039079a6e1e8a7c04df91f94071735679ee2c7ad7",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.057.bin",
+      "bytes": 12385856,
+      "sha256": "2463b06628db50c80ac511ab9ef3ef5494823a6a234bdb601dba9725ebbd3c00",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.058.bin",
+      "bytes": 12273551,
+      "sha256": "1dedd52e7d65b86972794d850a270ab1d33f9b51168370ec58f5d7628336fd67",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.059.bin",
+      "bytes": 5247516,
+      "sha256": "152a0471989ed536ae9bbd5aefff6107fbd3c4865e8e1bfa5a82612b360b0a8a",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.060.bin",
+      "bytes": 19093329,
+      "sha256": "ed484c5e7472d971295f34ac0b251c342379242cac79ffcba5e2e4e305431bb1",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.061.bin",
+      "bytes": 12793743,
+      "sha256": "a8e853378fbf0b7a69a405d1a7f7abb291118d62014b506b6b1b22a2405a4991",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.062.bin",
+      "bytes": 12044119,
+      "sha256": "c356c41ea6ce5460e5051738b4df36819c51cd538109b208ce3e82ada5f871ec",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.063.bin",
+      "bytes": 12805581,
+      "sha256": "1c7eeefc327a3ea16ca6769c9ce89e8e18c7ad9be9207b04e958c62dfcc36a25",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.064.bin",
+      "bytes": 6599686,
+      "sha256": "de734771240eceed7845c23fee4650dd6bf74d26e7838a510d0b9abbc4fa8714",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.065.bin",
+      "bytes": 12280108,
+      "sha256": "d93c114d6375e39d05a8c27fb4dc2ecca9af558d28c4b2361b407200f213b05d",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.066.bin",
+      "bytes": 8553216,
+      "sha256": "9088f8c519285b0dd8452826d5c1dd8257454493a5833593ac1e5386e923c702",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.067.bin",
+      "bytes": 16711747,
+      "sha256": "d35db163d1df1a5de881dbad2d982825d489734ab776a2f9080c5b7cdfe0763d",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.068.bin",
+      "bytes": 7373435,
+      "sha256": "de692f777ce342ef4277957337f6cf9b63cf92a9f2a5ac7779d39fcb016e6a3d",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.069.bin",
+      "bytes": 14649526,
+      "sha256": "881c5ebea8ecf4875a5476b36daf24a122e4add04b6f33e4ce5a99bf643d4550",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.070.bin",
+      "bytes": 12282774,
+      "sha256": "0ad7f407dcf90f36d0b5dd1d1f7ea76e38c27efdbf3e7fd353a377c29087b1a0",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.071.bin",
+      "bytes": 6630462,
+      "sha256": "1c589f3e8f5db26e52d81b09cf4ee7ac9f2c1f5f624051a6ebdbdb541cd578aa",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.072.bin",
+      "bytes": 18267718,
+      "sha256": "4d6f77460d3ab62d8a17507610b91757c03ac6c9390fece456ff41e026dd866c",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.073.bin",
+      "bytes": 13899130,
+      "sha256": "6f3b0aa01b79353fdb9212db6bc5e7e4018de4dd3d3492b97fab6982a4c6fa1e",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.074.bin",
+      "bytes": 8641741,
+      "sha256": "a2fc809801544a4eee3125be761356d4f4293ef06183cc8157bf6e0d6f842834",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.075.bin",
+      "bytes": 2268273,
+      "sha256": "8d5a8548d11db791864f24991719d6b5171bb90e95dc85e31a37c18e0154fbd2",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.076.bin",
+      "bytes": 14877704,
+      "sha256": "08a6344d0183c24d673a4c611e897f6978c90feb7110e129e4a11f6fc885d529",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.077.bin",
+      "bytes": 8153509,
+      "sha256": "5138aca2d03ad3edc7bc9a7811be150694674f6f22528d4e5685890a4e11407f",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.078.bin",
+      "bytes": 12563587,
+      "sha256": "c7925de4d7709b5b718bf5c3a486dd0da48e1be428d9008ac37b31173cced2b6",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.079.bin",
+      "bytes": 9715009,
+      "sha256": "8446244b937d194cee11516c28d5867c0f56d710b15e8a40defbb3eb990ccd88",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.080.bin",
+      "bytes": 14545834,
+      "sha256": "1af83ec35d996f9372143f101c9f3f5b534a5ae5cef3acdbe48699eb18cee383",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.081.bin",
+      "bytes": 16010981,
+      "sha256": "4b975f8f551d3cd9717088a1b1101c752af8baba03a201765d51bafe2f3faa3c",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.082.bin",
+      "bytes": 15883192,
+      "sha256": "9505c105456bc678a1857ad8f286e7b5ee07408cc0dcc108fe4b6d95d4d5ee4a",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.083.bin",
+      "bytes": 13707287,
+      "sha256": "7b0adbe36f39e4e5e50beed514da3d0f5e6cc93a9b0e0dc8d7df8fb2ba76a721",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.084.bin",
+      "bytes": 16803906,
+      "sha256": "c4c25c90fadb013604a0720c955636f67ebfaa2d41bc388d5d3f6b342a792c59",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.085.bin",
+      "bytes": 15659666,
+      "sha256": "815bb17f756ea055522af6c6d6392fe388a035d5a5906d6aaf106ce356d31447",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.086.bin",
+      "bytes": 21452735,
+      "sha256": "ae36ecdd69e923d08364600de4a7bef1b6cdfea1de2f3bd0e7ffa9d7023800e8",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.087.bin",
+      "bytes": 12925818,
+      "sha256": "09e17aab8b3d8ead9408216e587e16c61840667a8088719e8431d7beb0937005",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.088.bin",
+      "bytes": 21023594,
+      "sha256": "cc3b05d72fed79eabad15dda835aab3db776e07dd8229cf1584ef1f6f34f18e3",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.089.bin",
+      "bytes": 12488030,
+      "sha256": "355fb993b4cbbd26012534cbb9196565f8b44dcafc00ddf615b7927a7b79657c",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.090.bin",
+      "bytes": 15311660,
+      "sha256": "90b4ddbb7503eee0be1f6166f1e1874b63abb058e96f860541e551618d35cce2",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.091.bin",
+      "bytes": 11592161,
+      "sha256": "39c25331530677a241a6033d4b418dcfffe6538bb59df35901c9a517825d25d7",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.092.bin",
+      "bytes": 13356319,
+      "sha256": "971344d1429ce2c0454cad9c815791e5c041e6bb05d36bca1a4118327ddac0e4",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.093.bin",
+      "bytes": 18643161,
+      "sha256": "d3ec7ce21a7a8dbce210da1a3859140d19bd83688244e70a374d23902e9f2d86",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.094.bin",
+      "bytes": 11520874,
+      "sha256": "8f096d8e0a44ecd209d06b3e5b544eff78f8696bcc1dc6c6eb6122a9c292778d",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.095.bin",
+      "bytes": 13914658,
+      "sha256": "85645229db963480b1d0811ace4fad0ccc2e55262f0e2b1992219f1ba0433a1d",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.096.bin",
+      "bytes": 8959952,
+      "sha256": "9d3a163c1ba2cfbaadf0d0045b3135609bb729966ebb76607be749dce4837ad0",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.097.bin",
+      "bytes": 17859145,
+      "sha256": "e9ef9e385c6ef7603ce28b59ce0155421276d8879195427737c3961448a6d60c",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.098.bin",
+      "bytes": 12380673,
+      "sha256": "b1c01719d63936483ed58737bbc2738bad0dc9572209078cfe8c5b1ecf54f2b0",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.099.bin",
+      "bytes": 13816316,
+      "sha256": "30beac08906513f7dcf5bb9d1891bb524412ef63f2e5036d8dbf2bca0678624e",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.100.bin",
+      "bytes": 9057934,
+      "sha256": "13156914974a413a0293939245a8a49cc787dd7cd8ea8e04f597098c1c2f474b",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.101.bin",
+      "bytes": 18813226,
+      "sha256": "63200829e2d1aa2147b25a5c83a80a466db00f4933fb3ed96c693570cfa71827",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.102.bin",
+      "bytes": 10633404,
+      "sha256": "3d2e57980cac70df66ac9614799ba0d52e9b0e6ebdcf4f807364e95288929593",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.103.bin",
+      "bytes": 11312358,
+      "sha256": "ea844de2fe193f46b4879718f6ccda659d2b65694a44f4e3433dd324b2ebeed6",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.104.bin",
+      "bytes": 12644092,
+      "sha256": "4ed0d004a8abfae03512983acdbd8aba645de9661f7db10e858960f5074e0c9a",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.105.bin",
+      "bytes": 14769896,
+      "sha256": "e5463ec0d36bdf1b2284ce8b60a1822b7f14d116c1959d0e82f7f1fef215add5",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.106.bin",
+      "bytes": 17161299,
+      "sha256": "2c449e04e7d09e938fdd07a757c995f69b96d17092c41ecaa306c8dc24563a5d",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.107.bin",
+      "bytes": 29924614,
+      "sha256": "5846a607a4fd8be25acde4eba570e94b143893e8ac6b6fd8b9d0b20f43ec94ba",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.108.bin",
+      "bytes": 17560059,
+      "sha256": "b46ec110d3e377994cccda296002036784e660843dcc578cf7c7ac9ea80ac26c",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.109.bin",
+      "bytes": 2471795,
+      "sha256": "fe104b76c19ba514fc326205e5e2b3f528fc0e4c95a33e519c3ea6f095512354",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.110.bin",
+      "bytes": 2549224,
+      "sha256": "b1d1a94343a930011fa07135e8f9b2e7393f1eebec799122542e04a0e98b5288",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.111.bin",
+      "bytes": 11168148,
+      "sha256": "040d775d79c709536ee2ed41c0bf0862eaf38a752a4efb1ae1fd9132f5452b6a",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.112.bin",
+      "bytes": 33198350,
+      "sha256": "901cec0e6931350f44f7346f3a5af10dfadcc4703b13773feb2d9e03f55f33a1",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.113.bin",
+      "bytes": 23817855,
+      "sha256": "a01554b7089a8f6508444303eb0c394b43e42e9eceb4c06499742015323d2efe",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.114.bin",
+      "bytes": 5062919,
+      "sha256": "c7333b60f13fcda0d638a97acb28dcf04e5862db31ef48009aaae764d0056710",
+      "rawBytes": 33554432
+    },
+    {
+      "file": "Snow752.115.bin",
+      "bytes": 873443,
+      "sha256": "3a4cf27787dcb568216ef112e7b799e8d22eaf9e29e1e30ae8b11c920c79e1f5",
+      "rawBytes": 3915421
+    }
+  ]
+}

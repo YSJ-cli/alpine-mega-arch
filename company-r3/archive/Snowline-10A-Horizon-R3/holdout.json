@@ -1,0 +1,109 @@
+{
+  "samples": 2332800,
+  "checks": [
+    {
+      "shot": "03",
+      "offset": 0.0625,
+      "failures": 0,
+      "max_distance": 16818.407008590657,
+      "peak_clip_deg": 0.0,
+      "peak_outer_deg": 0.0,
+      "min_margin_deg": 0.04343246961775607
+    },
+    {
+      "shot": "13",
+      "offset": 0.0625,
+      "failures": 0,
+      "max_distance": 26985.075170801163,
+      "peak_clip_deg": 0.0,
+      "peak_outer_deg": 0.0,
+      "min_margin_deg": 0.026222001256725136
+    },
+    {
+      "shot": "03",
+      "offset": 0.1875,
+      "failures": 0,
+      "max_distance": 16796.344775061556,
+      "peak_clip_deg": 0.0,
+      "peak_outer_deg": 0.0,
+      "min_margin_deg": 0.06092969519102642
+    },
+    {
+      "shot": "13",
+      "offset": 0.1875,
+      "failures": 0,
+      "max_distance": 27040.67488379582,
+      "peak_clip_deg": 0.0,
+      "peak_outer_deg": 0.0,
+      "min_margin_deg": 0.0076643587871025876
+    },
+    {
+      "shot": "03",
+      "offset": 0.3125,
+      "failures": 0,
+      "max_distance": 16764.665586869254,
+      "peak_clip_deg": 0.0,
+      "peak_outer_deg": 0.0,
+      "min_margin_deg": 0.04378972153225824
+    },
+    {
+      "shot": "13",
+      "offset": 0.3125,
+      "failures": 0,
+      "max_distance": 27096.64451536231,
+      "peak_clip_deg": 0.0,
+      "peak_outer_deg": 0.0,
+      "min_margin_deg": 0.03315532578065916
+    },
+    {
+      "shot": "03",
+      "offset": 0.4375,
+      "failures": 3,
+      "max_distance": 22379.151313943676,
+      "peak_clip_deg": 0.009580125521838373,
+      "peak_outer_deg": 0.0,
+      "min_margin_deg": 0.03937120593164867
+    },
+    {
+      "shot": "13",
+      "offset": 0.4375,
+      "failures": 0,
+      "max_distance": 27108.063226536648,
+      "peak_clip_deg": 0.0,
+      "peak_outer_deg": 0.0,
+      "min_margin_deg": 0.03937120593164867
+    }
+  ],
+  "issues": [
+    {
+      "frame": 241,
+      "az": 359.9375,
+      "visible": true,
+      "guard": false,
+      "rear": false,
+      "distance_bu": 22379.151313943676,
+      "loss_deg": 0.00892016662076632,
+      "outer_deg": 0.0
+    },
+    {
+      "frame": 242,
+      "az": 359.9375,
+      "visible": true,
+      "guard": false,
+      "rear": false,
+      "distance_bu": 22373.871256280734,
+      "loss_deg": 0.009580125521838373,
+      "outer_deg": 0.0
+    },
+    {
+      "frame": 243,
+      "az": 359.9375,
+      "visible": true,
+      "guard": false,
+      "rear": false,
+      "distance_bu": 22368.594982418104,
+      "loss_deg": 0.006855298362921411,
+      "outer_deg": 0.0
+    }
+  ]
+}

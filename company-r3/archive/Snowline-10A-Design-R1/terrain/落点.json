@@ -1,0 +1,1089 @@
+{
+  "frame": 420,
+  "size_px": [
+    1280,
+    720
+  ],
+  "origin": "左上边界 (0,0)，右为 +x，下为 +y。连续像素，探针中心 8+16n。",
+  "units": "世界 XYZ、距离和 delta 用工程单位 BU。假定 1 BU 约 1 m 仅供设计。cover、ice、pack、scree、band 无量纲。",
+  "basis": "静态 probe.json 中 near 首交的原始 XYZ，未叠加 near_pack.delta。near_data.xyz 为世界基准，非最终工程实测。",
+  "source": [
+    "雪山实景制作/data/probe.json",
+    "雪山实景制作/data/view{313,418,420,422,474}.npy",
+    "雪山实景制作/data/near_cover.npy",
+    "雪山实景制作/data/near_pack.npz",
+    "山体08/near_data.npz",
+    "山体07/flight.npy",
+    "雪山实景制作/scripts/terrain.py · protections 规则"
+  ],
+  "uncertainty": "探针 XYZ 每轴取整至 0.001 BU，量化半步约 0.0005 BU，不含源射线误差。16 px 间距，非逐像素。snap 为取最近 XY 顶点产生的偏差。",
+  "index": "grid_rc 为零基 [行,列]，按 XY 最近。flat_index=行×1034+列。点、顶点、截线穿越各自独立。",
+  "protection": {
+    "shape": [
+      902,
+      1034
+    ],
+    "locked": 58707,
+    "max_abs_locked_delta": 0.0,
+    "locked_if_any_le_bu": {
+      "clear": 1.8,
+      "r": 23,
+      "sep": 23,
+      "rim": 12,
+      "nearest": 24
+    },
+    "interpretation": "band 为原保护衰减，0 也保持不动。排除硬锁不表示可施工。nearest 是至 360 个飞行采样点的最短距离。"
+  },
+  "triangles": "按格点左上至右下、右上至左下两种拆分依次检验。cover>0.5 为雪。截线从 start_rc 到 end_rc，弧长相对最近网格顶点计。截线和窗口为数据统计，未检查每个顶点的遮挡。",
+  "reliability": "420 仅为 near/low/cloud/camp 四组中的首交。其他帧为同一 XYZ 投影。near_first_minus_target_bu 为两种近坡拆分首交距离减目标距离，负值在前，±0.05 BU 是分析容差。closest_record 为邻近已有射线，非同点证明。所有帧均未检验完整场景可见性。",
+  "frame_checks": {
+    "313": {
+      "near_hits": 540,
+      "near_locked_nearest_xy": 13,
+      "near_band_zero_nearest_xy": 14,
+      "near_band_full_nearest_xy": 486,
+      "max_near_reprojection_px": 0.000795,
+      "lower_counts": {
+        "near": 0,
+        "low": 131,
+        "cloud": 29,
+        "camp": 0
+      },
+      "windows_half_open": [
+        {
+          "box_xyxy": [
+            400,
+            250,
+            640,
+            360
+          ],
+          "near_count": 63,
+          "snow_nearest_xy": 61
+        },
+        {
+          "box_xyxy": [
+            470,
+            450,
+            630,
+            640
+          ],
+          "near_count": 117,
+          "snow_nearest_xy": 12
+        }
+      ]
+    },
+    "418": {
+      "near_hits": 1382,
+      "near_locked_nearest_xy": 3,
+      "near_band_zero_nearest_xy": 3,
+      "near_band_full_nearest_xy": 1324,
+      "max_near_reprojection_px": 0.004136,
+      "lower_counts": {
+        "near": 160,
+        "low": 0,
+        "cloud": 0,
+        "camp": 0
+      }
+    },
+    "420": {
+      "near_hits": 1392,
+      "near_locked_nearest_xy": 3,
+      "near_band_zero_nearest_xy": 3,
+      "near_band_full_nearest_xy": 1330,
+      "max_near_reprojection_px": 0.003798,
+      "lower_counts": {
+        "near": 160,
+        "low": 0,
+        "cloud": 0,
+        "camp": 0
+      }
+    },
+    "422": {
+      "near_hits": 1400,
+      "near_locked_nearest_xy": 3,
+      "near_band_zero_nearest_xy": 3,
+      "near_band_full_nearest_xy": 1327,
+      "max_near_reprojection_px": 0.004143,
+      "lower_counts": {
+        "near": 160,
+        "low": 0,
+        "cloud": 0,
+        "camp": 0
+      }
+    },
+    "474": {
+      "near_hits": 1294,
+      "near_locked_nearest_xy": 1004,
+      "near_band_zero_nearest_xy": 1044,
+      "near_band_full_nearest_xy": 90,
+      "max_near_reprojection_px": 0.049956,
+      "lower_counts": {
+        "near": 157,
+        "low": 0,
+        "cloud": 0,
+        "camp": 3
+      }
+    }
+  },
+  "points": [
+    {
+      "id": "A",
+      "name": "下方主岩肋",
+      "pixel_420": [
+        360,
+        616
+      ],
+      "world_xyz": [
+        -1423.723,
+        -721.75,
+        303.765
+      ],
+      "distance_420_bu": 213.274,
+      "material": "岩",
+      "grid_rc": [
+        226,
+        515
+      ],
+      "flat_index": 234199,
+      "grid_world_xyz": [
+        -1423.932373,
+        -721.725281,
+        303.676575
+      ],
+      "snap_xy_bu": 0.21083,
+      "snap_xyz_bu": 0.22862,
+      "protected": false,
+      "band": 1.0,
+      "protection_bu": {
+        "clear": 170.0807,
+        "r": 202.8074,
+        "sep": 121.4751,
+        "rim": 276.198,
+        "nearest": 121.4645
+      },
+      "grid_cache": {
+        "cover": 0.0,
+        "delta": 0.11358,
+        "depth": 0.11358,
+        "pack": 0.0,
+        "scree": 0.0,
+        "ice": 0.0
+      },
+      "ice_max_25x25": 0.0,
+      "triangle_checks": [
+        {
+          "triangle_rc": [
+            [
+              226,
+              515
+            ],
+            [
+              226,
+              516
+            ],
+            [
+              227,
+              516
+            ]
+          ],
+          "weights": [
+            0.5619405,
+            0.2349539,
+            0.2031056
+          ],
+          "cover": 0.0,
+          "delta_bu": 0.10445,
+          "any_locked": false,
+          "band_min": 1.0
+        },
+        {
+          "triangle_rc": [
+            [
+              226,
+              515
+            ],
+            [
+              226,
+              516
+            ],
+            [
+              227,
+              515
+            ]
+          ],
+          "weights": [
+            0.3575707,
+            0.4462907,
+            0.1961386
+          ],
+          "cover": 0.0,
+          "delta_bu": 0.10505,
+          "any_locked": false,
+          "band_min": 1.0
+        }
+      ],
+      "section": {
+        "axis": "row",
+        "start_rc": [
+          223,
+          515
+        ],
+        "end_rc": [
+          233,
+          515
+        ],
+        "arc_bu": [
+          -6.3745,
+          -4.7826,
+          -2.6879,
+          0.0,
+          1.7004,
+          2.8944,
+          4.1657,
+          5.4504,
+          6.588,
+          7.4972,
+          8.4044
+        ],
+        "step": 1,
+        "cover": [
+          0.9971,
+          0.8545,
+          0.1237,
+          0.0,
+          0.0,
+          0.0079,
+          0.0313,
+          0.0951,
+          0.3652,
+          0.9938,
+          1.0
+        ],
+        "delta_bu": [
+          1.5643,
+          1.0769,
+          0.1912,
+          0.1136,
+          0.0652,
+          0.0495,
+          0.0837,
+          0.1825,
+          0.2781,
+          1.0307,
+          1.7428
+        ],
+        "ice_max": 0.0,
+        "protected_any": false,
+        "band_min": 1.0,
+        "crossings": [
+          {
+            "between_rc": [
+              [
+                224,
+                515
+              ],
+              [
+                225,
+                515
+              ]
+            ],
+            "signed_arc_bu": -3.7665,
+            "projection_420_px": [
+              353.627,
+              629.815
+            ]
+          },
+          {
+            "between_rc": [
+              [
+                231,
+                515
+              ],
+              [
+                232,
+                515
+              ]
+            ],
+            "signed_arc_bu": 6.783,
+            "projection_420_px": [
+              371.549,
+              593.834
+            ]
+          }
+        ]
+      },
+      "views": {
+        "313": {
+          "pixel": [
+            562.1211,
+            382.5208
+          ],
+          "status": "两拆分均近似同深度",
+          "near_first_minus_target_bu": [
+            0.00011,
+            -0.00856
+          ],
+          "closest_record": {
+            "kind": "near",
+            "pixel": [
+              568,
+              376
+            ],
+            "gap_px": 8.7796,
+            "gap_bu": 15.7988
+          }
+        },
+        "418": {
+          "pixel": [
+            377.8421,
+            595.6626
+          ],
+          "status": "两拆分均近似同深度",
+          "near_first_minus_target_bu": [
+            9e-05,
+            -0.00733
+          ],
+          "closest_record": {
+            "kind": "near",
+            "pixel": [
+              376,
+              600
+            ],
+            "gap_px": 4.7123,
+            "gap_bu": 1.322
+          }
+        },
+        "420": {
+          "pixel": [
+            360.0001,
+            616.0013
+          ],
+          "status": "原探针首交 near",
+          "near_first_minus_target_bu": [
+            1e-05,
+            -0.00738
+          ],
+          "closest_record": {
+            "kind": "near",
+            "pixel": [
+              360,
+              616
+            ],
+            "gap_px": 0.0013,
+            "gap_bu": 0.0
+          }
+        },
+        "422": {
+          "pixel": [
+            339.3561,
+            639.0273
+          ],
+          "status": "两拆分均近似同深度",
+          "near_first_minus_target_bu": [
+            9e-05,
+            -0.00727
+          ],
+          "closest_record": {
+            "kind": "near",
+            "pixel": [
+              344,
+              632
+            ],
+            "gap_px": 8.4231,
+            "gap_bu": 1.9407
+          }
+        },
+        "474": {
+          "status": "在机后，不采用投影"
+        }
+      }
+    },
+    {
+      "id": "B",
+      "name": "左下次岩阶 · 雪唇",
+      "pixel_420": [
+        168,
+        552
+      ],
+      "world_xyz": [
+        -1462.3,
+        -688.992,
+        314.742
+      ],
+      "distance_420_bu": 213.021,
+      "material": "雪",
+      "grid_rc": [
+        204,
+        403
+      ],
+      "flat_index": 211339,
+      "grid_world_xyz": [
+        -1462.390381,
+        -689.196289,
+        314.527069
+      ],
+      "snap_xy_bu": 0.22339,
+      "snap_xyz_bu": 0.31,
+      "protected": false,
+      "band": 1.0,
+      "protection_bu": {
+        "clear": 208.5387,
+        "r": 232.0847,
+        "sep": 142.2614,
+        "rim": 257.3857,
+        "nearest": 142.2241
+      },
+      "grid_cache": {
+        "cover": 1.0,
+        "delta": 1.23034,
+        "depth": 1.23034,
+        "pack": 1.0,
+        "scree": 0.0,
+        "ice": 0.0
+      },
+      "ice_max_25x25": 0.0,
+      "triangle_checks": [
+        {
+          "triangle_rc": [
+            [
+              204,
+              402
+            ],
+            [
+              204,
+              403
+            ],
+            [
+              205,
+              403
+            ]
+          ],
+          "weights": [
+            0.2004136,
+            0.5949639,
+            0.2046225
+          ],
+          "cover": 1.0,
+          "delta_bu": 1.3653,
+          "any_locked": false,
+          "band_min": 1.0
+        },
+        {
+          "triangle_rc": [
+            [
+              204,
+              403
+            ],
+            [
+              205,
+              403
+            ],
+            [
+              205,
+              402
+            ]
+          ],
+          "weights": [
+            0.8355602,
+            0.0002221,
+            0.1642177
+          ],
+          "cover": 1.0,
+          "delta_bu": 1.31342,
+          "any_locked": false,
+          "band_min": 1.0
+        }
+      ],
+      "section": {
+        "axis": "row",
+        "start_rc": [
+          201,
+          403
+        ],
+        "end_rc": [
+          206,
+          403
+        ],
+        "arc_bu": [
+          -5.1231,
+          -3.0894,
+          -0.9791,
+          0.0,
+          1.1978,
+          2.9255
+        ],
+        "step": 1,
+        "cover": [
+          0.0882,
+          0.2053,
+          0.7539,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "delta_bu": [
+          0.1241,
+          0.2414,
+          0.5639,
+          1.2303,
+          1.6682,
+          1.7523
+        ],
+        "ice_max": 0.0,
+        "protected_any": false,
+        "band_min": 1.0,
+        "crossings": [
+          {
+            "between_rc": [
+              [
+                202,
+                403
+              ],
+              [
+                203,
+                403
+              ]
+            ],
+            "signed_arc_bu": -1.9558,
+            "projection_420_px": [
+              162.526,
+              559.789
+            ]
+          }
+        ],
+        "along_lip": {
+          "axis": "col",
+          "start_rc": [
+            204,
+            391
+          ],
+          "end_rc": [
+            204,
+            416
+          ],
+          "arc_bu": [
+            -11.9876,
+            -10.7176,
+            -9.6971,
+            -8.737,
+            -7.7452,
+            -6.6346,
+            -5.4994,
+            -4.4139,
+            -3.424,
+            -2.48,
+            -1.5474,
+            -0.7237,
+            0.0,
+            0.6926,
+            1.4305,
+            2.1813,
+            2.9183,
+            3.6098,
+            4.3984,
+            5.7945,
+            7.4291,
+            8.9656,
+            10.1631,
+            11.0556,
+            11.8022,
+            12.5282
+          ],
+          "step": 1,
+          "cover": [
+            0.0878,
+            0.6173,
+            0.9471,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            0.99,
+            0.9417,
+            0.9572,
+            0.9239,
+            0.5995,
+            0.2026,
+            0.0973,
+            0.1469,
+            0.3507,
+            0.5527,
+            0.5275,
+            0.3458
+          ],
+          "delta_bu": [
+            0.0965,
+            0.4108,
+            0.856,
+            1.0962,
+            1.2668,
+            1.4313,
+            1.5891,
+            1.6847,
+            1.6914,
+            1.6461,
+            1.5859,
+            1.4567,
+            1.2303,
+            0.9755,
+            0.7579,
+            0.6266,
+            0.5944,
+            0.5439,
+            0.3185,
+            0.3365,
+            0.2737,
+            0.3031,
+            0.2724,
+            0.2744,
+            0.2511,
+            0.2133
+          ],
+          "ice_max": 0.0,
+          "protected_any": false,
+          "band_min": 1.0,
+          "crossings": [
+            {
+              "between_rc": [
+                [
+                  204,
+                  391
+                ],
+                [
+                  204,
+                  392
+                ]
+              ],
+              "signed_arc_bu": -10.9989,
+              "projection_420_px": [
+                147.815,
+                516.671
+              ]
+            },
+            {
+              "between_rc": [
+                [
+                  204,
+                  409
+                ],
+                [
+                  204,
+                  410
+                ]
+              ],
+              "signed_arc_bu": 4.7485,
+              "projection_420_px": [
+                182.958,
+                557.739
+              ]
+            },
+            {
+              "between_rc": [
+                [
+                  204,
+                  413
+                ],
+                [
+                  204,
+                  414
+                ]
+              ],
+              "signed_arc_bu": 10.8227,
+              "projection_420_px": [
+                188.945,
+                579.801
+              ]
+            },
+            {
+              "between_rc": [
+                [
+                  204,
+                  415
+                ],
+                [
+                  204,
+                  416
+                ]
+              ],
+              "signed_arc_bu": 11.9119,
+              "projection_420_px": [
+                191.909,
+                582.643
+              ]
+            }
+          ]
+        }
+      },
+      "views": {
+        "313": {
+          "pixel": [
+            531.4635,
+            361.6052
+          ],
+          "status": "两拆分均近似同深度",
+          "near_first_minus_target_bu": [
+            -0.00026,
+            -0.04833
+          ],
+          "closest_record": {
+            "kind": "near",
+            "pixel": [
+              536,
+              360
+            ],
+            "gap_px": 4.8121,
+            "gap_bu": 6.8728
+          }
+        },
+        "418": {
+          "pixel": [
+            201.9943,
+            533.6878
+          ],
+          "status": "两拆分均近似同深度",
+          "near_first_minus_target_bu": [
+            -0.00024,
+            -0.0478
+          ],
+          "closest_record": {
+            "kind": "near",
+            "pixel": [
+              200,
+              536
+            ],
+            "gap_px": 3.0534,
+            "gap_bu": 0.8022
+          }
+        },
+        "420": {
+          "pixel": [
+            168.0015,
+            551.9993
+          ],
+          "status": "原探针首交 near",
+          "near_first_minus_target_bu": [
+            -0.00024,
+            -0.04805
+          ],
+          "closest_record": {
+            "kind": "near",
+            "pixel": [
+              168,
+              552
+            ],
+            "gap_px": 0.0016,
+            "gap_bu": 0.0
+          }
+        },
+        "422": {
+          "pixel": [
+            128.1772,
+            573.0169
+          ],
+          "status": "两拆分均近似同深度",
+          "near_first_minus_target_bu": [
+            -0.00024,
+            -0.0477
+          ],
+          "closest_record": {
+            "kind": "near",
+            "pixel": [
+              136,
+              568
+            ],
+            "gap_px": 9.2933,
+            "gap_bu": 1.7247
+          }
+        },
+        "474": {
+          "status": "在机后，不采用投影"
+        }
+      }
+    },
+    {
+      "id": "C",
+      "name": "右侧窄裂缝",
+      "pixel_420": [
+        600,
+        472
+      ],
+      "world_xyz": [
+        -1331.658,
+        -728.445,
+        345.087
+      ],
+      "distance_420_bu": 259.46,
+      "material": "岩",
+      "grid_rc": [
+        324,
+        721
+      ],
+      "flat_index": 335737,
+      "grid_world_xyz": [
+        -1331.774658,
+        -728.217041,
+        345.13681
+      ],
+      "snap_xy_bu": 0.25608,
+      "snap_xyz_bu": 0.26087,
+      "protected": false,
+      "band": 1.0,
+      "protection_bu": {
+        "clear": 77.9229,
+        "r": 124.088,
+        "sep": 67.118,
+        "rim": 354.6536,
+        "nearest": 67.1506
+      },
+      "grid_cache": {
+        "cover": 0.07008,
+        "delta": 0.01576,
+        "depth": 0.01576,
+        "pack": 0.0,
+        "scree": 0.0,
+        "ice": 0.0
+      },
+      "ice_max_25x25": 0.0,
+      "triangle_checks": [
+        {
+          "triangle_rc": [
+            [
+              323,
+              721
+            ],
+            [
+              324,
+              722
+            ],
+            [
+              324,
+              721
+            ]
+          ],
+          "weights": [
+            0.0039491,
+            0.4789963,
+            0.5170546
+          ],
+          "cover": 0.1006,
+          "delta_bu": 0.02022,
+          "any_locked": false,
+          "band_min": 1.0
+        },
+        {
+          "triangle_rc": [
+            [
+              323,
+              722
+            ],
+            [
+              324,
+              722
+            ],
+            [
+              324,
+              721
+            ]
+          ],
+          "weights": [
+            0.0043896,
+            0.4746457,
+            0.5209648
+          ],
+          "cover": 0.10048,
+          "delta_bu": 0.02016,
+          "any_locked": false,
+          "band_min": 1.0
+        }
+      ],
+      "section": {
+        "axis": "col",
+        "start_rc": [
+          324,
+          714
+        ],
+        "end_rc": [
+          324,
+          726
+        ],
+        "arc_bu": [
+          -3.961,
+          -3.3604,
+          -2.7545,
+          -2.1935,
+          -1.6453,
+          -1.0997,
+          -0.5411,
+          0.0,
+          0.5419,
+          1.0764,
+          1.6275,
+          2.1924,
+          2.751
+        ],
+        "step": 1,
+        "cover": [
+          0.9282,
+          0.5529,
+          0.1802,
+          0.0555,
+          0.0197,
+          0.0142,
+          0.0261,
+          0.0701,
+          0.1343,
+          0.231,
+          0.3696,
+          0.5334,
+          0.7222
+        ],
+        "delta_bu": [
+          1.0871,
+          0.4448,
+          0.1328,
+          0.056,
+          0.0306,
+          0.0193,
+          0.0148,
+          0.0158,
+          0.025,
+          0.0474,
+          0.0928,
+          0.1657,
+          0.2626
+        ],
+        "ice_max": 0.0,
+        "protected_any": false,
+        "band_min": 1.0,
+        "crossings": [
+          {
+            "between_rc": [
+              [
+                324,
+                715
+              ],
+              [
+                324,
+                716
+              ]
+            ],
+            "signed_arc_bu": -3.2743,
+            "projection_420_px": [
+              591.426,
+              471.346
+            ]
+          },
+          {
+            "between_rc": [
+              [
+                324,
+                724
+              ],
+              [
+                324,
+                725
+              ]
+            ],
+            "signed_arc_bu": 2.0772,
+            "projection_420_px": [
+              604.361,
+              472.771
+            ]
+          }
+        ]
+      },
+      "views": {
+        "313": {
+          "pixel": [
+            613.3652,
+            364.0093
+          ],
+          "status": "两拆分均近似同深度",
+          "near_first_minus_target_bu": [
+            0.0004,
+            5e-05
+          ],
+          "closest_record": {
+            "kind": "near",
+            "pixel": [
+              616,
+              360
+            ],
+            "gap_px": 4.7975,
+            "gap_bu": 8.7579
+          }
+        },
+        "418": {
+          "pixel": [
+            601.4395,
+            464.9214
+          ],
+          "status": "两拆分均近似同深度",
+          "near_first_minus_target_bu": [
+            0.00039,
+            5e-05
+          ],
+          "closest_record": {
+            "kind": "near",
+            "pixel": [
+              600,
+              472
+            ],
+            "gap_px": 7.2235,
+            "gap_bu": 3.1039
+          }
+        },
+        "420": {
+          "pixel": [
+            600.0004,
+            472.0003
+          ],
+          "status": "原探针首交 near",
+          "near_first_minus_target_bu": [
+            0.0004,
+            6e-05
+          ],
+          "closest_record": {
+            "kind": "near",
+            "pixel": [
+              600,
+              472
+            ],
+            "gap_px": 0.0005,
+            "gap_bu": 0.0
+          }
+        },
+        "422": {
+          "pixel": [
+            598.3274,
+            479.4446
+          ],
+          "status": "两拆分均近似同深度",
+          "near_first_minus_target_bu": [
+            0.00039,
+            5e-05
+          ],
+          "closest_record": {
+            "kind": "near",
+            "pixel": [
+              600,
+              472
+            ],
+            "gap_px": 7.6302,
+            "gap_bu": 2.9589
+          }
+        },
+        "474": {
+          "status": "在机后，不采用投影"
+        }
+      }
+    }
+  ]
+}

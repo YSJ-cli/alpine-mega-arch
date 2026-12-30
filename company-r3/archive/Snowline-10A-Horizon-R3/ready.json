@@ -1,0 +1,18 @@
+{
+  "file": "far_r3.npz",
+  "sha256": "5b64d654680fa235b248875c0fa2d2dc378413fc93969fc344f1237385ed4f30",
+  "key": "xyz",
+  "shape": [
+    1499,
+    1492,
+    3
+  ],
+  "dtype": "float32",
+  "space": "world",
+  "frames": 810,
+  "status": "ready",
+  "bytes": 26838356,
+  "only_z": true,
+  "rendered": false,
+  "audit": "metrics.json"
+}

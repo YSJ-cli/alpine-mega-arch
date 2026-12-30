@@ -1,0 +1,34 @@
+{
+ "sha256": "c13690e9983ccacebaa22af2e60af615c9415a4e2fcc02052ec3daca2b3adc70",
+ "bytes": 5014566430,
+ "frames": 810,
+ "samples": [
+  {
+   "frame": 313,
+   "vertices": 283600,
+   "triangles": 199008,
+   "groups": [
+    12230,
+    25011,
+    19685,
+    46377,
+    95705
+   ],
+   "exact": true
+  },
+  {
+   "frame": 1858,
+   "vertices": 249437,
+   "triangles": 177215,
+   "groups": [
+    8391,
+    24234,
+    19490,
+    43761,
+    81339
+   ],
+   "exact": true
+  }
+ ],
+ "verified": false
+}
