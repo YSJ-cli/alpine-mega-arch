@@ -1,0 +1,847 @@
+{
+  "schema": 1,
+  "release": "snowline-v09-a3",
+  "name": "A3.blend",
+  "bytes": 5203564275,
+  "sha256": "74bb1924ab457115c574c87dd87a98ba1fff33bde62f9b25114df97cf5f61e8c",
+  "encoding": "raw",
+  "chunk_bytes": 33554432,
+  "parts": [
+    {
+      "file": "parts/a3.001.bin",
+      "bytes": 33554432,
+      "sha256": "e659fb72a0f7137a208f457caa13a423a6696adc30bc2460d8f49bcd21a43977"
+    },
+    {
+      "file": "parts/a3.002.bin",
+      "bytes": 33554432,
+      "sha256": "32f644ae9da9e23a767d6ce82960528becf7f5cf85f122ace5e71f95fe1c9850"
+    },
+    {
+      "file": "parts/a3.003.bin",
+      "bytes": 33554432,
+      "sha256": "2a944e6a36098a91c49a70435e782a602fcaa4fb7356a984958801f8742ee641"
+    },
+    {
+      "file": "parts/a3.004.bin",
+      "bytes": 33554432,
+      "sha256": "7b57109ce18c88e5f4bc1f7a90d7e941f0394ba7bf4e67085e8daa959337207d"
+    },
+    {
+      "file": "parts/a3.005.bin",
+      "bytes": 33554432,
+      "sha256": "3734331dccee025359a3db48f3903b22e1930ca52681150c6febad8473bb5781"
+    },
+    {
+      "file": "parts/a3.006.bin",
+      "bytes": 33554432,
+      "sha256": "6e94f6766ed4681c07b1b58768ea4e4b1a8acfb0f7da92d97ed59c90ca11ceaf"
+    },
+    {
+      "file": "parts/a3.007.bin",
+      "bytes": 33554432,
+      "sha256": "8286f3cc7c8507ede0e7fbf0614c7217d1144ea61683111b96dc32ccfbb1b587"
+    },
+    {
+      "file": "parts/a3.008.bin",
+      "bytes": 33554432,
+      "sha256": "76854eb8b9b897d7adf26766b93b33b3eec952e673f1d6876e2cbae8fcf0c1e9"
+    },
+    {
+      "file": "parts/a3.009.bin",
+      "bytes": 33554432,
+      "sha256": "a3e8a3c03a0e521923f1c1b1f0fd3ffdcff2deb10f9e07eacf759b12bf11943c"
+    },
+    {
+      "file": "parts/a3.010.bin",
+      "bytes": 33554432,
+      "sha256": "f5f22f74dfb0898e46d7fd6d0d3ed98d995d963da593401fecdd16944b812e37"
+    },
+    {
+      "file": "parts/a3.011.bin",
+      "bytes": 33554432,
+      "sha256": "8272942696def6f196524c6612743fa7e19df15ee2df73bb524d81395358be33"
+    },
+    {
+      "file": "parts/a3.012.bin",
+      "bytes": 33554432,
+      "sha256": "32b62bd39444585d32d79ef8e78c71ee40ac46cd1a59a2718dbdc801f8b4d97e"
+    },
+    {
+      "file": "parts/a3.013.bin",
+      "bytes": 33554432,
+      "sha256": "8d427f1d9f341b9886ec9277217d96960ca6130b082f793ff82a14cc205a25be"
+    },
+    {
+      "file": "parts/a3.014.bin",
+      "bytes": 33554432,
+      "sha256": "c0df41a446f593c046b62af02ce451227070d7a11a2edf23563c79e4ae46a485"
+    },
+    {
+      "file": "parts/a3.015.bin",
+      "bytes": 33554432,
+      "sha256": "c2c74bc1d55227da429ccd85f611069305cb65b078b3248518108a28952ef100"
+    },
+    {
+      "file": "parts/a3.016.bin",
+      "bytes": 33554432,
+      "sha256": "29540aa4d9239ff8af775dec009772b7e357e3f799b2736a8d992c2ae766ca8c"
+    },
+    {
+      "file": "parts/a3.017.bin",
+      "bytes": 33554432,
+      "sha256": "4ca0696990164feeec59c9d30a7ea332e0ba3f75d6969e3e48379dae7cc73413"
+    },
+    {
+      "file": "parts/a3.018.bin",
+      "bytes": 33554432,
+      "sha256": "257215a06e2a5b1236d7ad40b78e3246cf4e02bcdb5cb39d62e34f78539913e3"
+    },
+    {
+      "file": "parts/a3.019.bin",
+      "bytes": 33554432,
+      "sha256": "d46cb59f9810682bffb3d2061de2f2a27c9312f5a84525b32ee8f2cd20a1809d"
+    },
+    {
+      "file": "parts/a3.020.bin",
+      "bytes": 33554432,
+      "sha256": "9ac5c4bf4011e2cf1b108ced23f3ff76a0bb318678b90e3f9e7e410389d63093"
+    },
+    {
+      "file": "parts/a3.021.bin",
+      "bytes": 33554432,
+      "sha256": "c4b78962bf0995af0bcff3fa51d7517fddca1b023f9674b06c76ac8ab524859e"
+    },
+    {
+      "file": "parts/a3.022.bin",
+      "bytes": 33554432,
+      "sha256": "75ff30bca540c26c94bddcb143c5dc397474c09a0f288c0a821d9b1b0d649b2c"
+    },
+    {
+      "file": "parts/a3.023.bin",
+      "bytes": 33554432,
+      "sha256": "7201b82146cb427831887856a46bceb277137de0436d50d1e77eca2deaa7a862"
+    },
+    {
+      "file": "parts/a3.024.bin",
+      "bytes": 33554432,
+      "sha256": "2e6602f1468b78f73e539440abb7d8651b358749512fe797fe51105f66e19150"
+    },
+    {
+      "file": "parts/a3.025.bin",
+      "bytes": 33554432,
+      "sha256": "0fcc9c07dad4392dbcb5ccb23d6413632a999048716bfb2ddf31c2352b9ecffa"
+    },
+    {
+      "file": "parts/a3.026.bin",
+      "bytes": 33554432,
+      "sha256": "b65b40c96a33fe63bef83ce1fe99a432e2e2ab74c475e5a58da2bc603d6e157d"
+    },
+    {
+      "file": "parts/a3.027.bin",
+      "bytes": 33554432,
+      "sha256": "05adc3825de27f4e591b4351cdd1f56382f11566de67f971378b6f74a7359ebb"
+    },
+    {
+      "file": "parts/a3.028.bin",
+      "bytes": 33554432,
+      "sha256": "49d1fa704f332f1659e968bed9711187922f3c277f5a11d35cf5292e1583290c"
+    },
+    {
+      "file": "parts/a3.029.bin",
+      "bytes": 33554432,
+      "sha256": "0ed63e5b36d2cff78b9f5858a40e27d5f4c878700562a5832f1eff71873596fa"
+    },
+    {
+      "file": "parts/a3.030.bin",
+      "bytes": 33554432,
+      "sha256": "12dd5fd69fa3cb37e325df6026975bf965b1ff2f7ba72d61a8d7abfebe84920c"
+    },
+    {
+      "file": "parts/a3.031.bin",
+      "bytes": 33554432,
+      "sha256": "16c78513a13391627cb5ea948f8c3a5a986cc1017ac99d2d13f095431006363e"
+    },
+    {
+      "file": "parts/a3.032.bin",
+      "bytes": 33554432,
+      "sha256": "9fa6df82dc9d092e6efb492be83bf8bcf59d1cef076be727ee04b5d9ddcc36bb"
+    },
+    {
+      "file": "parts/a3.033.bin",
+      "bytes": 33554432,
+      "sha256": "9a9e4b75ed68c21c505e789bf7637e9ba234389873916b774ccdcb7dd98005f1"
+    },
+    {
+      "file": "parts/a3.034.bin",
+      "bytes": 33554432,
+      "sha256": "8296a1eb73728aa6e289a6919d430e0a1c767039394c49b829775f7c3cf76dfd"
+    },
+    {
+      "file": "parts/a3.035.bin",
+      "bytes": 33554432,
+      "sha256": "a18c69fa1e9156c4f611658d143f035bcb894e47cea96da9dde72ab2fe71b0b6"
+    },
+    {
+      "file": "parts/a3.036.bin",
+      "bytes": 33554432,
+      "sha256": "80c6a4fc0092dd7e57a0a657f8958c0f74e406506366c6e5ce43146586d7ac10"
+    },
+    {
+      "file": "parts/a3.037.bin",
+      "bytes": 33554432,
+      "sha256": "7fb0b6407fe38ab8aa30023fb503c0d8fd5879eb0e962728afb66a683e3e2dbc"
+    },
+    {
+      "file": "parts/a3.038.bin",
+      "bytes": 33554432,
+      "sha256": "b4b8268160ac708791c573240756ac89bcfc2ba4234394be62a0592edf92b273"
+    },
+    {
+      "file": "parts/a3.039.bin",
+      "bytes": 33554432,
+      "sha256": "9c1000c2acb838fddb0fcb2320f0cc22298f55af12856132e0ebfbc0a5b047f9"
+    },
+    {
+      "file": "parts/a3.040.bin",
+      "bytes": 33554432,
+      "sha256": "eee283e2d61950f1438e8ba5efaefcdd7fbbee61206efaebef58ac817f35d4bc"
+    },
+    {
+      "file": "parts/a3.041.bin",
+      "bytes": 33554432,
+      "sha256": "b271761765fff9fc8327263eaaecaafb8f212138d50b71ad6952dccc5ff2381d"
+    },
+    {
+      "file": "parts/a3.042.bin",
+      "bytes": 33554432,
+      "sha256": "64c9daca8f5e1a94586ac6cd4960be894e7fd79017dd3a896b878d42d20bf7b8"
+    },
+    {
+      "file": "parts/a3.043.bin",
+      "bytes": 33554432,
+      "sha256": "5fe70e2b96e6277dff993a1fe9ad235a3e2580d598f1bff9446e59327e3634f2"
+    },
+    {
+      "file": "parts/a3.044.bin",
+      "bytes": 33554432,
+      "sha256": "7e7ed12e17842e1bbff22e2650f1d01a81c25c184ccd46afefae5f0b8e57cd3f"
+    },
+    {
+      "file": "parts/a3.045.bin",
+      "bytes": 33554432,
+      "sha256": "14d19be2edd5d2e1b79ddda1a2df3670911327bbb789155cb94871a84952046b"
+    },
+    {
+      "file": "parts/a3.046.bin",
+      "bytes": 33554432,
+      "sha256": "f1654e41fb9cc0c246246c68ebd836fa823f5db227d24b8199816ebdecc69ca4"
+    },
+    {
+      "file": "parts/a3.047.bin",
+      "bytes": 33554432,
+      "sha256": "6a9668502e24bf1b8a4d46569f77b1e0604620c0ed8d5540223f93c3cf511d49"
+    },
+    {
+      "file": "parts/a3.048.bin",
+      "bytes": 33554432,
+      "sha256": "ebca268638fd48aaf49d68e0975b5aba49a764eae2426f70ae8eb469b1b3b5b6"
+    },
+    {
+      "file": "parts/a3.049.bin",
+      "bytes": 33554432,
+      "sha256": "e6b7f09df7410396d9a39dc67b6adfa82113c87d3b25ab30dac8a904db6d1021"
+    },
+    {
+      "file": "parts/a3.050.bin",
+      "bytes": 33554432,
+      "sha256": "739a3340ba400ed8fa245adff6ab874fc9165a99c112c2d79a96534c9c1f25f1"
+    },
+    {
+      "file": "parts/a3.051.bin",
+      "bytes": 33554432,
+      "sha256": "e9f0d5db7a5c571e0943db262d28e8dfd751f2930a3d2145ffb05c8fabfc5d29"
+    },
+    {
+      "file": "parts/a3.052.bin",
+      "bytes": 33554432,
+      "sha256": "cd9d46e388740bbaacac39ed61b7c110533638415105949388e027cd9f20dcce"
+    },
+    {
+      "file": "parts/a3.053.bin",
+      "bytes": 33554432,
+      "sha256": "354f4da0a657e90409b94567e25cba14e8c25b0acf520f284b347f0df9a8b79b"
+    },
+    {
+      "file": "parts/a3.054.bin",
+      "bytes": 33554432,
+      "sha256": "ded8df7c37855b92db187839babc576135834955fe55e213e203add54a99dff7"
+    },
+    {
+      "file": "parts/a3.055.bin",
+      "bytes": 33554432,
+      "sha256": "15b5795ca47cd068b4e459b3c9e7b895fdd18c43ce5d60b56814dde8230a8cb2"
+    },
+    {
+      "file": "parts/a3.056.bin",
+      "bytes": 33554432,
+      "sha256": "d00f525a6ae774b6d8ae3a3631cda967f3f4505eca2851d6f845a9e0b5b57389"
+    },
+    {
+      "file": "parts/a3.057.bin",
+      "bytes": 33554432,
+      "sha256": "c8ddf1aba070a52037b1af58d81b3c316ef1ef7d929d7cae70b4f5852674af83"
+    },
+    {
+      "file": "parts/a3.058.bin",
+      "bytes": 33554432,
+      "sha256": "409388603e4605716eb6d0a3eb0a435db7a45e15f2f3812053189f1707ca3440"
+    },
+    {
+      "file": "parts/a3.059.bin",
+      "bytes": 33554432,
+      "sha256": "146852402075341adaf2221e466f61d27a0937e7f046913e50fc620c7a43190e"
+    },
+    {
+      "file": "parts/a3.060.bin",
+      "bytes": 33554432,
+      "sha256": "b59396472234a3180822d74c637b1762e692411e785228cf288d662c9caae751"
+    },
+    {
+      "file": "parts/a3.061.bin",
+      "bytes": 33554432,
+      "sha256": "c3834fb130010aa60094e6715172e60cdb55bfd14ccb1861a066471419bba6b2"
+    },
+    {
+      "file": "parts/a3.062.bin",
+      "bytes": 33554432,
+      "sha256": "1c7b2b988bff7c87c3c8ff569542fa88844d42513ad00addbb90601ecf6e1eec"
+    },
+    {
+      "file": "parts/a3.063.bin",
+      "bytes": 33554432,
+      "sha256": "c8ed2124cae09347c16f5b51e403e1b6649263f206fab18c0f4573509446b394"
+    },
+    {
+      "file": "parts/a3.064.bin",
+      "bytes": 33554432,
+      "sha256": "014d4e4ee41fc26ad53633ae8874cd113077fc62467ff308e776ee64883bbfbf"
+    },
+    {
+      "file": "parts/a3.065.bin",
+      "bytes": 33554432,
+      "sha256": "aa2a3c04e12c2cd72f0d4300fb048f7e0706fc6a227b113cccd5a7e83adce300"
+    },
+    {
+      "file": "parts/a3.066.bin",
+      "bytes": 33554432,
+      "sha256": "767265a067af22ebe8785f155406f5b434fbd2621db33a0990cd9afff1573cf7"
+    },
+    {
+      "file": "parts/a3.067.bin",
+      "bytes": 33554432,
+      "sha256": "f23fe01225bd18aa396f153b46b7ce76898ea6f5485e24a4213ac127ca18ed1f"
+    },
+    {
+      "file": "parts/a3.068.bin",
+      "bytes": 33554432,
+      "sha256": "01837b6a8a52bad0ab0d47ad484fdb78bb6e211ded6d5c26d3e36c69c23df81b"
+    },
+    {
+      "file": "parts/a3.069.bin",
+      "bytes": 33554432,
+      "sha256": "efa24bc69e54dded876b67cef08c86c82054e112b98cd7d965716ebbdb576a71"
+    },
+    {
+      "file": "parts/a3.070.bin",
+      "bytes": 33554432,
+      "sha256": "d370552cd01ef2ee509ade143ba96bfb7cbeeb733421e65f88ba0d75cb6e9cbc"
+    },
+    {
+      "file": "parts/a3.071.bin",
+      "bytes": 33554432,
+      "sha256": "b03e9b9756c3edfb19952d501fdb56f79a54d362948ee66c8f0976dac246427c"
+    },
+    {
+      "file": "parts/a3.072.bin",
+      "bytes": 33554432,
+      "sha256": "5644e842b0d856d872066e28caeb38914a21c28a8160e25435b54b32a71856d4"
+    },
+    {
+      "file": "parts/a3.073.bin",
+      "bytes": 33554432,
+      "sha256": "2194bca41aaafa9b81a5b1b3d9706a2750a09c59f0b251d56cf1e3f7d121282a"
+    },
+    {
+      "file": "parts/a3.074.bin",
+      "bytes": 33554432,
+      "sha256": "5c2896454d2cab9f10a17c0adf3accacb2258dc4c164b6b0eaeccab9028d9d28"
+    },
+    {
+      "file": "parts/a3.075.bin",
+      "bytes": 33554432,
+      "sha256": "24cd7251dd2847cc0444a606a6bc3116ddd6eb28758cffef9e45781a355d46be"
+    },
+    {
+      "file": "parts/a3.076.bin",
+      "bytes": 33554432,
+      "sha256": "a8421ca1f7053bbee1866880c12ae609a810060c664442295a56541e298a1d30"
+    },
+    {
+      "file": "parts/a3.077.bin",
+      "bytes": 33554432,
+      "sha256": "3eba5eba038eabdcaf9c3804cefab5fd109583bb7e37b08391fa506754b772cb"
+    },
+    {
+      "file": "parts/a3.078.bin",
+      "bytes": 33554432,
+      "sha256": "d89c97e771909b145459b65118e7d3448bd37b1f7849b1eddba3a2db492e351e"
+    },
+    {
+      "file": "parts/a3.079.bin",
+      "bytes": 33554432,
+      "sha256": "a4eec20d03836d98ece120f942f8af356d76077499ed88b74089e0fc856f1cfb"
+    },
+    {
+      "file": "parts/a3.080.bin",
+      "bytes": 33554432,
+      "sha256": "42aeed30404a1332a891ed550330ba60db9108507d7e270211b2b441137cc5bd"
+    },
+    {
+      "file": "parts/a3.081.bin",
+      "bytes": 33554432,
+      "sha256": "7bd7528dfe671405ca3b42fa415b3db64bd9d889c2663f53ea0f82f83bc80823"
+    },
+    {
+      "file": "parts/a3.082.bin",
+      "bytes": 33554432,
+      "sha256": "886cb33338b08f82b15b79135fd0b9a02dfd5e8a94dacb603cfac54fa9551960"
+    },
+    {
+      "file": "parts/a3.083.bin",
+      "bytes": 33554432,
+      "sha256": "636afa9d29a9724dc49328737f5930d3ce8c2581b55fea815e95f788d959d373"
+    },
+    {
+      "file": "parts/a3.084.bin",
+      "bytes": 33554432,
+      "sha256": "5da4609bdd47081de6ba3c653eaa1eec13a073beab09de53825d01618cd033db"
+    },
+    {
+      "file": "parts/a3.085.bin",
+      "bytes": 33554432,
+      "sha256": "e7f8d06414ba35c04813511db8fa47dfd4cca246f781e90531c8e6aaf5d2331a"
+    },
+    {
+      "file": "parts/a3.086.bin",
+      "bytes": 33554432,
+      "sha256": "c875ee7778c16a3240a2fc4e913a0a85726541b08f6386a24001adcc7c27bc84"
+    },
+    {
+      "file": "parts/a3.087.bin",
+      "bytes": 33554432,
+      "sha256": "8faae69bd54d839a6285b1e58e2b1b76d43bfc9d953564ebc2243d0504b6b7f1"
+    },
+    {
+      "file": "parts/a3.088.bin",
+      "bytes": 33554432,
+      "sha256": "52cd5bc8bdf0f0aea147a6a3f6b58a7697fe947f6a2973d85521619b5fd8bb17"
+    },
+    {
+      "file": "parts/a3.089.bin",
+      "bytes": 33554432,
+      "sha256": "e0fa20b6923d5e36acc4f9ea1ebd13d36bdc15ae28577d7e5f21014ebdf5a29a"
+    },
+    {
+      "file": "parts/a3.090.bin",
+      "bytes": 33554432,
+      "sha256": "54485d5e7596690522d45f63f9022f2d4143849d6ff6c5338f0be30049466457"
+    },
+    {
+      "file": "parts/a3.091.bin",
+      "bytes": 33554432,
+      "sha256": "7836850b31943445942ac6606c84230a2931e0d1f837795048978eb1ced900f8"
+    },
+    {
+      "file": "parts/a3.092.bin",
+      "bytes": 33554432,
+      "sha256": "5c3d145ecc5f131f7b9205b708340702ad3e81f5bfdc9c335329087554694f52"
+    },
+    {
+      "file": "parts/a3.093.bin",
+      "bytes": 33554432,
+      "sha256": "fe441cc9fd1db9a03bbbba9b2fb23f36e44aa2d3e3620c377ac422a026ae6f23"
+    },
+    {
+      "file": "parts/a3.094.bin",
+      "bytes": 33554432,
+      "sha256": "e724c9b36feb3756d3497f07b4ca3b48c3020804cf1b246caebb8d2d536cfb2b"
+    },
+    {
+      "file": "parts/a3.095.bin",
+      "bytes": 33554432,
+      "sha256": "ce9ad3140b1780818fbb2bdd758d78d9b6638444a83a6c20f29dca9b67260922"
+    },
+    {
+      "file": "parts/a3.096.bin",
+      "bytes": 33554432,
+      "sha256": "7e043693ea7730cc1e263f54dbe86925a27b47ddc84a48c50e6cf7063fad1a68"
+    },
+    {
+      "file": "parts/a3.097.bin",
+      "bytes": 33554432,
+      "sha256": "08b51d07290331b5d3a5135416bc3bd7850348c3f293708eabf4f842ba77f00f"
+    },
+    {
+      "file": "parts/a3.098.bin",
+      "bytes": 33554432,
+      "sha256": "1443e79e1b3e947df50bf1640e31ade09ff725fb2b73d02637308bbbcb5a691b"
+    },
+    {
+      "file": "parts/a3.099.bin",
+      "bytes": 33554432,
+      "sha256": "f4d24944d34b094e351bc7880c6a4a9f2d60a61637f9696e0fcd4cbdf114f21a"
+    },
+    {
+      "file": "parts/a3.100.bin",
+      "bytes": 33554432,
+      "sha256": "7c96cc96df927c50b229a9796ad68c0183c38e59f74e731b51d5e0cec69ae50a"
+    },
+    {
+      "file": "parts/a3.101.bin",
+      "bytes": 33554432,
+      "sha256": "80d1ddd4c95b1bded6c0ae18837eab3c7eeea6c96abf00b6822659b8e93cfdff"
+    },
+    {
+      "file": "parts/a3.102.bin",
+      "bytes": 33554432,
+      "sha256": "c84a676083a08e76a14d3eaf5053a8d15901a9bc904d036f7302415e88ffd090"
+    },
+    {
+      "file": "parts/a3.103.bin",
+      "bytes": 33554432,
+      "sha256": "2db6a135492cd1bff1ec079f7c9b8b60c0546307411ca49be49e8acd4f7ba3b8"
+    },
+    {
+      "file": "parts/a3.104.bin",
+      "bytes": 33554432,
+      "sha256": "39d6f44c1fa2baa099f7427cbb66ca3115d623245129b2f393dc74e4c1ac4135"
+    },
+    {
+      "file": "parts/a3.105.bin",
+      "bytes": 33554432,
+      "sha256": "7bbce6fd97f1079690aeefed96f80a598d2ab09ad6cd82ad88258fa487a2a3aa"
+    },
+    {
+      "file": "parts/a3.106.bin",
+      "bytes": 33554432,
+      "sha256": "55cb97d266a2b83d0c00d703c077182ca354403f02507374bc0bae442a206e29"
+    },
+    {
+      "file": "parts/a3.107.bin",
+      "bytes": 33554432,
+      "sha256": "baf2fecb41cf41a7e6ccc63e625df91985a4cfa199c31cfa48829ea413cc5fca"
+    },
+    {
+      "file": "parts/a3.108.bin",
+      "bytes": 33554432,
+      "sha256": "ec6d09dfedcdf9d397532ab6ab231ad9f6de60fc685f054a62730d7a230bf380"
+    },
+    {
+      "file": "parts/a3.109.bin",
+      "bytes": 33554432,
+      "sha256": "ff8eeb6a8a2529d6d350302b4ae1fd80e0ed46393b572e1b25fa97ab89bdbf32"
+    },
+    {
+      "file": "parts/a3.110.bin",
+      "bytes": 33554432,
+      "sha256": "7374850b588aa40fbd338b621184b9399ac498035bb028dd3f0459e7bf3e3ac4"
+    },
+    {
+      "file": "parts/a3.111.bin",
+      "bytes": 33554432,
+      "sha256": "40bc3dbd9c94b209c2bce904c231a1bd48caa7d39f000163dbfad030b5fe57b2"
+    },
+    {
+      "file": "parts/a3.112.bin",
+      "bytes": 33554432,
+      "sha256": "3455e42399cdfdee76fbeca848a50033a40a90c321ca7b6f90797c2a406361f3"
+    },
+    {
+      "file": "parts/a3.113.bin",
+      "bytes": 33554432,
+      "sha256": "55ea6bf3ea98e02e7e6492210e88f19dfcfa7ed03d264cf5dde4c7f2abcc1c80"
+    },
+    {
+      "file": "parts/a3.114.bin",
+      "bytes": 33554432,
+      "sha256": "2f66b5934c04a837d00b965772204d5f5b76c30d86c9b95dbf927aa80964a5b5"
+    },
+    {
+      "file": "parts/a3.115.bin",
+      "bytes": 33554432,
+      "sha256": "321fd89ba6b6abd00129abeb18438745d14a1b7d1b9fb0d3e4300b1d74f3edca"
+    },
+    {
+      "file": "parts/a3.116.bin",
+      "bytes": 33554432,
+      "sha256": "c20e74829ad58fbdf8cdbd378349da1260c40baa7e9d9274cb02ccef8cb937e9"
+    },
+    {
+      "file": "parts/a3.117.bin",
+      "bytes": 33554432,
+      "sha256": "09d70a92863e8decbf601015fa1abda95473c9a2042e72ffb89af7947a3eb31c"
+    },
+    {
+      "file": "parts/a3.118.bin",
+      "bytes": 33554432,
+      "sha256": "f77c4688d77edc14096211d815d822738440e48381f8812ad8e003c3558d2083"
+    },
+    {
+      "file": "parts/a3.119.bin",
+      "bytes": 33554432,
+      "sha256": "44d49bb86123edd58729931a04caaff329325618ccf919f0912d04c3bc007424"
+    },
+    {
+      "file": "parts/a3.120.bin",
+      "bytes": 33554432,
+      "sha256": "c6d80fbe1796d673e09f9c10da69bcb35bed6a419653a3472af9847665a8ca24"
+    },
+    {
+      "file": "parts/a3.121.bin",
+      "bytes": 33554432,
+      "sha256": "d8712b60bb82dff91c52f0a2115f2301d2adefe56aca4c33a037b12ae69efa30"
+    },
+    {
+      "file": "parts/a3.122.bin",
+      "bytes": 33554432,
+      "sha256": "6798424d3ab14c9aad07bb12ebfa5c5c464c2f82154e8ca357c512bcfbfe453e"
+    },
+    {
+      "file": "parts/a3.123.bin",
+      "bytes": 33554432,
+      "sha256": "86cf8b291a9574478259a246003ee8aea64df2afff0cb92fe43ec5026f31288d"
+    },
+    {
+      "file": "parts/a3.124.bin",
+      "bytes": 33554432,
+      "sha256": "d29a41f0a6a5e3ec7710813cb18b6039b20f9ef6f97e99d3bf44e0dc507d1210"
+    },
+    {
+      "file": "parts/a3.125.bin",
+      "bytes": 33554432,
+      "sha256": "507abfbb258243106d6a9aa9e03dc3a7e8066f13f1ccafd60d791bf041d2cf89"
+    },
+    {
+      "file": "parts/a3.126.bin",
+      "bytes": 33554432,
+      "sha256": "d05623cf8ae2105a67ba830ebfea0b0f7812ea936d3168ff76f672881a04d9dc"
+    },
+    {
+      "file": "parts/a3.127.bin",
+      "bytes": 33554432,
+      "sha256": "800e91ac2a4bf941d56e9cf422a8aa414468f95c2ffc6b746392836f4a911d0e"
+    },
+    {
+      "file": "parts/a3.128.bin",
+      "bytes": 33554432,
+      "sha256": "aa184e338f2bfda5e49c3c5525ea577cb5d282a4427049e6dd839b70f077de77"
+    },
+    {
+      "file": "parts/a3.129.bin",
+      "bytes": 33554432,
+      "sha256": "024b6775095f89395e06e91350b23549b007ce71d76d17eb2a2deab32ca341a1"
+    },
+    {
+      "file": "parts/a3.130.bin",
+      "bytes": 33554432,
+      "sha256": "feeab6e390188a1210a309f72ce329e638ac144e450beadb3d7a0390e0bc8722"
+    },
+    {
+      "file": "parts/a3.131.bin",
+      "bytes": 33554432,
+      "sha256": "495ba0c6cb21d5a3916406c971b8359417a22e0214b2b76ccd7382473024665c"
+    },
+    {
+      "file": "parts/a3.132.bin",
+      "bytes": 33554432,
+      "sha256": "6c51b4274aef9d0124ecf396795d6605e2c04ff93d469840324b36ce230ef752"
+    },
+    {
+      "file": "parts/a3.133.bin",
+      "bytes": 33554432,
+      "sha256": "71bf826a80cdf97f3dab6e2812a00e06fa7424862cfa50c97788adcf5c53bead"
+    },
+    {
+      "file": "parts/a3.134.bin",
+      "bytes": 33554432,
+      "sha256": "148d472447b5e8d693ee62441bd4b3d4764d11e2812c9c1dd315e162da73512e"
+    },
+    {
+      "file": "parts/a3.135.bin",
+      "bytes": 33554432,
+      "sha256": "a50b4a77e46be27a516f30dfd739da927f8d75218807c9545bb597bba9917432"
+    },
+    {
+      "file": "parts/a3.136.bin",
+      "bytes": 33554432,
+      "sha256": "8ff4c4729d0344f733612c3d33b900d12538bb54005954c8fde0b8afd0146469"
+    },
+    {
+      "file": "parts/a3.137.bin",
+      "bytes": 33554432,
+      "sha256": "d34e0fe06d4c465a077c461027887de9a9d062634e34cac3d2ab38725b47085b"
+    },
+    {
+      "file": "parts/a3.138.bin",
+      "bytes": 33554432,
+      "sha256": "4d262d2a31c8504199f117d1c17d55a26845a1dd31a35c1307a19024c5b4143a"
+    },
+    {
+      "file": "parts/a3.139.bin",
+      "bytes": 33554432,
+      "sha256": "39ea89bd7ec717aee622ee74aad0f1b2911017c76dd19664f20d92657b0b9529"
+    },
+    {
+      "file": "parts/a3.140.bin",
+      "bytes": 33554432,
+      "sha256": "c2f9e1cf537dc0a3a7983833574f26f060edbb9d2b7f7d5e8b7bcacb5854cbcf"
+    },
+    {
+      "file": "parts/a3.141.bin",
+      "bytes": 33554432,
+      "sha256": "54aa8c79a00388c473dc365de04e072d09bc4fd358ce3c8d8922f224b8918c97"
+    },
+    {
+      "file": "parts/a3.142.bin",
+      "bytes": 33554432,
+      "sha256": "abaa20829c8ecc5383f0f734122e50350841431af3f0d7ea90bdfe6e8acd234e"
+    },
+    {
+      "file": "parts/a3.143.bin",
+      "bytes": 33554432,
+      "sha256": "5c3031e686f4e361ae5a2ccf9344f9d569dc82d46c0ab44fd61d5eb189b00670"
+    },
+    {
+      "file": "parts/a3.144.bin",
+      "bytes": 33554432,
+      "sha256": "765df00a13b5bd1f2f30317df7dd80b26a49c24434de18f85bc407d02e7ebf69"
+    },
+    {
+      "file": "parts/a3.145.bin",
+      "bytes": 33554432,
+      "sha256": "4832132b60b2f1b05c278fa2d061a3cb9553b444e042f9c17db074b061353845"
+    },
+    {
+      "file": "parts/a3.146.bin",
+      "bytes": 33554432,
+      "sha256": "af22260b546579d163e9cd6d578ecd1a8b2e63df8a85c886e124fab48847bce8"
+    },
+    {
+      "file": "parts/a3.147.bin",
+      "bytes": 33554432,
+      "sha256": "cc660ff468bd3c1cb1b24b3ac6d1957cc3f20888e0698cb20ece4225ebc84920"
+    },
+    {
+      "file": "parts/a3.148.bin",
+      "bytes": 33554432,
+      "sha256": "843d5b6d9ce490134abf6f565c31c0df75bf034752bb0e462ce509419ac4b325"
+    },
+    {
+      "file": "parts/a3.149.bin",
+      "bytes": 33554432,
+      "sha256": "b64fcf154e8f5515b110875f879866dac13cbf510b25a4fe40f97d55ac77bd10"
+    },
+    {
+      "file": "parts/a3.150.bin",
+      "bytes": 33554432,
+      "sha256": "c19e0eb0886d8c5986508bf2c03a0011d62da34f6e962e57049596192130e016"
+    },
+    {
+      "file": "parts/a3.151.bin",
+      "bytes": 33554432,
+      "sha256": "a4ce8af5907248a74c9d21c8c17bd10dc7c5a5a763d8f6508f79c2b001c77046"
+    },
+    {
+      "file": "parts/a3.152.bin",
+      "bytes": 33554432,
+      "sha256": "718af26c48a50870221abc9d530ce00138e7f09f4a59ceb5aa583c799206ba9c"
+    },
+    {
+      "file": "parts/a3.153.bin",
+      "bytes": 33554432,
+      "sha256": "cfb3396827c3fce918308ee314f924442eb913339a22c29949b2d2f3246d8e99"
+    },
+    {
+      "file": "parts/a3.154.bin",
+      "bytes": 33554432,
+      "sha256": "804d6297da36bc83331cf9ebe2c7bde64fe97720b042d7940fd64525ad475512"
+    },
+    {
+      "file": "parts/a3.155.bin",
+      "bytes": 33554432,
+      "sha256": "8b22b3a77bd8945e1a58918a6a8dcb1d11e1453447f7d995aacdc234abb6822e"
+    },
+    {
+      "file": "parts/a3.156.bin",
+      "bytes": 2627315,
+      "sha256": "11ae69c90a56a060f5fdfd9214ed1bd6773ba08cc55c32082525434228f4a18d"
+    }
+  ],
+  "restore_bundle": {
+    "archive": {
+      "file": "A3_Grip/Grip37_restore.zip",
+      "bytes": 7602,
+      "sha256": "ea47d6192c1db0c91cb96fccd83cb3e5fb3e2d1b0aa2c3b2629ea05bdd25d658"
+    },
+    "members": [
+      {
+        "archive_name": "restore_pose37.py",
+        "file": "A3_Grip/restore_pose37.py",
+        "bytes": 2727,
+        "sha256": "8e4194a858af7818e2fe247226cf6bed72042478871ccf019e7b6441592da63c"
+      },
+      {
+        "archive_name": "placement.py",
+        "file": "A3_Grip/placement.py",
+        "bytes": 4853,
+        "sha256": "fa80577f1f9cbf0f69da9ba331878726c33021fadcfe09820cf6b26ed8f2a755"
+      },
+      {
+        "archive_name": "stage37.py",
+        "file": "A3_Grip/stage37.py",
+        "bytes": 8975,
+        "sha256": "b8a45ae6d220d6139a1f4be50bff21c581ac01527cee0c36aef15270a6fd7305"
+      },
+      {
+        "archive_name": "A3_Grip.json",
+        "file": "A3_Grip/A3_Grip.json",
+        "bytes": 1875,
+        "sha256": "7cc6446ccd3c5107b12308cfe9fbca8c3a4ed4658221d4e6df279f0e1711b1e6"
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "kind": "checks37",
+      "file": "A3_Grip/checks37.json",
+      "bytes": 1301,
+      "sha256": "0d40f9d056328e4ed3545c9c0533bfebc595a18130e2d1f9c5642cb4094d4b8f"
+    },
+    {
+      "kind": "render37.done",
+      "file": "A3_Grip/render37.done.json",
+      "bytes": 7734,
+      "sha256": "2dcefc8bceb21fd624a638a9e081ad671a8eb50270108a75b434d724a0b81f43"
+    },
+    {
+      "kind": "preview",
+      "file": "A3_Grip/F0037_Tower.jpg",
+      "bytes": 488380,
+      "sha256": "f311358f27ed08fa024703306084689ac85d4a9629e2f76c35c5b51c00cf207b",
+      "source_bytes": 488464,
+      "source_sha256": "58c8039f2c85506d80e94c97592a863e62077aef3d4f17324fdf6fdfeb61acfa",
+      "note": "Removed one 84-byte Blender File comment containing a local path; compressed scan unchanged"
+    }
+  ]
+}

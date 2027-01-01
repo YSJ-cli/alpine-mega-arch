@@ -1,0 +1,4 @@
+Checkpoints/A3/*.blend
+Checkpoints/A3/*.blend.part
+__pycache__/
+*.py[cod]

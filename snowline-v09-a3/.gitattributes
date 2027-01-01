@@ -1,0 +1,6 @@
+parts/*.bin filter=lfs diff=lfs merge=lfs -text
+*.py text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.jpg binary
+*.zip binary
